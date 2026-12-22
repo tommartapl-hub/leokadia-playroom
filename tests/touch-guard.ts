@@ -1,4 +1,4 @@
-﻿// Toddler-proof touch test. On every screen it fires real touch input through Chromium's input pipeline (CDP):
+// Toddler-proof touch test. On every screen it fires real touch input through Chromium's input pipeline (CDP):
 // palm (large contact), many fingers at once, long-press, pinch, swipe in from each edge, pull-down, rapid taps
 // and double-tap; plus ctrl+wheel, ctrl+plus, Back, and right-click. After each gesture it proves that the page
 // didn't zoom, scroll, select text, open a menu, reload or navigate, and that no control fired more than it may.
@@ -11,8 +11,12 @@ import { SHOTS, TAP_JS, launch, serve, watchErrors } from './lib.ts';
 const views: [number, number][] = process.argv.slice(2).filter(s => /^\d+x\d+$/.test(s)).map(s => s.split('x').map(Number) as [number, number]);
 if (!views.length) views.push([1920, 1080], [1080, 1920], [412, 915]);
 
-const SCREENS = ['home:numbers', 'home:words', 'home:art', 'home:family', 'count', 'find', 'howmany', 'train', 'bubbles', 'animals', 'vehicles', 'body',
+// --shard=1/3 runs every third screen, so parts can run side by side; all the shards together cover every screen.
+const shard = /^--shard=(\d+)\/(\d+)$/.exec(process.argv.find(a => a.startsWith('--shard=')) || '');
+const ALL_SCREENS = ['home:numbers', 'home:words', 'home:art', 'home:family', 'home:explore', 'findmap', 'findscene', 'count', 'find', 'howmany', 'train', 'bubbles', 'animals', 'vehicles', 'body',
   'food', 'opposites', 'colours', 'shapes', 'paint', 'memory', 'family', 'stickers', 'pause', 'start', 'sheet'];
+const SCREENS = shard ? ALL_SCREENS.filter((_, i) => i % +shard[2] === +shard[1] - 1) : ALL_SCREENS;
+if (!SCREENS.length) throw new Error('empty shard');
 
 type Pt = { x: number; y: number; id?: number; r?: number };
 const touch = (cdp: CDPSession, type: 'touchStart' | 'touchMove' | 'touchEnd', pts: Pt[]) =>
@@ -172,7 +176,7 @@ for (const [W, H] of views) {
     const dbl = async (x: number, y: number) => { let t0 = 0; for (let i = 0; i < 2; i++) { await touch(cdp, 'touchStart', [{ x, y }]); await p.waitForTimeout(40); await touch(cdp, 'touchEnd', []); if (i) gap = Date.now() - t0; else t0 = Date.now(); await p.waitForTimeout(100); } };
     // One fire, unless the control is a deliberately quick one (the train's passenger button) and the gap exceeded its debounce.
     await gesture('double-tap', () => dbl(t.x, t.y), () => (gap >= t.debounce ? 2 : 1), true);
-    const empty = await p.evaluate(() => { for (let y = 0.15; y < 0.95; y += 0.05) for (let x = 0.02; x < 0.98; x += 0.04) { const e = document.elementFromPoint(x * innerWidth, y * innerHeight); if (e && !e.closest('[data-tap],button,.panel')) return { x: x * innerWidth, y: y * innerHeight }; } return null; });
+    const empty = await p.evaluate(() => { for (let y = 0.15; y < 0.95; y += 0.05) for (let x = 0.02; x < 0.98; x += 0.04) { const e = document.elementFromPoint(x * innerWidth, y * innerHeight); if (e && !e.closest('[data-tap],button,.panel,.fl-view')) return { x: x * innerWidth, y: y * innerHeight }; } return null; });
     if (empty) await gesture('double-tap on empty space', () => dbl(empty.x, empty.y));
     await gesture('ctrl + wheel (trackpad zoom)', async () => { await p.mouse.move(W / 2, H / 2); await p.keyboard.down('Control'); await p.mouse.wheel(0, -400); await p.keyboard.up('Control'); });
     await gesture('ctrl + plus', async () => { await p.keyboard.press('Control+Equal'); await p.keyboard.press('Control+Minus'); });
@@ -185,7 +189,7 @@ for (const [W, H] of views) {
   console.log(vp, 'done');
 }
 await b.close(); await server.close();
-writeFileSync(join(SHOTS, 'touch-report.json'), JSON.stringify(failures, null, 1));
+writeFileSync(join(SHOTS, shard ? `touch-report-${views.map(v => v.join('x')).join('_')}-${shard[1]}of${shard[2]}.json` : 'touch-report.json'), JSON.stringify(failures, null, 1));
 if (pinchFallback) console.log('note: Chromium refused its synthetic pinch here; pinch was tested with two raw touch points');
 console.log(`${checks} gesture checks on ${SCREENS.length} screens × ${views.length} viewports; ${failures.length} failures`);
 if (failures.length) { console.log(failures.slice(0, 40).join('\n')); process.exit(1); }

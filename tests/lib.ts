@@ -24,7 +24,8 @@ export async function serve(port = 4173): Promise<{ url: string; server: Preview
 }
 
 export async function launch(): Promise<Browser> {
-  return chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  // --mute-audio: tests run on Tom's laptop, so nothing should come out of its speakers.
+  return chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 }
 
 /** Collects page errors and console errors (ignoring the audio-autoplay notice). */

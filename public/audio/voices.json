@@ -4,14 +4,14 @@
    "id": "marta-pl",
    "lang": "pl",
    "engine": "chatterbox",
-   "lines": 10,
+   "lines": 226,
    "format": "m4a"
   },
   {
    "id": "tom-en",
    "lang": "en",
    "engine": "chatterbox",
-   "lines": 10,
+   "lines": 259,
    "format": "m4a"
   }
  ]

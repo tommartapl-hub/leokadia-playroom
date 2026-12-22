@@ -52,3 +52,23 @@ def save_json(path, data):
     with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     os.replace(tmp, path)
+
+
+def middle_word(wav_in, wav_out):
+    """From one short word said several times ("Red! Red! Red!"), keep the second one, cut at the quiet on each side."""
+    import numpy as np
+    import soundfile as sf
+    x, sr = sf.read(wav_in)
+    h = sr // 100
+    n = len(x) // h
+    level = 20 * np.log10(np.sqrt((x[:n * h].reshape(n, h) ** 2).mean(1)) + 1e-9)
+    loud = np.flatnonzero(level > level.max() - 32)
+    words = [w for w in np.split(loud, np.flatnonzero(np.diff(loud) > 5) + 1) if len(w) >= 25]
+    if len(words) < 2:
+        raise ValueError('could not hear separate words')
+    a, b = max(0, words[1][0] - 3) * h, min(n, words[1][-1] + 5) * h
+    cut = x[a:b].copy()
+    fade = min(len(cut) // 4, h * 2)
+    cut[:fade // 2] *= np.linspace(0, 1, fade // 2)
+    cut[-fade:] *= np.linspace(1, 0, fade)
+    sf.write(wav_out, cut, sr)

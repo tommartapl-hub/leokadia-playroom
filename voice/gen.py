@@ -76,8 +76,9 @@ def main():
     reexec_in_venv(a.engine)
 
     sys.path.insert(0, HERE)
-    from audio_tools import clean_reference, duration, finish_clip, save_json
+    from audio_tools import clean_reference, duration, finish_clip, middle_word, save_json
     from engines import load_engine
+    from pace import PACE, apply_pace, original
 
     lines = export_lines()
     keys = list(lines)
@@ -137,18 +138,35 @@ def main():
         done, t_start = 0, time.time()
         for k, text, sig, path, take in todo:
             t = time.time()
-            for attempt in range(3):
+            secs = None
+            gen_path = original(voice, lang, k) if voice in PACE else path   # paced voices keep the clip as generated too
+            os.makedirs(os.path.dirname(gen_path), exist_ok=True)
+            for attempt in range(5):
                 eng.seed = 1234 + take * 101 + attempt * 7
-                with tempfile.TemporaryDirectory() as tmp:
-                    raw = os.path.join(tmp, 'raw.wav')
-                    eng.synth(text, lang, raw)
-                    finish_clip(raw, path)
-                secs = duration(path)
-                if plausible(secs, text):
+                try:
+                    with tempfile.TemporaryDirectory() as tmp:
+                        raw = os.path.join(tmp, 'raw.wav')
+                        if a.engine == 'chatterbox' and len(text) <= 4:   # it crashes on words this short: say it three times, keep one
+                            eng.synth(' '.join([text] * 3), lang, raw)
+                            middle_word(raw, raw)
+                        else:
+                            eng.synth(text, lang, raw)
+                        finish_clip(raw, gen_path)
+                except Exception as e:   # the model occasionally crashes on a line; a different seed usually works
+                    print(f'    {k}: the model failed ({type(e).__name__}: {e}), trying another take')
+                    continue
+                secs = duration(gen_path)
+                if plausible(secs, text) or attempt >= 2:
                     break
                 print(f'    {k}: {secs:.1f} s looks wrong for "{text}", trying another take')
+            if secs is None:
+                print(f'  SKIPPED {k}: no take worked; the app keeps the built-in voice for this line')
+                continue
             man['lines'][k] = {'text': text, 'sig': sig, 'engine': a.engine, 'seconds': round(secs, 2), 'take': take,
                                'checked': plausible(secs, text)}
+            if voice in PACE:
+                secs, tempo = apply_pace(voice, text, gen_path, path)
+                man['lines'][k].update(seconds=round(secs, 2), tempo=round(tempo, 2))
             man.update({'voice': voice, 'lang': lang, 'engine': a.engine, 'settings': settings, 'reference': ref_id})
             save_json(man_path, man)
             done += 1

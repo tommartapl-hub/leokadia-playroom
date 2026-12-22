@@ -13,6 +13,7 @@ voice/.venv/
 voice/.venv-neutts/
 voice/.tools/
 voice/work/
+voice/originals/
 voice/**/__pycache__/
 # The family's own reference recordings are private: never commit them
 voice/refs/*

@@ -7,10 +7,12 @@ import * as C from '../src/content/content.ts';
 const root = join(import.meta.dirname, '..');
 const manifest: Record<string, string> = JSON.parse(readFileSync(join(root, 'voice', 'manifest-piper.json'), 'utf8'));
 const clips = C.allClips();
-const problems: string[] = [];
+const problems: string[] = [], waiting: string[] = [];
 for (const [key, [en, pl]] of Object.entries(clips)) {
   for (const [lang, text] of [['en', en], ['pl', pl]] as const) {
     const id = `${lang}:${key}`;
+    // New Find Leokadia lines may not be voiced yet: the app uses the device voice for them meanwhile.
+    if (key.startsWith('fl_') && !manifest[id]) { waiting.push(id); continue; }
     if (!existsSync(join(root, 'public', 'audio', 'piper', lang, key + '.mp3'))) problems.push(`no clip ${id}`);
     else if (manifest[id] !== text) problems.push(`clip ${id} was made from "${manifest[id]}", content says "${text}"`);
   }
@@ -26,5 +28,6 @@ const used = [...C.STICKERS, ...C.BIGSMALL, ...C.CRITTERS.map(c => c[1]), ...C.A
 for (const code of used) if (!art.has(code)) problems.push(`missing picture ${code}`);
 const extra = Object.keys(manifest).filter(id => !clips[id.split(':')[1]]);
 console.log(`${Object.keys(clips).length} lines × 2 languages; ${extra.length} unused clips in manifest`);
+if (waiting.length) console.log(`${waiting.length} Find Leokadia clips not voiced yet (device voice until then)`);
 if (problems.length) { console.log(problems.join('\n')); process.exit(1); }
 console.log('content OK');

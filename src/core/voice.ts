@@ -78,48 +78,63 @@ export async function say(keys: string | string[], opts: SayOpts = {}): Promise<
   const bufs = await Promise.all(seq.map(([l, k]) => decode(`${l}:${k}`)));
   if (my !== voiceGen) return false;
   const ac = audio();
-  if (!bufs.every(Boolean) || !ac) return browserSay(seq.map(([l, k]) => [l, T[k] ? pick2(T[k][0], T[k][1], l) : k]), my, opts.hl);
+  // Each line uses its own recorded clip; only a line that has none (custom names, or words not voiced yet) goes to the
+  // device's voice. So a missing Polish clip never costs us the English one, or the other way round.
+  const parts: { clips: boolean; from: number; to: number }[] = [];
+  bufs.forEach((b, i) => {
+    const clips = !!(b && ac), last = parts[parts.length - 1];
+    if (last && last.clips === clips) last.to = i + 1; else parts.push({ clips, from: i, to: i + 1 });
+  });
   return new Promise(resolve => {
     resolveCurrent = resolve;
-    const out = voiceOut();
-    let t = ac.currentTime + 0.04, lastLang: Lang | null = null;
-    bufs.forEach((b, i) => {
-      const s = ac.createBufferSource(); s.buffer = b; s.connect(out); s.start(t); sources.push(s);
-      const l = seq[i][0];
-      if (opts.hl && l !== lastLang) {
-        const hl = opts.hl;
-        hlTimers.push(window.setTimeout(() => { if (my === voiceGen) hl.querySelectorAll<HTMLElement>('[data-l]').forEach(e => e.classList.toggle('speaking', e.dataset.l === l)); }, (t - ac.currentTime) * 1000));
-        lastLang = l;
-      }
-      t += b!.duration + gap;
-    });
-    hlTimers.push(window.setTimeout(() => {
-      if (my !== voiceGen) return;
-      clearHighlight(); sources = [];
-      if (resolveCurrent === resolve) resolveCurrent = null;
-      resolve(true);
-    }, (t - gap - ac.currentTime) * 1000 + 40));
+    const next = (n: number) => {
+      if (my !== voiceGen) return;   // interrupted: hush() has already answered
+      const p = parts[n];
+      if (!p) { clearHighlight(); sources = []; if (resolveCurrent === resolve) resolveCurrent = null; resolve(true); return; }
+      const part = seq.slice(p.from, p.to), then = () => { if (my === voiceGen) { if (n + 1 < parts.length) hlTimers.push(window.setTimeout(() => next(n + 1), gap * 1000)); else next(n + 1); } };
+      if (p.clips) playClips(part, bufs.slice(p.from, p.to) as AudioBuffer[], ac!, gap, my, opts.hl, then);
+      else speakText(part.map(([l, k]) => [l, T[k] ? pick2(T[k][0], T[k][1], l) : k]), my, opts.hl, then);
+    };
+    next(0);
   });
 }
 
-/* Browser voice: used for custom family names, or if a clip can't be played. */
+const lightUp = (hl: Element | null | undefined, l: Lang, my: number) => { if (hl && my === voiceGen) hl.querySelectorAll<HTMLElement>('[data-l]').forEach(e => e.classList.toggle('speaking', e.dataset.l === l)); };
+
+/** Recorded clips, scheduled back to back on the audio clock; done() runs when the last has really finished. */
+function playClips(seq: [Lang, string][], bufs: AudioBuffer[], ac: AudioContext, gap: number, my: number, hl: Element | null | undefined, done: () => void) {
+  const out = voiceOut();
+  let t = ac.currentTime + 0.04, lastLang: Lang | null = null;
+  bufs.forEach((b, i) => {
+    const s = ac.createBufferSource(); s.buffer = b; s.connect(out); s.start(t); sources.push(s);
+    const l = seq[i][0];
+    if (hl && l !== lastLang) { hlTimers.push(window.setTimeout(() => lightUp(hl, l, my), (t - ac.currentTime) * 1000)); lastLang = l; }
+    t += b.duration + gap;
+  });
+  hlTimers.push(window.setTimeout(() => { if (my === voiceGen) done(); }, (t - gap - ac.currentTime) * 1000 + 40));
+}
+
+/** The device's own voice: used for custom family names, or for a line with no clip. */
+function speakText(items: [Lang, string][], my: number, hl: Element | null | undefined, done: () => void) {
+  if (!window.speechSynthesis) { done(); return; }
+  const vs = speechSynthesis.getVoices(); let left = items.length, over = false;
+  const finish = () => { if (!over && my === voiceGen) { over = true; done(); } };
+  items.forEach(([l, text]) => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = l === 'en' ? 'en-GB' : 'pl-PL';
+    const v = vs.find(v => v.lang.replace('_', '-').toLowerCase() === u.lang.toLowerCase()) || vs.find(v => v.lang.toLowerCase().startsWith(l));
+    if (v) u.voice = v;
+    u.rate = 0.85; u.pitch = 1.1;
+    u.onstart = () => lightUp(hl, l, my);
+    u.onend = u.onerror = () => { if (--left <= 0) finish(); };
+    speechSynthesis.speak(u);
+  });
+  setTimeout(finish, 1600 * items.length + 3000);
+}
 function browserSay(items: [Lang, string][], my: number, hl?: Element | null): Promise<boolean> {
-  if (!window.speechSynthesis) return Promise.resolve(true);
   return new Promise(resolve => {
     resolveCurrent = resolve;
-    const vs = speechSynthesis.getVoices(); let left = items.length;
-    const finish = () => { if (my === voiceGen && resolveCurrent === resolve) { resolveCurrent = null; clearHighlight(); resolve(true); } };
-    items.forEach(([l, text]) => {
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = l === 'en' ? 'en-GB' : 'pl-PL';
-      const v = vs.find(v => v.lang.replace('_', '-').toLowerCase() === u.lang.toLowerCase()) || vs.find(v => v.lang.toLowerCase().startsWith(l));
-      if (v) u.voice = v;
-      u.rate = 0.85; u.pitch = 1.1;
-      u.onstart = () => { if (hl && my === voiceGen) hl.querySelectorAll<HTMLElement>('[data-l]').forEach(e => e.classList.toggle('speaking', e.dataset.l === l)); };
-      u.onend = u.onerror = () => { if (--left <= 0) finish(); };
-      speechSynthesis.speak(u);
-    });
-    setTimeout(finish, 1600 * items.length + 3000);
+    speakText(items, my, hl, () => { if (resolveCurrent === resolve) resolveCurrent = null; clearHighlight(); resolve(true); });
   });
 }
 export function sayText(items: [Lang, string][], hl?: Element | null) { hush(); return browserSay(items, voiceGen, hl); }

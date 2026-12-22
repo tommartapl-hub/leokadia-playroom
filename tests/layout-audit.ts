@@ -13,7 +13,7 @@ const goto = (id: string, pre = '') => `(async()=>{${A}${pre};await A.go('${id}'
 // [state id, js to reach it, wait ms, keep overlays from previous state]
 export const STATES: [string, string | null, number?, boolean?][] = [
   ['start', null, 400],
-  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-family', goto('home', `A.S.tab='family'`)],
+  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-family', goto('home', `A.S.tab='family'`)], ['home-explore', goto('home', `A.S.tab='explore'`)], ['findmap', goto('findmap'), 1600],
   ['count', goto('count', `A.S.max='20'`), 1600],
   ['count-mid', `[...document.querySelectorAll('#count .cell')].slice(0,13).forEach(e=>__tap(e))`, 900, true],
   ['count-10', goto('count', `A.S.max='10'`), 1600],
@@ -136,7 +136,7 @@ for (const [w, h] of views) {
   console.log(vp, Object.keys(report).filter(k => k.startsWith(vp)).length ? 'FAIL' : 'ok');
 }
 await b.close(); await server.close();
-writeFileSync(join(SHOTS, 'layout-report.json'), JSON.stringify(report, null, 1));
+writeFileSync(join(SHOTS, process.argv.length > 2 ? `layout-report-${views.map(v => v.join('x')).join('_')}.json` : 'layout-report.json'), JSON.stringify(report, null, 1));
 const n = Object.values(report).reduce((s, f) => s + f.length, 0);
 console.log(`${Object.keys(report).length} failing states; ${n} failures`);
 if (n) { for (const [k, v] of Object.entries(report).slice(0, 20)) console.log(k, '\n  ' + v.slice(0, 4).join('\n  ')); process.exit(1); }

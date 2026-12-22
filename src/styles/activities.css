@@ -173,7 +173,7 @@
 .slot.fresh{animation:fresh 1s var(--ease-pop)}
 @keyframes fresh{0%{transform:scale(0) rotate(-40deg)}100%{transform:none}}
 .pager{display:flex;align-items:center;gap:3vmin;font-size:3.4vmin;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
-.pager .round{width:10vmin;height:10vmin}
+.pager .round{width:max(48px,10vmin);height:max(48px,10vmin)}
 .pager .round[disabled]{opacity:.35}
 .pager svg{width:50%}
 

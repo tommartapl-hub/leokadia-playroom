@@ -902,5 +902,137 @@
  "fam_me": {
   "en": "It's you, Leokadia!",
   "pl": "To ty, Leokadio!"
+ },
+ "fl_tab": {
+  "en": "Explore!",
+  "pl": "Odkrywaj!"
+ },
+ "fl_title": {
+  "en": "Find Leokadia!",
+  "pl": "Znajdź Leokadię!"
+ },
+ "fl_leo": {
+  "en": "You found Leokadia!",
+  "pl": "Znalazłaś Leokadię!"
+ },
+ "fl_notleo": {
+  "en": "That's not Leokadia!",
+  "pl": "To nie Leokadia!"
+ },
+ "fl_keep": {
+  "en": "Keep looking!",
+  "pl": "Szukaj dalej!"
+ },
+ "fl_done": {
+  "en": "You found everything!",
+  "pl": "Wszystko znalezione!"
+ },
+ "fl_soon": {
+  "en": "Coming soon!",
+  "pl": "Już wkrótce!"
+ },
+ "fl_look": {
+  "en": "Look here!",
+  "pl": "Popatrz tutaj!"
+ },
+ "fl_p_poland": {
+  "en": "Poland!",
+  "pl": "Polska!"
+ },
+ "fl_poland_dragon": {
+  "en": "Dragon!",
+  "pl": "Smok!"
+ },
+ "fl_poland_pierogi": {
+  "en": "Pierogi!",
+  "pl": "Pierogi!"
+ },
+ "fl_poland_pretzel": {
+  "en": "Pretzel!",
+  "pl": "Obwarzanek!"
+ },
+ "fl_poland_stork": {
+  "en": "Stork!",
+  "pl": "Bocian!"
+ },
+ "fl_poland_accordion": {
+  "en": "Accordion!",
+  "pl": "Akordeon!"
+ },
+ "fl_poland_trumpeter": {
+  "en": "Trumpet player!",
+  "pl": "Trębacz!"
+ },
+ "fl_poland_doll": {
+  "en": "Folk doll!",
+  "pl": "Lalka ludowa!"
+ },
+ "fl_poland_egg": {
+  "en": "Painted egg!",
+  "pl": "Pisanka!"
+ },
+ "fl_poland_pickles": {
+  "en": "Jar of pickles!",
+  "pl": "Słoik ogórków!"
+ },
+ "fl_poland_bison": {
+  "en": "Bison!",
+  "pl": "Żubr!"
+ },
+ "fl_poland_heart": {
+  "en": "Gingerbread heart!",
+  "pl": "Piernikowe serce!"
+ },
+ "fl_poland_crown": {
+  "en": "Flower crown!",
+  "pl": "Wianek!"
+ },
+ "fl_poland_carriage": {
+  "en": "Horse and carriage!",
+  "pl": "Dorożka!"
+ },
+ "fl_poland_mushrooms": {
+  "en": "Mushroom basket!",
+  "pl": "Koszyk grzybów!"
+ },
+ "fl_poland_flag": {
+  "en": "White eagle flag!",
+  "pl": "Flaga z orłem!"
+ },
+ "fl_p_london": {
+  "en": "London!",
+  "pl": "Londyn!"
+ },
+ "fl_p_egypt": {
+  "en": "Ancient Egypt!",
+  "pl": "Starożytny Egipt!"
+ },
+ "fl_p_aztecs": {
+  "en": "The Aztecs!",
+  "pl": "Aztekowie!"
+ },
+ "fl_p_moon": {
+  "en": "Moon base!",
+  "pl": "Baza na Księżycu!"
+ },
+ "fl_p_safari": {
+  "en": "Safari!",
+  "pl": "Safari!"
+ },
+ "fl_p_japan": {
+  "en": "Japan!",
+  "pl": "Japonia!"
+ },
+ "fl_p_brazil": {
+  "en": "Brazil!",
+  "pl": "Brazylia!"
+ },
+ "fl_p_arctic": {
+  "en": "The Arctic!",
+  "pl": "Arktyka!"
+ },
+ "fl_p_sea": {
+  "en": "Under the sea!",
+  "pl": "Pod wodą!"
  }
 }

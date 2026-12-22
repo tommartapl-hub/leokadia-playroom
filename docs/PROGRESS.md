@@ -1,0 +1,80 @@
+# Progress
+
+Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next unfinished step.
+
+## Where we are
+
+| Step | Work | Status |
+|---|---|---|
+| 1 | Save the brief, branch, PC check, screen list, picture estimate | Done, waiting for Tom's answer (STOP) |
+| 2 | Notebook, Kaggle steps, 10 test pictures | Not started |
+| 3-12 | See section 16 of the brief | Not started |
+
+## This PC (22 December 2026)
+
+- Graphics: Intel built-in graphics only, no NVIDIA card. It cannot run FLUX.2 klein 4B at a useful speed, so pictures are made on Kaggle.
+- Processor: Intel Core Ultra 5 235U, 15.5 GB memory, 266 GB free disk.
+- The voice generator uses about 4.4 GB. Never run it beside an image model.
+
+## Every screen in the app now, and its pictures
+
+Nearly all current pictures are Fluent Emoji 3D files (103 of them) or shapes drawn by code. "New pictures" counts finished artwork, not attempts.
+
+| Screen | Pictures in it now | New pictures (estimate) |
+|---|---|---|
+| Start and intro | 10 toys, Leokadia drawn by code | 14 |
+| Home (6 tabs, a tile per game) | Tab and tile emoji | 12 |
+| Let's count | 10 things to count | 13 |
+| Find the number | Code-drawn bubbles | 4 |
+| How many? | Same 10 things | 4 |
+| Number train | Code-drawn train, emoji passengers | 14 |
+| Pop in order | Code-drawn bubbles | 4 |
+| Animals | 10 animals | 11 |
+| Vehicles | 8 vehicles | 9 |
+| My face | Face drawn by code, 5 parts | 12 |
+| Feeding time | 5 animals, 5 foods | 21 |
+| Big and small | 5 objects | 6 |
+| Colours | Balloon in 7 exact colours | 4 |
+| Shapes | 6 shapes, stay drawn by code | 2 |
+| Memory pairs | Card backs, reused animals | 2 |
+| Finger painting | Crayons, tools | 4 |
+| Who's this? | Family photos (stay on the device) | 5 |
+| Sticker book | 32 stickers on 2 pages | 42 |
+| Celebration | Star and confetti | 4 |
+| Break screen | Text and emoji | 2 |
+| Grown-ups' corner | Controls | 1 |
+| App icon | Existing icon | 2 |
+| **Existing app, total** | | **about 190** |
+
+Also in the app: Find Leokadia page menu and a playable Poland scene. Both were drawn by code before the brief, so the brief's step 8 replaces the art. The scene engine, find list, hint, saved progress and tests can be kept.
+
+## Picture estimate
+
+| Part | Finished pictures |
+|---|---|
+| Leokadia (4 versions, views, expressions, poses, football) and 4 supporting characters | about 60 |
+| Existing screens | about 190 |
+| Football | about 30 |
+| Find Leokadia: 10 scenes x about 133 (40 groups, 40 singles, 30 props, 15 items, Leokadia, lookalikes, background layers) | about 1,330 |
+| Encyloekadia: book, map decorations, tabs, stamps, A-Z | about 120 |
+| **Total** | **about 1,730** |
+
+Allowing 2 to 3 attempts per finished picture: roughly 3,500 to 5,200 pictures to generate. GPU hours are not known until the 10 test pictures are timed in step 2.
+
+## Decisions and notes
+
+- 22 Dec 2026: `docs/MASTER_PROMPT.md` replaces earlier plans, and wins over `docs/LIBRARY_PLAN.md`.
+- Section name is spelled "Encyloekadia", as in the brief.
+- In Poland, the item "white eagle flag" becomes "Polish flag" at step 8.
+- Smallest button is now 64 px (the app currently guarantees 48 px). To be raised as each screen is rebuilt.
+- Polish waiting for Marta: `docs/FIND_POLISH_FOR_MARTA.md`.
+- Pushing to `main` publishes the live website automatically, so nothing is pushed to `main` until Tom says yes.
+
+## Privacy check of the public repository
+
+- No family photos, passwords, keys or original voice recordings found in the files tracked by git. This checked the current files, not every old version.
+- Computer-made copies of Tom's and Marta's voices are already in the repository (chosen by Tom on 22 Dec 2026, before the brief). Question open: is that still wanted?
+
+## Problems to settle later
+
+- Size: the brief allows up to 300 MB of artwork and 500 MB of Encyloekadia media. That is close to the usual 1 GB limit for a GitHub Pages site. Check the limits before step 10.

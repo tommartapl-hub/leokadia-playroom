@@ -1,6 +1,7 @@
 /* Single source of truth for every word the app speaks or shows (ported from voice/content.py).
    The voice pipeline reads the export of allClips() (scripts/export-lines.ts), so edit words here only.
-   Keep this file free of imports and non-erasable TS syntax: Node runs it directly. */
+   Keep this file free of non-erasable TS syntax, and import only plain data files with a .ts extension: Node runs it directly. */
+import { findClips } from './find-words.ts';
 
 export type Pair = readonly [en: string, pl: string];
 
@@ -175,5 +176,6 @@ export function allClips(): Record<string, Pair> {
   }
   for (let i = 3; i <= 20; i++) c[`countto${i}`] = [`Count to ${NUM_EN[i]}!`, `Policz do ${NUM_PL_GEN[i]}!`];
   for (const f of FAMILY) c[`fam_${f.id}`] = [f.en, f.pl];
+  Object.assign(c, findClips());
   return c;
 }

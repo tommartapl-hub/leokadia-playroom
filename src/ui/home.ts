@@ -13,6 +13,7 @@ export const TABS = [
   { id: 'numbers', key: 'tab_numbers', art: '1f522', games: ['count', 'find', 'howmany', 'train', 'bubbles'] },
   { id: 'words', key: 'tab_words', art: '1f4ac', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
   { id: 'art', key: 'tab_art', art: '1f3a8', games: ['colours', 'shapes', 'paint', 'memory'] },
+  { id: 'explore', key: 'fl_tab', art: '1f5fa', games: ['findmap'] },
   { id: 'family', key: 'tab_family', art: '1f46a', games: ['family'] },
   { id: 'stickers', key: 't_stickers', art: '1f31f', games: [] as string[] },
 ];

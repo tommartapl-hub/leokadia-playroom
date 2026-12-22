@@ -41,7 +41,7 @@ img{max-width:100%;-webkit-user-drag:none;pointer-events:none;display:block}
 .stage.on{display:grid;animation:stageIn .45s var(--ease-pop)}
 @keyframes stageIn{from{opacity:0;transform:scale(.96) translateY(2vmin)}to{opacity:1;transform:none}}
 .bar{width:100%;display:grid;grid-template-columns:12vmin minmax(0,1fr) 12vmin;align-items:center;gap:2.4vmin;padding:2.4vmin 0 1.2vmin;position:relative;z-index:6}
-.round{width:12vmin;height:12vmin;border-radius:50%;background:var(--paper);box-shadow:var(--lift);display:grid;place-items:center;transition:transform .15s var(--ease-out)}
+.round{width:max(48px,12vmin);height:max(48px,12vmin);border-radius:50%;background:var(--paper);box-shadow:var(--lift);display:grid;place-items:center;transition:transform .15s var(--ease-out)}
 .round img{width:60%}
 .round:active{transform:scale(.88)}
 .round.ghost{visibility:hidden}

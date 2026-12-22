@@ -4,81 +4,2332 @@
    "text": "Hello Leokadia! Let's play!",
    "sig": "a6fb2b2495ab95c1",
    "engine": "chatterbox",
-   "seconds": 3.67,
+   "seconds": 2.2,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.6
   },
   "home": {
    "text": "Home!",
    "sig": "0a72d94a36cb1fd6",
    "engine": "chatterbox",
-   "seconds": 0.83,
+   "seconds": 0.71,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.21
   },
   "t_count": {
    "text": "Let's count!",
    "sig": "d774f7578b9dd643",
    "engine": "chatterbox",
-   "seconds": 1.83,
+   "seconds": 1.19,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.44
   },
   "t_find": {
    "text": "Find the number!",
    "sig": "0e868617d3bf952a",
    "engine": "chatterbox",
-   "seconds": 1.19,
+   "seconds": 1.06,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.15
   },
   "t_howmany": {
    "text": "How many?",
    "sig": "38913657887d5ee4",
    "engine": "chatterbox",
-   "seconds": 1.71,
+   "seconds": 1.1,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.6
   },
   "t_animals": {
    "text": "Animals!",
    "sig": "ac6d2959503c19f5",
    "engine": "chatterbox",
-   "seconds": 1.63,
+   "seconds": 1.05,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.6
   },
   "t_colours": {
    "text": "Colours!",
    "sig": "617e74b9832f7685",
    "engine": "chatterbox",
-   "seconds": 0.84,
+   "seconds": 0.78,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.15
   },
   "t_shapes": {
    "text": "Shapes!",
    "sig": "56ce1733808917c7",
    "engine": "chatterbox",
-   "seconds": 1.03,
+   "seconds": 0.85,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.26
   },
   "t_stickers": {
    "text": "My stickers!",
    "sig": "90115ec6bc097367",
    "engine": "chatterbox",
-   "seconds": 1.23,
+   "seconds": 1.11,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.15
   },
   "tapcount": {
    "text": "Tap to count!",
    "sig": "e81ae370f46a5231",
    "engine": "chatterbox",
-   "seconds": 2.44,
+   "seconds": 1.44,
    "take": 0,
-   "checked": true
+   "checked": true,
+   "tempo": 1.6
+  },
+  "tryagain": {
+   "text": "Try again!",
+   "sig": "e5aad1b80d884149",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "sticker": {
+   "text": "You got a sticker!",
+   "sig": "6b77ed386f07b67b",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "break": {
+   "text": "Time for a little break. Bye bye!",
+   "sig": "1d8867d5249cf27b",
+   "engine": "chatterbox",
+   "seconds": 2.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "fivestars": {
+   "text": "Five stars!",
+   "sig": "58f4f5f68e6cf478",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fiveballoons": {
+   "text": "Five balloons!",
+   "sig": "ad56e35e35e2cab3",
+   "engine": "chatterbox",
+   "seconds": 1.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "count10": {
+   "text": "Ten! Well done!",
+   "sig": "c7fc07a420d061f1",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "count20": {
+   "text": "Twenty! Well done!",
+   "sig": "ad2b9edf5a5f926e",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "listen": {
+   "text": "Listen!",
+   "sig": "7c3c1111e2db22dd",
+   "engine": "chatterbox",
+   "seconds": 0.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "whereis": {
+   "text": "Where is it?",
+   "sig": "925408bc8afd2899",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "tab_numbers": {
+   "text": "Numbers!",
+   "sig": "b0ca315a87530e85",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "tab_words": {
+   "text": "Words!",
+   "sig": "2cb8236d547dc155",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "tab_art": {
+   "text": "Colours and shapes!",
+   "sig": "e31be40854033c53",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "tab_family": {
+   "text": "My family!",
+   "sig": "aa1601fe27755810",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "t_train": {
+   "text": "Number train!",
+   "sig": "fb71e864b856270d",
+   "engine": "chatterbox",
+   "seconds": 1.09,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "train_go": {
+   "text": "All aboard! Choo choo!",
+   "sig": "cfabee2caa878578",
+   "engine": "chatterbox",
+   "seconds": 1.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "t_bubbles": {
+   "text": "Pop in order!",
+   "sig": "bb0d7181f30d8b41",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "bubbles_go": {
+   "text": "Pop the bubbles in order!",
+   "sig": "e579e1169d5cd57b",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "t_body": {
+   "text": "My face!",
+   "sig": "a5b227ef36504714",
+   "engine": "chatterbox",
+   "seconds": 0.83,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "t_vehicles": {
+   "text": "Vehicles!",
+   "sig": "98648704c03d457b",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "t_food": {
+   "text": "Feeding time!",
+   "sig": "63800b23bac39285",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "yum": {
+   "text": "Yum yum!",
+   "sig": "adcc1059fffc60a9",
+   "engine": "chatterbox",
+   "seconds": 0.95,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "t_opposites": {
+   "text": "Big and small!",
+   "sig": "fb1888330da34ba7",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "which_big": {
+   "text": "Which one is big?",
+   "sig": "c38e89f743e2bd18",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "which_small": {
+   "text": "Which one is small?",
+   "sig": "75b19bc559854c0b",
+   "engine": "chatterbox",
+   "seconds": 1.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "big": {
+   "text": "Big!",
+   "sig": "6b014fbbe1c2c21a",
+   "engine": "chatterbox",
+   "seconds": 0.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "small": {
+   "text": "Small!",
+   "sig": "c1f8ae5d10b48d29",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "t_paint": {
+   "text": "Let's paint!",
+   "sig": "a97406e89fa1a6ad",
+   "engine": "chatterbox",
+   "seconds": 1.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "paint_go": {
+   "text": "Pick a colour and paint!",
+   "sig": "38278001db4a6a26",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "c_rainbow": {
+   "text": "Rainbow!",
+   "sig": "c37106a581ffe3c9",
+   "engine": "chatterbox",
+   "seconds": 1.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "t_memory": {
+   "text": "Find the pairs!",
+   "sig": "69e6f1b81a16d031",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "memory_go": {
+   "text": "Find two the same!",
+   "sig": "ba73ab88d1655d95",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "match": {
+   "text": "A pair!",
+   "sig": "005c9da8e1b0a1d1",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "t_family": {
+   "text": "Who's this?",
+   "sig": "8ec3e395e0d26d19",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find1": {
+   "text": "Find one!",
+   "sig": "ce32d83f108c3be0",
+   "engine": "chatterbox",
+   "seconds": 1.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "thats1": {
+   "text": "That's one.",
+   "sig": "0e8d7e0e5aa624d8",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n2": {
+   "text": "Two!",
+   "sig": "52915ce961b8ccd5",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "find2": {
+   "text": "Find two!",
+   "sig": "a7a226848f58ad75",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "thats2": {
+   "text": "That's two.",
+   "sig": "0e75e8fae89f6bef",
+   "engine": "chatterbox",
+   "seconds": 1.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "n3": {
+   "text": "Three!",
+   "sig": "d6b3c8a9e257b653",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "find3": {
+   "text": "Find three!",
+   "sig": "f48b5d8170797ead",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "thats3": {
+   "text": "That's three.",
+   "sig": "1e1633c5d4769c76",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "n4": {
+   "text": "Four!",
+   "sig": "5dd5edab996efcbb",
+   "engine": "chatterbox",
+   "seconds": 0.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find4": {
+   "text": "Find four!",
+   "sig": "2192a96ac84a2577",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "thats4": {
+   "text": "That's four.",
+   "sig": "57fec0eab73eb8fc",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n5": {
+   "text": "Five!",
+   "sig": "12734cd2ef7541e4",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "find5": {
+   "text": "Find five!",
+   "sig": "94ac2ee6b29e13c2",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "thats5": {
+   "text": "That's five.",
+   "sig": "c26b696c9a771751",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "n6": {
+   "text": "Six!",
+   "sig": "042bef06c3913c67",
+   "engine": "chatterbox",
+   "seconds": 0.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "find6": {
+   "text": "Find six!",
+   "sig": "164a708336df5240",
+   "engine": "chatterbox",
+   "seconds": 1.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "thats6": {
+   "text": "That's six.",
+   "sig": "b1b42fdd5878dfac",
+   "engine": "chatterbox",
+   "seconds": 1.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n7": {
+   "text": "Seven!",
+   "sig": "9c08fc82045213a6",
+   "engine": "chatterbox",
+   "seconds": 0.82,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "find7": {
+   "text": "Find seven!",
+   "sig": "1b8e7ae6fb7e58e2",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "thats7": {
+   "text": "That's seven.",
+   "sig": "cdee713a2ac7930c",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "n8": {
+   "text": "Eight!",
+   "sig": "9139d364fe137f9a",
+   "engine": "chatterbox",
+   "seconds": 0.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find8": {
+   "text": "Find eight!",
+   "sig": "2e257cef0dc81fc3",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "thats8": {
+   "text": "That's eight.",
+   "sig": "b9a03426a66dbc41",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n9": {
+   "text": "Nine!",
+   "sig": "8b26cb98afb16d04",
+   "engine": "chatterbox",
+   "seconds": 0.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "find9": {
+   "text": "Find nine!",
+   "sig": "0e3bb930538b6543",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "thats9": {
+   "text": "That's nine.",
+   "sig": "17c5760d48d2c29e",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n10": {
+   "text": "Ten!",
+   "sig": "233b1ab4d8478027",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "find10": {
+   "text": "Find ten!",
+   "sig": "e5907e506386eed7",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "thats10": {
+   "text": "That's ten.",
+   "sig": "4e323e60b6aef989",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n11": {
+   "text": "Eleven!",
+   "sig": "0944480c9c5f1eca",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find11": {
+   "text": "Find eleven!",
+   "sig": "792c9fc5ed41053d",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "thats11": {
+   "text": "That's eleven.",
+   "sig": "9fb498148d6469fd",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n12": {
+   "text": "Twelve!",
+   "sig": "6d89254adfc3cfdf",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "find12": {
+   "text": "Find twelve!",
+   "sig": "72797eabf7eaf8de",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "thats12": {
+   "text": "That's twelve.",
+   "sig": "baa03b51c3b751b4",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "n13": {
+   "text": "Thirteen!",
+   "sig": "1064b231a4a97b8a",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find13": {
+   "text": "Find thirteen!",
+   "sig": "0f08e74517fa1f7f",
+   "engine": "chatterbox",
+   "seconds": 1.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "thats13": {
+   "text": "That's thirteen.",
+   "sig": "2417b3320370de56",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n14": {
+   "text": "Fourteen!",
+   "sig": "294257c4cad8012d",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find14": {
+   "text": "Find fourteen!",
+   "sig": "231971cb68041f92",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "thats14": {
+   "text": "That's fourteen.",
+   "sig": "a3ea14b1fd437016",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n15": {
+   "text": "Fifteen!",
+   "sig": "3e48c7cc01eae694",
+   "engine": "chatterbox",
+   "seconds": 0.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "find15": {
+   "text": "Find fifteen!",
+   "sig": "3459b0eadbe7dc11",
+   "engine": "chatterbox",
+   "seconds": 1.5,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "thats15": {
+   "text": "That's fifteen.",
+   "sig": "ecff194bb75be331",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "n16": {
+   "text": "Sixteen!",
+   "sig": "a027bac594ee6a89",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "find16": {
+   "text": "Find sixteen!",
+   "sig": "f19a82b66fa95493",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "thats16": {
+   "text": "That's sixteen.",
+   "sig": "4bc4f3b3c523cfc3",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n17": {
+   "text": "Seventeen!",
+   "sig": "c4ff6782352144e4",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find17": {
+   "text": "Find seventeen!",
+   "sig": "59fcadef9c1d3830",
+   "engine": "chatterbox",
+   "seconds": 1.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "thats17": {
+   "text": "That's seventeen.",
+   "sig": "3644781ef2e337a6",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n18": {
+   "text": "Eighteen!",
+   "sig": "eeefe25d0faa7cc8",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find18": {
+   "text": "Find eighteen!",
+   "sig": "93897b80fbf33744",
+   "engine": "chatterbox",
+   "seconds": 1.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "thats18": {
+   "text": "That's eighteen.",
+   "sig": "cf31ada62dc554f7",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n19": {
+   "text": "Nineteen!",
+   "sig": "4748cbf9bb8067c3",
+   "engine": "chatterbox",
+   "seconds": 0.96,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "find19": {
+   "text": "Find nineteen!",
+   "sig": "9b88a87767e7cdb4",
+   "engine": "chatterbox",
+   "seconds": 1.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "thats19": {
+   "text": "That's nineteen.",
+   "sig": "0ccabbbd59d4bd4f",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n20": {
+   "text": "Twenty!",
+   "sig": "5f31883e18467145",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "find20": {
+   "text": "Find twenty!",
+   "sig": "faa1ad387c69407e",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "thats20": {
+   "text": "That's twenty.",
+   "sig": "72eed8ee05cf8625",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "praise0": {
+   "text": "Well done!",
+   "sig": "44d7d609614d14b5",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "praise1": {
+   "text": "Great job!",
+   "sig": "bee14489c876a0de",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "praise2": {
+   "text": "Yes!",
+   "sig": "482b1957eec7b72e",
+   "engine": "chatterbox",
+   "seconds": 0.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "praise3": {
+   "text": "Amazing!",
+   "sig": "dbf1f31acc80df4c",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "praise4": {
+   "text": "Brilliant!",
+   "sig": "b90f72f68580bf35",
+   "engine": "chatterbox",
+   "seconds": 0.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "praise5": {
+   "text": "Perfect!",
+   "sig": "49dea06bf2220638",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "a_dog": {
+   "text": "Dog! Woof woof!",
+   "sig": "bccba069a8f68b26",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "where_dog": {
+   "text": "Where is the dog?",
+   "sig": "14cbd8ce6556b34b",
+   "engine": "chatterbox",
+   "seconds": 1.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_cat": {
+   "text": "Cat! Meow!",
+   "sig": "e46fc98407c0a854",
+   "engine": "chatterbox",
+   "seconds": 1.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_cat": {
+   "text": "Where is the cat?",
+   "sig": "e7f4557b49345684",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "a_cow": {
+   "text": "Cow! Moo!",
+   "sig": "cb9d4a061c61fa17",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_cow": {
+   "text": "Where is the cow?",
+   "sig": "2a2daf6f0137a816",
+   "engine": "chatterbox",
+   "seconds": 1.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_duck": {
+   "text": "Duck! Quack quack!",
+   "sig": "23494ea535153888",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "where_duck": {
+   "text": "Where is the duck?",
+   "sig": "80c8661d4b5321bd",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_pig": {
+   "text": "Pig! Oink oink!",
+   "sig": "1dd3ab4436971c3f",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "where_pig": {
+   "text": "Where is the pig?",
+   "sig": "65932c6a78074ebb",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_sheep": {
+   "text": "Sheep! Baa baa!",
+   "sig": "0e8bf4874935e62b",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_sheep": {
+   "text": "Where is the sheep?",
+   "sig": "75bdcdbbe887c0cf",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_frog": {
+   "text": "Frog! Ribbit!",
+   "sig": "5f08b946316c3563",
+   "engine": "chatterbox",
+   "seconds": 1.43,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_frog": {
+   "text": "Where is the frog?",
+   "sig": "01ec3b19ffd8ae4f",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_horse": {
+   "text": "Horse! Neigh!",
+   "sig": "48f6fff7291a5718",
+   "engine": "chatterbox",
+   "seconds": 1.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "where_horse": {
+   "text": "Where is the horse?",
+   "sig": "d7e01ec40f302b0e",
+   "engine": "chatterbox",
+   "seconds": 1.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_chicken": {
+   "text": "Chicken! Cluck cluck!",
+   "sig": "50b9fbbe1724e8f2",
+   "engine": "chatterbox",
+   "seconds": 1.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "where_chicken": {
+   "text": "Where is the chicken?",
+   "sig": "edfaa07a23c3f8c3",
+   "engine": "chatterbox",
+   "seconds": 1.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "a_owl": {
+   "text": "Owl! Twit twoo!",
+   "sig": "e25ff4a079a16cc0",
+   "engine": "chatterbox",
+   "seconds": 1.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_owl": {
+   "text": "Where is the owl?",
+   "sig": "1f266b993a531b82",
+   "engine": "chatterbox",
+   "seconds": 1.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "pop_red": {
+   "text": "Pop the red balloons!",
+   "sig": "24c3b543df543430",
+   "engine": "chatterbox",
+   "seconds": 1.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "c_blue": {
+   "text": "Blue!",
+   "sig": "bfff844c7bd0ed32",
+   "engine": "chatterbox",
+   "seconds": 0.7,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "pop_blue": {
+   "text": "Pop the blue balloons!",
+   "sig": "5883fecbafcca095",
+   "engine": "chatterbox",
+   "seconds": 1.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "c_green": {
+   "text": "Green!",
+   "sig": "24479abe270b9189",
+   "engine": "chatterbox",
+   "seconds": 0.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "pop_green": {
+   "text": "Pop the green balloons!",
+   "sig": "08b333a7c194b52c",
+   "engine": "chatterbox",
+   "seconds": 1.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "c_yellow": {
+   "text": "Yellow!",
+   "sig": "113f1595d3e748b9",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "pop_yellow": {
+   "text": "Pop the yellow balloons!",
+   "sig": "0a28b37b5c2388c3",
+   "engine": "chatterbox",
+   "seconds": 1.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "c_purple": {
+   "text": "Purple!",
+   "sig": "d4a2b450d3bb62ac",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pop_purple": {
+   "text": "Pop the purple balloons!",
+   "sig": "fc87f5bac0fa148b",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "c_orange": {
+   "text": "Orange!",
+   "sig": "cf02038cf507955c",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "pop_orange": {
+   "text": "Pop the orange balloons!",
+   "sig": "32eaf8ce39bfc387",
+   "engine": "chatterbox",
+   "seconds": 1.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "c_pink": {
+   "text": "Pink!",
+   "sig": "77d449965ea1fdf3",
+   "engine": "chatterbox",
+   "seconds": 0.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pop_pink": {
+   "text": "Pop the pink balloons!",
+   "sig": "6e52857397f76d8b",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "s_circle": {
+   "text": "Circle!",
+   "sig": "efd19aa47d78e494",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "where_s_circle": {
+   "text": "Where is the circle?",
+   "sig": "3287f0de5bf33ce0",
+   "engine": "chatterbox",
+   "seconds": 1.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "s_square": {
+   "text": "Square!",
+   "sig": "e2512ffc9c38019e",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "where_s_square": {
+   "text": "Where is the square?",
+   "sig": "97b2751f56bcde5d",
+   "engine": "chatterbox",
+   "seconds": 1.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "s_triangle": {
+   "text": "Triangle!",
+   "sig": "b4847ccc145475c6",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_s_triangle": {
+   "text": "Where is the triangle?",
+   "sig": "be9b84b33430e649",
+   "engine": "chatterbox",
+   "seconds": 1.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "s_star": {
+   "text": "Star!",
+   "sig": "38892c3d7699a79c",
+   "engine": "chatterbox",
+   "seconds": 0.7,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "where_s_star": {
+   "text": "Where is the star?",
+   "sig": "0e3b9996652b146c",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "s_heart": {
+   "text": "Heart!",
+   "sig": "2916f7d40220d952",
+   "engine": "chatterbox",
+   "seconds": 0.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "where_s_heart": {
+   "text": "Where is the heart?",
+   "sig": "c0a03a4be65af37c",
+   "engine": "chatterbox",
+   "seconds": 1.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "s_moon": {
+   "text": "Moon!",
+   "sig": "4af6700c421f249f",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "where_s_moon": {
+   "text": "Where is the moon?",
+   "sig": "6dc598400ee6eea6",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "an_dog": {
+   "text": "Dog!",
+   "sig": "32832dc2dc4cfae2",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "an_cat": {
+   "text": "Cat!",
+   "sig": "05c1a41de38063fc",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "an_cow": {
+   "text": "Cow!",
+   "sig": "2fe69d68e563817f",
+   "engine": "chatterbox",
+   "seconds": 0.61,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "an_duck": {
+   "text": "Duck!",
+   "sig": "69dc91031833fc05",
+   "engine": "chatterbox",
+   "seconds": 0.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "an_pig": {
+   "text": "Pig!",
+   "sig": "c2a96edcffe6a582",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "an_sheep": {
+   "text": "Sheep!",
+   "sig": "c0c9fd466d5a21ed",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "an_frog": {
+   "text": "Frog!",
+   "sig": "2a5710efcf3a2cfb",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "an_horse": {
+   "text": "Horse!",
+   "sig": "5a333a75f074437c",
+   "engine": "chatterbox",
+   "seconds": 0.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "an_chicken": {
+   "text": "Chicken!",
+   "sig": "00b1d6e68c08ec98",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "an_owl": {
+   "text": "Owl!",
+   "sig": "b8b2c2d5a04ecc08",
+   "engine": "chatterbox",
+   "seconds": 0.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "v_car": {
+   "text": "Car! Beep beep!",
+   "sig": "a40934aea8657294",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "where_v_car": {
+   "text": "Where is the car?",
+   "sig": "83a03aaba8b11a83",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "v_train": {
+   "text": "Train! Choo choo!",
+   "sig": "2a348cc1260f2787",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_v_train": {
+   "text": "Where is the train?",
+   "sig": "c13ab809943dbb50",
+   "engine": "chatterbox",
+   "seconds": 1.56,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "v_plane": {
+   "text": "Plane! Zoom!",
+   "sig": "385ba14c0bdee7f0",
+   "engine": "chatterbox",
+   "seconds": 1.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "where_v_plane": {
+   "text": "Where is the plane?",
+   "sig": "80b29a58a7c4f353",
+   "engine": "chatterbox",
+   "seconds": 1.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "v_boat": {
+   "text": "Boat! Toot toot!",
+   "sig": "2a7b599eddc85674",
+   "engine": "chatterbox",
+   "seconds": 1.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "where_v_boat": {
+   "text": "Where is the boat?",
+   "sig": "42fb7cd3a3bc244b",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "v_bus": {
+   "text": "Bus! Ding ding!",
+   "sig": "89c5b65888ab7bb3",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "where_v_bus": {
+   "text": "Where is the bus?",
+   "sig": "ba8a8fca6df81b47",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "v_fire": {
+   "text": "Fire engine! Nee naw!",
+   "sig": "9517c4e8bc5902d0",
+   "engine": "chatterbox",
+   "seconds": 1.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "where_v_fire": {
+   "text": "Where is the fire engine?",
+   "sig": "c1c9de9060c816b3",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "v_tractor": {
+   "text": "Tractor! Chug chug!",
+   "sig": "18b65c033a5153a5",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "where_v_tractor": {
+   "text": "Where is the tractor?",
+   "sig": "d274496016c67d9c",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "v_heli": {
+   "text": "Helicopter! Whirr!",
+   "sig": "f78be3c27ff912e3",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "where_v_heli": {
+   "text": "Where is the helicopter?",
+   "sig": "d47c5835d131cf53",
+   "engine": "chatterbox",
+   "seconds": 2.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "feed_bunny": {
+   "text": "Feed the bunny a carrot!",
+   "sig": "d0ce5148baaa2cd4",
+   "engine": "chatterbox",
+   "seconds": 1.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "f_carrot": {
+   "text": "Carrot!",
+   "sig": "6ca7e00679f22ed9",
+   "engine": "chatterbox",
+   "seconds": 0.88,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "feed_monkey": {
+   "text": "Feed the monkey a banana!",
+   "sig": "39f73209076b56ec",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "f_banana": {
+   "text": "Banana!",
+   "sig": "42a53f1d2206c01b",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "feed_mouse": {
+   "text": "Feed the mouse some cheese!",
+   "sig": "fc6331a46773e04a",
+   "engine": "chatterbox",
+   "seconds": 1.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "f_cheese": {
+   "text": "Cheese!",
+   "sig": "b16ecf6c3fadfe6e",
+   "engine": "chatterbox",
+   "seconds": 0.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "feed_bear": {
+   "text": "Feed the bear some honey!",
+   "sig": "96c4cc4065ef760e",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "f_honey": {
+   "text": "Honey!",
+   "sig": "6a0908bd7c1e62c1",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "feed_puppy": {
+   "text": "Feed the puppy a bone!",
+   "sig": "d2fd34296ef90116",
+   "engine": "chatterbox",
+   "seconds": 1.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "f_bone": {
+   "text": "Bone!",
+   "sig": "b4a9c8d1e0448a8a",
+   "engine": "chatterbox",
+   "seconds": 0.7,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "b_nose": {
+   "text": "Nose!",
+   "sig": "13a5ac7f4fa30f3f",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "where_b_nose": {
+   "text": "Where is the nose?",
+   "sig": "759b1f783f234718",
+   "engine": "chatterbox",
+   "seconds": 1.42,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "b_eyes": {
+   "text": "Eyes!",
+   "sig": "08748376ce1d30a5",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "where_b_eyes": {
+   "text": "Where are the eyes?",
+   "sig": "50c37dfb63f80647",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "b_mouth": {
+   "text": "Mouth!",
+   "sig": "35d243f87843491e",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "where_b_mouth": {
+   "text": "Where is the mouth?",
+   "sig": "8088416dbb5416e5",
+   "engine": "chatterbox",
+   "seconds": 1.54,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "b_ears": {
+   "text": "Ears!",
+   "sig": "6279838431125491",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "where_b_ears": {
+   "text": "Where are the ears?",
+   "sig": "a7822de53671ee71",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "b_hair": {
+   "text": "Hair!",
+   "sig": "091c1f6a11f07c30",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "where_b_hair": {
+   "text": "Where is the hair?",
+   "sig": "32deb8338a8c665a",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto3": {
+   "text": "Count to three!",
+   "sig": "edb543c4935d26cb",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "countto4": {
+   "text": "Count to four!",
+   "sig": "d1908c353af869de",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto5": {
+   "text": "Count to five!",
+   "sig": "c743822f5483d825",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto6": {
+   "text": "Count to six!",
+   "sig": "de1aad6ec4cb56e5",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto7": {
+   "text": "Count to seven!",
+   "sig": "68e7d5abba745ec2",
+   "engine": "chatterbox",
+   "seconds": 1.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto8": {
+   "text": "Count to eight!",
+   "sig": "e543003457bb7363",
+   "engine": "chatterbox",
+   "seconds": 1.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "countto9": {
+   "text": "Count to nine!",
+   "sig": "9b07b122ccd93907",
+   "engine": "chatterbox",
+   "seconds": 1.56,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "countto10": {
+   "text": "Count to ten!",
+   "sig": "9ef8255fc2ee4f3f",
+   "engine": "chatterbox",
+   "seconds": 1.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "countto11": {
+   "text": "Count to eleven!",
+   "sig": "1ec8c798c7c6771d",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto12": {
+   "text": "Count to twelve!",
+   "sig": "e64fc9aab262e92e",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "countto13": {
+   "text": "Count to thirteen!",
+   "sig": "48173a1efd7c93e2",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "countto14": {
+   "text": "Count to fourteen!",
+   "sig": "2ae88785403d4a0f",
+   "engine": "chatterbox",
+   "seconds": 1.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto15": {
+   "text": "Count to fifteen!",
+   "sig": "ff92e566f15cac2a",
+   "engine": "chatterbox",
+   "seconds": 1.7,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "countto16": {
+   "text": "Count to sixteen!",
+   "sig": "d466e8d9184b1413",
+   "engine": "chatterbox",
+   "seconds": 1.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "countto17": {
+   "text": "Count to seventeen!",
+   "sig": "797f844cac4fe6b4",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "countto18": {
+   "text": "Count to eighteen!",
+   "sig": "dbda7029663adfae",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "countto19": {
+   "text": "Count to nineteen!",
+   "sig": "124a9b1a12323d43",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "countto20": {
+   "text": "Count to twenty!",
+   "sig": "e5d9934bfe6ab7bc",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fam_mama": {
+   "text": "Mummy!",
+   "sig": "15271037fc378b61",
+   "engine": "chatterbox",
+   "seconds": 0.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fam_tata": {
+   "text": "Daddy!",
+   "sig": "92ebbb6cfc40f071",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "fam_babcia": {
+   "text": "Grandma!",
+   "sig": "ab6302f60ff35339",
+   "engine": "chatterbox",
+   "seconds": 0.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fam_dziadek": {
+   "text": "Grandad!",
+   "sig": "f83038a30e51ac6c",
+   "engine": "chatterbox",
+   "seconds": 0.75,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fam_brother": {
+   "text": "Brother!",
+   "sig": "f3125af30cea3125",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fam_sister": {
+   "text": "Sister!",
+   "sig": "1ac7dc40a16c326c",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "fam_me": {
+   "text": "It's you, Leokadia!",
+   "sig": "cca329acf1c3c183",
+   "engine": "chatterbox",
+   "seconds": 1.88,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_title": {
+   "text": "Find Leokadia!",
+   "sig": "848db2a78c7e594a",
+   "engine": "chatterbox",
+   "seconds": 1.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_leo": {
+   "text": "You found Leokadia!",
+   "sig": "ae8cc53ed3ac6311",
+   "engine": "chatterbox",
+   "seconds": 2.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_notleo": {
+   "text": "That's not Leokadia!",
+   "sig": "399fddd8a4793215",
+   "engine": "chatterbox",
+   "seconds": 2.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_keep": {
+   "text": "Keep looking!",
+   "sig": "03885cea19543bb9",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_done": {
+   "text": "You found everything!",
+   "sig": "7859ea6fe8bc8a20",
+   "engine": "chatterbox",
+   "seconds": 1.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "fl_soon": {
+   "text": "Coming soon!",
+   "sig": "981a1e2f94aa68f2",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_look": {
+   "text": "Look here!",
+   "sig": "3ad5a49e393d04a8",
+   "engine": "chatterbox",
+   "seconds": 0.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_p_poland": {
+   "text": "Poland!",
+   "sig": "c1550e44c11120cc",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_poland_dragon": {
+   "text": "Dragon!",
+   "sig": "98005cb13397c0c2",
+   "engine": "chatterbox",
+   "seconds": 0.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_poland_pierogi": {
+   "text": "Pierogi!",
+   "sig": "a260a55c360b7686",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fl_poland_pretzel": {
+   "text": "Pretzel!",
+   "sig": "f9d363c1cf128d88",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "fl_poland_stork": {
+   "text": "Stork!",
+   "sig": "606bd0753ea86d93",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "fl_poland_accordion": {
+   "text": "Accordion!",
+   "sig": "4639ddb62fb6fef2",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_poland_trumpeter": {
+   "text": "Trumpet player!",
+   "sig": "b306593b5ee993ae",
+   "engine": "chatterbox",
+   "seconds": 1.42,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fl_tab": {
+   "text": "Explore!",
+   "sig": "f727325d13be37cc",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "fl_poland_doll": {
+   "text": "Folk doll!",
+   "sig": "fc6f6364d0bcb41e",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "fl_poland_egg": {
+   "text": "Painted egg!",
+   "sig": "e7e2c54ac7a709ac",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "fl_poland_pickles": {
+   "text": "Jar of pickles!",
+   "sig": "61eb12043eb9682e",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_poland_bison": {
+   "text": "Bison!",
+   "sig": "64518880ab898c85",
+   "engine": "chatterbox",
+   "seconds": 0.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_poland_heart": {
+   "text": "Gingerbread heart!",
+   "sig": "e2f804bae2aba300",
+   "engine": "chatterbox",
+   "seconds": 1.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_poland_crown": {
+   "text": "Flower crown!",
+   "sig": "98a08d05bc8f8d24",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "fl_poland_carriage": {
+   "text": "Horse and carriage!",
+   "sig": "324da4312c2b7fe8",
+   "engine": "chatterbox",
+   "seconds": 1.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "fl_poland_mushrooms": {
+   "text": "Mushroom basket!",
+   "sig": "14429ead46288614",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "fl_poland_flag": {
+   "text": "White eagle flag!",
+   "sig": "91f7ae4c727ceb7a",
+   "engine": "chatterbox",
+   "seconds": 1.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "fl_p_london": {
+   "text": "London!",
+   "sig": "9016bb4a7df152cc",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_p_egypt": {
+   "text": "Ancient Egypt!",
+   "sig": "651360bc42a36b53",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "fl_p_aztecs": {
+   "text": "The Aztecs!",
+   "sig": "95466628ef868aa0",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_p_moon": {
+   "text": "Moon base!",
+   "sig": "fe6a1f7fc03db813",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_p_safari": {
+   "text": "Safari!",
+   "sig": "73d8dd85db1a1987",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_p_japan": {
+   "text": "Japan!",
+   "sig": "d21abd1518044b78",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "fl_p_brazil": {
+   "text": "Brazil!",
+   "sig": "c1b083534625797a",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "fl_p_arctic": {
+   "text": "The Arctic!",
+   "sig": "4bf25d0be6deb5ac",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "fl_p_sea": {
+   "text": "Under the sea!",
+   "sig": "866a9da856c80dc9",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "n1": {
+   "text": "One!",
+   "sig": "064557dfc9aeb0be",
+   "engine": "chatterbox",
+   "seconds": 0.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "c_red": {
+   "text": "Red!",
+   "sig": "d4fe61d1b1f951ce",
+   "engine": "chatterbox",
+   "seconds": 0.61,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
   }
  },
  "voice": "tom-en",

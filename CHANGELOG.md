@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0-find (22 December 2026): Find Leokadia, Poland scene
+
+- **New Explore tab with Find Leokadia.** One big, busy Polish market square to drag and zoom around: 15 things to find plus Leokadia in her yellow coat, funny surprises, a hint button and a picture list. Progress is saved. The other nine places show as "coming soon" until the Poland scene is approved.
+- Tom's English voice covers every line. The Polish lines use the device's own voice until Marta has checked them (`docs/FIND_POLISH_FOR_MARTA.md`).
+- Fixed: on upright tablets the Poland button was pushed off the top of the page menu, and the find list was cut off at the bottom. Fingers can't scroll the play area, so neither could be reached. Both now fit on every screen size.
+- Fixed: the "start this page again" button was a black circle; it now shows its arrow and fills a ring while held.
+- Round buttons are never smaller than 48 px on small phones.
+- Tests: `npm run test:find` checks that everything is on screen and nothing overlaps or is cut off. The touch and layout tests cover the new screens, and can be run in parts (`--shard=1/3`, or by screen size).
 ## 2.0.0-stage2a (22 December 2026): new look begins
 
 - **Intro: "Leokadia · Pokój zabaw · Play Room".** After the first tap the room glows, ten 3D toys spin in and settle around her name, the letters drop in one by one with a rising scale, and an original blonde Leokadia pops up, waves and blinks; then the room opens onto Home. The full version (about 6 s) plays on the first start of each day, and a 2 s version after that. One tap skips it. Separate layouts for landscape and portrait. Test: `node tests/intro.ts` (screenshots at four moments).
