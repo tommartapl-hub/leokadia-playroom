@@ -180,3 +180,17 @@ Tom expects the pictures to move as she plays. Each picture is a still painting,
 - Still to draw, with references: a blink and a second walking pose for Leokadia, so she looks alive when standing and walking.
 - Word pictures stay mostly still, so the picture is easy to recognise. Calm corner moves very slowly. Respect the device's reduced-motion setting.
 - Check smoothness on the real iPad.
+
+## Added by Tom, 22 December 2026: surprise eggs
+
+Leokadia loves surprise eggs. Tom asked whether they should be a game or a reward for achievements. Recommended shape, both, sharing one egg and one toy collection:
+
+- Reward (main part): a real achievement earns an egg: a new level, a football cup, a finished Find Leokadia scene, a swimming badge, a recipe, a country stamp. Ordinary right answers keep giving stickers as now.
+- Opening it: peel the foil, crack the chocolate, pop the capsule, click three toy pieces together. Every step is a big, forgiving touch with a sound.
+- Toy shelf in the playroom: every toy is kept for good, can be tapped to do its trick, and its name is spoken in both languages. First set: 24 toys in 4 families (farm, space, sea, kitchen).
+- Game, always open: Guess the egg. Shake it, hear a clue ("It says moo!"), guess from pictures, then open it to see. Practises words and listening. It has its own practice eggs and does not hand out shelf toys.
+- Fair by design: always a new toy until the set is complete, no rare toys, no countdowns, no daily pressure, nothing to buy, never lost. Unopened eggs wait in a basket. An egg never delays or overrides break time.
+- Our own egg and toy designs. No Kinder name, colours or look.
+- Home: a basket of foil eggs beside the toy shelf.
+- New saved data (eggs, toys) must be added without touching existing stickers, photos, recordings or settings.
+- Build the reward with football first, so the first cup earns the first egg. The game comes after the alphabet.
