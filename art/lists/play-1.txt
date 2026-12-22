@@ -88,6 +88,9 @@ swim/cat | A ginger cat clinging to the top of a swimming ladder, determined not
 swim/frog | A green frog in tiny goggles on a diving board, doing stretches | bg=pale pink
 swim/fish | A small orange fish with its cheeks full of air, very surprised
 
+# Redrawn without a reference: with one, every try came out as Leokadia
+find-any/look-puppy | A small sandy dog standing up on two legs in a bright yellow raincoat and red wellies, floppy ears, very pleased with itself, seen from slightly above | bg=pale blue tries=6
+
 @ kind=thing tries=8 size=1024x1024 bg=pale lilac refs=leokadia.jpg
 # Leokadia the cook and the swimmer
 cook/leo-cook | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a white apron over a yellow jumper and a tall chef's hat, holding a wooden spoon up proudly, seen from the front from the waist up

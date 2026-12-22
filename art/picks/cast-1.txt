@@ -1,0 +1,57 @@
+# Chosen from the cast-1 sheets, 22 Dec 2026. Not picked: find-any/look-dog (every try drew Leokadia; redrawn as find-any/look-puppy in play-1).
+leokadia/front 3 900
+leokadia/side 3 900
+leokadia/back 5 900
+leokadia/threequarter 6 900
+leokadia/face-happy 5
+leokadia/face-laughing 2
+leokadia/face-surprised 5
+leokadia/face-thinking 5
+leokadia/face-sleepy 5
+leokadia/face-proud 3
+leokadia/pointing 2 900
+leokadia/jumping 6 900
+leokadia/clapping 2 900
+leokadia/running 6 900
+leokadia/sitting 6 900
+leokadia/dancing 2 900
+leokadia/peeking 3 900
+leokadia/magnifying 6 900
+leokadia/reading 1 900
+leokadia/asleep 1 900
+leokadia/door 6 900
+leokadia/icon 4 1024
+football/leo-ready 6
+football/leo-run 6
+football/leo-kick 4
+football/leo-cheer 1
+football/leo-trophy 3 900
+football/leo-giggle 8
+find-poland/leokadia 3 420
+find-london/leokadia 5 420
+find-egypt/leokadia 6 420
+find-aztecs/leokadia 5 420
+find-moon/leokadia 5 420
+find-safari/leokadia 6 420
+find-japan/leokadia 4 420
+find-brazil/leokadia 5 420
+find-arctic/leokadia 5 420
+find-sea/leokadia 6 420
+find-any/look-green 3 420
+find-any/look-brown 2 420
+find-any/look-boy 1 420
+find-any/look-blue 6 420
+football/stork-ready 5
+football/stork-dive 4
+football/stork-tangled 5
+football/stork-sit 1
+cast/stork-guide 7
+cast/stork-oops 1
+football/fox-ball 3
+cast/fox-sneak 3
+cast/fox-hungry 4
+cast/fox-full 4
+cast/bear-asleep 2 900
+cast/bear-yawn 2 900
+cast/bear-sleepwalk 4
+cast/bear-wave 5
