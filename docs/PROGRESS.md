@@ -139,8 +139,20 @@ Proposed shape:
 - Build the word: drag letters into place, starting with her name, L-E-O-K-A-D-I-A.
 - Levels go up after 3 wins and back after 2 misses. No timer, no losing. A letter sticker for each letter.
 - The app draws every letter (Fredoka, with Polish marks checked); pictures never contain letters.
-- Letter SOUNDS need real recordings by Tom (English) and Marta (Polish): a computer voice cannot be trusted with single sounds. Marta approves all Polish words and sounds.
+- Letter sounds: Tom will not record anything (22 Dec 2026). Teach each sound through whole words in the existing family voices ("b, as in ball"), which those voices handle better than single sounds. Use a single sound only if a freely licensed real recording is found and checked. Marta still approves new Polish.
 - From "Letters & sounds" in docs/LIBRARY_PLAN.md (approved by Tom earlier, set aside by the master brief), now included: Polish letter pairs (ch cz dz dź dż rz sz), matching capitals to small letters, first sounds, spelling short words.
 - Starting level: that plan says Leokadia already knows the whole alphabet, so start at letter sounds and first sounds, not at naming letters. Easier levels stay available.
-- The rest of docs/LIBRARY_PLAN.md is still set aside.
+- For the rest of docs/LIBRARY_PLAN.md see "Swimming, cooking and phrases" below.
 - Build after Home and the existing games have their new look.
+
+## Added by Tom, 22 December 2026: swimming, cooking and phrases
+
+Tom asked why swimming and cooking were missing and wants them built without having to add anything. Everyday phrases and sentences are included too: Tom asked for them the same day, before the master brief set them aside. Details are in docs/LIBRARY_PLAN.md (Food, Kitchen, Phrases, Sentences, Swimming).
+
+- Swimming: a painted pool with Leokadia in a swimming costume and goggles. Kick to the flag, blow bubbles, dive for the coloured ring, float like a starfish, jump in and splash. Badges of our own design, not copied from any real swimming scheme. No losing, and no claim that it teaches real swimming or water safety.
+- Cooking: pick the ingredients on the picture card, drag them into the bowl, stir, roll, cut, bake, eat. Start with pancakes/naleśniki, pierogi, pizza, cake, sandwich, fruit salad and soup. A grown-up character handles the hot oven and sharp knife. Includes the Polish and English food tables.
+- Phrases and sentences: picture situations with a spoken phrase, then building a short sentence from picture tiles.
+- All three: English and Polish, levels up after 3 wins and back after 2 misses, stickers, new Polish to Marta.
+- Home needs a place for each: pool bag (swimming), toy kitchen (cooking), alphabet blocks, rocket. Lay the room out for all of them from the start.
+- Build order after Poland: Home and existing games, cooking, swimming, alphabet, space, phrases; Encykleokadia and the other Find Leokadia scenes run alongside as pictures and media are ready.
+- Not in this build unless Tom asks: music, stories, puzzles, calm corner.
