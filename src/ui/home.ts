@@ -1,66 +1,148 @@
-/* Home: Leokadia's name, the tabs and a tile per activity. Tabs and tiles are ordinary taps; the gear is press-and-hold. */
+/* Home: a little house with three rooms side by side (playroom, kitchen, garden). Everything in a room is a button.
+   Drag the room, or use the arrows, to walk to the next one. Numbers, Words and Colours open a shelf with their games.
+   Things are ordinary taps; the gear is press-and-hold. */
 import { img } from '../core/art';
-import { $, centre, el, esc } from '../core/dom';
+import { $, centre, el, esc, vmin } from '../core/dom';
 import { burst } from '../core/fx';
-import { onTap } from '../core/input';
+import { isRejected, onTap } from '../core/input';
 import { fitGrid } from '../core/layout';
-import { ACTS, go, registerScreen } from '../core/screens';
+import { hasPics, holdPics, pic } from '../core/pictures';
+import { ACTS, current, go, registerScreen } from '../core/screens';
 import { S, label, save } from '../core/settings';
 import { sfx } from '../core/sfx';
 import { say } from '../core/voice';
-import { pic } from '../core/pictures';
 import { eggsReady, nextFoil } from '../activities/eggs/basket';
 
 export const TABS = [
-  { id: 'numbers', key: 'tab_numbers', art: '1f522', games: ['count', 'find', 'howmany', 'train', 'bubbles'] },
-  { id: 'words', key: 'tab_words', art: '1f4ac', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
-  { id: 'art', key: 'tab_art', art: '1f3a8', games: ['colours', 'shapes', 'paint', 'memory'] },
-  { id: 'explore', key: 'fl_tab', art: '1f5fa', games: ['findmap', 'football', 'cook', 'swim'] },
-  { id: 'family', key: 'tab_family', art: '1f46a', games: ['family'] },
-  { id: 'stickers', key: 't_stickers', art: '1f31f', games: [] as string[] },
+  { id: 'numbers', key: 'tab_numbers', games: ['count', 'find', 'howmany', 'train', 'bubbles'] },
+  { id: 'words', key: 'tab_words', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
+  { id: 'art', key: 'tab_art', games: ['colours', 'shapes', 'paint', 'memory'] },
 ];
+interface Thing { id: string; pic: string; key?: string; tab?: string; game?: string; says?: string }
+const THINGS: Record<string, Thing> = {
+  numbers: { id: 'numbers', pic: 'home/numbers', key: 'tab_numbers', tab: 'numbers' },
+  words: { id: 'words', pic: 'home/words', key: 'tab_words', tab: 'words' },
+  art: { id: 'art', pic: 'home/art', key: 'tab_art', tab: 'art' },
+  family: { id: 'family', pic: 'home/family', key: 'tab_family', game: 'family' },
+  stickers: { id: 'stickers', pic: 'home/stickers', key: 't_stickers', game: 'stickers' },
+  leo: { id: 'leo', pic: 'leokadia/jumping', says: 'hello' },
+  cook: { id: 'cook', pic: 'cook/pot', key: 'ck_title', game: 'cook' },
+  babcia: { id: 'babcia', pic: 'cook/babcia-bear', says: 'yum' },
+  toys: { id: 'toys', pic: 'egg/foil-flowers', key: 'eg_toys', game: 'toys' },
+  football: { id: 'football', pic: 'football/tile', key: 'fb_title', game: 'football' },
+  findmap: { id: 'findmap', pic: 'home/find', key: 'fl_title', game: 'findmap' },
+  space: { id: 'space', pic: 'home/rocket', key: 'sp_title', game: 'space' },
+  swim: { id: 'swim', pic: 'swim/duck', key: 'sw_title', game: 'swim' },
+};
+const ROOMS = [
+  { id: 'playroom', scene: 'screens/home-room', things: ['words', 'family', 'stickers', 'numbers', 'leo', 'art'] },
+  { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys'] },
+  { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'swim'] },
+];
+/** A thing is in the room only once it works: its pictures are there and its game is ready. */
+const works = (t: Thing): boolean => hasPics([t.pic]) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))
+  && (!t.game || !ACTS[t.game]?.ready || ACTS[t.game].ready());
+const rooms = () => ROOMS.filter(r => hasPics([r.scene]) && r.things.some(t => works(THINGS[t]) && !THINGS[t].says));
+
+let room = 0, settle = 0, track: HTMLElement;
 
 export function initHome() {
   'Leokadia'.split('').forEach((ch, i) => {
     const s = el('span'); s.textContent = ch; s.style.animationDelay = (i * 0.12) + 's';
-    s.style.setProperty('--c', ['#ff3b6b', '#ff8a1f', '#e0a800', '#2fb54a', '#2f7bff', '#6a4dff', '#ff4fb8', '#ff3b6b'][i]);
+    s.style.setProperty('--c', ['#f2594b', '#f08a2c', '#e3a600', '#5fae4e', '#3f9bd1', '#7b5ea7', '#d9608f', '#f2594b'][i]);
     $('name').appendChild(s);
   });
-  onTap($('stkChip'), () => { sfx.tap(); go('stickers').then(() => say('t_stickers')); });
-  const toys = el('button', 'stkchip eggchip'); toys.id = 'toyChip'; toys.hidden = true;
-  onTap(toys, () => { sfx.tap(); go('toys'); }); $('stkChip').before(toys);
-  registerScreen('home', { keys: () => ['hello', 'home', ...TABS.map(t => t.key)], draw: drawHome });
+  track = el('div', 'track3'); $('rooms').appendChild(track);
+  $('home').querySelectorAll<HTMLElement>('[data-room]').forEach(b => onTap(b, () => { sfx.whoosh(); walk(room + +b.dataset.room!); }));
+  onTap($('shelfBack'), () => { sfx.tap(); S.tab = ''; save(); drawHome(); });
+  dragRooms($('rooms'));
+  registerScreen('home', {
+    keys: () => ['hello', 'home', 'yum', ...Object.values(THINGS).filter(t => t.key).map(t => t.key!)],
+    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).map(t => t.pic)]),
+    draw: drawHome,
+  });
 }
 
 export function drawHome() {
-  const tabs = $('tabs'); tabs.innerHTML = '';
-  TABS.forEach(t => {
-    const b = el('button', 'tab'); b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(S.tab === t.id)); b.dataset.tab = t.id;
-    const [l1, l2] = label(t.key);
-    b.innerHTML = `${img(t.art)}<span class="tl">${esc(l1)}${l2 ? `<small>${esc(l2)}</small>` : ''}</span>`;
-    onTap(b, () => {
-      sfx.tap();
-      if (t.id === 'stickers') { go('stickers').then(() => say('t_stickers')); return; }
-      if (S.tab === t.id) { say(t.key); return; }
-      S.tab = t.id; save(); drawHome(); say(t.key);
-    });
-    tabs.appendChild(b);
-  });
-  const tab = TABS.find(t => t.id === S.tab) || TABS[0];
+  const tab = TABS.find(t => t.id === S.tab);
+  $('home').classList.toggle('shelf', !!tab);
+  drawRooms();
   const tiles = $('tiles'); tiles.innerHTML = ''; tiles.removeAttribute('style');
-  // A game appears once all its pictures are there.
-  tab.games.filter(g => !ACTS[g].ready || ACTS[g].ready()).forEach((gid, i) => {
-    const g = ACTS[gid];
-    const b = el('button', 'tile grow'); b.style.cssText = `--a:${g.a};--b:${g.b};--s:${g.s};--d:${i * 0.35}s;--g:${i * 0.06}s`; b.dataset.game = gid;
-    const [l1, l2] = label(g.key);
-    b.innerHTML = `<span class="art ${g.digits ? 'digits' : ''}">${g.digits || img(g.art!)}</span><span class="txt"><span class="t1">${esc(l1)}</span>${l2 ? `<span class="t2">${esc(l2)}</span>` : ''}</span>`;
+  if (!tab) return;
+  const [l1, l2] = label(tab.key);
+  $('shelfName').innerHTML = `<span class="w1">${esc(l1)}</span>${l2 ? `<span class="w2">${esc(l2)}</span>` : ''}`;
+  tab.games.forEach((gid, i) => {
+    const g = ACTS[gid], b = el('button', 'tile grow');
+    b.style.cssText = `--a:${g.a};--b:${g.b};--s:${g.s};--d:${i * 0.35}s;--g:${i * 0.06}s`; b.dataset.game = gid;
+    const [t1, t2] = label(g.key);
+    b.innerHTML = `<span class="art ${g.digits ? 'digits' : ''}">${g.digits || img(g.art!)}</span><span class="txt"><span class="t1">${esc(t1)}</span>${t2 ? `<span class="t2">${esc(t2)}</span>` : ''}</span>`;
     onTap(b, () => { sfx.chime(); const [x, y] = centre(b); burst(x, y, 24); go(gid); });
     tiles.appendChild(b);
   });
-  fitGrid(tiles, [{ cls: 'lay-row', aspect: 0.42, max: 72 }, { cls: 'lay-col', aspect: 1.05, max: 44, weight: 0.9 }]);
-  $('stkCount').textContent = String(S.stickers);
-  $('stkLabel').textContent = label('t_stickers')[0];
-  // The toy shelf appears with her first egg.
-  const chip = $('toyChip'), { waiting, toys } = S.eggs; chip.hidden = !eggsReady() || !(waiting || toys.length);
-  if (!chip.hidden) chip.innerHTML = `<img alt="" src="${pic('egg/foil-' + nextFoil())}"><span>${esc(label('eg_toys')[0])}</span><span class="count">${toys.length}</span>`;
+  fitGrid(tiles, [{ cls: 'lay-row', aspect: 0.5, max: 60 }, { cls: 'lay-col', aspect: 1.05, max: 44, weight: 0.95 }]);
+}
+
+function drawRooms() {
+  const list = rooms(); room = Math.max(0, Math.min(room, list.length - 1)); track.innerHTML = '';
+  list.forEach(r => {
+    const box = el('div', 'room r-' + r.id, `<img class="roombg" alt="" draggable="false" src="${pic(r.scene)}"><div class="roomplay"><div class="roomgrid"></div></div>`);
+    const grid = box.querySelector<HTMLElement>('.roomgrid')!;
+    r.things.map(t => THINGS[t]).filter(works).forEach((t, i) => grid.appendChild(drawThing(t, i)));
+    track.appendChild(box);
+    fitGrid(grid, [{ aspect: 0.86, max: 46 }]);
+  });
+  place(0, false);
+}
+
+function drawThing(t: Thing, i: number) {
+  const b = el('button', 'roomthing t-' + t.id), [l1, l2] = t.key ? label(t.key) : ['', ''];
+  const src = t.id === 'toys' ? 'egg/foil-' + nextFoil() : t.pic, n = t.id === 'stickers' ? S.stickers : t.id === 'toys' ? S.eggs.waiting : 0;
+  b.innerHTML = `<span class="pic"><img alt="" draggable="false" src="${pic(src)}"></span>`
+    + (t.key ? `<span class="sign"><span class="t1">${esc(l1)}</span>${l2 && l2 !== l1 ? `<span class="t2">${esc(l2)}</span>` : ''}</span>` : '')
+    + (n ? `<b class="howmany">${n}</b>` : '');
+  b.style.setProperty('--d', (i * 0.7 % 3) + 's');
+  if (t.tab) b.dataset.tab = t.tab; else if (t.game) b.dataset.game = t.game;
+  b.setAttribute('aria-label', l1 || (t.id === 'leo' ? 'Leokadia' : 'Grandma Bear'));
+  onTap(b, () => {
+    const [x, y] = centre(b); burst(x, y, 20); b.classList.remove('hop3'); void b.offsetWidth; b.classList.add('hop3');
+    if (t.says) { sfx.boing(); say(t.says); return; }
+    sfx.chime();
+    if (t.tab) { S.tab = t.tab; save(); drawHome(); say(t.key!); return; }
+    if (t.game === 'stickers') go('stickers').then(() => { if (current === 'stickers') say('t_stickers'); }); else go(t.game!);
+  });
+  return b;
+}
+
+/* ---------- Walking between rooms ---------- */
+function place(dx: number, slide: boolean) {
+  track.style.transition = slide ? 'transform .55s cubic-bezier(.3,1.15,.4,1)' : 'none';
+  track.style.transform = `translate3d(${-room * 100}%,0,0) translate3d(${dx}px,0,0)`;
+  const all = [...track.children];
+  all.forEach((r, i) => r.classList.toggle('here', i === room));
+  clearTimeout(settle); track.classList.toggle('moving', slide || dx !== 0);
+  if (slide) settle = window.setTimeout(() => track.classList.remove('moving'), 600);
+  $('dots').innerHTML = all.map((_, i) => `<i class="${i === room ? 'on' : ''}"></i>`).join('');
+  $('home').querySelectorAll<HTMLElement>('[data-room]').forEach(b => { const to = room + +b.dataset.room!; b.classList.toggle('off', to < 0 || to >= all.length); });
+}
+export function walk(to: number) { room = Math.max(0, Math.min(track.children.length - 1, to)); place(0, true); }
+
+function dragRooms(host: HTMLElement) {
+  let id = -1, x0 = 0, moved = false, t0 = 0;
+  host.addEventListener('pointerdown', e => {
+    if (id !== -1 || isRejected(e) || S.tab) return;
+    id = e.pointerId; x0 = e.clientX; t0 = performance.now(); moved = false;
+  });
+  addEventListener('pointermove', e => {
+    if (e.pointerId !== id) return;
+    const dx = e.clientX - x0, wall = (room === 0 && dx > 0) || (room === track.children.length - 1 && dx < 0);
+    if (Math.abs(dx) > Math.max(14, 3 * vmin())) moved = true;
+    if (moved) place(wall ? dx * 0.25 : dx, false);
+  });
+  const up = (e: PointerEvent) => {
+    if (e.pointerId !== id) return;
+    id = -1; if (!moved) return;
+    const dx = e.clientX - x0, quick = performance.now() - t0 < 350, far = Math.abs(dx) > innerWidth * (quick ? 0.08 : 0.28);
+    walk(room + (e.type === 'pointerup' && far ? (dx < 0 ? 1 : -1) : 0));
+  };
+  addEventListener('pointerup', up); addEventListener('pointercancel', up);
 }

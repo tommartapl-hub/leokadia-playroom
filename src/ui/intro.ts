@@ -3,8 +3,8 @@
    her name drops in letter by letter, Leokadia pops up and waves, then the room opens onto Home.
    Full version (about 6 s) on the first start of the day, a 2 s version after that. One tap skips. */
 import { gsap } from 'gsap';
-import { LEOKADIA_SVG } from '../art/leokadia';
 import { img } from '../core/art';
+import { pic } from '../core/pictures';
 import { el, reducedMotion } from '../core/dom';
 import { hooks } from '../core/hooks';
 import { burst } from '../core/fx';
@@ -12,8 +12,8 @@ import { onTap, quiet } from '../core/input';
 import { S, langs, save } from '../core/settings';
 import { sfx } from '../core/sfx';
 
-const TOYS = ['1f388', '1f9f8', '1f680', '1f984', '1f682', '1f31f', '1f98b', '1f3a8', '1f382', '1f42c'];
-const NAME_COLOURS = ['#ff3b6b', '#ff8a1f', '#ffc21a', '#2fc25a', '#2f9bff', '#7a5cff', '#ff4fb8', '#ff3b6b'];
+const TOYS = ['count/balloon', 'size/teddy', 'stickers/rocket', 'stickers/unicorn', 'vehicles/train', 'stickers/star', 'count/butterfly', 'stickers/crown', 'stickers/cake', 'stickers/dolphin'];
+const NAME_COLOURS = ['#f2594b', '#f08a2c', '#ffc83d', '#6bbf59', '#5bb8e8', '#7b5ea7', '#e2789f', '#f2594b'];
 const SUB = { en: 'Play Room', pl: 'Pokój zabaw' };
 
 export function playIntro(): Promise<void> {
@@ -24,13 +24,13 @@ export function playIntro(): Promise<void> {
 
   const box = el('div', 'intro');
   box.innerHTML = `
-    <div class="i-glow"></div><div class="i-rays"></div>
+    <img class="i-door" alt="" src="${pic('screens/home-door')}"><div class="i-glow"></div><div class="i-rays"></div>
     <div class="i-toys">${TOYS.map(t => `<div class="i-toy">${img(t)}</div>`).join('')}</div>
     <div class="i-title">
       <div class="i-name">${'Leokadia'.split('').map((c, i) => `<span style="--c:${NAME_COLOURS[i]}">${c}</span>`).join('')}</div>
       <div class="i-sub">${langs().map((l, i) => `<span class="${i ? 's2' : 's1'}">${SUB[l]}</span>`).join('')}</div>
     </div>
-    <div class="i-girl">${LEOKADIA_SVG}</div>
+    <div class="i-girl"><img alt="" src="${pic('leokadia/jumping')}"></div>
     <div class="i-sparks">${Array.from({ length: 18 }, () => `<i></i>`).join('')}</div>`;
   document.body.appendChild(box);
 
@@ -75,9 +75,7 @@ export function playIntro(): Promise<void> {
       .to(sparks, { scale: () => gsap.utils.random(0.6, 1.4), duration: 0.4 * k, stagger: { each: 0.05 * k, from: 'random' }, ease: 'back.out(3)' }, 2.1 * k)
       .to(girl, { yPercent: 0, duration: 0.8 * k, ease: 'back.out(1.4)' }, 2.4 * k)
       .add(() => { sfx.chime(); const r = girl.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height * 0.3, 50); }, 2.8 * k)
-      .to('#lk-wave', { rotation: -28, duration: 0.22, yoyo: true, repeat: 5, ease: 'sine.inOut' }, 2.9 * k)
-      .to('#lk-eyes', { scaleY: 0.1, duration: 0.08, yoyo: true, repeat: 1 }, 3.6 * k)
-      .to('#lk-tails', { rotation: 4, duration: 0.3, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 2.9 * k)
+      .to(girl.firstElementChild, { yPercent: -9, rotation: 3, transformOrigin: '50% 100%', duration: 0.26, yoyo: true, repeat: 5, ease: 'sine.inOut' }, 3.0 * k)
       // Hold for a moment, then the room opens onto Home.
       .to(box, { '--iris': '150%', duration: 0.8 * k, ease: 'power2.in' }, (full ? 5.0 : 4.2) * k)
       .to('.intro .i-title, .intro .i-toys, .intro .i-girl', { scale: 1.25, opacity: 0, duration: 0.8 * k, ease: 'power2.in' }, '<');

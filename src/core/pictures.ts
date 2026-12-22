@@ -12,6 +12,9 @@ for (const [path, url] of Object.entries(urls)) PIC[path.replace('../art/painted
 export const pic = (name: string) => PIC[name] || '';
 export const hasPics = (names: readonly string[]) => names.every(n => n in PIC);
 
+/** Every picture in one folder: picsIn('animals'). */
+export const picsIn = (folder: string) => Object.keys(PIC).filter(n => n.startsWith(folder + '/'));
+
 const held = new Map<string, HTMLImageElement[]>();
 /** Load and decode a set of pictures before its screen appears. */
 export async function holdPics(section: string, names: readonly string[]): Promise<void> {

@@ -7,7 +7,7 @@ import { activity, alive, miss, praise, prompt, screenToken, win } from '../../c
 import { sfx } from '../../core/sfx';
 
 activity({
-  id: 'food', key: 't_food', art: '1f955', a: '#ffe08a', b: '#ffa62b', s: '#d07a00',
+  id: 'food', key: 't_food', art: 'food/bunny', a: '#ffe08a', b: '#ffa62b', s: '#d07a00',
   keys: () => [...FEED.flatMap(f => ['feed_' + f.id, 'f_' + f.food]), 'yum'],
   start() { this.next!(); },
   next() {

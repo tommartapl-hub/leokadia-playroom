@@ -10,7 +10,7 @@ import { sfx } from '../../core/sfx';
 import { say } from '../../core/voice';
 
 activity({
-  id: 'memory', key: 't_memory', art: '1f9e9', a: '#cdb4ff', b: '#7b4dff', s: '#4f2fc4', goal: 3,
+  id: 'memory', key: 't_memory', art: 'animals/owl', a: '#cdb4ff', b: '#7b4dff', s: '#4f2fc4', goal: 3,
   keys: () => [...ANIMALS.map(x => 'an_' + x.id), 'memory_go', 'match'],
   start() { this.round = this.forceRound ?? 0; this.next!(); },
   next() {

@@ -7,12 +7,13 @@ import { Photos } from './core/store';
 import { isSpeaking } from './core/voice';
 import { book, drawStickers } from './ui/stickers';
 import { openSheet } from './ui/grownups';
+import { walk } from './ui/home';
 import { trainTest } from './activities/numbers/train';
 import { img } from './core/art';
 
 export function exposeForTests() {
   (window as unknown as { __app: object }).__app = {
-    S, save, ACTS, go, hooks, Photos, celebrate, wordsHTML, img, book, drawStickers, openSheet, trainTest, stickerState, isSpeaking,
+    S, save, ACTS, go, hooks, Photos, celebrate, wordsHTML, img, book, drawStickers, openSheet, walk, trainTest, stickerState, isSpeaking,
     get current() { return screens.current; },
     get currentAct() { return screens.currentAct; },
   };

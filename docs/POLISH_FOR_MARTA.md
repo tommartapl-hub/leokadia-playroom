@@ -229,3 +229,50 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Get the yellow ring! | Złap żółte kółko! | |
 | Get the blue ring! | Złap niebieskie kółko! | |
 | Get the green ring! | Złap zielone kółko! | |
+
+## Space
+
+| English | Polish | Better Polish |
+|---|---|---|
+| Space! | Kosmos! | |
+| Tap the rocket and count down! | Dotykaj rakiety i odliczaj! | |
+| Blast off! | Start! | |
+| Tap the rocket to fly on! | Dotknij rakiety, lecimy dalej! | |
+| A stamp for your space passport! | Pieczątka do kosmicznego paszportu! | |
+| You have been everywhere in space! | Zwiedziłaś cały kosmos! | |
+| Join the stars! | Połącz gwiazdy! | |
+| What a beautiful star picture! | Jaki piękny obrazek z gwiazd! | |
+| The Sun! | Słońce! | |
+| Fly to the Sun! | Lecimy do Słońca! | |
+| The Sun is a star, and it is very, very hot! | Słońce to gwiazda. Jest bardzo, bardzo gorące! | |
+| Mercury! | Merkury! | |
+| Fly to Mercury! | Lecimy na Merkurego! | |
+| Mercury is the smallest planet! | Merkury to najmniejsza planeta! | |
+| Venus! | Wenus! | |
+| Fly to Venus! | Lecimy na Wenus! | |
+| Venus is the hottest planet! | Wenus to najgorętsza planeta! | |
+| Earth! | Ziemia! | |
+| Fly to Earth! | Lecimy na Ziemię! | |
+| Earth is our home! | Ziemia to nasz dom! | |
+| The Moon! | Księżyc! | |
+| Fly to the Moon! | Lecimy na Księżyc! | |
+| On the Moon you can jump very high! | Na Księżycu skacze się bardzo wysoko! | |
+| Mars! | Mars! | |
+| Fly to Mars! | Lecimy na Marsa! | |
+| Mars is red, and robots drive on it! | Mars jest czerwony i jeżdżą po nim roboty! | |
+| Jupiter! | Jowisz! | |
+| Fly to Jupiter! | Lecimy na Jowisza! | |
+| Jupiter is the biggest planet! | Jowisz to największa planeta! | |
+| Saturn! | Saturn! | |
+| Fly to Saturn! | Lecimy na Saturna! | |
+| Saturn has beautiful rings! | Saturn ma piękne pierścienie! | |
+| Uranus! | Uran! | |
+| Fly to Uranus! | Lecimy na Urana! | |
+| Uranus spins lying on its side! | Uran kręci się, leżąc na boku! | |
+| Neptune! | Neptun! | |
+| Fly to Neptune! | Lecimy na Neptuna! | |
+| Neptune is very, very windy! | Na Neptunie bardzo, bardzo wieje! | |
+| Cassiopeia! It looks like a letter W! | Kasjopeja! Wygląda jak litera W! | |
+| The Swan! | Łabędź! | |
+| The Big Dipper! | Wielki Wóz! | |
+| The Lion! | Lew! | |

@@ -11,7 +11,7 @@ import { say } from '../../core/voice';
 const crayonSVG = (c: string) => `<svg viewBox="0 0 60 90" aria-hidden="true"><path d="M14 30 L30 4 L46 30 Z" fill="${c}"/><path d="M24 14 L30 4 L36 14 Z" fill="#27264a" opacity=".35"/><rect x="12" y="28" width="36" height="58" rx="6" fill="${c}"/><rect x="12" y="44" width="36" height="12" fill="#fff" opacity=".45"/><rect x="16" y="32" width="6" height="50" rx="3" fill="#fff" opacity=".3"/></svg>`;
 
 activity({
-  id: 'paint', key: 't_paint', art: '1f58d', a: '#ffb3e6', b: '#d64dd1', s: '#9a2f99', noStars: true,
+  id: 'paint', key: 't_paint', art: 'home/art', a: '#ffb3e6', b: '#d64dd1', s: '#9a2f99', noStars: true,
   keys: () => [...COLOURS.map(c => 'c_' + c.id), 'c_rainbow', 'paint_go'],
   start() {
     const a = this; a.colour = COLOURS[1]; a.hue = 0;

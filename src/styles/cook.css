@@ -13,6 +13,7 @@
 #cook .bar{position:relative;z-index:6}
 #cook .progress,#cook .foot{pointer-events:none}
 .kcard{position:absolute;z-index:4;left:50%;top:calc(17vmin + env(safe-area-inset-top,0px));transform:translateX(-50%);display:flex;gap:1.4vmin;padding:1.2vmin 2vmin;background:#fffaf0;border-radius:3vmin;box-shadow:var(--lift);border:.4vmin solid #d99a55}
+@media (orientation:portrait){.kcard{top:calc(22vmin + env(safe-area-inset-top,0px))}}   /* room for a title on two lines */
 .kcard span{position:relative;width:9.4vmin;height:9.4vmin;display:grid;place-items:center;border-radius:2vmin;transition:background .3s,transform .3s var(--ease-pop)}
 .kcard img{width:80%;height:80%;object-fit:contain}
 .kcard .now{background:var(--glow);transform:scale(1.12)}

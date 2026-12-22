@@ -6,6 +6,7 @@
    ====================================================================== */
 import { $, el, esc, sleep } from './dom';
 import { art, img } from './art';
+import { prepareLook, showLook } from './skin';
 import { hooks } from './hooks';
 import { onHold, onTap } from './input';
 import { burst, shower } from './fx';
@@ -35,8 +36,9 @@ export const PRAISE_KEYS = PRAISE.map((_, i) => 'praise' + i);
 export const praise = () => 'praise' + Math.floor(Math.random() * PRAISE.length);
 
 /* Screens that aren't activities (home, stickers, pause) register how to draw themselves. */
-const screens: Record<string, { keys?: () => string[]; draw: () => void }> = {};
-export function registerScreen(id: string, s: { keys?: () => string[]; draw: () => void }) { screens[id] = s; }
+interface Plain { keys?: () => string[]; prepare?: () => Promise<void>; draw: () => void }
+const screens: Record<string, Plain> = {};
+export function registerScreen(id: string, s: Plain) { screens[id] = s; }
 
 export function activity(def: ActDef & ThisType<Act>) {
   const a = def as Act;
@@ -121,10 +123,11 @@ export async function go(id: string): Promise<void> {
   document.body.classList.add('switching');
   try {
     const keys = a ? [a.key, ...COMMON, ...(a.keys ? a.keys() : [])] : screens[id] && screens[id].keys ? screens[id].keys!() : [];
-    await Promise.all([keys.length ? preload([...new Set(keys)]) : null, a && a.prepare ? a.prepare() : null]);
+    await Promise.all([keys.length ? preload([...new Set(keys)]) : null, a && a.prepare ? a.prepare() : null, screens[id]?.prepare?.(), prepareLook(id)]);
   } finally { if (alive(tok)) document.body.classList.remove('switching'); }
   if (!alive(tok)) return;
-  current = id; currentAct = a;
+  current = id; currentAct = a; showLook(id);
+  new Image().src = art(STICKERS[S.stickers % STICKERS.length]);   // the next sticker, ready for a celebration
   document.querySelectorAll('.stage').forEach(s => s.classList.toggle('on', s.id === id));
   $('spot').hidden = true; $('cheer').hidden = true;
   if (screens[id]) { screens[id].draw(); return; }

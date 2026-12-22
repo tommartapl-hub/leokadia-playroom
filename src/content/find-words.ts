@@ -5,7 +5,7 @@ export interface FindWord { id: string; en: string; pl: string }
 export interface FindPageInfo { id: string; en: string; pl: string; art: string; items: FindWord[] }
 
 export const FIND_PAGES: FindPageInfo[] = [
-  { id: 'poland', en: 'Poland', pl: 'Polska', art: '1f3f0', items: [
+  { id: 'poland', en: 'Poland', pl: 'Polska', art: 'find-poland/leokadia', items: [
     { id: 'dragon', en: 'dragon', pl: 'smok' },
     { id: 'pierogi', en: 'pierogi', pl: 'pierogi' },
     { id: 'pretzel', en: 'pretzel', pl: 'obwarzanek' },
@@ -23,15 +23,15 @@ export const FIND_PAGES: FindPageInfo[] = [
     { id: 'flag', en: 'white eagle flag', pl: 'flaga z orłem' },
   ] },
   // The other nine are listed on the map now and built after Poland is approved.
-  { id: 'london', en: 'London', pl: 'Londyn', art: '1f482', items: [] },
-  { id: 'egypt', en: 'Ancient Egypt', pl: 'Starożytny Egipt', art: '1f42a', items: [] },
-  { id: 'aztecs', en: 'The Aztecs', pl: 'Aztekowie', art: '1f33d', items: [] },
-  { id: 'moon', en: 'Moon base', pl: 'Baza na Księżycu', art: '1f680', items: [] },
-  { id: 'safari', en: 'Safari', pl: 'Safari', art: '1f981', items: [] },
-  { id: 'japan', en: 'Japan', pl: 'Japonia', art: '1f3ef', items: [] },
-  { id: 'brazil', en: 'Brazil', pl: 'Brazylia', art: '1f99c', items: [] },
+  { id: 'london', en: 'London', pl: 'Londyn', art: 'find-london/leokadia', items: [] },
+  { id: 'egypt', en: 'Ancient Egypt', pl: 'Starożytny Egipt', art: 'find-egypt/leokadia', items: [] },
+  { id: 'aztecs', en: 'The Aztecs', pl: 'Aztekowie', art: 'find-aztecs/leokadia', items: [] },
+  { id: 'moon', en: 'Moon base', pl: 'Baza na Księżycu', art: 'find-moon/leokadia', items: [] },
+  { id: 'safari', en: 'Safari', pl: 'Safari', art: 'find-safari/leokadia', items: [] },
+  { id: 'japan', en: 'Japan', pl: 'Japonia', art: 'find-japan/leokadia', items: [] },
+  { id: 'brazil', en: 'Brazil', pl: 'Brazylia', art: 'find-brazil/leokadia', items: [] },
   { id: 'arctic', en: 'The Arctic', pl: 'Arktyka', art: '1f43b-200d-2744-fe0f', items: [] },
-  { id: 'sea', en: 'Under the sea', pl: 'Pod wodą', art: '1f419', items: [] },
+  { id: 'sea', en: 'Under the sea', pl: 'Pod wodą', art: 'find-sea/leokadia', items: [] },
 ];
 
 export const FIND_PHRASES: Record<string, readonly [string, string]> = {

@@ -22,7 +22,7 @@ const shapeSVG = (id: string, fill: string) => `<svg viewBox="0 0 100 100" aria-
 const holeSVG = (id: string) => `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#8a3f0f" fill-opacity=".38" stroke="#fff" stroke-opacity=".6" stroke-width="2.5" stroke-dasharray="5 4">${SHAPE_D[id]}</g></svg>`;
 
 activity({
-  id: 'shapes', key: 't_shapes', art: '2b50', a: '#ffc58a', b: '#ff7a3d', s: '#c9501b',
+  id: 'shapes', key: 't_shapes', art: 'count/star', a: '#ffc58a', b: '#ff7a3d', s: '#c9501b',
   keys: () => SHAPES.flatMap(s => ['s_' + s.id, 'where_s_' + s.id]),
   start() { this.next!(); },
   next() {

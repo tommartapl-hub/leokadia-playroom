@@ -12,7 +12,7 @@ import { NUMKEYS } from './counter';
 const NUMBTN = [['#ff8fb0', '#ff3b6b', '#c4194a'], ['#8fe3ff', '#2f9bff', '#1a6dc4'], ['#a6ef6a', '#2fb862', '#18884a']];
 
 activity({
-  id: 'howmany', key: 't_howmany', art: '1f353', a: '#ffa3b8', b: '#ff4f7b', s: '#c4194a',
+  id: 'howmany', key: 't_howmany', art: 'count/strawberry', a: '#ffa3b8', b: '#ff4f7b', s: '#c4194a',
   keys: () => NUMKEYS().slice(0, 12),
   start() { this.next!(); },
   next() {

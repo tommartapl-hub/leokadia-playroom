@@ -6,6 +6,7 @@ import { cookClips } from './cook-words.ts';
 import { eggClips } from './egg-words.ts';
 import { footballClips } from './football-words.ts';
 import { swimClips } from './swim-words.ts';
+import { spaceClips } from './space-words.ts';
 
 export type Pair = readonly [en: string, pl: string];
 
@@ -21,16 +22,16 @@ export const NUM_PL_GEN = ['', 'jednego', 'dwóch', 'trzech', 'czterech', 'pięc
 
 export interface Animal { id: string; art: string; en: string; pl: string; soundEn: string; soundPl: string }
 export const ANIMALS: Animal[] = ([
-  ['dog', '1f436', 'Dog', 'Pies', 'Woof woof!', 'Hau hau!'],
-  ['cat', '1f431', 'Cat', 'Kot', 'Meow!', 'Miau!'],
-  ['cow', '1f42e', 'Cow', 'Krowa', 'Moo!', 'Muuu!'],
-  ['duck', '1f986', 'Duck', 'Kaczka', 'Quack quack!', 'Kwa kwa!'],
-  ['pig', '1f437', 'Pig', 'Świnka', 'Oink oink!', 'Chrum chrum!'],
-  ['sheep', '1f411', 'Sheep', 'Owca', 'Baa baa!', 'Beee!'],
-  ['frog', '1f438', 'Frog', 'Żaba', 'Ribbit!', 'Kum kum!'],
-  ['horse', '1f434', 'Horse', 'Koń', 'Neigh!', 'Iihaha!'],
-  ['chicken', '1f414', 'Chicken', 'Kura', 'Cluck cluck!', 'Ko ko ko!'],
-  ['owl', '1f989', 'Owl', 'Sowa', 'Twit twoo!', 'Hu hu!'],
+  ['dog', 'animals/dog', 'Dog', 'Pies', 'Woof woof!', 'Hau hau!'],
+  ['cat', 'animals/cat', 'Cat', 'Kot', 'Meow!', 'Miau!'],
+  ['cow', 'animals/cow', 'Cow', 'Krowa', 'Moo!', 'Muuu!'],
+  ['duck', 'animals/duck', 'Duck', 'Kaczka', 'Quack quack!', 'Kwa kwa!'],
+  ['pig', 'animals/pig', 'Pig', 'Świnka', 'Oink oink!', 'Chrum chrum!'],
+  ['sheep', 'animals/sheep', 'Sheep', 'Owca', 'Baa baa!', 'Beee!'],
+  ['frog', 'animals/frog', 'Frog', 'Żaba', 'Ribbit!', 'Kum kum!'],
+  ['horse', 'animals/horse', 'Horse', 'Koń', 'Neigh!', 'Iihaha!'],
+  ['chicken', 'animals/chicken', 'Chicken', 'Kura', 'Cluck cluck!', 'Ko ko ko!'],
+  ['owl', 'animals/owl', 'Owl', 'Sowa', 'Twit twoo!', 'Hu hu!'],
 ] as const).map(([id, art, en, pl, soundEn, soundPl]) => ({ id, art, en, pl, soundEn, soundPl }));
 
 export interface Colour { id: string; hex: string; en: string; pl: string; plPlural: string }
@@ -56,8 +57,8 @@ export const SHAPES: Shape[] = ([
 ] as const).map(([id, en, pl, plName]) => ({ id, en, pl, plName }));
 
 /* Things to count: id, picture code */
-export const CRITTERS: [string, string][] = [['chick', '1f425'], ['ladybird', '1f41e'], ['fish', '1f420'], ['apple', '1f34e'],
-  ['strawberry', '1f353'], ['bee', '1f41d'], ['butterfly', '1f98b'], ['duckling', '1f986'], ['star', '2b50'], ['balloon', '1f388']];
+export const CRITTERS: [string, string][] = [['chick', 'count/chick'], ['ladybird', 'count/ladybird'], ['fish', 'count/fish'], ['apple', 'count/apple'],
+  ['strawberry', 'count/strawberry'], ['bee', 'count/bee'], ['butterfly', 'count/butterfly'], ['duckling', 'count/duckling'], ['star', 'count/star'], ['balloon', 'count/balloon']];
 
 export const PRAISE: Pair[] = [['Well done!', 'Brawo!'], ['Great job!', 'Świetnie!'], ['Yes!', 'Tak!'],
   ['Amazing!', 'Wspaniale!'], ['Brilliant!', 'Super!'], ['Perfect!', 'Doskonale!']];
@@ -100,23 +101,23 @@ export const PHRASES: Record<string, Pair> = {
 /* id, picture, en, pl, sound en, sound pl, pl for "Gdzie jest …?" */
 export interface Vehicle { id: string; art: string; en: string; pl: string; soundEn: string; soundPl: string; plWhere: string }
 export const VEHICLES: Vehicle[] = ([
-  ['car', '1f697', 'Car', 'Autko', 'Beep beep!', 'Brum brum!', 'autko'],
-  ['train', '1f682', 'Train', 'Pociąg', 'Choo choo!', 'Ciuch ciuch!', 'pociąg'],
-  ['plane', '2708', 'Plane', 'Samolot', 'Zoom!', 'Wziuuum!', 'samolot'],
-  ['boat', '26f5', 'Boat', 'Łódka', 'Toot toot!', 'Tu tu!', 'łódka'],
-  ['bus', '1f68c', 'Bus', 'Autobus', 'Ding ding!', 'Dzyń dzyń!', 'autobus'],
-  ['fire', '1f692', 'Fire engine', 'Wóz strażacki', 'Nee naw!', 'Ijo ijo!', 'wóz strażacki'],
-  ['tractor', '1f69c', 'Tractor', 'Traktor', 'Chug chug!', 'Pyr pyr!', 'traktor'],
-  ['heli', '1f681', 'Helicopter', 'Helikopter', 'Whirr!', 'Wrrrr!', 'helikopter'],
+  ['car', 'vehicles/car', 'Car', 'Autko', 'Beep beep!', 'Brum brum!', 'autko'],
+  ['train', 'vehicles/train', 'Train', 'Pociąg', 'Choo choo!', 'Ciuch ciuch!', 'pociąg'],
+  ['plane', 'vehicles/plane', 'Plane', 'Samolot', 'Zoom!', 'Wziuuum!', 'samolot'],
+  ['boat', 'vehicles/boat', 'Boat', 'Łódka', 'Toot toot!', 'Tu tu!', 'łódka'],
+  ['bus', 'vehicles/bus', 'Bus', 'Autobus', 'Ding ding!', 'Dzyń dzyń!', 'autobus'],
+  ['fire', 'vehicles/fire', 'Fire engine', 'Wóz strażacki', 'Nee naw!', 'Ijo ijo!', 'wóz strażacki'],
+  ['tractor', 'vehicles/tractor', 'Tractor', 'Traktor', 'Chug chug!', 'Pyr pyr!', 'traktor'],
+  ['heli', 'vehicles/heli', 'Helicopter', 'Helikopter', 'Whirr!', 'Wrrrr!', 'helikopter'],
 ] as const).map(([id, art, en, pl, soundEn, soundPl, plWhere]) => ({ id, art, en, pl, soundEn, soundPl, plWhere }));
 
 export interface Feed { id: string; art: string; food: string; foodArt: string; promptEn: string; promptPl: string; foodEn: string; foodPl: string }
 export const FEED: Feed[] = ([
-  ['bunny', '1f430', 'carrot', '1f955', 'Feed the bunny a carrot!', 'Nakarm króliczka marchewką!', 'Carrot!', 'Marchewka!'],
-  ['monkey', '1f435', 'banana', '1f34c', 'Feed the monkey a banana!', 'Nakarm małpkę bananem!', 'Banana!', 'Banan!'],
-  ['mouse', '1f42d', 'cheese', '1f9c0', 'Feed the mouse some cheese!', 'Nakarm myszkę serem!', 'Cheese!', 'Ser!'],
-  ['bear', '1f43b', 'honey', '1f36f', 'Feed the bear some honey!', 'Nakarm misia miodem!', 'Honey!', 'Miód!'],
-  ['puppy', '1f436', 'bone', '1f9b4', 'Feed the puppy a bone!', 'Nakarm pieska kostką!', 'Bone!', 'Kostka!'],
+  ['bunny', 'food/bunny', 'carrot', 'food/carrot', 'Feed the bunny a carrot!', 'Nakarm króliczka marchewką!', 'Carrot!', 'Marchewka!'],
+  ['monkey', 'food/monkey', 'banana', 'food/banana', 'Feed the monkey a banana!', 'Nakarm małpkę bananem!', 'Banana!', 'Banan!'],
+  ['mouse', 'food/mouse', 'cheese', 'food/cheese', 'Feed the mouse some cheese!', 'Nakarm myszkę serem!', 'Cheese!', 'Ser!'],
+  ['bear', 'food/bear', 'honey', 'food/honey', 'Feed the bear some honey!', 'Nakarm misia miodem!', 'Honey!', 'Miód!'],
+  ['puppy', 'food/puppy', 'bone', 'food/bone', 'Feed the puppy a bone!', 'Nakarm pieska kostką!', 'Bone!', 'Kostka!'],
 ] as const).map(([id, art, food, foodArt, promptEn, promptPl, foodEn, foodPl]) => ({ id, art, food, foodArt, promptEn, promptPl, foodEn, foodPl }));
 
 export interface BodyPart { id: string; en: string; pl: string; qEn: string; qPl: string }
@@ -129,7 +130,7 @@ export const BODY: BodyPart[] = ([
 ] as const).map(([id, en, pl, qEn, qPl]) => ({ id, en, pl, qEn, qPl }));
 
 /* Opposites use masculine nouns so "Który jest duży?" is always right. */
-export const BIGSMALL = ['1f418', '1f9f8', '1f415', '1f408', '1f981'];
+export const BIGSMALL = ['size/elephant', 'size/teddy', 'size/dog', 'size/cat', 'size/lion'];
 
 export interface FamilyRole { id: string; en: string; pl: string }
 export const FAMILY: FamilyRole[] = ([
@@ -138,9 +139,9 @@ export const FAMILY: FamilyRole[] = ([
   ['me', "It's you, Leokadia!", 'To ty, Leokadio!'],
 ] as const).map(([id, en, pl]) => ({ id, en, pl }));
 
-export const STICKERS = ['1f31f', '1f496', '1f308', '1f984', '1f42c', '1f98a', '1f43c', '1f981', '1f427', '1f422', '1f40c', '1f33b',
-  '1f680', '1f366', '1f9c1', '1f451', '1f995', '1f996', '1f419', '1f433', '1f99c', '1f9a9', '1f428', '1f42f', '1f992', '1f993',
-  '1f340', '1f36d', '1f382', '1f381', '1f31e', '1f3a0'];
+export const STICKERS = ['star', 'heart', 'rainbow', 'unicorn', 'dolphin', 'fox', 'panda', 'lion', 'penguin', 'turtle', 'snail', 'sunflower',
+  'rocket', 'icecream', 'cupcake', 'crown', 'longdino', 'trex', 'octopus', 'whale', 'parrot', 'flamingo', 'koala', 'tiger', 'giraffe', 'zebra',
+  'clover', 'lollipop', 'cake', 'present', 'sun', 'carousel'].map(s => 'stickers/' + s);
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -180,6 +181,6 @@ export function allClips(): Record<string, Pair> {
   }
   for (let i = 3; i <= 20; i++) c[`countto${i}`] = [`Count to ${NUM_EN[i]}!`, `Policz do ${NUM_PL_GEN[i]}!`];
   for (const f of FAMILY) c[`fam_${f.id}`] = [f.en, f.pl];
-  Object.assign(c, findClips(), footballClips(NUM_EN, NUM_PL), eggClips(), cookClips(), swimClips());
+  Object.assign(c, findClips(), footballClips(NUM_EN, NUM_PL), eggClips(), cookClips(), swimClips(), spaceClips());
   return c;
 }

@@ -20,7 +20,7 @@ export function famLabel(p: PhotoRec): [string, string] {
 }
 
 activity({
-  id: 'family', key: 't_family', art: '1f46a', a: '#ffd6a5', b: '#ff9f5a', s: '#d0702a', noStars: true,
+  id: 'family', key: 't_family', art: 'home/family', a: '#ffd6a5', b: '#ff9f5a', s: '#d0702a', noStars: true,
   keys: () => FAMILY.map(f => 'fam_' + f.id),
   async prepare() {
     const a = this as unknown as Act;
@@ -31,7 +31,7 @@ activity({
   start() {
     const a = this, photos: PhotoRec[] = a.photos || [];
     const d = el('div', 'deck');
-    if (!photos.length) d.innerHTML = `<div class="empty-note">${img('1f46a')}<span>${esc(label('t_family').join(' · '))}</span><small>Grown-ups: press and hold the gear on the home screen, then add photos of Mama, Tata and the family. They stay on this device only.</small></div>`;
+    if (!photos.length) d.innerHTML = `<div class="empty-note">${img('home/family')}<span>${esc(label('t_family').join(' · '))}</span><small>Grown-ups: press and hold the gear on the home screen, then add photos of Mama, Tata and the family. They stay on this device only.</small></div>`;
     photos.forEach(p => {
       const [en, pl] = famLabel(p);
       const b = el('button', 'card photo', `<img alt="" draggable="false" class="ph" src="${p.data}"><span class="lbl">${esc(pick2(en, pl, langs()[0]))}</span>`);

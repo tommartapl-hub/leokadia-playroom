@@ -58,7 +58,7 @@ async function whole(w: number, h: number, drag: boolean, shots: boolean) {
   await p.waitForTimeout(700); await look('6-toy', ['.toydone', '.eggnav']);
   ok(await p.evaluate(() => document.querySelectorAll('.eggfoot .eggnav').length) === 3, `${tag} shelf, another egg and play again`);
   const small = await p.evaluate(() => [...document.querySelectorAll('.stage.on .eggnav')].filter(e => e.getBoundingClientRect().width < Math.min(innerWidth, innerHeight) * 0.09).length); ok(!small, `${tag} buttons are big enough`);
-  await p.evaluate(`__tap('.toshelf')`); await p.waitForTimeout(900);
+  await p.evaluate(`__tap('.toshelf')`); await p.waitForFunction(`__app.current==='toys'`, null, { timeout: 8000 }).catch(() => {}); await p.waitForTimeout(700);
   ok(await p.evaluate(`__app.current`) === 'toys', `${tag} the shelf opens`); await look('7-shelf', ['.toyslot', '.toyshelf', '.pager', '.eggwait']);
   ok(await p.evaluate(() => document.querySelectorAll('.toyslot.got').length) === 1, `${tag} the new toy is on the page shown`);
   await p.evaluate(`__tap('.toyslot.got')`); await p.waitForTimeout(80); ok(/^eg_t_/.test(await p.evaluate(`window.__said.at(-1)`) as string), `${tag} the toy says its name`);
@@ -68,7 +68,7 @@ async function whole(w: number, h: number, drag: boolean, shots: boolean) {
 async function neverLost() {
   const { ctx, p, errs } = await open(1180, 820, { waiting: 1, opened: 3, toys: ['cow'] });
   await p.evaluate(`__app.go('home')`); await p.waitForTimeout(500);
-  ok(await p.evaluate(() => { const c = document.getElementById('toyChip')!; return !c.hidden && c.getBoundingClientRect().width > 0; }), 'Home shows the toy shelf once she has an egg');
+  ok(await p.evaluate(() => { const c = document.querySelector<HTMLElement>('.roomthing.t-toys'); return !!c && c.getBoundingClientRect().width > 0; }), 'Home shows the toy shelf once she has an egg');
   await p.evaluate(`__app.go('egg')`); await p.waitForTimeout(700); await poke(p, 5);
   await p.evaluate(`__app.go('pause')`); await p.waitForTimeout(500);                       // break time in the middle of an egg
   ok((await saved(p)).waiting === 1, 'an egg interrupted by break time is still waiting');

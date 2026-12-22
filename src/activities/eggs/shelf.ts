@@ -12,7 +12,7 @@ import { say } from '../../core/voice';
 import { FOILS, nextFoil, openEgg, owns, toyPic } from './basket';
 import { doTrick } from './tricks';
 
-const arrow = (d: string) => `<svg viewBox="0 0 24 24"><path d="${d}" stroke="#27264a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const arrow = (d: string) => `<svg viewBox="0 0 24 24"><path d="${d}" stroke="#3b2a25" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 activity({
   id: 'toys', key: 'eg_toys', art: 'egg/shelf', a: '#ffe0a3', b: '#e39a3b', s: '#a8671a', noStars: true,
@@ -28,14 +28,13 @@ activity({
 function draw(a: Act, family: ToyFamily) {
   const page = TOY_FAMILIES.indexOf(family), mine = TOYS.filter(t => t.family === family);
   a.promptKey = 'eg_f_' + family;
-  const grid = el('div', 'toyshelf ' + family); a.play.innerHTML = ''; a.play.appendChild(grid);
+  const grid = el('div', 'toyshelf fam-' + family); a.play.innerHTML = ''; a.play.appendChild(grid);
   for (const t of mine) {
     const got = owns(t.id), b = el('button', 'toyslot ' + (got ? 'got' : 'empty'), `<img alt="" src="${pic(toyPic(t.id))}">`);
     b.setAttribute('aria-label', got ? t.en : 'A toy still to find'); b.dataset.toy = t.id;
     if (got) onTap(b, () => { doTrick(b, t); say('eg_t_' + t.id); }); else b.disabled = true;
     grid.appendChild(b);
   }
-  fitGrid(grid, [{ aspect: 1, max: 40 }]);
 
   a.foot.innerHTML = `<div class="pager"><button class="round" data-p="-1" aria-label="Previous toys">${arrow('M15 5 L8 12 L15 19')}</button><span>${mine.filter(t => owns(t.id)).length} / ${mine.length}</span><button class="round" data-p="1" aria-label="More toys">${arrow('M9 5 L16 12 L9 19')}</button></div>`;
   a.foot.querySelectorAll<HTMLElement>('[data-p]').forEach(b => onTap(b, () => {
@@ -46,4 +45,5 @@ function draw(a: Act, family: ToyFamily) {
     const b = el('button', 'round eggnav eggwait', `<img alt="" src="${pic('egg/foil-' + nextFoil())}"><b>${S.eggs.waiting}</b>`);
     b.setAttribute('aria-label', 'Open a surprise egg'); onTap(b, () => { sfx.chime(); openEgg('toys'); }); a.foot.appendChild(b);
   }
+  fitGrid(grid, [{ aspect: 1, max: 40 }]);   // last, once the footer has taken its space
 }

@@ -26,9 +26,9 @@
 .eggwait img{animation:eggwiggle 2.8s ease-in-out infinite}
 
 .toyshelf{display:grid;gap:3vmin 3.4vmin;justify-content:center;align-content:center;padding:3vmin 4vmin 5vmin;border-radius:5vmin;background:linear-gradient(180deg,#fff6e3,#ffe9c4);box-shadow:inset 0 0 0 1.2vmin #c98a4b,var(--lift)}
-.toyshelf.space{background:linear-gradient(180deg,#dfe0ff,#c3c8ff)}
-.toyshelf.sea{background:linear-gradient(180deg,#d8f5ff,#aee3f5)}
-.toyshelf.kitchen{background:linear-gradient(180deg,#ffe8ee,#ffd0dc)}
+.toyshelf.fam-space{background:linear-gradient(180deg,#dfe0ff,#c3c8ff)}
+.toyshelf.fam-sea{background:linear-gradient(180deg,#d8f5ff,#aee3f5)}
+.toyshelf.fam-kitchen{background:linear-gradient(180deg,#ffe8ee,#ffd0dc)}
 .toyslot{position:relative;display:flex;align-items:flex-end;justify-content:center;padding:4% 6% 7%}
 .toyslot::after{content:"";position:absolute;left:-1vmin;right:-1vmin;bottom:0;height:8%;border-radius:1vmin;background:linear-gradient(180deg,#e2a765,#b87638);box-shadow:0 .7vmin .8vmin rgba(90,50,10,.22)}
 .toyslot img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}

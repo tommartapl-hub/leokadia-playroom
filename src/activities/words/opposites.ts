@@ -6,7 +6,7 @@ import { onTap } from '../../core/input';
 import { activity, miss, praise, prompt, win } from '../../core/screens';
 
 activity({
-  id: 'opposites', key: 't_opposites', art: '1f418', a: '#d3c1ff', b: '#8a63e8', s: '#5f3fc4',
+  id: 'opposites', key: 't_opposites', art: 'size/elephant', a: '#d3c1ff', b: '#8a63e8', s: '#5f3fc4',
   keys: () => ['which_big', 'which_small', 'big', 'small'],
   start() { this.next!(); },
   next() {

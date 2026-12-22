@@ -32,6 +32,8 @@ export const sfx = {
   splash: () => { hiss(900, 0.9, 0.5, 0.01, 0.5); hiss(2600, 0.6, 0.22, 0.03, 0.7, 0.05); tone(130, 0.3, 'sine', 0.25, 60); },
   paddle: () => hiss(1500 + Math.random() * 700, 0.12, 0.2, 0.01, 0.8),
   bubble: () => { tone(320, 0.12, 'sine', 0.14, 700); tone(480, 0.1, 'sine', 0.1, 1000, 0.09); },
+  /** The rocket: a soft rumble that climbs. */
+  rocket: () => { hiss(320, 1.6, 0.4, 0.25, 0.5); hiss(900, 1.4, 0.14, 0.4, 0.6, 0.1); tone(70, 1.5, 'sine', 0.2, 190); },
   /** The kitchen: into the bowl, stirring, the hot pan, the oven bell, a big bite. */
   plop: () => { tone(420, 0.14, 'sine', 0.22, 160); hiss(700, 0.08, 0.2); },
   swish: () => hiss(1300, 0.22, 0.13, 0.08, 0.7),

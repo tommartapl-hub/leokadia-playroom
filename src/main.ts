@@ -16,6 +16,8 @@ import './styles/football.css';
 import './styles/eggs.css';
 import './styles/cook.css';
 import './styles/swim.css';
+import './styles/space.css';
+import './styles/painted.css';
 
 import './activities/numbers/count';
 import './activities/numbers/find';
@@ -39,6 +41,7 @@ import './activities/eggs/egg';
 import './activities/eggs/shelf';
 import './activities/cook/cook';
 import './activities/swim/swim';
+import './activities/space/space';
 
 import { art, warmArt } from './core/art';
 import { audio } from './core/audio';
@@ -46,6 +49,8 @@ import { $, centre } from './core/dom';
 import { burst, initFx } from './core/fx';
 import { goFullscreen, installGuards, onTap } from './core/input';
 import { ACTS, go, scaffold } from './core/screens';
+import { S } from './core/settings';
+import { prepareLook, showLook } from './core/skin';
 import { sfx } from './core/sfx';
 import { keepStorage } from './core/store';
 import { preload, say } from './core/voice';
@@ -72,7 +77,9 @@ exposeForTests();
 const ring = $('loadRing'), note = $('loadNote');
 const progress = (p: number) => { ring.style.strokeDashoffset = String(295 - 295 * p); note.textContent = `Loading voices… ${Math.round(p * 100)}%`; };
 let ready = false;
+S.tab = '';   // every visit begins in the playroom
 const startUp = (async () => {
+  prepareLook('start').then(() => { if (document.getElementById('start')!.classList.contains('on')) showLook('start'); });
   await Promise.all([document.fonts ? document.fonts.ready : null, warmArt(), loadRecordings()]);
   document.body.classList.add('ready');
   // Decoding needs an AudioContext; creating one before a tap is allowed (it just starts suspended).

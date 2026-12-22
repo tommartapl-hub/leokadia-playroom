@@ -12,7 +12,7 @@ import { FIND_PAGES } from '../../content/find-words';
 import { isBuilt, progressOf, sceneState, starsFor } from './scene';
 
 activity({
-  id: 'findmap', key: 'fl_title', art: '1f50d', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
+  id: 'findmap', key: 'fl_title', art: 'home/find', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
   keys: () => ['fl_title', 'fl_soon', ...FIND_PAGES.map(p => `fl_p_${p.id}`)],
   start() {
     const a = this as Act;

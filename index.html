@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=overlays-content">
 <title>Leokadia's Playroom</title>
 <meta name="description" content="A bilingual Polish–English playroom for Leokadia.">
-<meta name="theme-color" content="#6cc4ff">
+<meta name="theme-color" content="#fbeed5">
 <meta name="color-scheme" content="light">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -46,21 +46,23 @@
 </section>
 
 <section class="stage" id="home" aria-label="Home">
-  <div class="hometop"><div class="name" id="name" aria-label="Leokadia"></div><div class="tabs" id="tabs" role="tablist"></div></div>
+  <div class="rooms" id="rooms"></div>
+  <div class="hometop"><div class="name" id="name" aria-label="Leokadia"></div>
+    <button class="round" id="shelfBack" aria-label="Back to the room"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" stroke="#3b2a25" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="pill shelfname"><div class="words" id="shelfName"></div></div></div>
   <div class="homeplay"><div class="tiles" id="tiles"></div></div>
   <div class="homefoot">
     <button class="gear" id="gear" aria-label="Grown-ups' corner: press and hold">
-      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#27264a" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1l-.4-2.7h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#3b2a25" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1l-.4-2.7h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
       <svg class="hold" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/></svg>
     </button>
-    <button class="stkchip" id="stkChip"><img alt="" draggable="false" data-art="1f31f"><span id="stkLabel">Stickers</span><span class="count" id="stkCount">0</span></button>
+    <div class="walker"><button class="round" data-room="-1" aria-label="Room on the left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" stroke="#3b2a25" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" id="dots"></div><button class="round" data-room="1" aria-label="Room on the right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19" stroke="#3b2a25" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
   </div>
 </section>
 
 <div id="stages"></div>
 
 <section class="stage" id="pause" aria-label="Break time">
-  <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62 6 A44 44 0 1 0 94 70 A36 36 0 1 1 62 6 Z" fill="#ffe27a"/><circle cx="42" cy="58" r="4" fill="#f2c55c"/><circle cx="30" cy="40" r="3" fill="#f2c55c"/></svg>
+  <img class="pausebear" alt="" data-art="cast/bear-asleep">
   <div class="hint">Time for a little break<small>Czas na małą przerwę</small></div>
   <button class="holdbtn" id="resumeBtn"><span>Grown-ups: hold to keep playing</span></button>
 </section>

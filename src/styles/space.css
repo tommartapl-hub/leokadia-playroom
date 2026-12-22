@@ -1,0 +1,97 @@
+/* Space. The painted sky stays still while the planets slide past it. */
+.space{position:fixed;left:0;right:0;top:0;bottom:0;z-index:3;overflow:hidden;touch-action:none;background:#2b1f52}
+.space img{max-width:none}
+.spbg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+#space .bar{position:relative;z-index:6}
+#space .progress,#space .foot{pointer-events:none}
+.spflame{position:absolute;opacity:0;background:radial-gradient(ellipse at 50% 20%,#fff6c2 0 18%,#ffc83d 40%,#f2594b 72%,transparent 74%);transition:opacity .2s;animation:spflick .16s linear infinite alternate}
+@keyframes spflick{from{filter:brightness(1)}to{filter:brightness(1.25)}}
+
+/* Countdown */
+.sprocket.up{position:absolute;left:50%;bottom:26%;width:40vmin;height:52vmin;margin-left:-20vmin}
+.sprocket .spin1{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.sprocket .spin1 img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.sprocket .spflame{left:36%;top:94%;width:28%;height:46%;border-radius:40% 40% 60% 60%;transform-origin:50% 0}
+.sprocket.shake .spin1{animation:spshake .45s}
+@keyframes spshake{20%,60%{transform:translateX(-1.4vmin) rotate(-2deg)}40%,80%{transform:translateX(1.4vmin) rotate(2deg)}}
+.sprocket.go .spflame{opacity:1}
+.sprocket.go .spin1{animation:spgo 1.5s cubic-bezier(.6,0,.9,.6) forwards}
+@keyframes spgo{0%{transform:none}14%{transform:translateY(1.6vmin) scale(1.04,.95)}100%{transform:translateY(-130vh)}}
+.spnum{position:absolute;right:8%;top:24%;min-width:24vmin;height:24vmin;display:grid;place-items:center;font-size:20vmin;font-weight:700;line-height:1;color:var(--sun);-webkit-text-stroke:.8vmin #3b2a25;paint-order:stroke fill;font-variant-numeric:tabular-nums}
+.spnum.pop{animation:popin .4s var(--ease-pop)}
+
+/* Flying */
+.spworld{position:absolute;left:0;top:0;height:100%;will-change:transform}
+.spball{position:absolute;z-index:1}
+.spball img{width:100%;height:100%;object-fit:contain;animation:spturn 9s ease-in-out infinite}
+@keyframes spturn{50%{transform:rotate(5deg) translateY(-1vmin)}}
+.spball .sign{position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;font-weight:700;font-size:max(14px,3.4vmin);padding:.5vmin 2.2vmin .7vmin;margin-top:.6vmin}
+.spball.goal::before{content:"";position:absolute;left:-7%;top:-7%;width:114%;height:114%;border-radius:50%;box-shadow:0 0 0 .6vmin #ffe27a,0 0 5vmin 1.4vmin #ffe27a90;animation:spglow 1.8s ease-in-out infinite}
+@keyframes spglow{50%{transform:scale(1.07);opacity:.45}}
+.spdone{position:absolute;right:2%;top:2%;width:7vmin;height:7vmin;border-radius:50%;background:var(--leaf);border:var(--line) solid var(--ink)}
+.spdone::after{content:"";position:absolute;left:36%;top:17%;width:22%;height:46%;border:solid #fff;border-width:0 .8vmin .8vmin 0;transform:rotate(42deg)}
+.spbit{position:absolute;width:11vmin;height:11vmin;object-fit:contain;pointer-events:none;animation:spturn 5s ease-in-out infinite;animation-delay:var(--d)}
+.spbit.star{width:6vmin;height:6vmin}
+.spship{position:absolute;left:0;top:0;z-index:3;width:32vmin;pointer-events:none;will-change:transform}
+.spship img{position:relative;z-index:1;width:100%;display:block}
+.spship .spflame{right:92%;top:34%;width:34%;height:34%;transform:rotate(90deg)}
+.spship.fast .spflame{opacity:1}
+.spship .spface{position:absolute;z-index:2;left:45%;top:20%;width:5.4vmin;height:5.4vmin;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.sptool{position:absolute;z-index:5;bottom:max(3vmin,env(safe-area-inset-bottom,0px));width:17vmin;height:17vmin;border-radius:50%;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.sptool img{width:74%;height:74%;object-fit:contain}
+.sptool:active{transform:scale(.94)}
+.sptool.scope,.sptool.back{left:max(16px,3vmin)}
+.sptool.chip{right:max(16px,3vmin)}
+.spway{position:absolute;top:50%;width:4vmin;height:4vmin;margin-top:-2vmin;border:solid var(--berry);border-width:1.2vmin 1.2vmin 0 0;border-radius:.6vmin;opacity:0}
+.chip[data-way="right"] .spway{opacity:1;right:-1.6vmin;transform:rotate(45deg);animation:spnudge 1s infinite alternate}
+.chip[data-way="left"] .spway{opacity:1;left:-1.6vmin;transform:rotate(225deg);animation:spnudge 1s infinite alternate}
+@keyframes spnudge{to{opacity:.4}}
+
+/* A stop */
+.spground{position:absolute;left:50%;top:60%;width:150vmin;height:150vmin;margin-left:-75vmin}
+.spground img{width:100%;height:100%;object-fit:contain}
+.s-sun .spground{top:36%;left:72%}
+.s-saturn .spground{width:190vmin;height:190vmin;margin-left:-95vmin;top:34%}
+.spfunny{position:absolute;z-index:2;left:22%;bottom:20%;width:36vmin;height:36vmin;margin-left:-18vmin}
+.spleo{position:absolute;z-index:3;left:60%;bottom:17%;width:34vmin;height:46vmin;margin-left:-17vmin}
+.spfunny img,.spleo img,.spalien img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.spleo.floats{bottom:30%}
+.spleo.floats img{object-position:50% 50%}
+.spleo.floats{animation:spdrift 6s ease-in-out infinite}
+@keyframes spdrift{50%{transform:translateY(-4vmin) rotate(5deg)}}
+.spalien{position:absolute;z-index:2;left:84%;bottom:30%;width:22vmin;height:22vmin;margin-left:-11vmin}
+.spalien.out{animation:popin .4s var(--ease-pop)}
+.spfunny img{animation:sway3 4s ease-in-out infinite;transform-origin:50% 100%}
+.spfunny.t-spin.do img{animation:spspin 1s ease-in-out;transform-origin:50% 50%}
+@keyframes spspin{to{transform:rotate(360deg)}}
+.spfunny.t-hop.do img{animation:sphop 1.5s ease-in-out}
+@keyframes sphop{40%{transform:translateY(-24vmin) rotate(-10deg)}}
+.spfunny.t-sway.do img{animation:spsway 1.1s ease-in-out}
+@keyframes spsway{25%{transform:rotate(-16deg)}60%{transform:rotate(13deg)}}
+.spfunny.t-sizzle.do img{animation:spshake .5s 2}
+.spfunny.t-roll.do img{animation:sproll 1.8s ease-in-out}
+@keyframes sproll{35%{transform:translateX(16vmin) rotate(8deg)}75%{transform:translateX(-4vmin) rotate(-6deg)}}
+.spstamp{position:absolute;z-index:4;right:max(16px,4vmin);top:24%;width:26vmin;height:26vmin;border-radius:50%;background:#fffaf0e8;display:grid;place-items:center;pointer-events:none;animation:spstamp .5s cubic-bezier(.3,1.4,.5,1) both}
+.spstamp img{width:60%;height:60%;object-fit:contain}
+.spstamp svg{position:absolute;left:0;top:0;width:100%;height:100%;fill:none;stroke:var(--berry);stroke-width:3}
+.spstamp svg circle+circle{stroke-dasharray:5 4;stroke-width:2}
+@keyframes spstamp{from{transform:scale(2.6) rotate(-30deg);opacity:0}to{transform:rotate(-9deg)}}
+
+/* Join the stars */
+.spsky{position:absolute;left:14%;right:14%;top:28%;bottom:16%}
+.spsky svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+.spsky line{stroke:#ffe9a6;stroke-width:5;stroke-linecap:round;stroke-dasharray:1;animation:spline .5s ease-out both}
+@keyframes spline{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.spstar{position:absolute;width:15vmin;height:15vmin;margin:-7.5vmin 0 0 -7.5vmin;display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.spstar img{width:100%;height:100%;object-fit:contain;filter:grayscale(.55) brightness(.92)}
+.spstar span{position:absolute;left:0;right:0;top:50%;transform:translateY(-44%);text-align:center;font-weight:700;font-size:6vmin;color:var(--ink)}
+.spstar.next img{filter:none;animation:spglow2 1.1s ease-in-out infinite}
+@keyframes spglow2{50%{transform:scale(1.16)}}
+.spstar.lit img{filter:drop-shadow(0 0 2vmin #ffe27a)}
+.spstar.no{animation:spshake .45s}
+.shine .spsky line{stroke-width:8;filter:drop-shadow(0 0 1.4vmin #ffe27a)}
+.sppal{position:absolute;z-index:4;left:50%;bottom:4vmin;width:36vmin;height:30vmin;margin-left:-18vmin;object-fit:contain;animation:popin .6s var(--ease-pop)}
+@media (orientation:portrait){
+  .spfunny{left:27%;bottom:22%}.spleo{left:67%;bottom:20%}.spleo.floats{bottom:38%}.spalien{left:78%;bottom:44%}
+  .sprocket.up{bottom:24%}.spsky{top:26%;bottom:24%}.s-sun .spground{left:62%;top:46%}
+}

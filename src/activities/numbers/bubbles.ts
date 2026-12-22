@@ -9,7 +9,7 @@ import { say } from '../../core/voice';
 import { NUMKEYS } from './counter';
 
 activity({
-  id: 'bubbles', key: 't_bubbles', art: '1fae7', a: '#cfe9ff', b: '#7fb8ff', s: '#4d7fd1', goal: 3,
+  id: 'bubbles', key: 't_bubbles', art: 'count/fish', a: '#cfe9ff', b: '#7fb8ff', s: '#4d7fd1', goal: 3,
   keys: () => [...NUMKEYS(), 'bubbles_go', ...range('thats', 1, 20)],
   start() { this.round = this.forceRound ?? 0; this.next!(); },
   next() {

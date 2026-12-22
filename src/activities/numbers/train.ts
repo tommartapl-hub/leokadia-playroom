@@ -14,7 +14,7 @@ const WAGON = [['#ff8fb0', '#ff3b6b'], ['#8fe3ff', '#2f9bff'], ['#a6ef6a', '#2fb
 export const trainTest: { force?: number } = {};
 
 activity({
-  id: 'train', key: 't_train', art: '1f682', a: '#8fe3ff', b: '#2f7bff', s: '#1a5bc4', goal: 3,
+  id: 'train', key: 't_train', art: 'train/engine', a: '#8fe3ff', b: '#2f7bff', s: '#1a5bc4', goal: 3,
   keys: () => [...NUMKEYS(), ...range('countto', 3, 20), 'train_go'],
   start() { this.next!(); },
   next() {
@@ -34,7 +34,7 @@ activity({
     const trains: HTMLElement[] = []; let ix = 0, wix = 0;
     perRow.forEach((count, r) => {
       const rail = el('div', 'rail'), train = el('div', 'train arrive');
-      train.innerHTML = `<div class="engine">${img('1f682')}${r === 0 ? `<span class="goal">${n}</span>` : ''}</div>`;
+      train.innerHTML = `<div class="engine">${img('train/engine')}${r === 0 ? `<span class="goal">${n}</span>` : ''}</div>`;
       for (let w = 0; w < count; w++, wix++) {
         const wg = el('div', 'wagon'); const [w1, w2] = WAGON[wix % WAGON.length]; wg.style.setProperty('--w1', w1); wg.style.setProperty('--w2', w2);
         const here = Math.min(5, n - ix); wg.style.gridTemplateColumns = `repeat(${here}, var(--seat))`;

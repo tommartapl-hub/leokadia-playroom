@@ -11,7 +11,7 @@ import { say } from '../../core/voice';
 import { NUMKEYS, counter } from './counter';
 
 activity({
-  id: 'count', key: 't_count', art: '1f425', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
+  id: 'count', key: 't_count', art: 'count/chick', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
   keys: () => [...NUMKEYS(), 'tapcount', 'count10', 'count20'],
   start() {
     const a = this; a.n = 0; a.finished = false; a.finishing = false;

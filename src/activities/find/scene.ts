@@ -49,7 +49,7 @@ const iconSVG = (svg: string, box: [number, number, number, number]) => `<svg vi
 /* ---------------------------------------------------------------- the activity */
 const nameKey = (page: string, id: string) => `fl_${page}_${id}`;
 activity({
-  id: 'findscene', key: 'fl_title', art: '1f50d', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
+  id: 'findscene', key: 'fl_title', art: 'home/find', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
   keys() { const p = FIND_PAGES.find(x => x.id === sceneState.page)!; return ['fl_title', 'fl_leo', 'fl_notleo', 'fl_keep', 'fl_done', 'fl_look', `fl_p_${p.id}`, ...p.items.map(i => nameKey(p.id, i.id))]; },
   async prepare() {
     const id = sceneState.page;

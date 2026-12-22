@@ -9,7 +9,7 @@ import { sfx } from '../../core/sfx';
 import { say } from '../../core/voice';
 
 activity({
-  id: 'colours', key: 't_colours', art: '1f388', a: '#8fe3ff', b: '#2f9bff', s: '#1a6dc4',
+  id: 'colours', key: 't_colours', art: 'count/balloon', a: '#8fe3ff', b: '#2f9bff', s: '#1a6dc4',
   keys: () => COLOURS.flatMap(c => ['c_' + c.id, 'pop_' + c.id]).concat('fiveballoons'),
   start() {
     const a = this;

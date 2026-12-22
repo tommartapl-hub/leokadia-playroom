@@ -13,7 +13,7 @@ const goto = (id: string, pre = '') => `(async()=>{${A}${pre};await A.go('${id}'
 // [state id, js to reach it, wait ms, keep overlays from previous state]
 export const STATES: [string, string | null, number?, boolean?][] = [
   ['start', null, 400],
-  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-family', goto('home', `A.S.tab='family'`)], ['home-explore', goto('home', `A.S.tab='explore'`)], ['findmap', goto('findmap'), 1600],
+  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-room', goto('home', `A.S.tab=''`)], ['home-kitchen', `${A}A.walk(1)`, 900, true], ['home-garden', `${A}A.walk(2)`, 900, true], ['findmap', goto('findmap'), 1600],
   ['count', goto('count', `A.S.max='20'`), 1600],
   ['count-mid', `[...document.querySelectorAll('#count .cell')].slice(0,13).forEach(e=>__tap(e))`, 900, true],
   ['count-10', goto('count', `A.S.max='10'`), 1600],
@@ -60,7 +60,7 @@ const CHECK = () => {
   if (!root) return ['no active stage'];
   const visible = (e: Element) => { const s = getComputedStyle(e); if (s.visibility === 'hidden' || s.display === 'none' || +s.opacity === 0) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
   const skip = (e: Element) => e.closest('.skyfield,.twinkle,.lift,.shard,.flyword,.train.away,.hole,.yes');
-  const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.tabs,.tab,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag')].filter(e => visible(e) && !skip(e));
+  const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.roomthing,.sign,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag')].filter(e => visible(e) && !skip(e));
   for (const e of els) {
     const r = e.getBoundingClientRect();
     if (e.closest('.panel') && sheetOpen) continue;

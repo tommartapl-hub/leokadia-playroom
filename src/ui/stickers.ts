@@ -15,7 +15,7 @@ let stage: HTMLElement;
 export function initStickers() {
   const s = el('section', 'stage'); s.id = 'stickers'; s.setAttribute('aria-label', 'Sticker book');
   const arrow = (d: string) => `<svg viewBox="0 0 24 24"><path d="${d}" stroke="#27264a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-  s.innerHTML = `<div class="bar">${homeButtonHTML()}<div class="pill"><span class="badge">${img('1f31f')}</span><div class="words"></div></div><button class="round ghost" tabindex="-1" aria-hidden="true"></button></div>
+  s.innerHTML = `<div class="bar">${homeButtonHTML()}<div class="pill"><span class="badge">${img('stickers/star')}</span><div class="words"></div></div><button class="round ghost" tabindex="-1" aria-hidden="true"></button></div>
     <div class="progress"></div><div class="play"><div class="book"></div></div>
     <div class="foot"><div class="pager"><button class="round" data-p="-1" aria-label="Previous page">${arrow('M15 5 L8 12 L15 19')}</button><span data-count></span><button class="round" data-p="1" aria-label="Next page">${arrow('M9 5 L16 12 L9 19')}</button></div></div>`;
   $('stages').appendChild(s); wireHome(s); stage = s;

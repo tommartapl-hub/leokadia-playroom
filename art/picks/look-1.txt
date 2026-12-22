@@ -1,0 +1,11 @@
+# Best try of each picture in look-1. ref/leokadia 13 and ref/leo-football 15 became the new reference pictures.
+# Not used: redo/ball (the pattern is drawn by tools/make_ball.py instead), redo/tile and redo/home-ball (made from our ball and new-football/boots).
+redo/bucket 3
+redo/stork-sit 4
+redo/fox-ball 4
+redo/lettuce 4
+redo/kiwi 6
+redo/grated-cheese 7
+redo/twarog 1
+redo/float 7
+redo/walrus 5

@@ -12,7 +12,7 @@ for (const [key, [en, pl]] of Object.entries(clips)) {
   for (const [lang, text] of [['en', en], ['pl', pl]] as const) {
     const id = `${lang}:${key}`;
     // New Find Leokadia and football lines may not be voiced yet: the app uses the device voice for them meanwhile.
-    if (/^(f[lb]|eg|ck|sw)_/.test(key) && !manifest[id]) { waiting.push(id); continue; }
+    if (/^(f[lb]|eg|ck|sw|sp)_/.test(key) && !manifest[id]) { waiting.push(id); continue; }
     if (!existsSync(join(root, 'public', 'audio', 'piper', lang, key + '.mp3'))) problems.push(`no clip ${id}`);
     else if (manifest[id] !== text) problems.push(`clip ${id} was made from "${manifest[id]}", content says "${text}"`);
   }
@@ -23,11 +23,20 @@ const codeFiles = (dir: string): string[] => readdirSync(dir, { withFileTypes: t
 for (const f of [...codeFiles(join(root, 'src')), join(root, 'index.html')]) {
   for (const m of readFileSync(f, 'utf8').matchAll(/(?:img\(|art\(|art: |data-art=)['"]([0-9a-f]{4,5})['"]/g)) if (!art.has(m[1])) problems.push(`missing picture ${m[1]} (${f.slice(root.length + 1)})`);
 }
+// Painted pictures are named 'folder/name'. A stand-in (never in git) counts here, but is reported.
+const standIns: string[] = [];
+const has = (code: string) => {
+  if (!code.includes('/')) return art.has(code);
+  if (existsSync(join(root, 'src', 'art', 'painted', code + '.webp'))) return true;
+  if (existsSync(join(root, 'src', 'art', 'preview', code + '.webp'))) { standIns.push(code); return true; }
+  return false;
+};
 const used = [...C.STICKERS, ...C.BIGSMALL, ...C.CRITTERS.map(c => c[1]), ...C.ANIMALS.map(a => a.art), ...C.VEHICLES.map(v => v.art),
   ...C.FEED.flatMap(f => [f.art, f.foodArt])];
-for (const code of used) if (!art.has(code)) problems.push(`missing picture ${code}`);
+for (const code of used) if (!has(code)) problems.push(`missing picture ${code}`);
 const extra = Object.keys(manifest).filter(id => !clips[id.split(':')[1]]);
 console.log(`${Object.keys(clips).length} lines × 2 languages; ${extra.length} unused clips in manifest`);
 if (waiting.length) console.log(`${waiting.length} new clips not voiced yet (device voice until then)`);
+if (standIns.length) console.log(`${standIns.length} pictures are still stand-ins: do not publish yet`);
 if (problems.length) { console.log(problems.join('\n')); process.exit(1); }
 console.log('content OK');

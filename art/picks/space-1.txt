@@ -1,0 +1,36 @@
+# Best try of each picture in space-1.
+# Redrawn in look-2, so not here: venus (had rings), jupiter (storm like a ball), comet (had a face), buggy (a crescent, not a buggy),
+# ground-mars (somebody standing there), and all of Leokadia (hair outside the helmet, no real space suit).
+space/sky 2
+space/sky-warm 1
+space/launch 3
+space/ground-moon 3
+space/ground-mercury 2
+space/ground-venus 3
+space/sun 4
+space/mercury 1
+space/earth 5
+space/moon 4
+space/mars 2
+space/saturn 1
+space/uranus 4
+space/neptune 1
+space/rocket 2
+space/rocket-side 1
+space/tile 6
+space/telescope 1
+space/satellite 3
+space/star 4
+space/marshmallow 4
+space/sunhat 3
+space/egg 3
+space/dog 2
+space/alien 5
+space/alien-hide 4
+space/robot 4
+space/cow 2
+space/duck 5
+space/hoop 2
+space/umbrella 5
+space/penguin 1
+space/sock 1
