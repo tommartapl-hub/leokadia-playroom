@@ -1,0 +1,443 @@
+# Batch find-2: Find Leokadia scenes 2 to 4 (London, Ancient Egypt, Aztecs). Everything is seen from slightly above.
+
+# ==================== LONDON IN THE RAIN ====================
+@ kind=scene tries=8 size=1360x1024
+find-london/ground | An empty wet city square in London seen from high above at a slight tilt, like a bird's view: shiny grey-blue paving stones and a wide road with plain edges, puddles and raindrop rings everywhere, no buildings and no people
+find-london/ground-river | A wide brown-green river seen from high above at a slight tilt, gentle ripples and raindrop rings, filling the whole picture
+
+@ kind=thing tries=5 size=1024x1024 bg=pale yellow
+find-london/bus | One bright red double-decker bus with rounded corners and plain blank sides, seen from the side and slightly above
+find-london/phonebox | One tall red telephone box with many small glass panes and a domed top, blank sign, seen from slightly above
+find-london/teapot | One round blue and white china teapot steaming, with a chipped spout, seen from slightly above
+find-london/corgi | One chubby ginger and white corgi dog standing on four short legs, wearing a tiny raincoat, seen from slightly above | bg=pale blue
+find-london/guard | One royal guard in a red coat and a very tall black furry hat standing stiffly to attention, a butterfly on his nose, seen from slightly above
+find-london/umbrella | One big open umbrella with rainbow stripes lying upside down and full of rainwater, seen from slightly above
+find-london/crown | One golden royal crown with purple velvet and red jewels, seen from slightly above | bg=pale blue
+find-london/fishchips | One open paper parcel of golden battered fish and chunky chips with a lemon slice, seen from slightly above | bg=pale blue
+find-london/taxi | One black old-fashioned London taxi, rounded shape, blank sign on the roof, seen from the side and slightly above
+find-london/postbox | One round red pillar post box with a black base and a snail on top, seen from slightly above
+find-london/hat | One black bowler hat with a small feather, seen from slightly above
+find-london/scone | One big round scone split in half with cream and strawberry jam on a flowery plate, seen from slightly above | bg=pale blue
+find-london/fox | One small orange city fox with a bushy white-tipped tail carrying a sandwich in its mouth, standing on four legs, seen from slightly above | bg=pale blue
+find-london/football | One muddy black and white football with a bite taken out of it, seen from slightly above
+find-london/pigeon | One plump grey pigeon wearing a long red necktie, standing on two legs, seen from slightly above
+
+@ kind=thing tries=4 size=1024x1024 bg=pale yellow
+find-london/clocktower | One tall golden stone clock tower with a pointed roof and a blank clock face, seen from the front and slightly above | size=768x1360
+find-london/palace | One wide cream stone palace with many windows, a balcony and tall gates, seen from the front and slightly above | size=1360x1024
+find-london/bridge | One short stone and blue drawbridge with two tall square towers, seen from the side and slightly above | size=1360x1024
+find-london/house-brick | One tall narrow red brick town house with a white door and steps, seen from the front and slightly above
+find-london/house-white | One tall white town house with black railings and window boxes, seen from the front and slightly above
+find-london/house-shop | One small bakery shop with a striped awning, blank sign and cakes in the window, seen from the front and slightly above
+find-london/house-pub | One crooked black and white timber house with a hanging blank sign, seen from the front and slightly above
+find-london/wheel | One very big white observation wheel with round glass cabins, seen from the front and slightly above
+find-london/stage | One small open-air bandstand with a wet red curtain, seen from slightly above
+find-london/lion | One big bronze lion statue lying down on a stone block with a tiny woolly hat on, seen from slightly above
+find-london/fountain | One stone fountain overflowing with rubber ducks, seen from slightly above
+find-london/tree | One round green plane tree dripping with rain, a cat stuck in it, seen from slightly above
+find-london/bench | One park bench with a very wet newspaper hat on it, seen from slightly above
+find-london/lamp | One tall black street lamp with a hanging basket of flowers, seen from slightly above
+find-london/bin | One round green litter bin with a raccoon-shaped teddy peeking out, seen from slightly above
+find-london/trafficlight | One traffic light with a pigeon family nesting in it, seen from slightly above
+find-london/stall-tea | One tea stall on wheels with a huge steaming urn and stacked cups, seen from slightly above
+find-london/stall-umbrella | One market stall selling umbrellas, one umbrella flying away, seen from slightly above
+find-london/stall-books | One book stall with a tarpaulin roof and piles of books with blank covers, seen from slightly above
+find-london/stall-fish | One fish stall with crushed ice, a cat paw reaching up for a fish, seen from slightly above
+find-london/cones | A row of five orange traffic cones, one on top of another, seen from slightly above
+find-london/hole | One hole in the road with a ladder and a plain barrier, a hard hat floating in it, seen from slightly above
+find-london/boat | One small red tug boat with a puffing funnel, seen from slightly above
+find-london/rowboat | One wooden rowing boat half full of rainwater with a frog bailing it out, seen from slightly above
+find-london/tricycle | One ice cream tricycle with a wet striped umbrella, seen from slightly above
+find-london/wedding-cake | One wedding cake on a trolley with a plastic sheet blowing off it, seen from slightly above
+find-london/suitcases | A tottering pile of six suitcases with a sleeping terrier on top, seen from slightly above
+find-london/drain | One drain cover with a fountain of water shooting out of it, seen from slightly above
+find-london/puddle-duck | One huge puddle with two ducks and a paper boat, seen from slightly above
+find-london/puddle-fish | One puddle with a surprised goldfish looking out of it, seen from slightly above
+find-london/tent | One small camping tent blown inside out, seen from slightly above
+find-london/piano | One wooden street piano with a cat asleep on the keys, seen from slightly above
+find-london/statue | One stone statue of a gentleman on a block, holding a real umbrella, a pigeon on his head, seen from slightly above
+find-london/scooter | One child's blue scooter leaning on its stand with a wet teddy on it, seen from slightly above
+find-london/scaffold | One small wooden scaffold with paint pots and a dripping brush, seen from slightly above
+find-london/jam | One smashed jar of strawberry jam with ants marching away, seen from slightly above
+find-london/tuba | One golden tuba full of rainwater with a small bird bathing in it, seen from slightly above
+find-london/newsstand | One small news kiosk with blank papers blowing away, seen from slightly above
+find-london/hedge | One green hedge trimmed into the shape of a teacup, seen from slightly above
+find-london/flags | One string of plain colourful triangular bunting between two posts, sagging with rain, seen from slightly above
+
+@ kind=crowd tries=4 size=768x768 bg=pale yellow
+find-london/one-umbrella-fly | A small businessman carried into the air by his black umbrella
+find-london/one-umbrella-inside | A woman fighting with an umbrella that has blown inside out
+find-london/one-granny-scooter | A white-haired granny speeding on a mobility scooter with goggles on
+find-london/one-taxi-hail | A man waving so hard for a taxi that his trousers are falling down over spotted pants
+find-london/one-guard-sneeze | A royal guard in a red coat sneezing so hard his tall furry hat flies off
+find-london/one-guard-asleep | A royal guard in a red coat fast asleep standing up, a bird's nest on his tall furry hat
+find-london/one-queenly | A grand old lady in a pale green coat and matching hat eating chips from a paper cone
+find-london/one-chimney | A chimney sweep covered in soot carrying brushes, only his eyes white
+find-london/one-waiter | A waiter running with a tray of tea cups, tea flying everywhere
+find-london/one-postwoman | A postwoman being chased by her own flying letters
+find-london/one-policewoman | A police officer with a tall rounded helmet blowing a whistle, cheeks round
+find-london/one-jogger | A jogger in bright shorts running through a puddle, soaked to the knees
+find-london/one-tourist | A tourist with a huge map wrapped around his whole head by the wind
+find-london/one-camera | A tourist lying on the ground to take a photo of a snail
+find-london/one-diver | A man in a full diving suit standing calmly in the rain
+find-london/one-duckcoat | A little boy in a duck-shaped raincoat jumping
+find-london/one-bagpiper | A man in a tartan kilt playing bagpipes with water squirting from the pipes
+find-london/one-opera | An opera singer in a purple dress singing under a tiny hat, mouth enormous
+find-london/one-cleaner | A window cleaner still cheerfully cleaning in the rain, soap on his nose
+find-london/one-butler | A very stiff butler carrying one single biscuit on a silver tray
+find-london/one-knitter | An old man knitting a scarf that is longer than ten people
+find-london/one-judge | A judge in a curly white wig and black robe eating an ice cream
+find-london/one-punk | A teenager with a tall green spiky hairdo holding a tiny kitten
+find-london/one-violin | A violinist playing under an umbrella hat
+find-london/one-chef | A chef holding a frying pan above his head as an umbrella, an egg on his nose
+find-london/one-baby | A baby in a pram-shaped boat, sailing in a puddle
+find-london/one-swimmer | A lady in a flowery swimming cap doing backstroke in a puddle
+find-london/one-paperboy | A boy on a bicycle throwing rolled papers over his shoulder
+find-london/one-builder | A builder in a yellow hard hat carrying a plank with a pigeon sitting on each end
+find-london/one-rowing | A rower in a stripy blazer carrying a boat over his head, only his legs showing
+find-london/one-swan | A proud white swan crossing the road
+find-london/one-squirrel | A grey squirrel using a leaf as an umbrella
+find-london/one-dachshund | A dachshund in four tiny red wellies
+find-london/one-bulldog | A bulldog in a bowler hat, very grumpy
+find-london/one-poodle | A poodle with wet drooping fur, very ashamed
+find-london/one-cat | A wet black cat walking along, furious, with a tail like a bottle brush
+find-london/one-frog | A green frog sunbathing in the rain on a towel
+find-london/one-gull | A white seagull stealing a whole portion of chips
+find-london/one-mouse | A mouse sailing in an upside-down teacup
+find-london/one-horse | A brown horse wearing a clear plastic rain hat, unimpressed
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale yellow
+find-london/two-tango | A royal guard in a red coat dancing with a laughing lady in a raincoat
+find-london/two-shake | A big wet dog shaking water all over a man in a smart suit
+find-london/two-taxi-fight | Two businessmen pulling on the same umbrella from both ends
+find-london/two-chips | A small girl holding her chips up high while a goose stretches up for them
+find-london/two-hat-fish | A man fishing his own bowler hat out of a puddle while a duck sits in it
+find-london/two-corgi-pull | An elegant old lady being pulled along by a tiny corgi, feet off the ground
+find-london/two-tea-pour | A man pouring tea for a friend, the cup overflowing onto his shoes
+find-london/two-piggyback | A father carrying his son on his back through a puddle, both laughing
+find-london/two-statue | A tourist politely asking the way from a person painted as a silver statue
+find-london/two-snail-race | Two gentlemen in top hats lying on their tummies cheering on two racing snails
+find-london/two-splash | A cyclist riding through a puddle and soaking a very neat lady
+find-london/two-photo | A tourist giving a camera to a pigeon to take his picture
+find-london/two-plank | A builder turning round with a plank while his friend ducks just in time
+find-london/two-wetpaint | A man peeling himself off a freshly painted green bench while the painter holds his head
+find-london/two-twins | Twin old ladies in identical yellow raincoats sharing one very long scarf
+find-london/two-cake | A baker watching in horror as a small dog sits down on his cake
+find-london/two-chess | A policeman and a burglar in a stripy jumper playing chess together on a box
+find-london/two-tuba | A tuba player blowing water all over the conductor
+find-london/two-ducks | A smart businessman kneeling to tie a duck's shoelace
+find-london/two-jump | A granny and a little girl jumping hand in hand into a puddle
+find-london/two-carry | Two men carrying a huge fish wrapped in newspaper on their shoulders
+find-london/three-queue | Five patient people in a very neat queue under umbrellas, the last one a penguin
+find-london/three-band | Three buskers playing a guitar, a washboard and a saucepan under one big umbrella
+find-london/three-ducks | A policewoman holding up her hand while a mother duck and two ducklings cross
+find-london/three-tent | Three children sheltering together under one big yellow raincoat, six legs showing
+find-london/three-guards | Three royal guards in red coats marching, the last one going the wrong way
+find-london/three-scouts | Three children in green jumpers trying to light a very wet campfire
+find-london/three-tea | Three ladies having a grand tea party at a table standing in a puddle
+find-london/three-row | Three men in stripy blazers rowing a boat along the pavement
+find-london/three-rugby | Three muddy rugby players hugging a loaf of bread like a ball
+find-london/three-pushcar | Three people pushing a tiny broken-down car while a dog drives it
+find-london/three-nap | Two children and a sheepdog asleep in a heap under a newspaper
+find-london/three-sandwich | A fox running off with a sandwich, chased by a boy and a duck
+find-london/three-pram | A nanny racing with a pram that holds two giggling babies
+find-london/three-lookup | Three people all looking up and pointing at the sky with open mouths
+find-london/three-mop | Three cleaners in a row mopping up the rain, looking very determined
+find-london/three-limbo | Three schoolchildren doing the limbo under a policeman's arm
+find-london/three-scarf | Three children tied together by accident in one very long knitted scarf
+find-london/three-clowns | Three clowns climbing out of a very small wet suitcase
+find-london/four-puddle | Four children in different bright raincoats splashing in one enormous puddle
+
+# ==================== ANCIENT EGYPT, BUILDING THE PYRAMIDS ====================
+@ kind=scene tries=8 size=1360x1024
+find-egypt/ground | Warm golden desert sand seen from high above at a slight tilt, like a bird's view: soft wind ripples, a few pebbles and faint footprints filling the whole picture, no buildings and no people
+find-egypt/ground-river | A wide calm blue-green river seen from high above at a slight tilt, with reeds and lily pads along its edges, filling the whole picture
+
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+find-egypt/mummy | One funny friendly mummy with round eyes, completely tangled in its own loose white bandages, seen from slightly above
+find-egypt/camel | One sandy camel with one hump wearing big round sunglasses, standing on four legs, seen from the side and slightly above
+find-egypt/sphinx | One stone sphinx statue with a lion's body and a calm human face in a striped headdress, half finished, seen from slightly above
+find-egypt/cat | One black cat statue with a golden collar and golden earring, sitting upright, seen from slightly above
+find-egypt/scarab | One shiny turquoise scarab beetle rolling a small ball, seen from above | bg=pale yellow
+find-egypt/mask | One golden mask with blue stripes and a calm face, seen from the front
+find-egypt/crocodile | One green crocodile lying on its tummy with a little bird cleaning its teeth, seen from slightly above
+find-egypt/scroll | One papyrus scroll half unrolled with little plain drawings of birds and plants, no writing, seen from slightly above
+find-egypt/boat | One curved wooden river boat with one square cream sail, seen from the side and slightly above | bg=pale pink
+find-egypt/palm | One tall palm tree with bunches of brown dates, seen from slightly above
+find-egypt/snake | One smiling green snake rising out of a round woven basket, seen from slightly above
+find-egypt/pharaoh | One young pharaoh in a gold and blue striped headdress, white kilt and golden collar, sitting on a small throne eating grapes, seen from slightly above
+find-egypt/pot | One tall painted clay pot broken into four pieces, seen from slightly above
+find-egypt/harp | One tall curved wooden harp with golden decoration, standing, seen from slightly above
+find-egypt/fan | One large fan of white and blue feathers on a long golden handle, seen from slightly above | bg=pale yellow
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+find-egypt/pyramid-big | One huge pyramid of sandy stone blocks, half built, with ramps and ladders, seen from slightly above | size=1360x1024
+find-egypt/pyramid-done | One smooth finished pale stone pyramid with a golden top, seen from slightly above
+find-egypt/temple | One temple front with four thick painted columns shaped like lotus flowers, seen from the front and slightly above | size=1360x1024
+find-egypt/house-mud | One small flat-roofed mud brick house with a cloth awning and a cat asleep on the roof, seen from the front and slightly above
+find-egypt/house-two | One two-storey mud brick house with a ladder, drying onions hanging on it, seen from the front and slightly above
+find-egypt/obelisk | One tall pointed stone pillar leaning over with ropes around it, seen from slightly above
+find-egypt/statue-feet | One pair of gigantic stone feet, the rest of the statue missing, seen from slightly above
+find-egypt/statue-head | One giant stone head lying on its cheek with a calm smile, seen from slightly above
+find-egypt/stall-fruit | One market stall with a linen roof, piled with dates, figs and melons, seen from slightly above
+find-egypt/stall-pots | One market stall with a reed roof, stacked with clay pots, one wobbling, seen from slightly above
+find-egypt/stall-cloth | One market stall hung with bright dyed cloths, seen from slightly above
+find-egypt/stall-bread | One market stall with round flat loaves and a goose eating one, seen from slightly above
+find-egypt/sledge | One wooden sledge carrying one enormous stone block tied with ropes, seen from slightly above
+find-egypt/blocks | One untidy pile of six sandy stone blocks, seen from slightly above
+find-egypt/crane | One wooden lever crane with a bucket on one end and a stone on the other, seen from slightly above
+find-egypt/well | One round stone well with a rope and leather bucket, seen from slightly above
+find-egypt/oven | One domed clay bread oven with smoke puffing out, seen from slightly above
+find-egypt/bed | One wooden bed with lion feet, a goat asleep in it, seen from slightly above
+find-egypt/bath | One big stone bath tub full of bubbles with a rubber hippo toy, seen from slightly above
+find-egypt/reeds | One thick clump of tall green reeds with a frog, seen from slightly above
+find-egypt/lotus | One group of blue lotus flowers and round lily pads, seen from slightly above | bg=pale yellow
+find-egypt/fig | One round leafy fig tree with a monkey's tail hanging down, seen from slightly above
+find-egypt/chariot | One light golden chariot with two big wheels, empty, seen from slightly above
+find-egypt/basket-fish | One round basket full of silver fish, seen from slightly above
+find-egypt/paint | A row of paint pots with brushes and one blue handprint cat, seen from slightly above | bg=pale yellow
+find-egypt/chest | One wooden treasure chest spilling golden necklaces, seen from slightly above
+find-egypt/game | One low table with a wooden board game with plain pieces, seen from slightly above
+find-egypt/awning | One large white linen sunshade on four poles with cushions underneath, seen from slightly above
+find-egypt/ladder | One very tall wooden ladder with one broken step, seen from slightly above
+find-egypt/ropes | One enormous coil of rope with a mouse asleep in the middle, seen from slightly above
+find-egypt/coffin | One painted wooden mummy case standing open, full of bread and fruit, seen from slightly above
+find-egypt/ducks | One reed cage with its door open and three ducks walking out, seen from slightly above
+find-egypt/hole | One deep square hole in the sand with a shovel flying out, seen from slightly above
+find-egypt/sandcastle | One small sandcastle shaped like a pyramid with a tiny plain flag, seen from slightly above
+find-egypt/melon-cart | One wooden hand cart overloaded with melons, one rolling away, seen from slightly above
+find-egypt/drums | Two clay drums with leather tops, seen from slightly above
+find-egypt/mirror | One round polished bronze mirror on a stand with a baboon's banana beside it, seen from slightly above
+find-egypt/tent | One simple desert tent of striped cloth with sandals outside, seen from slightly above
+find-egypt/washing | One washing line with white kilts and one very long bandage, seen from slightly above
+
+@ kind=crowd tries=4 size=768x768 bg=pale blue
+find-egypt/one-builder-carry | An Egyptian builder in a white kilt carrying a stone block much too big for him, knees wobbling
+find-egypt/one-builder-sleep | An Egyptian builder in a white kilt asleep on top of a stone block
+find-egypt/one-builder-toe | An Egyptian builder in a white kilt hopping and holding his sore toe
+find-egypt/one-architect | An Egyptian man in a white robe holding a plan upside down and scratching his head
+find-egypt/one-painter | An Egyptian painter who has painted stripes all over himself by accident
+find-egypt/one-scribe | An Egyptian boy sitting cross-legged writing on a scroll that runs far across the ground
+find-egypt/one-carver | An Egyptian stone carver proudly holding a tiny statue of a duck
+find-egypt/one-baker | An Egyptian woman in a white dress carrying a tall tower of flat round loaves on her head
+find-egypt/one-potter | An Egyptian woman spinning a pot on a wheel, clay all over her face
+find-egypt/one-weaver | An Egyptian woman wrapped up in her own coloured threads
+find-egypt/one-dancer | An Egyptian dancer in a white dress and golden collar doing a high kick
+find-egypt/one-flute | An Egyptian flute player with a small bird sitting on the flute
+find-egypt/one-acrobat | An Egyptian acrobat doing a perfect backbend
+find-egypt/one-queen | An Egyptian queen with a tall blue crown trying to take off a stuck sandal
+find-egypt/one-priest | An Egyptian priest in a leopard-spotted sash chasing a runaway goose
+find-egypt/one-fisher | An Egyptian fisherman holding a fish bigger than himself
+find-egypt/one-farmer | An Egyptian farmer pulling an enormous onion
+find-egypt/one-water | An Egyptian man with two buckets on a pole, water pouring out of both
+find-egypt/one-juggler | An Egyptian girl juggling three melons
+find-egypt/one-barber | An Egyptian barber sharpening scissors with a giant grin
+find-egypt/one-boy-kite | An Egyptian boy flying a scroll like a kite
+find-egypt/one-girl-sandal | An Egyptian girl proudly wearing her father's enormous sandals
+find-egypt/one-boy-jar | An Egyptian boy with his head stuck in a clay jar
+find-egypt/one-doctor | An Egyptian doctor wrapping a bandage round his own arm, table and stool
+find-egypt/one-mummy-run | A funny round-eyed mummy running with its bandage trailing far behind
+find-egypt/one-mummy-tea | A funny round-eyed mummy sunbathing with a cold drink
+find-egypt/one-guard | An Egyptian guard with a spear and shield, asleep on his feet
+find-egypt/one-dates | A man up to his waist in a huge heap of dates, eating happily
+find-egypt/one-merchant | A merchant with so many necklaces that only his nose shows
+find-egypt/one-astronomer | An Egyptian star-watcher looking up through a rolled scroll, about to trip
+find-egypt/one-camel-spit | A grumpy camel sticking out its tongue, standing on four legs
+find-egypt/one-camel-sit | A camel sitting down and refusing to move, legs folded
+find-egypt/one-hippo | A round grey hippo in a flower garland standing on four legs
+find-egypt/one-monkey | A small baboon wearing a pharaoh's striped headdress
+find-egypt/one-ibis | A white ibis bird with a long curved black beak holding a paint brush
+find-egypt/one-donkey | A donkey carrying two enormous baskets, only its legs and ears showing
+find-egypt/one-goose | A grey goose marching with a golden necklace
+find-egypt/one-croc | A small crocodile walking on its hind legs with a basket of fruit
+find-egypt/one-goat | A brown and white goat eating a papyrus scroll
+find-egypt/one-lizard | A green lizard hopping from foot to foot on hot sand
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale blue
+find-egypt/two-pull | Two Egyptian builders in white kilts pulling a rope in opposite directions
+find-egypt/two-block-cat | Two Egyptian builders struggling to push a stone block with a cat sleeping on top
+find-egypt/two-drop | An Egyptian builder dropping a small block on his friend's foot, both shouting
+find-egypt/two-fan | A servant fanning a pharaoh so hard that the pharaoh's headdress flies off
+find-egypt/two-portrait | An Egyptian painter painting a very proud camel sitting on a chair
+find-egypt/two-mummy-fright | A mummy tapping an Egyptian guard on the shoulder, the guard jumping with surprise
+find-egypt/two-mummy-wrap | A child wrapping her giggling father in bandages
+find-egypt/two-camel-ride | Two Egyptian children riding a camel the wrong way round
+find-egypt/two-camel-push | A man pushing a sitting camel from behind with all his strength
+find-egypt/two-fish-hug | An Egyptian fisherman hugging a slippery fish while his friend laughs
+find-egypt/two-haircut | An Egyptian barber cutting a boy's hair in the shape of a pyramid
+find-egypt/two-monkey-steal | A small monkey stealing dates from an old man's basket while he looks the other way
+find-egypt/two-goose-steal | A goose pulling the loincloth of a surprised builder
+find-egypt/two-dance | Two Egyptian dancers doing a funny sideways walk together
+find-egypt/two-hippo-bath | An Egyptian man scrubbing the back of a happy hippo with a brush
+find-egypt/two-stuck | An Egyptian man pulling his friend by the feet out of a big clay jar
+find-egypt/two-boardgame | An Egyptian girl beating a priest at a board game, the priest amazed
+find-egypt/two-carry-pharaoh | Two servants asleep while still holding up an empty golden chair
+find-egypt/two-shade | Two Egyptian builders sharing the tiny shadow of one small umbrella of palm leaves
+find-egypt/two-cat-bow | An Egyptian man bowing deeply to an ordinary ginger cat
+find-egypt/two-splash | An Egyptian boy pouring a bucket of water over his hot older brother
+find-egypt/three-pull | Four Egyptian builders pulling one rope, the last one asleep
+find-egypt/three-band | Three Egyptian musicians playing a harp, a flute and a drum
+find-egypt/three-pyramid | Three Egyptian acrobats making a small human pyramid
+find-egypt/three-carry-log | Three Egyptian builders carrying a tree trunk with a monkey sitting on it
+find-egypt/three-paint | Three Egyptian painters painting one another by mistake
+find-egypt/three-lunch | Three Egyptian builders having lunch on a stone block, sharing one huge melon
+find-egypt/three-mummies | Three round-eyed mummies tangled together in one long bandage
+find-egypt/three-slide | Three Egyptian children sliding down a sand hill on a tray
+find-egypt/three-school | An Egyptian teacher with two pupils, one of them asleep on a scroll
+find-egypt/three-goats | A goatherd and two goats all trying to fit through one narrow doorway
+find-egypt/three-row | Three Egyptian sailors rowing a boat that is stuck on the sand
+find-egypt/three-snake | Three Egyptian children playing with a friendly snake as a skipping rope
+find-egypt/three-pots | Three Egyptian women balancing tall pots on their heads, one looking up at a bird on hers
+find-egypt/three-dig | Three Egyptian builders digging a hole, sand landing on each other's heads
+find-egypt/three-crown | A little girl trying on the queen's tall crown while two servants gasp
+find-egypt/three-nap | A camel, a boy and a dog asleep leaning on each other
+find-egypt/three-duck-line | A mother duck and two ducklings marching between the legs of a surprised guard
+find-egypt/four-tug | Four Egyptian children playing tug-of-war with a long bandage
+find-egypt/four-parade | Four Egyptian servants carrying a giant roast pumpkin on poles
+
+# ==================== THE AZTECS, TEMPLE FESTIVAL ====================
+@ kind=scene tries=8 size=1360x1024
+find-aztecs/ground | A sunny pale stone plaza seen from high above at a slight tilt, like a bird's view: big warm paving slabs with grass and tiny flowers in the cracks and scattered orange petals, no buildings and no people
+find-aztecs/ground-canal | A calm green canal seen from high above at a slight tilt, with floating flower gardens along both edges, filling the whole picture
+
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+find-aztecs/headdress | One magnificent round headdress of long green, blue and red feathers with a golden band, seen from the front | bg=pale yellow
+find-aztecs/jaguar | One spotted golden jaguar lying down lazily with one paw over its nose, seen from slightly above
+find-aztecs/cocoa | One tall painted clay cup of foaming hot chocolate, seen from slightly above
+find-aztecs/corn | One giant golden corn cob with green leaves, seen from slightly above
+find-aztecs/drum | One tall carved wooden drum with a skin top, standing on three feet, seen from slightly above
+find-aztecs/parrot | One bright red and green parrot with long tail feathers, wings open, seen from slightly above
+find-aztecs/sunstone | One big round carved stone disc with a friendly sun face in the middle and rings of simple patterns, seen from the front
+find-aztecs/cactus | One round green cactus with a pink flower on top and red fruits, seen from slightly above
+find-aztecs/canoe | One long wooden canoe full of flowers with one paddle, seen from slightly above
+find-aztecs/turkey | One plump brown turkey with a fanned tail standing on two legs, very pompous, seen from slightly above
+find-aztecs/chilli | One huge shiny red chilli pepper, seen from slightly above
+find-aztecs/whistle | One small clay whistle in the shape of a bird, painted red and cream, seen from slightly above
+find-aztecs/ball | One solid dark rubber ball on a small woven mat, seen from slightly above
+find-aztecs/axolotl | One smiling pink axolotl with feathery gills and four little legs and one tail, seen from slightly above
+find-aztecs/necklace | One necklace of green jade beads with a carved frog in the middle, seen from above | bg=pale yellow
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+find-aztecs/temple | One tall stepped stone temple with a wide staircase in front and two small painted shrines on top, flower garlands, seen from the front and slightly above | size=1360x1024
+find-aztecs/temple-round | One small round stone temple with a pointed thatched roof, seen from the front and slightly above
+find-aztecs/temple-small | One low stepped stone platform with a red painted room on top, seen from the front and slightly above
+find-aztecs/ballcourt | One stone ball court wall with one carved stone ring high up on it, seen from slightly above | size=1360x1024
+find-aztecs/house-adobe | One white adobe house with a flat roof and a turkey sitting on top, seen from the front and slightly above
+find-aztecs/house-thatch | One small house with a thatched roof and red patterns round the door, seen from the front and slightly above
+find-aztecs/statue-snake | One carved stone feathered snake head with a silly grin, seen from slightly above
+find-aztecs/statue-frog | One big carved stone frog with flowers on its head, seen from slightly above
+find-aztecs/garden | One floating garden bed with rows of corn, squash and marigolds, seen from slightly above
+find-aztecs/stall-chilli | One market mat under a cloth shade with heaps of red, yellow and green chillies, seen from slightly above
+find-aztecs/stall-pots | One market mat under a cloth shade with painted bowls and jugs, one spinning, seen from slightly above
+find-aztecs/stall-feathers | One market stall hung with bright feathers, a bald parrot looking at them, seen from slightly above
+find-aztecs/stall-cocoa | One market stall with sacks of brown cocoa beans and foaming cups, seen from slightly above
+find-aztecs/stall-tortilla | One market stall with a round clay griddle and a very tall stack of flat tortillas, seen from slightly above
+find-aztecs/marigolds | One huge heap of orange marigolds with two feet sticking out, seen from slightly above
+find-aztecs/arch | One big arch made of orange and pink flowers, seen from the front and slightly above
+find-aztecs/basket-tomato | One woven basket of red tomatoes, one squashed, seen from slightly above
+find-aztecs/basket-avocado | One woven basket of green avocados, seen from slightly above
+find-aztecs/squash | One pile of orange and green pumpkins with a small dog asleep on top, seen from slightly above
+find-aztecs/tree-cocoa | One cocoa tree with colourful pods growing on its trunk, seen from slightly above
+find-aztecs/tree-avocado | One round leafy tree full of parrots, seen from slightly above
+find-aztecs/agave | One big spiky blue-green agave plant, seen from slightly above | bg=pale yellow
+find-aztecs/cactus-tall | One group of tall column cactuses with a hat hanging on one, seen from slightly above
+find-aztecs/fire | One round stone fire bowl with a cheerful fire and a pot of stew, seen from slightly above
+find-aztecs/grindstone | One flat grinding stone with corn dough and a mouse, seen from slightly above
+find-aztecs/mats | One pile of rolled woven mats with a child's arm waving out, seen from slightly above
+find-aztecs/pot-giant | One giant painted pot with a ladder leaning on it, seen from slightly above
+find-aztecs/beehive | One hollow log beehive dripping honey with busy bees, seen from slightly above
+find-aztecs/loom | One wooden loom with a half-finished bright patterned cloth, seen from slightly above
+find-aztecs/hammock | One bright hammock between two posts with a sleeping dog, seen from slightly above
+find-aztecs/shields | A row of three round shields decorated with feathers and simple suns, seen from slightly above
+find-aztecs/kite | One big round paper kite with streamers stuck in a small tree, seen from slightly above
+find-aztecs/fountain | One stone water channel with a carved fish spouting water, seen from slightly above
+find-aztecs/swing | One wooden swing hung with flowers, seen from slightly above
+find-aztecs/stairs-spill | One broken basket with dozens of round fruits rolling down three stone steps, seen from slightly above
+find-aztecs/bath | One small dome-shaped stone steam bath with steam puffing out, seen from slightly above
+find-aztecs/gong | One wooden log drum with two rubber-tipped sticks, seen from slightly above
+find-aztecs/popcorn | One clay pot with popcorn exploding out of it everywhere, seen from slightly above
+find-aztecs/raft | One reed raft with a heap of flowers and a frog captain, seen from slightly above
+
+@ kind=crowd tries=4 size=768x768 bg=pale blue
+find-aztecs/one-dancer-feather | An Aztec dancer in a huge feather headdress spinning on one foot
+find-aztecs/one-dancer-shell | An Aztec dancer with rattles round her ankles stamping happily
+find-aztecs/one-eagle | A young man in a friendly eagle costume with feather wings, trying to fly
+find-aztecs/one-jaguar | A small boy in a jaguar costume, roaring, much too big for him
+find-aztecs/one-emperor | An Aztec emperor in a blue cloak and golden crown with chocolate foam all round his mouth
+find-aztecs/one-drummer | An Aztec drummer drumming so fast that his arms are a blur
+find-aztecs/one-conch | An Aztec man blowing a big sea shell horn, cheeks huge
+find-aztecs/one-flute | An Aztec girl playing two flutes at the same time
+find-aztecs/one-cook | An Aztec woman flipping a tortilla that lands on her head
+find-aztecs/one-chilli | An Aztec man who has eaten a hot chilli, red face, fanning his tongue
+find-aztecs/one-cocoa | An Aztec woman pouring chocolate from very high up, missing the cup
+find-aztecs/one-corn | An Aztec farmer carrying a corn cob as big as himself
+find-aztecs/one-porter | An Aztec man with an enormous bundle on his back, only his feet showing
+find-aztecs/one-weaver | An Aztec woman who has woven her own hair into the cloth
+find-aztecs/one-potter | An Aztec man with a pot stuck on each hand
+find-aztecs/one-painter | An Aztec painter painting a wall and his friend's back
+find-aztecs/one-stone | An Aztec stone carver who has carved a tiny smiling potato
+find-aztecs/one-ballplayer | An Aztec ball player bouncing a ball off his hip, leather padding on his belt
+find-aztecs/one-ballplayer-stuck | An Aztec ball player stuck upside down in a stone ring, legs waving
+find-aztecs/one-gardener | An Aztec gardener watering flowers and his own feet
+find-aztecs/one-fisher | An Aztec fisherman with a net full of frogs
+find-aztecs/one-grandma | An Aztec grandmother with long white plaits dancing with a walking stick
+find-aztecs/one-grandpa | An Aztec grandfather asleep on a heap of pumpkins
+find-aztecs/one-child-flower | An Aztec child hidden under an enormous flower garland
+find-aztecs/one-child-stilts | An Aztec girl walking on stilts, delighted
+find-aztecs/one-child-popcorn | An Aztec boy catching popcorn in his mouth
+find-aztecs/one-messenger | An Aztec messenger running so fast his sandals are smoking
+find-aztecs/one-star | An Aztec star-watcher looking up with a hand over his eyes, about to walk into a cactus
+find-aztecs/one-honey | An Aztec beekeeper with a honey-covered hand, a bear-like grin
+find-aztecs/one-jade | An Aztec jewel maker holding a tiny green bead up to his eye
+find-aztecs/one-dog | A round hairless grey dog in a flower collar
+find-aztecs/one-turkey | A turkey running with a tortilla on its head
+find-aztecs/one-monkey | A spider monkey swinging with a stolen necklace
+find-aztecs/one-armadillo | An armadillo rolled into a ball, peeking out
+find-aztecs/one-iguana | A green iguana sunbathing on a woven mat
+find-aztecs/one-hummingbird | A shiny green hummingbird drinking from a cup of chocolate
+find-aztecs/one-deer | A small brown deer eating a flower garland
+find-aztecs/one-rabbit | A white rabbit beating a tiny drum
+find-aztecs/one-quetzal | A long-tailed green bird admiring itself in a puddle
+find-aztecs/one-coati | A brown coati with a long stripy tail carrying a whole cob of corn
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale blue
+find-aztecs/two-dance | Two Aztec dancers in feather headdresses whose feathers have got tangled together
+find-aztecs/two-jaguar-hug | An Aztec child hugging a very large sleepy jaguar
+find-aztecs/two-tortilla | Two Aztec cooks throwing a giant floppy tortilla to each other
+find-aztecs/two-chilli | An Aztec man with a red face drinking from a jug held by his laughing wife
+find-aztecs/two-parrot-steal | A parrot pulling the feathers out of a proud man's headdress
+find-aztecs/two-canoe | Two Aztec men paddling one canoe in opposite directions
+find-aztecs/two-canoe-fall | An Aztec man falling out of a canoe while a frog sits calmly in it
+find-aztecs/two-monkey-corn | A monkey and an Aztec farmer pulling the same corn cob
+find-aztecs/two-turkey-chase | An Aztec boy chased by a very cross turkey
+find-aztecs/two-ball | Two Aztec ball players jumping for one rubber ball and bumping tummies
+find-aztecs/two-paint-face | An Aztec mother painting flowers on her wriggling son's cheeks
+find-aztecs/two-porters | Two Aztec porters carrying a pot with a dog peeping out of it
+find-aztecs/two-emperor-fan | An Aztec emperor sneezing at a feather held by his embarrassed servant
+find-aztecs/two-measure | An Aztec tailor measuring a very round man, tape too short
+find-aztecs/two-swing | An Aztec father pushing his daughter very high on a swing
+find-aztecs/two-chocolate-moustache | Two Aztec grandfathers with big chocolate foam moustaches, laughing
+find-aztecs/two-cactus | An Aztec woman pulling cactus prickles out of her husband's bottom
+find-aztecs/two-loom | An Aztec weaver chasing a kitten tangled in bright threads
+find-aztecs/two-iguana-walk | An Aztec girl walking an iguana on a flower lead
+find-aztecs/two-statue | An Aztec sculptor carving a statue of a boy who cannot stand still
+find-aztecs/two-frog-jump | An Aztec boy and a frog having a jumping contest
+find-aztecs/three-band | Three Aztec musicians playing a drum, a flute and a rattle
+find-aztecs/three-tower | Three Aztec acrobats standing on one another's shoulders holding a flower
+find-aztecs/three-garland | Three Aztec children carrying one very long flower garland, all tied up in it
+find-aztecs/three-pumpkin | Three Aztec farmers rolling a gigantic pumpkin
+find-aztecs/three-popcorn | Three Aztec children under a rain of popcorn with open mouths
+find-aztecs/three-jaguars | Three children in jaguar costumes tiptoeing in a line
+find-aztecs/three-serpent | Three children under one long feathered snake costume, feet showing
+find-aztecs/three-market | Two Aztec women bargaining over a turkey that is wearing a necklace
+find-aztecs/three-nap | An Aztec family of three asleep in one hammock, a dog on top
+find-aztecs/three-bath | Three Aztec men running out of a steam bath wrapped in leaves
+find-aztecs/three-raft | Three Aztec children on a flower raft with a turtle pulling it
+find-aztecs/three-corn | Three Aztec women grinding corn and singing loudly
+find-aztecs/three-hidden | Three Aztec children hiding behind one narrow cactus
+find-aztecs/three-monkeys | Three monkeys sharing one feather headdress
+find-aztecs/three-carry-emperor | Two tired servants carrying an emperor who is eating corn in a chair
+find-aztecs/three-flowers | Three Aztec girls putting flowers in the hair of a grumpy warrior
+find-aztecs/three-dogs | Three round hairless dogs running off with a string of chillies
+find-aztecs/four-circle | Four Aztec dancers holding hands in a circle, one going the wrong way
+find-aztecs/four-ballgame | Four Aztec children playing with a rubber ball, one sitting on it
