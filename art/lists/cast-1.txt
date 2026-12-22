@@ -1,0 +1,73 @@
+# Batch cast-1: Leokadia, stork, fox and bear, each copied from an approved picture in art/references.
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue refs=leokadia.jpg
+# Views
+leokadia/front | The same little girl as in the reference picture, with the same face, blonde bunches, red bows, yellow raincoat and red wellies, hugging the same teddy. She stands still with her free arm relaxed at her side and a cheeky smile, seen from the front
+leokadia/side | The same little girl as in the reference picture, with the same blonde bunches, red bows, yellow raincoat and red wellies, hugging the same teddy. She is walking, seen exactly from the side
+leokadia/back | The same little girl as in the reference picture, with the same blonde bunches, red bows, yellow raincoat and red wellies. She is seen from behind, looking away from us, the teddy dangling from one hand
+leokadia/threequarter | The same little girl as in the reference picture, with the same face, blonde bunches, red bows, yellow raincoat and red wellies, hugging the same teddy, turned three-quarters to the right and looking up
+# Expressions
+leokadia/face-happy | Head and shoulders of the same little girl as in the reference picture, same blonde bunches, red bows and yellow raincoat, with a big happy smile, seen from the front
+leokadia/face-laughing | Head and shoulders of the same little girl as in the reference picture, same blonde bunches, red bows and yellow raincoat, laughing out loud with her eyes squeezed shut, seen from the front
+leokadia/face-surprised | Head and shoulders of the same little girl as in the reference picture, same blonde bunches, red bows and yellow raincoat, very surprised with round eyes and a round open mouth, seen from the front
+leokadia/face-thinking | Head and shoulders of the same little girl as in the reference picture, same blonde bunches, red bows and yellow raincoat, thinking hard with one finger on her chin, looking up to the side
+leokadia/face-sleepy | Head and shoulders of the same little girl as in the reference picture, same blonde bunches, red bows and yellow raincoat, yawning with half-closed eyes, seen from the front
+leokadia/face-proud | Head and shoulders of the same little girl as in the reference picture, same blonde bunches, red bows and yellow raincoat, very proud with her chin up and eyes closed in a satisfied smile, seen from the front
+# Poses
+leokadia/pointing | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, teddy under one arm, pointing excitedly to the right with her other hand
+leokadia/jumping | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, jumping high in the air with both arms up and knees bent, holding the teddy up in one hand
+leokadia/clapping | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, clapping her hands together with delight, the teddy sitting by her feet
+leokadia/running | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, running to the right, bunches flying, teddy under one arm
+leokadia/sitting | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, sitting on the floor with her legs straight out in front and the teddy on her lap
+leokadia/dancing | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, dancing on one foot, holding both paws of the teddy like a dance partner
+leokadia/peeking | The same little girl as in the reference picture, same face, blonde bunches and red bows, peeking over the top of a plain wooden fence so that only her head and fingers show, very cheeky
+leokadia/magnifying | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, teddy under one arm, holding up a big round magnifying glass and looking out at us
+leokadia/reading | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, sitting cross-legged with a huge open picture book with blank pages on her knees, amazed
+leokadia/asleep | The same little girl as in the reference picture, same face with eyes closed, blonde bunches, red bows and yellow raincoat, fast asleep lying on her side on a red cushion, hugging the teddy | bg=pale green
+leokadia/door | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, teddy under one arm, pushing forward with one open hand as if opening a door, seen from the side
+# App icon
+leokadia/icon | Only the head of the same little girl as in the reference picture, same face, blonde bunches and red bows, wide cheeky grin, seen exactly from the front, very large and simple with thick clean outlines | tries=10 bg=sky blue
+# Football kit
+football/leo-ready | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a plain yellow football shirt, plain red shorts, white socks and brown football boots. She stands ready with hands on her hips, one foot forward, determined grin, seen from behind and slightly to the side, looking back at us | tries=8
+football/leo-run | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a plain yellow football shirt, plain red shorts, white socks and brown football boots, running up to the right to kick, arms pumping, seen from the side | tries=8
+football/leo-kick | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a plain yellow football shirt, plain red shorts, white socks and brown football boots, swinging one leg high in a big kick to the right, arms out for balance, seen from the side | tries=8
+football/leo-cheer | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a plain yellow football shirt, plain red shorts, white socks and brown football boots, jumping and cheering with both fists in the air, seen from the front | tries=8
+football/leo-trophy | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a plain yellow football shirt, plain red shorts, white socks and brown football boots, lifting a shiny golden trophy cup above her head with both hands, seen from the front | tries=8
+football/leo-giggle | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a plain yellow football shirt, plain red shorts, white socks and brown football boots, giggling with both hands over her mouth, seen from the front | tries=8
+# One accessory for each Find Leokadia scene
+find-poland/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, wearing a small wreath of red poppies on her head, seen from slightly above
+find-london/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, holding a small open red umbrella, seen from slightly above
+find-egypt/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, wearing a wide golden Egyptian collar necklace, seen from slightly above
+find-aztecs/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, with one tall green feather tucked in her hair, seen from slightly above
+find-moon/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, wearing a round clear glass space helmet, seen from slightly above
+find-safari/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, with small binoculars hanging round her neck, seen from slightly above
+find-japan/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, holding one small branch of pink blossom, seen from slightly above
+find-brazil/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, wearing a colourful flower garland round her neck, seen from slightly above
+find-arctic/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, wearing a thick blue knitted scarf, seen from slightly above | bg=pale pink
+find-sea/leokadia | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat, red wellies and teddy, wearing a diving mask pushed up on her forehead, seen from slightly above | bg=pale pink
+# Lookalikes: each one has one obvious difference
+find-any/look-green | A little girl like the one in the reference picture, but wearing a bright green raincoat, blonde bunches, red wellies, holding a teddy, seen from slightly above
+find-any/look-brown | A little girl like the one in the reference picture, in a yellow raincoat and red wellies, but with long dark brown hair, seen from slightly above
+find-any/look-boy | A little boy in a yellow raincoat and red wellies with short curly red hair and glasses, holding a teddy, drawn like the reference picture, seen from slightly above
+find-any/look-blue | A little girl like the one in the reference picture, in a yellow raincoat with blonde bunches, but wearing bright blue wellies and holding a toy rabbit, seen from slightly above
+find-any/look-dog | A small sandy dog standing up on two legs in a yellow raincoat and red wellies, drawn like the reference picture, seen from slightly above
+
+@ kind=thing tries=8 size=1024x1024 bg=pale lilac refs=stork.jpg
+football/stork-ready | The same white stork goalkeeper as in the reference picture, same long orange beak, black wing tips, green gloves and long orange legs, crouching with knees bent and gloves spread wide, very serious stare, seen from the front
+football/stork-dive | The same white stork goalkeeper as in the reference picture, same long orange beak, black wing tips, green gloves and long orange legs, diving sideways through the air to the left with gloves stretched out and legs trailing behind, panicking
+football/stork-tangled | The same white stork goalkeeper as in the reference picture, same long orange beak, black wing tips and green gloves, sitting on the ground with its two long orange legs tied in a knot, dizzy and confused
+football/stork-sit | The same white stork goalkeeper as in the reference picture, same long orange beak, black wing tips and green gloves, sitting proudly on top of a leather football like on an egg, legs sticking out in front
+cast/stork-guide | The same white stork as in the reference picture, same long orange beak, black wing tips and long orange legs, with its wings bare and wearing a red scarf, pointing to the right with one wing, helpful and cheerful
+cast/stork-oops | The same white stork as in the reference picture, same long orange beak, black wing tips and long orange legs, with its wings bare and wearing a red scarf, slipping over backwards with one leg in the air, wide eyes
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue refs=fox.jpg
+football/fox-ball | The same orange fox as in the reference picture, trotting along on its hind legs carrying a leather football in both front paws, very pleased with itself, seen from the side | tries=8
+cast/fox-sneak | The same orange fox as in the reference picture, tiptoeing away with a string of sausages over its shoulder, one paw on its lips
+cast/fox-hungry | The same orange fox as in the reference picture, sitting with a napkin round its neck, holding a spoon, licking its lips
+cast/fox-full | The same orange fox as in the reference picture, lying on its back with a very round full tummy, blissful
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue refs=bear.jpg
+cast/bear-asleep | The same brown bear as in the reference picture, fast asleep curled up on its side, seen from the front
+cast/bear-yawn | The same brown bear as in the reference picture, awake and sitting up, giving a huge yawn and stretching one arm
+cast/bear-sleepwalk | The same brown bear as in the reference picture, sleepwalking on its hind legs with arms stretched out in front, wearing a stripy nightcap
+cast/bear-wave | The same brown bear as in the reference picture, sitting and waving sleepily with one paw, soft smile

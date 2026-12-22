@@ -9,7 +9,7 @@ const read = (path: string) => readFileSync(new URL(path, root), 'utf8').replace
 const script = read('tools/make_art.py');
 const manifest = JSON.parse(read('art/manifest.json'));
 
-type Picture = { id: string; batch: string; width: number; height: number; tries?: number; cutout: boolean };
+type Picture = { id: string; batch: string; width: number; height: number; tries?: number; cutout: boolean; references: string[] };
 // The early batches are written out in the manifest; the big ones live in art/lists.
 const all: Picture[] = [...manifest.pictures, ...readLists()];
 if (process.argv[2]) manifest.batch = process.argv[2];
@@ -26,6 +26,7 @@ for (const p of manifest.pictures) {
   if (p.width % 16 || p.height % 16) throw new Error(`${p.id}: sizes must divide by 16`);
 }
 
+const references = [...new Set((manifest.pictures as Picture[]).flatMap((p) => p.references))];
 const lines = (text: string) => text.split(/(?<=\n)/);
 const code = (text: string) => ({ cell_type: 'code', execution_count: null, metadata: {}, outputs: [], source: lines(text) });
 const note = (text: string) => ({ cell_type: 'markdown', metadata: {}, source: lines(text) });
@@ -54,6 +55,10 @@ def run(*command):
     print(f'Done in {time.time() - began:.0f}s')`),
   code(`%%writefile /kaggle/working/make_art.py\n${script}`),
   code(`%%writefile /kaggle/working/manifest.json\n${JSON.stringify(manifest, null, 1)}`),
+  ...(references.length ? [note('Approved character drawings that the new pictures are copied from.'), code(`import base64, pathlib
+pathlib.Path('/tmp/references').mkdir(exist_ok=True)
+for name, data in ${JSON.stringify(Object.fromEntries(references.map((r) => [r, readFileSync(new URL('art/references/' + r, root)).toString('base64')])))}.items():
+    pathlib.Path('/tmp/references', name).write_bytes(base64.b64decode(data))`)] : []),
   note('## 1. Install the tools and check the graphics cards'),
   code(`run(sys.executable, '-m', 'pip', 'install', '-q', 'diffusers==0.43.0', 'transformers==5.27.1', 'accelerate==1.16.0', 'huggingface-hub==2.8.0', 'virtualenv')
 ${cutouts ? `# The background remover needs different versions of shared parts, so it lives in its own folder.

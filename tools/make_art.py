@@ -114,6 +114,9 @@ def model_dir():
 
 
 def find_reference(name):
+    carried = Path(os.environ.get("ART_REFERENCES", "/tmp/references")) / name  # sent inside the notebook
+    if carried.exists():
+        return str(carried)
     hits = glob.glob(str(INPUT / "**" / name), recursive=True)
     if not hits:
         raise FileNotFoundError(f"Reference picture {name} is not attached to the notebook")

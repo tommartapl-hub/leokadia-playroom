@@ -8,8 +8,8 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 |---|---|---|
 | 1 | Save the brief, branch, PC check, screen list, picture estimate | Approved by Tom, 22 December 2026 |
 | 2 | Notebook, Kaggle steps, 10 test pictures | Approved by Tom, 22 December 2026, including the picture style |
-| 3 | Four style samples, then four Leokadia versions | In progress: batch `step-3` (72 tries) |
-| 4 | Character sheets | Waiting for step 3 pictures |
+| 3 | Four style samples, then four Leokadia versions | Done. Tom chose version C; try 9 is the reference (`art/references/leokadia.jpg`) |
+| 4 | Character sheets | Batch `cast-1` (372 tries) sent to Kaggle 22 December 2026 |
 | 6 | Football | Game, five levels and tests written; waiting for pictures, so not on Home yet |
 | 5, 7-8 | Pictures for the screens, games and Find Leokadia Poland | Batch `main-1` (260 pictures, 1,200 tries) sent to Kaggle 22 December 2026 |
 | 9-12 | See section 16 of the brief | Not started |
@@ -108,3 +108,5 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 - Size: the brief allows up to 300 MB of artwork and 500 MB of Encyloekadia media. That is close to the usual 1 GB limit for a GitHub Pages site. Check the limits before step 10.
 
 - Big picture batches are plain lists in `art/lists/<batch>.txt`. Build one with `node tools/build-notebook.ts <batch>`. Kaggle keeps the originals (`playroom-art-<batch>-originals.zip`); only the choosing sheets are downloaded.
+- Step 3 result: 72 of 72 made in 7 minutes of drawing (9.6 s each on one card). Stork try 1 is the stork reference; fox and bear references come from the test pictures. All 8 farmyard backgrounds had a rough white painted edge, so backgrounds are cropped by about 6% on each side.
+- Reference pictures live in `art/references` and travel inside the notebook.
