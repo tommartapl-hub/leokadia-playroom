@@ -470,7 +470,9 @@ def cmd_finish():
     done = OUT / "finished"
     done.mkdir(parents=True, exist_ok=True)
     packs = [zipfile.ZipFile(f) for f in glob.glob(str(INPUT / "**" / "*-originals.zip"), recursive=True)]
-    where = {n: z for z in packs for n in z.namelist()}
+    where = {n: z.read for z in packs for n in z.namelist()}
+    for f in INPUT.glob("**/raw/*.png"):  # a Kaggle dataset unpacks its ZIPs
+        where.setdefault(f"raw/{f.name}", lambda _, f=f: f.read_bytes())
     session, notes = None, []
     for p in manifest["picks"]:
         target, name = done / f"{p['id']}.webp", f"raw/{p['id']}-t{p['try']:02d}.png"
@@ -482,7 +484,7 @@ def cmd_finish():
         if name not in where:
             notes.append({"id": p["id"], "problem": f"{name} is not in the attached originals"})
             continue
-        img = Image.open(io.BytesIO(where[name].read(name))).convert("RGB")
+        img = Image.open(io.BytesIO(where[name](name))).convert("RGB")
         note = {"id": p["id"], "try": p["try"]}
         if p.get("scene"):
             dx, dy = round(img.width * 0.055), round(img.height * 0.055)
