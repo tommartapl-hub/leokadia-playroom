@@ -15,7 +15,7 @@ export const TABS = [
   { id: 'numbers', key: 'tab_numbers', art: '1f522', games: ['count', 'find', 'howmany', 'train', 'bubbles'] },
   { id: 'words', key: 'tab_words', art: '1f4ac', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
   { id: 'art', key: 'tab_art', art: '1f3a8', games: ['colours', 'shapes', 'paint', 'memory'] },
-  { id: 'explore', key: 'fl_tab', art: '1f5fa', games: ['findmap'] },
+  { id: 'explore', key: 'fl_tab', art: '1f5fa', games: ['findmap', 'football', 'cook', 'swim'] },
   { id: 'family', key: 'tab_family', art: '1f46a', games: ['family'] },
   { id: 'stickers', key: 't_stickers', art: '1f31f', games: [] as string[] },
 ];
@@ -48,7 +48,8 @@ export function drawHome() {
   });
   const tab = TABS.find(t => t.id === S.tab) || TABS[0];
   const tiles = $('tiles'); tiles.innerHTML = ''; tiles.removeAttribute('style');
-  tab.games.forEach((gid, i) => {
+  // A game appears once all its pictures are there.
+  tab.games.filter(g => !ACTS[g].ready || ACTS[g].ready()).forEach((gid, i) => {
     const g = ACTS[gid];
     const b = el('button', 'tile grow'); b.style.cssText = `--a:${g.a};--b:${g.b};--s:${g.s};--d:${i * 0.35}s;--g:${i * 0.06}s`; b.dataset.game = gid;
     const [l1, l2] = label(g.key);

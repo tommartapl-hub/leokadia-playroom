@@ -1,0 +1,42 @@
+# Chosen from the extra-1 sheets, 22 Dec 2026.
+# Not picked: football-tile and home-football (new ball and boots in look-1); every leokadia/ picture (new maroon look in look-2);
+# toy/crab (looks like a frog), egg/chocolate (already broken) and egg/half-top (all drew the bottom half): redrawn in look-2.
+redo/medal-bronze 2
+redo/crowd-cat 3
+redo/pig 5
+redo/crayon 5
+redo/find-funfair 4
+redo/howmany-market 3
+egg/foil-flowers 1
+egg/foil-stripes 2
+egg/foil-stars 4
+egg/foil-dots 6
+egg/cracked 3
+egg/half-bottom 1
+egg/capsule 1
+egg/foil-scrap 2
+egg/basket 1
+egg/shelf 1
+toy/cow 4
+toy/pig 1
+toy/hen 2
+toy/sheep 4
+toy/tractor 2
+toy/horse 2
+toy/rocket 3
+toy/astronaut-bear 2
+toy/alien 1
+toy/moon 1
+toy/rover 3
+toy/planet 1
+toy/whale 5
+toy/octopus 3
+toy/submarine 3
+toy/turtle 4
+toy/penguin 3
+toy/teapot 5
+toy/toaster 1
+toy/pierog 1
+toy/spoon 5
+toy/pan-frog 3
+toy/cupcake 2

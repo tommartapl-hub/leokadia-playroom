@@ -5,7 +5,7 @@ import { COLOURS } from '../../content/content';
 import { el, rnd, shuffle, sleep } from '../../core/dom';
 import { burst } from '../../core/fx';
 import { isQuiet, isRejected } from '../../core/input';
-import { dropPics, holdPics, pic } from '../../core/pictures';
+import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, praise, prompt, stars, type Act } from '../../core/screens';
 import { MAX, S, save, wordsHTML } from '../../core/settings';
 import { sfx } from '../../core/sfx';
@@ -39,6 +39,7 @@ activity({
       'fb_left', 'fb_right', 'fb_high', 'fb_low', 'fb_big', 'fb_little', ...COLOURS.map(c => 'fb_c_' + c.id), ...n.map(i => 'fb_n_' + i),
       ...n.filter(i => i >= 3 && i <= 10).map(i => 'fb_goals_' + i), ...n.map(i => 'n' + i)];
   },
+  ready: () => hasPics(FOOTBALL_PICS),
   prepare: () => holdPics('football', FOOTBALL_PICS),
   leave() {
     this.stop?.(); dropPics('football');

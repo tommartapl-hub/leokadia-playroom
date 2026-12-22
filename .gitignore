@@ -21,3 +21,5 @@ voice/refs/*
 
 # Large original pictures stay on this PC
 art/source/
+
+src/art/preview/

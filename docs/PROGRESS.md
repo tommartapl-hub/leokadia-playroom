@@ -194,3 +194,6 @@ Leokadia loves surprise eggs. Tom asked whether they should be a game or a rewar
 - Home: a basket of foil eggs beside the toy shelf.
 - New saved data (eggs, toys) must be added without touching existing stickers, photos, recordings or settings.
 - Build the reward with football first, so the first cup earns the first egg. The game comes after the alphabet.
+
+## Polish approved, 22 December 2026
+Tom replied "checked and approved" after being asked for a check of the 202 waiting Polish lines (football, Find Leokadia, eggs, cooking, swimming), with no corrections in docs/POLISH_FOR_MARTA.md. Family voices for them are being made. Any Polish line added or changed after commit 19485cf still needs Marta's check.

@@ -42,7 +42,7 @@ const touch = (p: Page, list: Touch[], gap = 16) => p.evaluate(async ([evs, ms])
   }
 }, [list, gap] as const);
 const st = (p: Page) => p.evaluate(`(()=>{const t=${T};return{phase:t.phase,level:t.level,box:t.box,need:t.need,got:t.got,result:t.result,kicks:t.kicks,targets:t.targets,goals:__app.S.football.goals,cheers:window.__cheers||0,score:__app.ACTS.football.score}})()`) as Promise<any>;
-const ready = (p: Page) => p.waitForFunction(`${T}.phase==='ready'&&!__app.ACTS.football.locked`, null, { timeout: 8000 });
+const ready = (p: Page) => p.waitForFunction(`__app.current==='egg'||${T}.phase==='ready'&&!__app.ACTS.football.locked`, null, { timeout: 8000 });
 const open = async (w: number, h: number) => {
   const o = await openApp(b, url, w, h, { touch: true });
   await o.p.evaluate(() => { const w = window as any, A = w.__app; w.__said = []; w.__cheers = 0; A.S.max = '10'; A.hooks.say = async (k: string[]) => { w.__said.push(k.join('+')); return true; }; A.hooks.preload = async () => {}; A.hooks.celebrate = async () => { w.__cheers++; return true; }; });
@@ -101,6 +101,7 @@ async function levels() {
   while ((await st(p)).cheers === before && kicks++ < 25) await shoot(p, `{u:${T}.keeperU>0?-0.8:0.8,v:0.4}`);
   ok((await st(p)).cheers === before + 1, `level 5: the shoot-out ends in a trophy (${kicks} kicks for ${s.need})`);
   ok(await p.evaluate(`__app.S.football.cups`) === 1, 'the cup is saved');
+  ok(await p.evaluate(`__app.current`) === 'egg' && await p.evaluate(`__app.S.eggs.waiting`) === 1, 'the first cup earns a surprise egg, and it opens');
   fails.push(...errsOf(errs)); await ctx.close();
 }
 async function sizes(views: [number, number][]) {

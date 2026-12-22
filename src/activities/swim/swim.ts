@@ -5,7 +5,7 @@ import { centre, el, esc, rnd, shuffle, sleep, vmin } from '../../core/dom';
 import { burst } from '../../core/fx';
 import { isQuiet, isRejected, onTap } from '../../core/input';
 import { fitGrid } from '../../core/layout';
-import { dropPics, holdPics, pic } from '../../core/pictures';
+import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, prompt, type Act } from '../../core/screens';
 import { S, label, save } from '../../core/settings';
 import { sfx } from '../../core/sfx';
@@ -20,6 +20,7 @@ activity({
   id: 'swim', key: 'sw_title', art: 'swim/duck', a: '#a5ecff', b: '#28b3cf', s: '#0e7f99', noStars: true,
   keys: () => ['sw_choose', 'sw_jump', 'sw_splash', 'sw_longer', 'sw_flag', 'sw_shh', 'sw_got', 'sw_m_5', 'sw_m_10', 'sw_m_25', ...Array.from({ length: 10 }, (_, i) => 'n' + (i + 1)),
     ...SWIM_GAMES.flatMap(g => ['sw_n_' + g.id, 'sw_go_' + g.id, 'sw_b_' + g.id]), ...RINGS.map(r => 'sw_ring_' + r.id)],
+  ready: () => hasPics(SWIM_PICS),
   prepare: () => holdPics('swim', SWIM_PICS),
   leave() { this.stop?.(); dropPics('swim'); setTimeout(() => { if (currentAct !== this) this.play.innerHTML = ''; }, 1500); },
   start(tok: number) { menu(this, tok); },
@@ -182,7 +183,7 @@ const GAMES: Record<SwimGame['id'], Game> = {
 
   /* Rings on the bottom of the pool: fetch the colour the voice asks for. */
   async ring(a, p, size, live) {
-    p.leo.src = P('leo-bubbles'); p.leo.style.cssText = 'height:30vmin;left:4vmin;top:19vmin';
+    p.leo.src = P('leo-bubbles'); p.leo.style.cssText = `height:30vmin;left:4vmin;top:${Math.max(19 * vmin(), a.pill.getBoundingClientRect().bottom + 2 * vmin())}px`;
     visitor(p, 'fish', 'right:8vmin;top:26vmin;height:15vmin'); dots(p, size, 0);
     let want = ''; const many = size <= 2 ? 3 : 4;
     for (let i = 0; i < size && live(); i++) {

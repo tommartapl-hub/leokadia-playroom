@@ -1,0 +1,27 @@
+# Batch look-1: her new look, agreed with Tom on 22 Dec 2026. Maroon bows, maroon snow boots with a pink stripe, sleek football boots, a Tango-style ball.
+# Shapes only, never a brand's name or logo. The best ref/ pictures become the new reference sheets for every other picture of her.
+
+@ kind=thing tries=24 size=1024x1024 bg=pale blue refs=leokadia.jpg
+ref/leokadia | The same little girl as in the reference picture, same face, blonde bunches, yellow raincoat and teddy, but both hair bows are now dark maroon, and instead of wellies she wears chunky padded maroon snow boots, quilted and puffy with thick dark soles, each with one wide smooth curved pink stripe sweeping along the outer side. No letters and no logo. She stands still hugging the teddy, cheeky smile, whole body from head to feet, turned slightly so the side of one boot shows
+@ kind=thing tries=16 size=1024x1024 bg=pale blue refs=leokadia.jpg
+ref/leo-football | The same little girl as in the reference picture, same face, blonde bunches, but both hair bows are now dark maroon, wearing a plain yellow football shirt, plain red shorts, white socks and modern sleek low-cut football boots in bright turquoise with small studs, slim and light, thin laces. No letters and no logo. Standing with hands on hips, determined grin, whole body from head to feet, turned slightly to the side
+
+@ kind=thing tries=12 size=1024x1024 bg=pale green
+redo/ball | One perfectly round white football seen straight on, decorated with black curved triangles whose thin points join into big rings, a classic late-1970s match ball pattern, thin panel seams, a soft shine. No letters and no logo
+redo/bucket | A tin bucket tipped on its side with a white football with black curved triangle shapes stuck in its mouth, a few drops of water splashing out | bg=pale pink tries=8
+redo/tile | A white football with black curved triangle shapes resting on bright green grass beside a small pair of sleek low-cut bright turquoise football boots with little studs. No letters and no logo
+redo/home-ball | A white football with black curved triangle shapes and a small pair of sleek low-cut bright turquoise football boots beside a small watering can. No letters and no logo
+
+@ kind=thing tries=8 size=1024x1024 bg=pale lilac refs=stork.jpg
+redo/stork-sit | The same white stork goalkeeper as in the reference picture, same long orange beak, black wing tips and green gloves, sitting proudly on top of a white football with black curved triangle shapes like on an egg, legs sticking out in front
+@ kind=thing tries=8 size=1024x1024 bg=pale blue refs=fox.jpg
+redo/fox-ball | The same orange fox as in the reference picture, trotting along on its hind legs carrying a white football with black curved triangle shapes in both front paws, very pleased with itself, seen from the side
+
+# Cooking and swimming pictures redrawn from play-1. Copied to their real names when finished.
+@ kind=thing tries=8 size=1024x1024 bg=pale blue
+redo/lettuce | One round green iceberg lettuce head, a ball of big crinkly overlapping leaves like a cabbage, no stalk showing | bg=pale pink
+redo/kiwi | Half of a kiwi fruit lying cut side up: smooth thin brown skin, flat bright green flesh, a small white middle and a ring of tiny black seeds
+redo/grated-cheese | A small fluffy pile of thin yellow shreds of grated cheese, like short noodles, no block and no holes
+redo/twarog | One soft snow-white wedge of cottage cheese with a crumbly surface on a small blue plate, pure white all over, no holes | bg=pale pink
+redo/float | One flat rectangular swimming board made of plain orange foam with rounded corners, like a small surfboard, no hole, seen from slightly above
+redo/walrus | A plump grey-brown walrus with two long white tusks and bushy white whiskers, sitting upright with flippers folded, a silver whistle on a red cord round its neck and a stripy towel over its shoulder | bg=pale pink

@@ -2,11 +2,11 @@
    Recipes are data (content/cook-words.ts). As she cooks more dishes, things that don't belong appear among the ingredients. */
 import { ADDS, RECIPES, type CookStep, type Into, type Recipe } from '../../content/cook-words';
 import { carry, rub } from '../../core/carry';
-import { centre, el, esc, rnd, shuffle, sleep, vmin } from '../../core/dom';
+import { centre, el, esc, shuffle, sleep, vmin } from '../../core/dom';
 import { burst } from '../../core/fx';
 import { onTap } from '../../core/input';
 import { fitGrid } from '../../core/layout';
-import { dropPics, holdPics, pic } from '../../core/pictures';
+import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, prompt, type Act } from '../../core/screens';
 import { S, label, save } from '../../core/settings';
 import { sfx } from '../../core/sfx';
@@ -24,6 +24,7 @@ activity({
   id: 'cook', key: 'ck_title', art: 'cook/pot', a: '#ffd9a0', b: '#f08a4b', s: '#b5551c', noStars: true,
   keys: () => ['ck_choose', 'ck_not', 'ck_stir', 'ck_roll', 'ck_hot', 'ck_ready', 'ck_eat', 'yum', 'n1', 'n2', 'n3', 'n4', ...RECIPES.flatMap(r => ['ck_d_' + r.id, 'ck_made_' + r.id]),
     ...Object.entries(ADDS).flatMap(([id, f]) => Object.keys(f).map(n => `ck_add_${id}_${n}`))],
+  ready: () => hasPics(COOK_PICS),
   prepare: () => holdPics('cook', COOK_PICS),
   leave() {
     this.stop?.(); dropPics('cook');
@@ -229,5 +230,3 @@ async function cook(a: Act, tok: number, r: Recipe) {
   if (first && eggsReady()) { openEgg('cook'); return; }
   menu(a, tok);
 }
-export const cookReady = () => COOK_PICS.every(p => pic(p));
-export const anyDish = () => rnd(RECIPES);
