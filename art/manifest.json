@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "batch": "test-10",
+  "batch": "step-3",
   "model": {
     "repo": "black-forest-labs/FLUX.2-klein-4B",
     "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
     "licence": "Apache-2.0",
     "steps": 4,
-    "guidance": 1.0,
+    "guidance": 1,
     "precision": "float16"
   },
   "stylePrefix": "Hand-inked children's picture-book illustration, warm dark-brown outlines, soft gouache and watercolour texture, bright cheerful colours, rounded friendly shapes, gentle light from the top left, original character design.",
@@ -15,61 +15,243 @@
       "id": "test-leokadia-waving",
       "kind": "character",
       "prompt": "A cheerful cartoon little girl with big curious eyes, rosy cheeks and blonde hair in two bunches tied with red bows, wearing a yellow raincoat and red wellington boots, holding a small brown teddy bear under one arm. She is waving hello with her free hand, with a big happy smile. Seen from the front, whole body visible from bows to boots, with empty space all around her, on a plain flat pale blue background.",
-      "width": 1024, "height": 1024, "seed": 1001, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1001,
+      "cutout": true,
+      "references": [],
+      "status": "test-good",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-stork-goalkeeper",
       "kind": "character",
       "prompt": "A clumsy white stork with black wing tips, a long orange beak and long thin orange legs, wearing big green goalkeeper gloves on its wings. It is wobbling on one leg and losing its balance, with a surprised, funny expression. Seen from the front, whole body visible, with empty space all around it, on a plain flat pale lilac background.",
-      "width": 1024, "height": 1024, "seed": 1002, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1002,
+      "cutout": true,
+      "references": [],
+      "status": "test-rejected",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-fox-sandwich",
       "kind": "character",
       "prompt": "A hungry orange fox with a bushy white-tipped tail, tiptoeing away with a huge cheese sandwich held in its front paws, glancing sideways with a cheeky, greedy grin. Seen from the side, whole body visible, with empty space all around it, on a plain flat pale blue background.",
-      "width": 1024, "height": 1024, "seed": 1003, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1003,
+      "cutout": true,
+      "references": [],
+      "status": "test-good",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-dragon-sneeze",
       "kind": "character",
       "prompt": "A tiny round green baby dragon with small wings and a cream tummy, in the middle of a big sneeze that puffs out a few golden sparks, eyes squeezed shut, a funny and sweet expression. Three-quarter view, whole body visible, with empty space all around it, on a plain flat pale pink background.",
-      "width": 1024, "height": 1024, "seed": 1004, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1004,
+      "cutout": true,
+      "references": [],
+      "status": "test-rejected",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-bear-asleep",
       "kind": "character",
       "prompt": "A big fluffy brown bear fast asleep sitting up, leaning on a red pillow, mouth slightly open, one paw resting on its round tummy, peaceful and funny. Seen from the front, whole body visible, with empty space all around it, on a plain flat pale blue background.",
-      "width": 1024, "height": 1024, "seed": 1005, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1005,
+      "cutout": true,
+      "references": [],
+      "status": "test-good",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-cow",
       "kind": "animal",
       "prompt": "One friendly black and white cow with a pink nose, standing still on four legs, chewing a daisy, with a calm happy expression. Seen from the side, whole body visible, with empty space all around it, on a plain flat pale yellow background.",
-      "width": 1024, "height": 1024, "seed": 1006, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1006,
+      "cutout": true,
+      "references": [],
+      "status": "test-rejected",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-apple",
       "kind": "object",
       "prompt": "One shiny red apple with a short brown stem and a single green leaf. Seen from the front, the whole apple visible in the centre, with empty space all around it, on a plain flat pale blue background.",
-      "width": 1024, "height": 1024, "seed": 1007, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1007,
+      "cutout": true,
+      "references": [],
+      "status": "test-good",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-find-pierogi-spill",
       "kind": "find-group",
       "prompt": "A small funny group of three villagers: a cook in a white apron tripping and tossing a tray of dumplings into the air, a man catching one dumpling on his hat, and a little dog leaping up to snatch another. Laughing and surprised faces, lively slapstick. Seen from a high, slightly tilted bird's-eye view, all whole bodies visible, with empty space all around the group, on a plain flat pale lilac background.",
-      "width": 1024, "height": 1024, "seed": 1008, "cutout": true, "references": [], "status": "planned", "final": null
+      "width": 1024,
+      "height": 1024,
+      "seed": 1008,
+      "cutout": true,
+      "references": [],
+      "status": "test-rejected",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-farmyard-background",
       "kind": "background",
       "prompt": "A wide sunny farmyard with a red barn on the far left, a wooden fence, rolling green hills and a few round trees in the distance, and a large calm open area of plain short grass filling the middle and the front. Peaceful and welcoming. Seen from the front at a child's eye level, under a soft pale blue sky with two small clouds.",
-      "width": 1360, "height": 1024, "seed": 1009, "cutout": false, "references": [], "status": "planned", "final": null
+      "width": 1360,
+      "height": 1024,
+      "seed": 1009,
+      "cutout": false,
+      "references": [],
+      "status": "test-rejected",
+      "final": null,
+      "batch": "test-10"
     },
     {
       "id": "test-football-pitch-background",
       "kind": "background",
       "prompt": "A bright village football pitch with one large empty white goal and its net in the centre, leafy round trees and a small wooden stand behind it, and a wide calm area of green grass filling the front. Cheerful and inviting. Seen from the penalty spot, looking straight at the goal, under a clear pale blue sky.",
-      "width": 1360, "height": 1024, "seed": 1010, "cutout": false, "references": [], "status": "planned", "final": null
+      "width": 1360,
+      "height": 1024,
+      "seed": 1010,
+      "cutout": false,
+      "references": [],
+      "status": "test-rejected",
+      "final": null,
+      "batch": "test-10"
+    },
+    {
+      "id": "style-character-stork",
+      "batch": "step-3",
+      "kind": "character",
+      "prompt": "A clumsy, friendly white stork football goalkeeper with a long orange beak and black wing tips. It wears one big green padded glove on the end of each wing, like hands, with both wings spread wide. It stands on two long thin straight orange legs with its feet apart, and looks surprised and funny with wide eyes. Seen from the front, whole body visible from head to feet, with empty space all around, on a plain flat pale lilac background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 3000,
+      "tries": 8,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "style-animal-cow",
+      "batch": "step-3",
+      "kind": "animal",
+      "prompt": "One friendly black and white cow with a pink nose and a calm happy smile, holding a small daisy in its mouth. It stands still on four sturdy legs, with one long thin tail hanging down behind it. Seen from the side, whole body visible, with empty space all around, on a plain flat pale blue background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 3100,
+      "tries": 8,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "style-object-watering-can",
+      "batch": "step-3",
+      "kind": "object",
+      "prompt": "One shiny red metal watering can with a curved handle and a long spout, a little dented and well loved. Seen from the side, the whole watering can visible in the centre, with empty space all around, on a plain flat pale blue background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 3200,
+      "tries": 8,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "style-background-farmyard",
+      "batch": "step-3",
+      "kind": "background",
+      "prompt": "A full-page scene painted right to all four edges and into every corner of the page: a wide sunny farmyard with a red barn on the far left, a wooden fence, rolling green hills and a few round trees in the distance, and a large calm open area of short grass filling the middle and the front. Peaceful and welcoming. Seen from the front at a child's eye level, with blue sky filling the whole top edge and two small clouds.",
+      "width": 1360,
+      "height": 1024,
+      "seed": 3300,
+      "tries": 8,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "leokadia-a",
+      "batch": "step-3",
+      "kind": "leokadia-version",
+      "prompt": "A very small, round, cuddly cartoon toddler girl with a large round head, chubby cheeks and short fluffy bunches that curl at the ends. She has big curious eyes, rosy cheeks and a cheerful smile, and her blonde hair is in two bunches tied with red bows. She wears a roomy yellow raincoat with a round collar and big buttons and red wellington boots. One arm hugs a small brown teddy bear against her side, and her other hand is raised, waving hello. Seen from the front, standing, whole body visible from bows to boots, with empty space all around, on a plain flat pale blue background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 4000,
+      "tries": 10,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "leokadia-b",
+      "batch": "step-3",
+      "kind": "leokadia-version",
+      "prompt": "A lively little cartoon girl of about four, a little taller and slimmer, with a few freckles, a soft side-swept fringe and long wavy bunches that bounce. She has big curious eyes, rosy cheeks and a cheerful smile, and her blonde hair is in two bunches tied with red bows. She wears a yellow raincoat with a hood hanging down behind and two pockets and red wellington boots. One arm hugs a small brown teddy bear against her side, and her other hand is raised, waving hello. Seen from the front, standing, whole body visible from bows to boots, with empty space all around, on a plain flat pale blue background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 4100,
+      "tries": 10,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "leokadia-c",
+      "batch": "step-3",
+      "kind": "leokadia-version",
+      "prompt": "A mischievous little cartoon girl with a wide cheeky grin, a messy short fringe, and small high bunches that stick out sideways like tufts. She has big curious eyes, rosy cheeks and a cheerful smile, and her blonde hair is in two bunches tied with red bows. She wears a slightly too big yellow raincoat with the sleeves rolled up and red wellington boots. One arm hugs a small brown teddy bear against her side, and her other hand is raised, waving hello. Seen from the front, standing, whole body visible from bows to boots, with empty space all around, on a plain flat pale blue background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 4200,
+      "tries": 10,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
+    },
+    {
+      "id": "leokadia-d",
+      "batch": "step-3",
+      "kind": "leokadia-version",
+      "prompt": "A gentle, dreamy little cartoon girl in a classic storybook look, with fine delicate ink lines, a straight soft fringe and low smooth bunches resting on her shoulders. She has big curious eyes, rosy cheeks and a cheerful smile, and her blonde hair is in two bunches tied with red bows. She wears a yellow raincoat that flares out like a bell and red wellington boots. One arm hugs a small brown teddy bear against her side, and her other hand is raised, waving hello. Seen from the front, standing, whole body visible from bows to boots, with empty space all around, on a plain flat pale blue background.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 4300,
+      "tries": 10,
+      "cutout": false,
+      "references": [],
+      "status": "planned",
+      "final": null
     }
   ]
 }

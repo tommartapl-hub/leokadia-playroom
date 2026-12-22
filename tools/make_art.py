@@ -28,6 +28,16 @@ manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
 MODEL = manifest["model"]
 
 
+def every_try(p):
+    """A picture marked "tries": 8 is drawn 8 times with different seeds, named -t01 to -t08."""
+    if not p.get("tries"):
+        return [p]
+    return [{**p, "id": f"{p['id']}-t{n + 1:02d}", "seed": p["seed"] + n} for n in range(p["tries"])]
+
+
+manifest["pictures"] = [t for p in manifest["pictures"] for t in every_try(p)]
+
+
 def full_prompt(p):
     return f"{manifest['stylePrefix']} {p['prompt']}"
 
@@ -43,6 +53,11 @@ def recipe(p):
 
 def recipe_id(p):
     return hashlib.sha256(json.dumps(recipe(p), sort_keys=True).encode()).hexdigest()[:16]
+
+
+def words_file(p):
+    """The read description. Every try of a picture shares the same one."""
+    return TMP / f"{hashlib.sha256((MODEL['revision'] + full_prompt(p)).encode()).hexdigest()[:16]}.pt"
 
 
 def write_json(path, data):
@@ -131,7 +146,7 @@ def cmd_encode():
     """Turns every description into numbers first, so the 8 GB text model never shares the card with the artist."""
     import torch
     from diffusers import Flux2KleinPipeline
-    todo = [p for p in pending() if not (TMP / f"{recipe_id(p)}.pt").exists()]
+    todo = [p for p in {words_file(p): p for p in pending()}.values() if not words_file(p).exists()]
     if not todo:
         return print("Nothing to read")
     started = time.time()
@@ -144,7 +159,7 @@ def cmd_encode():
             embeds, _ = pipe.encode_prompt(full_prompt(p), device=devices()[0])
             if not torch.isfinite(embeds).all():
                 raise RuntimeError(f"Damaged text numbers for {p['id']}")
-            path = TMP / f"{recipe_id(p)}.pt"
+            path = words_file(p)
             torch.save(embeds.cpu(), path.with_suffix(".part"))
             path.with_suffix(".part").replace(path)
     print(f"Read {len(todo)} descriptions in {time.time() - started:.0f}s in total")
@@ -162,7 +177,7 @@ def load_artist(device, dtype):
 def draw_one(pipe, p, device, dtype):
     import torch
     from PIL import Image
-    embeds = torch.load(TMP / f"{recipe_id(p)}.pt", weights_only=True).to(device, dtype)
+    embeds = torch.load(words_file(p), weights_only=True).to(device, dtype)
     refs = [Image.open(find_reference(r)).convert("RGB") for r in p.get("references", [])]
     started = time.time()
     with torch.no_grad():
@@ -311,6 +326,8 @@ def contact_sheets():
     size, label, per_sheet = 300, 24, 8
     for old in OUT.glob("contact-sheet-*.jpg"):
         old.unlink()
+    if not any(p["cutout"] for p in made):
+        return choice_sheets(made)
     for start in range(0, len(made), per_sheet):
         group = made[start:start + per_sheet]
         # Each row: the picture as drawn, then its cut-out on a light and on a dark background.
@@ -331,6 +348,26 @@ def contact_sheets():
                     tile.paste(cut, (0, 0), cut)
                     sheet.paste(tile, (size * col, top + label))
         sheet.save(OUT / f"contact-sheet-{start // per_sheet + 1:02d}.jpg", quality=90)
+
+
+def choice_sheets(made):
+    """One sheet per picture, showing every try side by side for choosing."""
+    from PIL import Image, ImageDraw
+    size, label, across = 480, 24, 4
+    families = {}
+    for p in made:
+        families.setdefault(p["id"].rsplit("-t", 1)[0], []).append(p)
+    for name, group in families.items():
+        rows = (len(group) + across - 1) // across
+        sheet = Image.new("RGB", (size * across, (size + label) * rows), "white")
+        pen = ImageDraw.Draw(sheet)
+        for n, p in enumerate(group):
+            left, top = n % across * size, n // across * (size + label)
+            pen.text((left + 6, top + 6), p["id"], fill="black")
+            img = Image.open(OUT / "raw" / f"{p['id']}.png").convert("RGB")
+            img.thumbnail((size, size))
+            sheet.paste(img, (left, top + label))
+        sheet.save(OUT / f"contact-sheet-{name}.jpg", quality=90)
 
 
 def cmd_pack():

@@ -7,8 +7,9 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 | Step | Work | Status |
 |---|---|---|
 | 1 | Save the brief, branch, PC check, screen list, picture estimate | Approved by Tom, 22 December 2026 |
-| 2 | Notebook, Kaggle steps, 10 test pictures | Done, waiting for Tom's answer (STOP) |
-| 3-12 | See section 16 of the brief | Not started |
+| 2 | Notebook, Kaggle steps, 10 test pictures | Approved by Tom, 22 December 2026, including the picture style |
+| 3 | Four style samples, then four Leokadia versions | In progress: batch `step-3` (72 tries) |
+| 4-12 | See section 16 of the brief | Not started |
 
 ## This PC (22 December 2026)
 

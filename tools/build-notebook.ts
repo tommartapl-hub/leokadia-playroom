@@ -8,8 +8,14 @@ const read = (path: string) => readFileSync(new URL(path, root), 'utf8').replace
 const script = read('tools/make_art.py');
 const manifest = JSON.parse(read('art/manifest.json'));
 
-const ids = manifest.pictures.map((p: { id: string }) => p.id);
-if (new Set(ids).size !== ids.length) throw new Error('Two pictures share an id');
+type Picture = { id: string; batch: string; width: number; height: number; tries?: number; cutout: boolean };
+const all: Picture[] = manifest.pictures;
+if (new Set(all.map((p) => p.id)).size !== all.length) throw new Error('Two pictures share an id');
+// Only the current batch goes into the notebook.
+manifest.pictures = all.filter((p) => p.batch === manifest.batch);
+const total = (manifest.pictures as Picture[]).reduce((sum, p) => sum + (p.tries ?? 1), 0);
+const cutouts = (manifest.pictures as Picture[]).some((p) => p.cutout);
+if (!total) throw new Error(`No pictures in batch ${manifest.batch}`);
 for (const p of manifest.pictures) {
   if (!/^[a-z0-9-]+$/.test(p.id)) throw new Error(`Bad id: ${p.id}`);
   if (p.width % 16 || p.height % 16) throw new Error(`${p.id}: sizes must divide by 16`);
@@ -20,7 +26,7 @@ const code = (text: string) => ({ cell_type: 'code', execution_count: null, meta
 const note = (text: string) => ({ cell_type: 'markdown', metadata: {}, source: lines(text) });
 
 const cells = [
-  note(`# Leokadia's Playroom: picture maker\n\nPicture list: **${manifest.batch}** (${ids.length} pictures)\n\nBefore running, check the settings panel: **Accelerator: GPU T4 x2** and **Internet: On**.`),
+  note(`# Leokadia's Playroom: picture maker\n\nPicture list: **${manifest.batch}** (${total} pictures)\n\nBefore running, check the settings panel: **Accelerator: GPU T4 x2** and **Internet: On**.`),
   code(`# Time limits for this run, in hours. Drawing stops first, leaving time for cut-outs and packing.
 DRAW_HOURS = 6
 STOP_HOURS = 9
@@ -44,10 +50,10 @@ def run(*command):
   code(`%%writefile /kaggle/working/manifest.json\n${JSON.stringify(manifest, null, 1)}`),
   note('## 1. Install the tools and check the graphics cards'),
   code(`run(sys.executable, '-m', 'pip', 'install', '-q', 'diffusers==0.43.0', 'transformers==5.27.1', 'accelerate==1.16.0', 'huggingface-hub==2.8.0', 'virtualenv')
-# The background remover needs different versions of shared parts, so it lives in its own folder.
+${cutouts ? `# The background remover needs different versions of shared parts, so it lives in its own folder.
 # It installs in the background while the drawing starts.
 run(sys.executable, '-m', 'virtualenv', '-q', '/tmp/cutout-env')
-cutout_install = subprocess.Popen(['/tmp/cutout-env/bin/python', '-m', 'pip', 'install', '-q', 'rembg[cpu]==2.0.88'])
+cutout_install = subprocess.Popen(['/tmp/cutout-env/bin/python', '-m', 'pip', 'install', '-q', 'rembg[cpu]==2.0.88'])` : '# No backgrounds to remove in this batch.'}
 run(sys.executable, 'make_art.py', 'check')`),
   note('## 2. Read the descriptions'),
   code(`run(sys.executable, 'make_art.py', 'encode')`),
@@ -57,12 +63,12 @@ run(sys.executable, 'make_art.py', 'check')`),
   code(`try:
     run(sys.executable, 'make_art.py', 'draw')
 finally:
-    try:
+${cutouts ? `    try:
         if cutout_install.wait():
             raise RuntimeError('STOP: the background remover did not install')
         run('/tmp/cutout-env/bin/python', 'make_art.py', 'cutout')
     finally:
-        run(sys.executable, 'make_art.py', 'pack')`),
+        run(sys.executable, 'make_art.py', 'pack')` : `    run(sys.executable, 'make_art.py', 'pack')`}`),
   code(`import glob
 from IPython.display import Image, display
 for sheet in sorted(glob.glob('/kaggle/working/art/contact-sheet-*.jpg'))[:5]:
@@ -80,4 +86,4 @@ const notebook = {
   nbformat_minor: 4,
 };
 writeFileSync(new URL('tools/make-art.ipynb', root), JSON.stringify(notebook, null, 1) + '\n');
-console.log(`tools/make-art.ipynb: ${ids.length} pictures, ${cells.length} cells`);
+console.log(`tools/make-art.ipynb: ${total} pictures, ${cells.length} cells`);
