@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Playroom redesign</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../../node_modules/@fontsource/fredoka/files/fredoka-latin-600-normal.woff2),local("Trebuchet MS")}
+@font-face{font-family:Fredoka;font-weight:600;unicode-range:U+0100-02FF;src:url(../../node_modules/@fontsource/fredoka/files/fredoka-latin-ext-600-normal.woff2)}
+:root{--cream:#fff6e5;--sun:#ffc83d;--coral:#f2594b;--sky:#5bb8e8;--leaf:#6bbf59;--plum:#7b5ea7;--ink:#3b2a25}
+*{box-sizing:border-box}
+body{margin:0;background:#f3e4c8;color:var(--ink);font-family:Fredoka,"Trebuchet MS",sans-serif;font-weight:600}
+main{max-width:1240px;margin:0 auto;padding:40px 24px 72px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:0 0 10px}
+.lead{font:500 18px/1.5 "Trebuchet MS",sans-serif;max-width:62ch;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:36px 28px}
+figure{margin:0}figcaption{font:500 16px/1.45 "Trebuchet MS",sans-serif;padding:12px 4px 0}
+figcaption b{font-family:Fredoka,sans-serif;font-size:21px;display:block}
+/* an iPad, 4:3; everything inside is sized from its width */
+.pad{container-type:inline-size;position:relative;aspect-ratio:4/3;border:10px solid var(--ink);border-radius:26px;overflow:hidden;background:var(--cream)}
+.pad *{position:absolute}.pad span,.pad small,.pad b{position:static}
+.bg{inset:0;width:100%;height:100%;object-fit:cover}
+.ink{border:.45cqw solid var(--ink)}
+.round{width:10.5cqw;height:10.5cqw;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:4.6cqw}
+.home{left:2cqw;top:2cqw}.say{right:2cqw;top:2cqw}
+.round svg{position:static;width:58%}
+.title{left:50%;top:2cqw;translate:-50% 0;background:var(--cream);border-radius:6cqw;padding:1.1cqw 4cqw 1.3cqw;text-align:center;font-size:4.4cqw;line-height:1.02;white-space:nowrap}
+.title small{display:block;font-size:2.7cqw;color:var(--plum)}
+.obj{display:grid;place-items:center;text-align:center;border:.35cqw dashed #3b2a2599;border-radius:3cqw;background:#ffffff8c;font-size:2.1cqw;line-height:1.1;padding:.5cqw}
+.lab{background:var(--cream);border-radius:3cqw;padding:.5cqw 1.8cqw .7cqw;font-size:2.5cqw;line-height:1.05;text-align:center;white-space:nowrap;translate:-50% 0}
+.lab small{display:block;font-size:1.8cqw;color:var(--plum)}
+.shade{border-radius:50%;background:#3b2a2530}
+.done{background:#dff0c9}
+table{width:100%;border-collapse:collapse;font:500 16px/1.4 "Trebuchet MS",sans-serif}
+h2{font-size:30px;margin:56px 0 12px}td,th{text-align:left;padding:10px 14px 10px 0;border-bottom:2px solid #3b2a2526;vertical-align:top}th{font-family:Fredoka,sans-serif}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body><main>
+<h1>The Playroom redesign</h1>
+<p class="lead">How the main screens will be laid out on the iPad. The painted characters are finished art. Dashed boxes are pictures still being made, so colours and small positions will change once they arrive.</p>
+<div class="grid">
+
+<figure><div class="pad" style="background:linear-gradient(#fbe9c6 0 66%,#d9a066 66% 67%,#e8bb84 67%)">
+  <div class="ink" style="left:35cqw;top:15cqw;width:29cqw;height:29cqw;border-radius:50%;overflow:hidden;border-width:1.3cqw;border-color:#a86a3a"><img class="bg" src="pictures/farm.webp" alt=""></div>
+  <div style="left:49cqw;top:15cqw;width:1cqw;height:29cqw;background:#a86a3a"></div><div style="left:35cqw;top:29cqw;width:29cqw;height:1cqw;background:#a86a3a"></div>
+  <div style="left:21cqw;top:58cqw;width:58cqw;height:14cqw;border-radius:50%;background:var(--coral)"></div><div style="left:25cqw;top:59.6cqw;width:50cqw;height:10.8cqw;border-radius:50%;background:#ffd98a"></div>
+  <div class="title ink" style="font-size:5.6cqw;color:var(--coral)">Leokadia</div>
+  <img src="pictures/leokadia.webp" alt="" style="height:35cqw;left:40cqw;top:32cqw">
+  <div class="obj" style="left:3cqw;top:20cqw;width:15cqw;height:14cqw">picture-word shelf</div><div class="lab" style="left:10.5cqw;top:35cqw">Words<small>Słowa</small></div>
+  <div class="obj" style="left:20cqw;top:20cqw;width:12cqw;height:14cqw">photo wall</div><div class="lab" style="left:26cqw;top:35cqw">Family<small>Rodzina</small></div>
+  <div class="obj" style="left:3cqw;top:49cqw;width:16cqw;height:15cqw">number blocks</div><div class="lab" style="left:11cqw;top:65cqw">Numbers<small>Liczby</small></div>
+  <div class="obj" style="left:21cqw;top:47cqw;width:16cqw;height:14cqw">paint table</div><div class="lab" style="left:29cqw;top:62cqw">Colours<small>Kolory</small></div>
+  <div class="obj" style="left:66cqw;top:20cqw;width:13cqw;height:14cqw">globe and book</div><div class="lab" style="left:72.5cqw;top:35cqw">Encyloekadia</div>
+  <div class="ink" style="left:82cqw;top:14cqw;width:15cqw;height:35.5cqw;border-radius:7cqw 7cqw 0 0;background:var(--sun)"></div><div class="obj" style="left:80.5cqw;top:49cqw;width:16cqw;height:14cqw">ball and boots</div><div class="lab" style="left:88.5cqw;top:64cqw">Football<small>Piłka nożna</small></div>
+  <div class="obj" style="left:62cqw;top:47cqw;width:15cqw;height:14cqw">magnifying glass</div><div class="lab" style="left:69.5cqw;top:62cqw">Find Leokadia<small>Znajdź Leokadię</small></div>
+</div><figcaption><b>Home: a real playroom</b>No more rows of tiles. Every section is a thing in the room that moves gently and reacts when tapped.</figcaption></figure>
+
+<figure><div class="pad"><img class="bg" src="pictures/farm.webp" alt="">
+  <div class="round ink home"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8v9h-6v-6H9v6H3z" fill="#f2594b" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="title ink">Let's count!<small>Liczymy!</small></div><div class="round ink say"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9z" fill="#5bb8e8" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 8q3 4 0 8M19 6q5 6 0 12" fill="none" stroke="#3b2a25" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+  <div id="cows"></div>
+  <div class="ink" style="left:50%;bottom:2.4cqw;translate:-50% 0;background:var(--cream);border-radius:5cqw;padding:.8cqw 3cqw 1cqw;font-size:5.6cqw;line-height:1.1;white-space:nowrap">3 <small style="font-size:3cqw;color:var(--plum)">three · trzy</small></div>
+</div><figcaption><b>Let's count: a sunny farmyard</b>One finished cow, placed by the app, so the number is always exactly right. Your voices count each one.</figcaption></figure>
+
+<figure><div class="pad"><img class="bg" src="pictures/farm.webp" alt="" style="object-position:70% 0">
+  <div class="round ink home"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8v9h-6v-6H9v6H3z" fill="#f2594b" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="title ink">Kick 7 goals!<small>Strzel siedem goli!</small></div>
+  <div style="left:19cqw;top:17cqw;width:62cqw;height:27cqw;border:1.5cqw solid #fff;border-bottom:0;outline:.3cqw solid var(--ink);background:repeating-linear-gradient(45deg,#fff9 0 .3cqw,#0000 .3cqw 2.4cqw),repeating-linear-gradient(-45deg,#fff9 0 .3cqw,#0000 .3cqw 2.4cqw)"></div>
+  <img src="pictures/stork.webp" alt="" style="height:25cqw;left:37cqw;top:21cqw">
+  <img src="pictures/leokadia.webp" alt="" style="height:29cqw;left:12cqw;top:43cqw">
+  <div class="shade" style="left:44cqw;top:68cqw;width:14cqw;height:3cqw"></div><div class="obj" style="left:44.5cqw;top:55cqw;width:13cqw;height:13cqw;border-radius:50%">leather ball</div>
+  <div class="obj" style="left:78cqw;top:46cqw;width:18cqw;height:12cqw">cheering animals</div>
+</div><figcaption><b>Football: flick to score</b>This game already works. Leokadia's football kit is being drawn, so she's in her raincoat here.</figcaption></figure>
+
+<figure><div class="pad" style="background:#dfeccb"><div class="ink" style="left:27cqw;top:20cqw;width:46cqw;height:42cqw;border-radius:5cqw;background:var(--cream)"></div>
+  <img src="pictures/cow.webp" alt="" style="height:32cqw;left:32cqw;top:23cqw">
+  <div class="round ink home"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8v9h-6v-6H9v6H3z" fill="#f2594b" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="title ink">Cow!<small>Krowa!</small></div>
+  <div class="obj" style="left:4cqw;top:29cqw;width:18cqw;height:22cqw;background:#fff">duck</div><div class="obj" style="left:78cqw;top:29cqw;width:18cqw;height:22cqw;background:#fff">owl</div>
+  <div class="lab ink" style="left:50cqw;top:64cqw;font-size:3.4cqw">Moo! · Muuu!</div>
+</div><figcaption><b>Animals and Vehicles</b>One big, unmistakable picture for each word on a calm background, with nothing to distract from it.</figcaption></figure>
+
+<figure><div class="pad" style="background:#ead9b8" id="find">
+  <div class="round ink home"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8v9h-6v-6H9v6H3z" fill="#f2594b" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="title ink">Find Leokadia!<small>Znajdź Leokadię!</small></div>
+  <div class="ink" style="left:3cqw;right:3cqw;bottom:-1cqw;height:17cqw;border-radius:4cqw 4cqw 0 0;background:var(--cream)"></div>
+  <div class="ink" style="left:50%;bottom:14.6cqw;translate:-50% 0;border-radius:3cqw 3cqw 0 0;background:var(--sun);padding:.6cqw 4cqw;font-size:3cqw">3/15</div>
+  <div class="obj done" style="left:6cqw;bottom:2cqw;width:12cqw;height:11cqw;border-style:solid"><img src="pictures/leokadia.webp" alt="" style="height:10cqw;position:static"></div>
+  <div class="obj done" style="left:20cqw;bottom:2cqw;width:12cqw;height:11cqw">pretzel ✓</div><div class="obj" style="left:34cqw;bottom:2cqw;width:12cqw;height:11cqw">dragon</div><div class="obj" style="left:48cqw;bottom:2cqw;width:12cqw;height:11cqw">pierogi</div><div class="obj" style="left:62cqw;bottom:2cqw;width:12cqw;height:11cqw">bison</div><div class="obj" style="left:76cqw;bottom:2cqw;width:12cqw;height:11cqw">flower crown</div>
+</div><figcaption><b>Find Leokadia: ten huge busy scenes</b>Each dashed box becomes a funny painted person, animal or market stall. More than 200 in each scene, with room to drag and zoom.</figcaption></figure>
+
+<figure><div class="pad" style="background:#8a5a3c"><div class="ink" style="left:4cqw;top:14cqw;width:46cqw;height:57cqw;border-radius:3cqw 0 0 3cqw;background:var(--cream)"></div><div class="ink" style="left:50cqw;top:14cqw;width:46cqw;height:57cqw;border-radius:0 3cqw 3cqw 0;background:var(--cream)"></div>
+  <div class="round ink home"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8v9h-6v-6H9v6H3z" fill="#f2594b" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="title ink">Poland<small>Polska</small></div>
+  <div class="ink" style="left:8cqw;top:19cqw;width:16cqw;height:10cqw;background:linear-gradient(#fff 50%,#dc143c 50%)"></div><div style="left:26cqw;top:19.5cqw;font-size:3.6cqw;line-height:1.1;white-space:nowrap">Cześć!<br><small style="font-size:2.4cqw;color:var(--plum)">Hello!</small></div>
+  <div class="obj" style="left:8cqw;top:32cqw;width:38cqw;height:26cqw;font-size:2.8cqw">large real photo or video</div>
+  <img src="pictures/leokadia.webp" alt="" style="height:22cqw;left:7cqw;top:50cqw">
+  <div style="left:24cqw;top:60cqw;width:22cqw;font-size:2.2cqw;line-height:1.2">Leokadia guides her through each page.</div>
+  <div id="tiles"></div>
+</div><figcaption><b>Encyloekadia: a big picture book of the world</b>A painted book on the outside, real photos, real animal sounds and short videos on the inside. It works without reading.</figcaption></figure>
+
+<figure><div class="pad" style="background:linear-gradient(#3d2f63,#7b5ea7 70%,#5d477f 70%)">
+  <div style="left:74cqw;top:7cqw;width:14cqw;height:14cqw;border-radius:50%;box-shadow:inset -4.4cqw 2cqw 0 #ffe9a8"></div>
+  <div style="left:15cqw;top:58cqw;width:70cqw;height:14cqw;border-radius:50%;background:#f2594b"></div>
+  <img src="pictures/bear.webp" alt="" style="height:32cqw;left:26cqw;top:33cqw"><div style="left:6cqw;top:9cqw;color:var(--cream);font-size:5cqw;line-height:1.1">Time for a little break<br><small style="font-size:3.4cqw;color:#ffe27a">Czas na małą przerwę</small></div>
+</div><figcaption><b>Break time</b>Calm evening colours. Leokadia will be asleep beside the bear. Only a grown-up can carry on.</figcaption></figure>
+
+<figure><div class="pad" style="background:#c98f5a"><div class="ink" style="left:6cqw;top:15cqw;width:88cqw;height:54cqw;border-radius:3cqw;background:var(--cream)"></div><div style="left:50cqw;top:15.5cqw;width:.4cqw;height:53cqw;background:#3b2a2540"></div>
+  <div class="round ink home"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8v9h-6v-6H9v6H3z" fill="#f2594b" stroke="#3b2a25" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div class="title ink">My stickers!<small>Moje naklejki!</small></div>
+  <div id="stickers"></div>
+</div><figcaption><b>Sticker book and rewards</b>32 painted stickers, football badges and a passport stamp for each country.</figcaption></figure>
+</div>
+
+<h2>Every other screen</h2>
+<div class="scroll"><table>
+<tr><th>Screen</th><th>New look</th></tr>
+<tr><td>Start and intro</td><td>Leokadia opens the playroom door, toys tumble in, the letters of her name land and she waves</td></tr>
+<tr><td>Find the number</td><td>Numbers carried by balloons at a funfair</td></tr>
+<tr><td>How many?</td><td>Things on a market stall counter</td></tr>
+<tr><td>Number train</td><td>Painted train with animal passengers, crossing a green valley</td></tr>
+<tr><td>Pop in order</td><td>Bubbles in an underwater world</td></tr>
+<tr><td>My face</td><td>One large painted face in a round mirror, with parts to tap</td></tr>
+<tr><td>Feeding time</td><td>Animals at a picnic table, each with a funny way of eating</td></tr>
+<tr><td>Big and small</td><td>The same painted animal at two clearly different sizes on a hill</td></tr>
+<tr><td>Colours</td><td>Balloons floating over a little town</td></tr>
+<tr><td>Shapes</td><td>A wooden toy workshop</td></tr>
+<tr><td>Memory pairs</td><td>Painted cards on a soft rug</td></tr>
+<tr><td>Finger painting</td><td>An artist's table with a big sheet of paper</td></tr>
+<tr><td>Who's this?</td><td>Your family photos in warm wooden frames. They stay on the device</td></tr>
+<tr><td>Grown-ups' corner</td><td>Calm and tidy, with very little decoration</td></tr>
+</table></div>
+</main>
+<script>
+const add=(id,html)=>{document.getElementById(id).outerHTML=html};
+add('cows',[[8,29],[37,26],[66,29],[22,46],[52,46]].map(([x,y],i)=>`<div class="shade" style="left:${x+2}cqw;top:${y+15}cqw;width:20cqw;height:2.6cqw"></div><img src="pictures/cow.webp" alt="" style="height:17cqw;left:${x}cqw;top:${y}cqw">${i<3?`<div class="ink" style="left:${x+17}cqw;top:${y-1}cqw;width:6cqw;height:6cqw;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:3.6cqw">${i+1}</div>`:''}`).join(''));
+let s='',n=0;const pics=['cow','fox','stork','can','bear'];
+for(let r=0;r<4;r++)for(let c=0;c<9;c++){const x=2+c*11+(r%2)*4,y=14+r*11,i=n++;if(x>90)continue;s+=i%4===1?`<img src="pictures/${pics[(i>>2)%5]}.webp" alt="" style="height:9cqw;max-width:11cqw;object-fit:contain;left:${x}cqw;top:${y}cqw">`:i===21?`<img src="pictures/leokadia.webp" alt="" style="height:10cqw;left:${x+2}cqw;top:${y-1}cqw">`:`<div class="obj" style="left:${x}cqw;top:${y}cqw;width:9cqw;height:9cqw"></div>`}
+document.getElementById('find').insertAdjacentHTML('afterbegin',s);
+add('tiles',['Places','Animals','Food','Music','Clothes','Children','Watch','Stamp'].map((t,i)=>`<div class="ink" style="left:${53.5+(i%2)*20.5}cqw;top:${18+(i>>1)*13}cqw;width:19cqw;height:11.6cqw;border-radius:2.4cqw;background:${['#5bb8e8','#6bbf59','#ffc83d','#f2594b'][(i*3+(i>>1))%4]};display:grid;place-items:center;font-size:3.1cqw">${t}</div>`).join(''));
+add('stickers',Array.from({length:16},(_,i)=>{const x=9+(i%4)*9.7+(i%8>3?0:0)+(i>7?43:0),y=20+Math.floor((i%8)/4)*23;const p=['cow','apple','fox','can','bear',null,null,null][i%8];return i<8&&p?`<img src="pictures/${p}.webp" alt="" style="left:${x}cqw;top:${y}cqw;width:9cqw;height:12cqw;object-fit:contain;filter:drop-shadow(0 0 .5cqw #fff) drop-shadow(0 .4cqw .4cqw #3b2a2560)">`:`<div class="obj" style="left:${x+.5}cqw;top:${y+2}cqw;width:8cqw;height:8cqw;border-radius:50%"></div>`}).join(''));
+</script>
+</body></html>
