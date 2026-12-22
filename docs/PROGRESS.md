@@ -149,7 +149,7 @@ Proposed shape:
 
 Tom asked why swimming and cooking were missing and wants them built without having to add anything. Everyday phrases and sentences are included too: Tom asked for them the same day, before the master brief set them aside. Details are in docs/LIBRARY_PLAN.md (Food, Kitchen, Phrases, Sentences, Swimming).
 
-- Swimming: a painted pool with Leokadia in a swimming costume and goggles. Kick to the flag, blow bubbles, dive for the coloured ring, float like a starfish, jump in and splash. Badges of our own design, not copied from any real swimming scheme. No losing, and no claim that it teaches real swimming or water safety.
+- Swimming: a painted pool with Leokadia in a yellow long-sleeved wetsuit, armbands and goggles. Kick to the flag, blow bubbles, dive for the coloured ring, float like a starfish, jump in and splash. Badges of our own design, not copied from any real swimming scheme. No losing, and no claim that it teaches real swimming or water safety.
 - Cooking: pick the ingredients on the picture card, drag them into the bowl, stir, roll, cut, bake, eat. Start with pancakes/naleśniki, pierogi, pizza, cake, sandwich, fruit salad and soup. A grown-up character handles the hot oven and sharp knife. Includes the Polish and English food tables.
 - Phrases and sentences: picture situations with a spoken phrase, then building a short sentence from picture tiles.
 - All three: English and Polish, levels up after 3 wins and back after 2 misses, stickers, new Polish to Marta.

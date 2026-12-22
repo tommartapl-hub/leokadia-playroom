@@ -1,0 +1,100 @@
+# Batch play-1: cooking and swimming (Tom, 22 Dec 2026), plus the new things in the playroom that open the new games.
+# The app draws every word, number, badge ring and progress mark. No knives in Leokadia's hands; Babcia Bear does the oven and the cutting.
+
+@ kind=scene tries=6 size=1360x1024
+cook/kitchen | A cosy farmhouse kitchen seen straight on: a wide empty pale wooden worktop across the bottom third, a shelf of plain bowls and jars, a window with herbs and a big cream oven at the right edge, nobody there
+cook/shop | A small village grocery shop seen straight on: a wide empty wooden counter across the bottom, plain wooden crates and empty shelves behind, a striped awning along the top, nobody there
+cook/table | A round wooden dinner table seen from slightly above with an empty red and white checked cloth, warm evening kitchen softly behind it, nobody there
+swim/pool | A bright indoor swimming pool seen from the front at water level: calm clear turquoise water across the lower two thirds, a pale tiled edge and big sunny windows behind, nobody there, no signs
+swim/under | Under the water in a clean turquoise swimming pool: pale tiles along the bottom, soft beams of light, wide and empty, nobody there
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+# Doors to the new games, standing in the playroom
+home/kitchen | A small wooden toy kitchen with a round oven door, a tap and two little pans hanging above it
+home/pool | A stripy beach bag with a rolled towel, orange armbands and blue swimming goggles spilling out
+home/letters | Three large wooden alphabet blocks with completely blank plain sides in red, yellow and blue, and a wooden toy train carrying a fourth blank block
+home/rocket | A chubby red and cream toy rocket standing on three yellow fins beside a cardboard box painted with stars
+home/music | A small wooden toy piano with a red drum and a pair of maracas on top
+home/stories | A big soft plum armchair with an open picture book with blank pages lying on it and a small lamp behind
+home/puzzles | A wooden jigsaw puzzle half finished on the floor, plain colourful pieces scattered round it
+home/calm | A cosy cream play tent with fairy lights, a soft cushion and a blanket inside
+home/phrases | Two hand puppets, a frog and a rabbit, leaning towards each other as if chatting
+
+# Kitchen things
+cook/bowl | One big empty cream mixing bowl with a blue stripe, seen from slightly above
+cook/spoon | One wooden mixing spoon standing upright
+cook/rolling-pin | One wooden rolling pin lying level
+cook/pan | One small black frying pan with a wooden handle, empty, seen from slightly above
+cook/pot | One big red cooking pot with two handles, empty, no lid, seen from slightly above
+cook/tray | One empty metal baking tray seen from slightly above
+cook/plate | One empty round cream plate with a thin red rim, seen from slightly above
+cook/board | One empty wooden chopping board seen from slightly above
+cook/basket | One empty wicker shopping basket with a red handle
+
+# Ingredients
+cook/flour | One plain paper bag of white flour, open at the top, with no writing
+cook/egg | One whole brown egg
+cook/milk | One glass bottle of milk with no label
+cook/butter | One yellow block of butter on a small dish
+cook/sugar | One small bowl heaped with white sugar
+cook/potato | One round brown potato
+cook/onion | One golden onion
+cook/twarog | One white crumbly block of farmer's cheese on a small plate
+cook/tomato | One ripe red tomato
+cook/grated-cheese | One small heap of grated yellow cheese
+cook/mushroom | One white mushroom with a brown top
+cook/basil | One small sprig of green basil
+cook/bread | Two slices of brown bread side by side
+cook/ham | Two folded slices of pink ham
+cook/cucumber | One whole green cucumber
+cook/lettuce | One curly green lettuce
+cook/strawberry | One ripe red strawberry with a green top
+cook/orange | One orange with a green leaf
+cook/grapes | One bunch of purple grapes
+cook/kiwi | One kiwi fruit cut in half, showing the green inside
+cook/pear | One yellow-green pear
+cook/beetroot | One purple beetroot with green leaves
+cook/chocolate | One bar of brown chocolate with no wrapper and no writing
+cook/dough | One smooth round ball of pale dough
+cook/dough-flat | One thin round sheet of pale rolled-out dough, seen from slightly above
+
+# Finished dishes
+cook/done-pancakes | Three thin rolled Polish pancakes on a plate with white cheese filling and strawberries on top
+cook/done-pierogi | A plate of seven half-moon pierogi dumplings with crimped edges and golden fried onions
+cook/done-pizza | One whole round pizza with tomato, melted cheese, mushrooms and basil
+cook/done-cake | One round chocolate cake with thick icing and strawberries on top, no candles, no writing
+cook/done-sandwich | One tall funny sandwich with ham, cheese, cucumber and lettuce sticking out
+cook/done-fruit-salad | One glass bowl of colourful fruit salad with strawberries, orange, kiwi and grapes
+cook/done-soup | One bowl of bright beetroot soup, deep pink-red, with small dumplings and a swirl of cream
+
+# Funny kitchen helpers
+cook/babcia-bear | A plump brown grandmother bear in a flowery headscarf, white apron and oven gloves, hands on hips, warm and proud, seen from the front | tries=8
+cook/babcia-tray | The plump brown grandmother bear in a flowery headscarf, white apron and big oven gloves, carrying a steaming baking tray, seen from the front | tries=8
+cook/hen | A shocked white hen sitting on an upside-down saucepan, one egg rolling away
+cook/mouse-cheese | A tiny grey mouse tiptoeing off with a wedge of cheese much bigger than itself
+cook/pig-flour | A pig in a tall chef's hat, completely covered in white flour and blinking
+
+# Swimming things
+swim/ring-red | One thick plain red diving ring | bg=pale green
+swim/ring-yellow | One thick plain yellow diving ring | bg=pale lilac
+swim/ring-blue | One thick plain blue diving ring | bg=pale pink
+swim/ring-green | One thick plain green diving ring | bg=pale lilac
+swim/float | One plain orange foam swimming float
+swim/flag | One plain red triangular flag on a floating white buoy
+swim/duck | One yellow rubber duck wearing tiny swimming goggles
+swim/hippo | A round grey hippo in a spotty swimming cap doing a graceful ballet pose, very serious | bg=pale pink
+swim/walrus | A walrus lifeguard with a whistle round its neck, a stripy towel over its shoulder and a big moustache, watching closely | bg=pale pink
+swim/cat | A ginger cat clinging to the top of a swimming ladder, determined not to get wet
+swim/frog | A green frog in tiny goggles on a diving board, doing stretches | bg=pale pink
+swim/fish | A small orange fish with its cheeks full of air, very surprised
+
+@ kind=thing tries=8 size=1024x1024 bg=pale lilac refs=leokadia.jpg
+# Leokadia the cook and the swimmer
+cook/leo-cook | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a white apron over a yellow jumper and a tall chef's hat, holding a wooden spoon up proudly, seen from the front from the waist up
+cook/leo-stir | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a white apron over a yellow jumper, stirring a big cream bowl with a wooden spoon, tongue poking out, flour on her nose, seen from the front from the waist up
+cook/leo-taste | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a white apron over a yellow jumper, tasting from a wooden spoon with her eyes closed in delight, seen from the front from the waist up
+swim/leo-ready | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow long-sleeved wetsuit down to her ankles, orange armbands and blue swimming goggles pushed up on her forehead, standing with hands on hips, seen from the front
+swim/leo-kick | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow long-sleeved wetsuit, orange armbands and blue swimming goggles, stretched out level holding an orange float in front with both hands, legs kicking, seen from the side
+swim/leo-star | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow long-sleeved wetsuit down to her ankles and orange armbands, floating like a starfish with arms and legs out, peaceful smile, seen from directly above
+swim/leo-jump | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow long-sleeved wetsuit down to her ankles, orange armbands and blue swimming goggles, jumping with knees tucked up and a huge excited grin
+swim/leo-bubbles | Head and shoulders of the same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow long-sleeved wetsuit and blue swimming goggles, cheeks puffed out ready to blow bubbles, seen from the front
