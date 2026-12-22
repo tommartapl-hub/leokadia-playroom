@@ -140,4 +140,7 @@ Proposed shape:
 - Levels go up after 3 wins and back after 2 misses. No timer, no losing. A letter sticker for each letter.
 - The app draws every letter (Fredoka, with Polish marks checked); pictures never contain letters.
 - Letter SOUNDS need real recordings by Tom (English) and Marta (Polish): a computer voice cannot be trusted with single sounds. Marta approves all Polish words and sounds.
+- From "Letters & sounds" in docs/LIBRARY_PLAN.md (approved by Tom earlier, set aside by the master brief), now included: Polish letter pairs (ch cz dz dź dż rz sz), matching capitals to small letters, first sounds, spelling short words.
+- Starting level: that plan says Leokadia already knows the whole alphabet, so start at letter sounds and first sounds, not at naming letters. Easier levels stay available.
+- The rest of docs/LIBRARY_PLAN.md is still set aside.
 - Build after Home and the existing games have their new look.
