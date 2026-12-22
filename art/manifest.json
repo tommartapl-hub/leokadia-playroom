@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "batch": "test-10",
+  "model": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "licence": "Apache-2.0",
+    "steps": 4,
+    "guidance": 1.0
+  },
+  "stylePrefix": "Hand-inked children's picture-book illustration, warm dark-brown outlines, soft gouache and watercolour texture, bright cheerful colours, rounded friendly shapes, gentle light from the top left, original character design.",
+  "pictures": [
+    {
+      "id": "test-leokadia-waving",
+      "kind": "character",
+      "prompt": "A cheerful cartoon little girl with big curious eyes, rosy cheeks and blonde hair in two bunches tied with red bows, wearing a yellow raincoat and red wellington boots, holding a small brown teddy bear under one arm. She is waving hello with her free hand, with a big happy smile. Seen from the front, whole body visible from bows to boots, with empty space all around her, on a plain flat pale blue background.",
+      "width": 1024, "height": 1024, "seed": 1001, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-stork-goalkeeper",
+      "kind": "character",
+      "prompt": "A clumsy white stork with black wing tips, a long orange beak and long thin orange legs, wearing big green goalkeeper gloves on its wings. It is wobbling on one leg and losing its balance, with a surprised, funny expression. Seen from the front, whole body visible, with empty space all around it, on a plain flat pale lilac background.",
+      "width": 1024, "height": 1024, "seed": 1002, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-fox-sandwich",
+      "kind": "character",
+      "prompt": "A hungry orange fox with a bushy white-tipped tail, tiptoeing away with a huge cheese sandwich held in its front paws, glancing sideways with a cheeky, greedy grin. Seen from the side, whole body visible, with empty space all around it, on a plain flat pale blue background.",
+      "width": 1024, "height": 1024, "seed": 1003, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-dragon-sneeze",
+      "kind": "character",
+      "prompt": "A tiny round green baby dragon with small wings and a cream tummy, in the middle of a big sneeze that puffs out a few golden sparks, eyes squeezed shut, a funny and sweet expression. Three-quarter view, whole body visible, with empty space all around it, on a plain flat pale pink background.",
+      "width": 1024, "height": 1024, "seed": 1004, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-bear-asleep",
+      "kind": "character",
+      "prompt": "A big fluffy brown bear fast asleep sitting up, leaning on a red pillow, mouth slightly open, one paw resting on its round tummy, peaceful and funny. Seen from the front, whole body visible, with empty space all around it, on a plain flat pale blue background.",
+      "width": 1024, "height": 1024, "seed": 1005, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-cow",
+      "kind": "animal",
+      "prompt": "One friendly black and white cow with a pink nose, standing still on four legs, chewing a daisy, with a calm happy expression. Seen from the side, whole body visible, with empty space all around it, on a plain flat pale yellow background.",
+      "width": 1024, "height": 1024, "seed": 1006, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-apple",
+      "kind": "object",
+      "prompt": "One shiny red apple with a short brown stem and a single green leaf. Seen from the front, the whole apple visible in the centre, with empty space all around it, on a plain flat pale blue background.",
+      "width": 1024, "height": 1024, "seed": 1007, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-find-pierogi-spill",
+      "kind": "find-group",
+      "prompt": "A small funny group of three villagers: a cook in a white apron tripping and tossing a tray of dumplings into the air, a man catching one dumpling on his hat, and a little dog leaping up to snatch another. Laughing and surprised faces, lively slapstick. Seen from a high, slightly tilted bird's-eye view, all whole bodies visible, with empty space all around the group, on a plain flat pale lilac background.",
+      "width": 1024, "height": 1024, "seed": 1008, "cutout": true, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-farmyard-background",
+      "kind": "background",
+      "prompt": "A wide sunny farmyard with a red barn on the far left, a wooden fence, rolling green hills and a few round trees in the distance, and a large calm open area of plain short grass filling the middle and the front. Peaceful and welcoming. Seen from the front at a child's eye level, under a soft pale blue sky with two small clouds.",
+      "width": 1360, "height": 1024, "seed": 1009, "cutout": false, "references": [], "status": "planned", "final": null
+    },
+    {
+      "id": "test-football-pitch-background",
+      "kind": "background",
+      "prompt": "A bright village football pitch with one large empty white goal and its net in the centre, leafy round trees and a small wooden stand behind it, and a wide calm area of green grass filling the front. Cheerful and inviting. Seen from the penalty spot, looking straight at the goal, under a clear pale blue sky.",
+      "width": 1360, "height": 1024, "seed": 1010, "cutout": false, "references": [], "status": "planned", "final": null
+    }
+  ]
+}

@@ -18,3 +18,6 @@ voice/**/__pycache__/
 # The family's own reference recordings are private: never commit them
 voice/refs/*
 !voice/refs/README.md
+
+# Large original pictures stay on this PC
+art/source/

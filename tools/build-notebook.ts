@@ -1,0 +1,80 @@
+// Builds tools/make-art.ipynb from tools/make_art.py and art/manifest.json.
+// Both are copied inside, so there is only one file to upload to Kaggle.
+// Run: node tools/build-notebook.ts
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const root = new URL('../', import.meta.url);
+const read = (path: string) => readFileSync(new URL(path, root), 'utf8').replace(/\r\n/g, '\n');
+const script = read('tools/make_art.py');
+const manifest = JSON.parse(read('art/manifest.json'));
+
+const ids = manifest.pictures.map((p: { id: string }) => p.id);
+if (new Set(ids).size !== ids.length) throw new Error('Two pictures share an id');
+for (const p of manifest.pictures) {
+  if (!/^[a-z0-9-]+$/.test(p.id)) throw new Error(`Bad id: ${p.id}`);
+  if (p.width % 16 || p.height % 16) throw new Error(`${p.id}: sizes must divide by 16`);
+}
+
+const lines = (text: string) => text.split(/(?<=\n)/);
+const code = (text: string) => ({ cell_type: 'code', execution_count: null, metadata: {}, outputs: [], source: lines(text) });
+const note = (text: string) => ({ cell_type: 'markdown', metadata: {}, source: lines(text) });
+
+const cells = [
+  note(`# Leokadia's Playroom: picture maker\n\nPicture list: **${manifest.batch}** (${ids.length} pictures)\n\nBefore running, check the settings panel: **Accelerator: GPU T4 x2** and **Internet: On**.`),
+  code(`# Time limits for this run, in hours. Drawing stops first, leaving time for cut-outs and packing.
+DRAW_HOURS = 6
+STOP_HOURS = 9
+
+import os, subprocess, sys, time
+os.chdir('/kaggle/working')
+start = time.time()
+os.environ.update(ART_DRAW_UNTIL=str(start + DRAW_HOURS * 3600), ART_STOP_AT=str(start + STOP_HOURS * 3600),
+                  ART_MANIFEST='/kaggle/working/manifest.json', PYTHONUNBUFFERED='1', HF_HUB_DISABLE_PROGRESS_BARS='1',
+                  HF_HUB_DISABLE_TELEMETRY='1', TOKENIZERS_PARALLELISM='false')
+
+def run(*command):
+    began = time.time()
+    with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as p:
+        for line in p.stdout:
+            print(line, end='')
+    if p.returncode:
+        raise RuntimeError(f'STOP: this step did not work ({" ".join(command[:4])}). Send Claude the messages above.')
+    print(f'Done in {time.time() - began:.0f}s')`),
+  code(`%%writefile /kaggle/working/make_art.py\n${script}`),
+  code(`%%writefile /kaggle/working/manifest.json\n${JSON.stringify(manifest, null, 1)}`),
+  note('## 1. Install the tools and check the graphics cards'),
+  code(`run(sys.executable, '-m', 'pip', 'install', '-q', 'diffusers==0.43.0', 'transformers==5.27.1', 'accelerate==1.16.0', 'huggingface-hub==2.8.0', 'virtualenv')
+# The background remover needs different versions of shared parts, so it lives in its own folder.
+run(sys.executable, '-m', 'virtualenv', '-q', '/tmp/cutout-env')
+run('/tmp/cutout-env/bin/python', '-m', 'pip', 'install', '-q', 'rembg[cpu]==2.0.88')
+run(sys.executable, 'make_art.py', 'check')`),
+  note('## 2. Read the descriptions'),
+  code(`run(sys.executable, 'make_art.py', 'encode')`),
+  note('## 3. Find the number format that works best on this card'),
+  code(`run(sys.executable, 'make_art.py', 'precision')`),
+  note('## 4. Draw, remove backgrounds and pack\n\nIf something goes wrong here, everything finished so far is still packed.'),
+  code(`try:
+    run(sys.executable, 'make_art.py', 'draw')
+finally:
+    try:
+        run('/tmp/cutout-env/bin/python', 'make_art.py', 'cutout')
+    finally:
+        run(sys.executable, 'make_art.py', 'pack')`),
+  code(`import glob
+from IPython.display import Image, display
+for sheet in sorted(glob.glob('/kaggle/working/art/contact-sheet-*.jpg'))[:5]:
+    display(Image(sheet))`),
+];
+
+const notebook = {
+  cells,
+  metadata: {
+    kernelspec: { display_name: 'Python 3', language: 'python', name: 'python3' },
+    language_info: { name: 'python' },
+    kaggle: { accelerator: 'nvidiaTeslaT4', isGpuEnabled: true, isInternetEnabled: true, language: 'python', sourceType: 'notebook' },
+  },
+  nbformat: 4,
+  nbformat_minor: 4,
+};
+writeFileSync(new URL('tools/make-art.ipynb', root), JSON.stringify(notebook, null, 1) + '\n');
+console.log(`tools/make-art.ipynb: ${ids.length} pictures, ${cells.length} cells`);

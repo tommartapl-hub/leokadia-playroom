@@ -6,8 +6,8 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 
 | Step | Work | Status |
 |---|---|---|
-| 1 | Save the brief, branch, PC check, screen list, picture estimate | Done, waiting for Tom's answer (STOP) |
-| 2 | Notebook, Kaggle steps, 10 test pictures | Not started |
+| 1 | Save the brief, branch, PC check, screen list, picture estimate | Approved by Tom, 22 December 2026 |
+| 2 | Notebook, Kaggle steps, 10 test pictures | In progress: notebook written and dry-run with a tiny stand-in model. Not yet run on Kaggle |
 | 3-12 | See section 16 of the brief | Not started |
 
 ## This PC (22 December 2026)
@@ -69,6 +69,10 @@ Allowing 2 to 3 attempts per finished picture: roughly 3,500 to 5,200 pictures t
 - Smallest button is now 64 px (the app currently guarantees 48 px). To be raised as each screen is rebuilt.
 - Polish waiting for Marta: `docs/FIND_POLISH_FOR_MARTA.md`.
 - Pushing to `main` publishes the live website automatically, so nothing is pushed to `main` until Tom says yes.
+
+- Rebuild the notebook after changing `art/manifest.json` or `tools/make_art.py`: `node tools/build-notebook.ts`.
+- Cut-outs use the BiRefNet model (MIT). Never use rembg's default model: it is not free for all uses.
+- The `visual-rebuild` branch was only created at the start of step 2, on this PC. It is not on GitHub.
 
 ## Privacy check of the public repository
 
