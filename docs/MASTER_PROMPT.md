@@ -1,6 +1,6 @@
 # LEOKADIA'S PLAYROOM: MASTER BUILD PROMPT
 
-This is the single source of truth. It replaces all earlier prompts about visuals, football, Find Leokadia, Encyloekadia and the iPad. Where it conflicts with docs/LIBRARY_PLAN.md, this file wins.
+This is the single source of truth. It replaces all earlier prompts about visuals, football, Find Leokadia, Encykleokadia and the iPad. Where it conflicts with docs/LIBRARY_PLAN.md, this file wins.
 
 ## CONTENTS
 1. What we are building
@@ -13,7 +13,7 @@ This is the single source of truth. It replaces all earlier prompts about visual
 8. Existing screens and games: new visuals
 9. New game: Football
 10. New section: Find Leokadia
-11. New section: Encyloekadia
+11. New section: Encykleokadia
 12. Sound, voice and language
 13. iPad behaviour and performance
 14. Quality checks
@@ -32,7 +32,7 @@ A premium English and Polish learning app for a very young child, used on an iPa
 | A. Visual rebuild | Replace every picture, scene, character and background in the existing app |
 | B. Football | New flick-to-score game with 5 levels |
 | C. Find Leokadia | New search-and-find section: 10 crowded scenes, 15 finds each |
-| D. Encyloekadia | New encyclopedia with an interactive world map, videos and sounds |
+| D. Encykleokadia | New encyclopedia with an interactive world map, videos and sounds |
 
 **What must survive:** all 15 existing games, English and Polish voices, voice recordings, family photos, sticker book, break timer, grown-ups' corner, backup, offline use and toddler-proof touch.
 
@@ -77,7 +77,7 @@ A premium English and Polish learning app for a very young child, used on an iPa
 | Fluent Emoji (already in the app) | https://github.com/microsoft/fluentui-emoji | Control icons: home, back, sound, hint, settings, star, tick | Characters or learning pictures |
 | OpenMoji | https://github.com/hfg-gmuend/openmoji | Country flags | Anything else |
 | Natural Earth | https://www.naturalearthdata.com | Country shapes for the map | Decoration |
-| Wikimedia Commons | https://commons.wikimedia.org | Real photos, videos and sounds in Encyloekadia | Games |
+| Wikimedia Commons | https://commons.wikimedia.org | Real photos, videos and sounds in Encykleokadia | Games |
 | NASA | https://images.nasa.gov | Real space photos and videos | Games |
 | GSAP (already in the app) | This project | Movement and animation | - |
 | Code | This project | Layout, text, letters, numbers, buttons, exact shapes, sparkles | Characters, scenes or illustrated objects |
@@ -201,7 +201,7 @@ First list every screen and every picture in it. Then rebuild all of them. The w
 | Screen | New visual idea |
 |---|---|
 | Start and intro | Leokadia opens the playroom door, toys tumble in, the letters of her name land, she waves. Keep the current timing and one-tap skip |
-| Home | A magical playroom. Each section is a real object: number blocks, picture-word shelf, paint table, family photo wall, football by the garden door, magnifying glass for Find Leokadia, globe for Encyloekadia. Each moves gently and reacts when tapped |
+| Home | A magical playroom. Each section is a real object: number blocks, picture-word shelf, paint table, family photo wall, football by the garden door, magnifying glass for Find Leokadia, globe for Encykleokadia. Each moves gently and reacts when tapped |
 | Let's count | Sunny farmyard with countable animals |
 | Find the number | Numbers carried by balloons at a funfair |
 | How many? | Objects on a market stall tray |
@@ -328,7 +328,7 @@ Each item appears exactly once as a findable item and is never fully covered. If
 
 ---
 
-## 11. NEW SECTION: ENCYLOEKADIA
+## 11. NEW SECTION: ENCYKLEOKADIA
 
 A picture encyclopedia: tap, look, listen, watch. It must work without reading. If a world map section already exists, keep what works and turn it into this. Do not make a second map.
 
@@ -413,7 +413,7 @@ Each item has a large real photo, its name, one short spoken sentence, and a "te
 - WebP pictures at the size needed for a Retina screen, no larger
 - Split big scenes into tiles of 1024 px or smaller. Group small pictures into sprite sheets.
 - Unload a section's pictures and videos when leaving it, so Safari does not run out of memory
-- First screen under 3 MB. All artwork under 300 MB. Encyloekadia media under 500 MB. No file over 50 MB.
+- First screen under 3 MB. All artwork under 300 MB. Encykleokadia media under 500 MB. No file over 50 MB.
 - The app currently saves everything for offline use on the first visit. Change this: save the core app first, then let me choose which big sections to download in the grown-ups' corner, showing size and progress.
 - New versions must replace old saved files properly and never interrupt a game.
 
@@ -439,7 +439,7 @@ Each item has a large real photo, its name, one short spoken sentence, and a "te
 
 **Check every Find Leokadia scene automatically:** all 15 items and Leokadia exist, can be tapped, are not fully covered, and are far enough from the edges.
 
-Keep the existing tests passing and add new ones for football, Find Leokadia and Encyloekadia. Test in WebKit, the engine Safari uses.
+Keep the existing tests passing and add new ones for football, Find Leokadia and Encykleokadia. Test in WebKit, the engine Safari uses.
 
 ---
 
@@ -451,7 +451,7 @@ Keep the existing tests passing and add new ones for football, Find Leokadia and
 - `art/source`: large originals, kept on this PC and out of the repository
 - `tools/make-art.ipynb`: picture-making notebook
 - `CREDITS.md`: every source and licence
-- Final pictures: follow the project's structure, in folders for characters, objects, backgrounds, football, find-leokadia, encyloekadia, rewards and ui
+- Final pictures: follow the project's structure, in folders for characters, objects, backgrounds, football, find-leokadia, encykleokadia, rewards and ui
 - Clear file names, such as `stork-goalkeeper-dive.webp`
 
 At the start of every new session, read this file and `docs/PROGRESS.md`, then continue from the next unfinished step.
@@ -473,8 +473,8 @@ At every STOP, show me the result and wait for my answer.
 | 7 | The other 14 existing games and all remaining screens. Send screenshots of each | **STOP** |
 | 8 | Find Leokadia: Poland only, at full crowd density | **STOP** |
 | 9 | Find Leokadia: the other nine scenes | **STOP** |
-| 10 | Encyloekadia: book, map and Poland only | **STOP** |
-| 11 | Encyloekadia: the other 11 countries, topic tabs and A-Z | **STOP** |
+| 10 | Encykleokadia: book, map and Poland only | **STOP** |
+| 11 | Encykleokadia: the other 11 countries, topic tabs and A-Z | **STOP** |
 | 12 | Full test, credits and iPad checklist. Publish only when I say yes | **STOP** |
 
 To let me try a step on the iPad before publishing, suggest a safe preview method and ask before setting it up.

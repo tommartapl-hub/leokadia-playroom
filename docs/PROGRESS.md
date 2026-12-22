@@ -60,7 +60,7 @@ Also in the app: Find Leokadia page menu and a playable Poland scene. Both were 
 | Existing screens | about 190 |
 | Football | about 30 |
 | Find Leokadia: 10 scenes x about 133 (40 groups, 40 singles, 30 props, 15 items, Leokadia, lookalikes, background layers) | about 1,330 |
-| Encyloekadia: book, map decorations, tabs, stamps, A-Z | about 120 |
+| Encykleokadia: book, map decorations, tabs, stamps, A-Z | about 120 |
 | **Total** | **about 1,730** |
 
 Allowing 2 to 3 attempts per finished picture: roughly 3,500 to 5,200 pictures to generate. GPU hours are not known until the 10 test pictures are timed in step 2.
@@ -84,7 +84,7 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 ## Decisions and notes
 
 - 22 Dec 2026: `docs/MASTER_PROMPT.md` replaces earlier plans, and wins over `docs/LIBRARY_PLAN.md`.
-- Section name is spelled "Encyloekadia", as in the brief.
+- 22 Dec 2026: Tom renamed the encyclopedia section to "Encykleokadia" (the brief first said "Encyloekadia").
 - In Poland, the item "white eagle flag" becomes "Polish flag" at step 8.
 - Smallest button is now 64 px (the app currently guarantees 48 px). To be raised as each screen is rebuilt.
 - Polish waiting for Marta: `docs/POLISH_FOR_MARTA.md` (rebuild with `node scripts/polish-for-marta.ts`.
@@ -94,7 +94,7 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 - Cut-outs use the BiRefNet model (MIT). Never use rembg's default model: it is not free for all uses.
 - The `visual-rebuild` branch was only created at the start of step 2, on this PC. It is not on GitHub.
 - 22 Dec 2026: Tom wants to wait for the whole build before publishing. Take the time to get it right; no early release.
-- 22 Dec 2026: quality bar for Encyloekadia, the part that matters most to Tom: as if Britannica (trustworthy, rich real media) and Tinybop (beautiful, explorable, tap-to-discover pictures) had made it, with our own spin. Original art and layouts only, nothing copied from either.
+- 22 Dec 2026: quality bar for Encykleokadia, the part that matters most to Tom: as if Britannica (trustworthy, rich real media) and Tinybop (beautiful, explorable, tap-to-discover pictures) had made it, with our own spin. Original art and layouts only, nothing copied from either.
 - 22 Dec 2026: Tom does not want to check pictures or stop after each step: "I can change what I dont like after so just proceed to build the entire project". This replaces the STOPs in section 16. Still kept: every picture is looked at before use, the live website changes only after Tom says yes, and Marta approves new Polish before it is recorded.
 - 22 Dec 2026: Tom picked Leokadia version C (cheeky, messy fringe, small sticking-out bunches) from the descriptions.
 
@@ -105,9 +105,23 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 
 ## Problems to settle later
 
-- Size: the brief allows up to 300 MB of artwork and 500 MB of Encyloekadia media. That is close to the usual 1 GB limit for a GitHub Pages site. Check the limits before step 10.
+- Size: the brief allows up to 300 MB of artwork and 500 MB of Encykleokadia media. That is close to the usual 1 GB limit for a GitHub Pages site. Check the limits before step 10.
 
 - Big picture batches are plain lists in `art/lists/<batch>.txt`. Build one with `node tools/build-notebook.ts <batch>`. Kaggle keeps the originals (`playroom-art-<batch>-originals.zip`); only the choosing sheets are downloaded.
 - Step 3 result: 72 of 72 made in 7 minutes of drawing (9.6 s each on one card). Stork try 1 is the stork reference; fox and bear references come from the test pictures. All 8 farmyard backgrounds had a rough white painted edge, so backgrounds are cropped by about 6% on each side.
 - Reference pictures live in `art/references` and travel inside the notebook.
 - 22 Dec 2026: Tom saw the design page (`docs/design/redesign.html`) and approved it ("brilliant"), including Home as a playroom whose objects are the buttons instead of tiles.
+
+## Added by Tom, 22 December 2026: space exploration game
+
+Tom asked for a space game with planets, stars and exploration, as well as the Find Leokadia moon base, either separate or inside Encykleokadia.
+Proposed shape (one space world, opened from a rocket on Home and from the Space tab in Encykleokadia, so nothing is built twice):
+
+- Leokadia flies a small rocket. Drag to steer, or tap a planet to fly there. No timer, no crashing, no losing.
+- Stops: the Sun (fly past), Mercury, Venus, Earth, the Moon, Mars, Jupiter, Saturn, Uranus, Neptune.
+- At each stop: land or fly around, a small funny thing to do, the name in both languages, one short spoken fact and a "tell me more" fact.
+- Real photos (public domain, checked) in the Encykleokadia pages; painted pictures in the game. Planet order and names must be right; sizes and distances are simplified.
+- Star pictures: join the numbered stars to make a shape. Numbers respect the grown-ups' maximum.
+- Reward: a planet stamp for each stop and a space sticker for visiting all.
+- New Polish goes to Marta before recording. Every fact gets a recorded source.
+- Build after Find Leokadia Poland, together with the Space tab.
