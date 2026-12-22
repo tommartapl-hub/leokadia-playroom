@@ -4,28 +4,28 @@
 .pitchbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 #football .bar,#football .progress,#football .foot{position:relative;z-index:6}
 #football .progress,#football .foot{pointer-events:none}
-.fans{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:0 1vmin}
-.fan{width:13vmin;height:15vmin;object-fit:contain;object-position:50% 100%;animation:fan 2.6s ease-in-out infinite;animation-delay:var(--d)}
-.party .fan{animation-duration:.42s}
+.pitch .fans{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:0 1vmin}
+.pitch .fan{width:13vmin;height:15vmin;object-fit:contain;object-position:50% 100%;animation:fan 2.6s ease-in-out infinite;animation-delay:var(--d)}
+.pitch.party .fan{animation-duration:.42s}
 @keyframes fan{50%{transform:translateY(-1.6vmin) rotate(3deg)}}
-.goalbox{position:absolute}
-.net{position:absolute;inset:0;width:100%;height:100%}
-.net.bulge{animation:bulge .6s var(--ease-out)}
+.pitch .goalbox{position:absolute}
+.pitch .net{position:absolute;inset:0;width:100%;height:100%}
+.pitch .net.bulge{animation:bulge .6s var(--ease-out)}
 @keyframes bulge{25%{transform:scale(1.045,1.06)}60%{transform:scale(.99)}}
-.disc{position:absolute;border-radius:50%;display:grid;place-items:center;color:#3b2a25;font-weight:700;
+.pitch .disc{position:absolute;border-radius:50%;display:grid;place-items:center;color:#3b2a25;font-weight:700;
   background:radial-gradient(circle,#fff6e5 0 36%,var(--c,#ffc83d) 37% 67%,#fff6e5 68% 73%,var(--c,#ffc83d) 74%);border:.5vmin solid #3b2a25;box-shadow:0 .8vmin 1.6vmin rgba(59,42,37,.25);animation:grow .4s var(--ease-pop) both}
-.disc[data-id^="c_"]{background:var(--c)}
-.stork,.leo,.extra{position:absolute;object-fit:contain;object-position:50% 100%}
-.stork{left:0;top:0;height:27vmin;width:27vmin}
-.leo{height:34vmin;width:30vmin;left:calc(50% - 40vmin);bottom:3vmin}
-.extra{height:17vmin;width:17vmin;transform:translate(-50%,-86%)}
+.pitch .disc[data-id^="c_"]{background:var(--c)}
+.pitch .stork,.pitch .leo,.pitch .extra{position:absolute;object-fit:contain;object-position:50% 100%}
+.pitch .stork{left:0;top:0;height:27vmin;width:27vmin}
+.pitch .leo{height:34vmin;width:30vmin;left:calc(50% - 40vmin);bottom:3vmin}
+.pitch .extra{height:17vmin;width:17vmin;transform:translate(-50%,-86%)}
 .pitch [hidden]{display:none}
-.ball,.ballshadow{position:absolute;left:0;top:0}
-.ball{z-index:3}
-.ball img{width:100%;height:100%}
-.ballshadow{height:3vmin;border-radius:50%;background:#3b2a2540;filter:blur(.4vmin)}
+.pitch .ball,.pitch .ballshadow{position:absolute;left:0;top:0}
+.pitch .ball{z-index:3}
+.pitch .ball img{width:100%;height:100%}
+.pitch .ballshadow{height:3vmin;border-radius:50%;background:#3b2a2540;filter:blur(.4vmin)}
 .pitch[data-phase="ready"] .ball img{filter:drop-shadow(0 0 1.4vmin #fff)}
-.scoreboard{position:absolute;z-index:4;left:50%;top:17vmin;transform:translateX(-50%);display:flex;gap:.8vmin;padding:1vmin 2vmin;background:#fff6e5;border:.5vmin solid #3b2a25;border-radius:3vmin}
-.scoreboard img{width:6.4vmin;height:6.4vmin;filter:grayscale(1) opacity(.25);transition:filter .3s,transform .4s var(--ease-pop)}
-.scoreboard img.lit{filter:none;transform:scale(1.12)}
-.medal{position:absolute;z-index:5;right:4vmin;bottom:4vmin;width:22vmin;animation:popin .6s var(--ease-pop)}
+.pitch .scoreboard{position:absolute;z-index:4;left:50%;top:17vmin;transform:translateX(-50%);display:flex;gap:.8vmin;padding:1vmin 2vmin;background:#fff6e5;border:.5vmin solid #3b2a25;border-radius:3vmin}
+.pitch .scoreboard img{width:6.4vmin;height:6.4vmin;filter:grayscale(1) opacity(.25);transition:filter .3s,transform .4s var(--ease-pop)}
+.pitch .scoreboard img.lit{filter:none;transform:scale(1.12)}
+.pitch .medal{position:absolute;z-index:5;right:4vmin;bottom:4vmin;width:22vmin;animation:popin .6s var(--ease-pop)}

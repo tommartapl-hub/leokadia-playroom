@@ -436,6 +436,78 @@ def cmd_pack():
     print(f"\nFINISHED. Download this file: {target.name} ({target.stat().st_size / 2**20:.0f} MB)")
 
 
+def cmd_finish():
+    """Turns the chosen tries into finished app pictures: cut out, trimmed, sized for the iPad, saved as WebP.
+
+    Works from the originals ZIP of an earlier run, attached to the notebook. manifest["picks"] lists them:
+    {"id", "try", "scene", "size"}. A scene keeps its background and loses its rough painted edge.
+    """
+    import io
+    from PIL import Image, ImageDraw
+    done = OUT / "finished"
+    done.mkdir(parents=True, exist_ok=True)
+    packs = [zipfile.ZipFile(f) for f in glob.glob(str(INPUT / "**" / "*-originals.zip"), recursive=True)]
+    where = {n: z for z in packs for n in z.namelist()}
+    session, notes = None, []
+    for p in manifest["picks"]:
+        target, name = done / f"{p['id']}.webp", f"raw/{p['id']}-t{p['try']:02d}.png"
+        if target.exists():
+            continue
+        if time.time() > STOP_AT:
+            print("Time is nearly up, stopping cleanly")
+            break
+        if name not in where:
+            notes.append({"id": p["id"], "problem": f"{name} is not in the attached originals"})
+            continue
+        img = Image.open(io.BytesIO(where[name].read(name))).convert("RGB")
+        note = {"id": p["id"], "try": p["try"]}
+        if p.get("scene"):
+            dx, dy = round(img.width * 0.055), round(img.height * 0.055)
+            out = img.crop((dx, dy, img.width - dx, img.height - dy))
+        else:
+            if session is None:
+                from rembg import new_session
+                session = new_session(CUTOUT_MODEL)
+            from rembg import remove
+            cut = remove(img, session=session)
+            # Drop the faint haze a cut-out leaves behind, then trim the empty space.
+            alpha = cut.getchannel("A").point(lambda a: 0 if a < 24 else min(255, round((a - 24) * 255 / 215)))
+            cut.putalpha(alpha)
+            box = alpha.point(lambda a: 255 if a > 40 else 0).getbbox()
+            if not box:
+                notes.append({**note, "problem": "nothing left after cutting out"})
+                continue
+            note["touchesEdge"] = box[0] == 0 or box[1] == 0 or box[2] == cut.width or box[3] == cut.height
+            note["share"] = round(alpha.histogram()[255] / (cut.width * cut.height), 3)
+            out = cut.crop((max(0, box[0] - 4), max(0, box[1] - 4), min(cut.width, box[2] + 4), min(cut.height, box[3] + 4)))
+        out.thumbnail((p["size"], p["size"]), Image.LANCZOS)
+        part = target.with_suffix(".part")
+        out.save(part, "WEBP", quality=84, method=6)
+        part.replace(target)
+        notes.append({**note, "width": out.width, "height": out.height, "kB": round(target.stat().st_size / 1024)})
+        print(f"{p['id']}: {out.width}x{out.height}, {notes[-1]['kB']} kB", flush=True)
+    write_json(OUT / "finish-report.json", notes)
+    # Checking sheets: every cut-out on a light and on a dark background.
+    files, size, across, rows = sorted(done.glob("*.webp")), 230, 4, 6
+    for start in range(0, len(files), across * rows):
+        sheet = Image.new("RGB", (size * 2 * across, (size + 18) * rows), "white")
+        pen = ImageDraw.Draw(sheet)
+        for n, f in enumerate(files[start:start + across * rows]):
+            left, top = n % across * size * 2, n // across * (size + 18)
+            pen.text((left + 4, top + 3), f.stem, fill="black")
+            pic = Image.open(f).convert("RGBA")
+            pic.thumbnail((size - 6, size - 6))
+            for col, colour in enumerate(("#FFF6E5", "#3B2A25")):
+                tile = Image.new("RGB", (size, size), colour)
+                tile.paste(pic, ((size - pic.width) // 2, (size - pic.height) // 2), pic)
+                sheet.paste(tile, (left + col * size, top + 18))
+        sheet.save(OUT / f"finish-sheet-{start // (across * rows) + 1:02d}.jpg", quality=88)
+    target = PACK_TO / f"playroom-finished-{manifest['batch']}.zip"
+    zip_up(target, sorted(done.glob("*.webp")) + sorted(OUT.glob("finish-*")))
+    wrong = [n for n in notes if n.get("problem")]
+    print(f"\nFINISHED: {len(files)} pictures, {len(wrong)} problems {wrong[:10]}. Download {target.name}")
+
+
 if __name__ == "__main__":
     {"check": cmd_check, "encode": cmd_encode, "precision": cmd_precision, "draw": cmd_draw,
-     "cutout": cmd_cutout, "pack": cmd_pack}[sys.argv[1]]()
+     "cutout": cmd_cutout, "pack": cmd_pack, "finish": cmd_finish}[sys.argv[1]]()

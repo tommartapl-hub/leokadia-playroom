@@ -9,7 +9,8 @@ for (const [path, url] of Object.entries(urls)) ART[path.split('/').pop()!.repla
 
 /** A small picture by its emoji code, or a painted one by name ('football/tile'). */
 export const art = (code: string) => ART[code] || pic(code);
-export const img = (code: string, cls = '') => `<img alt="" draggable="false" class="${cls}" src="${art(code)}">`;
+/** Nothing at all, rather than a broken picture, while a painted one is still being made. */
+export const img = (code: string, cls = '') => !art(code) ? '' : `<img alt="" draggable="false" class="${cls}" src="${art(code)}">`;
 export const hasArt = (code: string) => code in ART;
 
 /* Decoded images are kept here so the browser never drops them from memory before first use. */
