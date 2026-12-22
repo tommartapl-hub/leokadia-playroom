@@ -155,4 +155,16 @@ Tom asked why swimming and cooking were missing and wants them built without hav
 - All three: English and Polish, levels up after 3 wins and back after 2 misses, stickers, new Polish to Marta.
 - Home needs a place for each: pool bag (swimming), toy kitchen (cooking), alphabet blocks, rocket. Lay the room out for all of them from the start.
 - Build order after Poland: Home and existing games, cooking, swimming, alphabet, space, phrases; Encykleokadia and the other Find Leokadia scenes run alongside as pictures and media are ready.
-- Not in this build unless Tom asks: music, stories, puzzles, calm corner.
+- Music, stories, puzzles and the calm corner: added by Tom the same day, see below.
+
+## Added by Tom, 22 December 2026: music, stories, puzzles, calm corner
+
+Tom: "absoloutley add them". Details are in docs/LIBRARY_PLAN.md (Music, Stories, Thinking, Calm corner).
+
+- Music: 12 instruments to tap, copy the rhythm, fast/slow and loud/quiet, free play on keyboard and drums. Instrument sounds are freely licensed real recordings, or made by the app and never described as real. Songs: original or clearly public domain only.
+- Stories: 8 to 10 short original picture stories in both languages, starring Leokadia, the stork, the fox and the bear, with a tap-to-answer question on each page.
+- Puzzles: jigsaws (4, 6, 9, 12 pieces, cut by the app from our own paintings), simple mazes, shadows, patterns, odd one out, what's missing, what happens next.
+- Calm corner: breathing bubble, slow starry sky, lullaby, gentle rain. Dim colours, no rewards, no levels.
+- Home: a music box, a story chair, a jigsaw on the floor, a cosy tent. The room now holds many things, so make it wider than the screen, to slide gently left and right, with every object at least 64 px.
+- Order: after phrases: puzzles (they reuse finished art), music, calm corner, stories.
+- With these, every section of docs/LIBRARY_PLAN.md that Tom approved has a place in the build, except the extra number, word and colour games listed there. Look at those when the existing games get their new look.
