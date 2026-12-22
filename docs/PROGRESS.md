@@ -7,7 +7,7 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 | Step | Work | Status |
 |---|---|---|
 | 1 | Save the brief, branch, PC check, screen list, picture estimate | Approved by Tom, 22 December 2026 |
-| 2 | Notebook, Kaggle steps, 10 test pictures | In progress: notebook written and dry-run with a tiny stand-in model. Not yet run on Kaggle |
+| 2 | Notebook, Kaggle steps, 10 test pictures | Done, waiting for Tom's answer (STOP) |
 | 3-12 | See section 16 of the brief | Not started |
 
 ## This PC (22 December 2026)
@@ -61,6 +61,22 @@ Also in the app: Find Leokadia page menu and a playable Poland scene. Both were 
 
 Allowing 2 to 3 attempts per finished picture: roughly 3,500 to 5,200 pictures to generate. GPU hours are not known until the 10 test pictures are timed in step 2.
 
+## Step 2 results (22 December 2026)
+
+Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfloat16) and `art/source/test-10-fast` (fast setting, float16).
+
+| | Slow | Fast |
+|---|---|---|
+| Seconds per picture, one card | 71 | 9 (13 for wide backgrounds) |
+| Made | 8 of 10 (backgrounds ran out of memory) | 10 of 10 |
+| Cut-out, on the processor | 27 | 25 |
+
+- Fast set, usable as drawn: Leokadia, bear, apple, fox (holds cheese, not a sandwich). Rejected: stork (legs, gloves), dragon (two tails, no arms), cow (extra tail stub, signature-like mark), pierogi group (man has a tail, cook wears two hats), both backgrounds (white ragged border; tiny fake writing under the goal).
+- The slow stork, dragon and cow had better bodies. One try each is too few to say whether the fast setting makes more mistakes, but it gives about 7 tries in the time of one.
+- Estimate at 3 to 4 tries per finished picture: 5,200 to 6,900 pictures, about 7 to 10 GPU hours on two cards, plus about 8 minutes of setup per session. Free allowance: 30 hours a week. Tiny sample, so check again after step 3.
+- Cut-outs: only for approved pictures, in a session without a graphics card. About 10 to 12 hours in total.
+- The queue took 30 to 40 minutes each time, so send large batches.
+- For later prompts: ask for scenes painted right to all four edges; draw the goal and net separately; state limbs and tail plainly; make crowd people and animals one at a time and group them in code.
 ## Decisions and notes
 
 - 22 Dec 2026: `docs/MASTER_PROMPT.md` replaces earlier plans, and wins over `docs/LIBRARY_PLAN.md`.

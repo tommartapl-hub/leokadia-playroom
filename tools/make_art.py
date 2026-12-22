@@ -184,7 +184,7 @@ def cmd_precision():
     import torch
     choice = OUT / "tests" / "precision.json"
     if MODEL.get("precision"):
-        # Settled by eye on 22 Dec 2026: float16 looks as good, is 7 times faster and needs less memory.
+        # Chosen 22 Dec 2026: float16 has the same style, is 7 times faster and needs less memory. See docs/PROGRESS.md.
         write_json(choice, {"chosen": MODEL["precision"]})
         return print("Using", MODEL["precision"], "as set in the picture list")
     todo = pending()
