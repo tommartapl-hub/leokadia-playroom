@@ -1,10 +1,11 @@
 // Builds tools/finish-art.ipynb: cuts out and sizes the tries chosen in art/picks/<batch>.txt.
-// Run: node tools/build-finish.ts <batch>      On Kaggle: attach the drawing notebook's output, no graphics card needed.
+// Run: node tools/build-finish.ts <batch> <version>    Version = the drawing notebook's run that made this batch. No graphics card needed.
 // Picks file, one per line:  folder/name  try  [longest side in pixels]
 import { readFileSync, writeFileSync } from 'node:fs';
 import { readLists } from './picture-lists.ts';
 
-const root = new URL('../', import.meta.url), batch = process.argv[2];
+const root = new URL('../', import.meta.url), batch = process.argv[2], version = +process.argv[3];
+if (!batch || !(version >= 1)) throw new Error('Say which batch, and which version of the drawing notebook made it');
 const read = (path: string) => readFileSync(new URL(path, root), 'utf8').replace(/\r\n/g, '\n');
 const known = new Map(readLists().map((p) => [p.id, p]));
 const SIZE: Record<string, number> = { thing: 640, crowd: 420, scene: 1600 };
@@ -22,8 +23,11 @@ const notebook = {
     code(`%%writefile /kaggle/working/make_art.py\n${read('tools/make_art.py')}`),
     code(`%%writefile /kaggle/working/manifest.json\n${JSON.stringify({ batch, model: {}, stylePrefix: '', pictures: [], picks }, null, 1)}`),
     code(`import os, subprocess, sys, time
+import kagglehub
+found = kagglehub.notebook_output_download('tmgoods/playroom-art-test-10/versions/${version}')
+assert os.path.exists(f'{found}/playroom-art-${batch}-originals.zip'), os.listdir(found)
 os.chdir('/kaggle/working')
-os.environ.update(ART_OUT='/tmp/art', ART_PACK_TO='/kaggle/working', ART_MANIFEST='/kaggle/working/manifest.json', ART_STOP_AT=str(time.time() + 10 * 3600), PYTHONUNBUFFERED='1')
+os.environ.update(ART_INPUT=found, ART_OUT='/tmp/art', ART_PACK_TO='/kaggle/working', ART_MANIFEST='/kaggle/working/manifest.json', ART_STOP_AT=str(time.time() + 10 * 3600), PYTHONUNBUFFERED='1')
 for command in ([sys.executable, '-m', 'pip', 'install', '-q', 'virtualenv'], [sys.executable, '-m', 'virtualenv', '-q', '/tmp/cutout-env'],
                 ['/tmp/cutout-env/bin/python', '-m', 'pip', 'install', '-q', 'rembg[cpu]==2.0.88'], ['/tmp/cutout-env/bin/python', 'make_art.py', 'finish']):
     subprocess.run(command, check=True)`),

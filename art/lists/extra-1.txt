@@ -1,0 +1,67 @@
+# Batch extra-1: pictures to redraw from main-1, surprise eggs and their 24 toys, and Leokadia's extra moving poses.
+# Eggs and toys are our own design: no real brand's name, colours or look. The app adds every word, and the click-together joins.
+
+@ kind=thing tries=8 size=1024x1024 bg=pale blue
+# Redrawn. The ball must be a football for football, not rugby
+redo/football-tile | One perfectly round ball, like a globe, made of brown leather panels in the old-fashioned soccer style with no laces, resting on bright green grass beside a small pair of red football boots
+redo/home-football | One perfectly round ball, like a globe, made of brown leather panels in the old-fashioned soccer style with no laces, beside a pair of red boots and a small watering can
+redo/medal-bronze | One round copper-brown bronze medal with a raised picture of a round soccer ball on it, hanging from a red ribbon
+redo/crowd-cat | A stripy ginger cat standing up on two legs, wearing a blue knitted scarf, mouth wide open in a happy cheer, both front paws raised in the air, one tail, seen from the front | bg=pale pink
+redo/pig | A round pink pig standing on four short legs, one curly tail, a few brown mud splashes on its tummy, very happy, seen from the side with its head turned to the front | bg=pale green
+redo/crayon | One thick white wax crayon standing upright with a clear cone-shaped pointed tip at the top and a white paper wrapper with two thin grey bands, seen from the front | bg=pale green
+
+@ kind=scene tries=8 size=1360x1024
+redo/find-funfair | A small cheerful evening funfair with striped tents, a little big wheel and strings of warm lamps, all low down along the very bottom edge, under one huge empty soft peach and sky blue sky with nothing in it
+redo/howmany-market | One very large bare wooden counter top seen from the front filling the lower two thirds of the picture, completely empty, under a red and cream striped awning along the top edge, wooden posts at both sides
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue
+# The eggs. Foil patterns are ours: folk flowers, stripes, stars, dots
+egg/foil-flowers | One large upright egg wrapped in shiny crinkled plum-coloured foil with a pattern of simple cream folk flowers, seen from the front
+egg/foil-stripes | One large upright egg wrapped in shiny crinkled teal foil with wide cream zigzag stripes, seen from the front | bg=pale pink
+egg/foil-stars | One large upright egg wrapped in shiny crinkled midnight blue foil with a pattern of gold stars, seen from the front | bg=pale pink
+egg/foil-dots | One large upright egg wrapped in shiny crinkled leaf green foil with big yellow dots, seen from the front | bg=pale pink
+egg/chocolate | One large upright smooth milk chocolate egg, unwrapped, glossy, seen from the front
+egg/cracked | One large upright milk chocolate egg with one zigzag crack all the way round its middle, seen from the front
+egg/half-top | The top half of a broken hollow chocolate egg, zigzag edge at the bottom, creamy white inside
+egg/half-bottom | The bottom half of a broken hollow chocolate egg like a little cup, zigzag edge at the top, creamy white inside
+egg/capsule | One small upright toy capsule in plain turquoise plastic shaped like a stubby barrel with rounded ends and a seam round the middle | bg=pale pink
+egg/foil-scrap | One crumpled scrap of shiny plum-coloured foil
+egg/basket | One round wicker basket lined with straw, empty, seen from slightly above
+egg/shelf | One long low empty wooden toy shelf with three wide shelves, painted cream with small folk flowers on the ends, seen straight on
+
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+# Farm toys
+toy/cow | One small chunky toy cow made of smooth painted plastic, white with brown patches, standing on four little green wheels
+toy/pig | One small chunky toy pig made of smooth painted plastic, pink, sitting in a red bathtub on wheels | bg=pale green
+toy/hen | One small chunky toy hen made of smooth painted plastic, white, sitting on a round yellow spinning top | bg=pale pink
+toy/sheep | One small chunky toy sheep made of smooth painted plastic, cream and curly, riding a purple scooter | bg=pale pink
+toy/tractor | One small chunky toy tractor made of smooth painted plastic, red with big yellow wheels, a tiny mouse driving
+toy/horse | One small chunky toy horse made of smooth painted plastic, brown, on a curved green rocker | bg=pale pink
+# Space toys
+toy/rocket | One small chunky toy rocket made of smooth painted plastic, orange and cream, with three stubby fins
+toy/astronaut-bear | One small chunky toy bear made of smooth painted plastic, wearing a white space suit and a round clear helmet | bg=pale pink
+toy/alien | One small chunky toy alien made of smooth painted plastic, green and round with three eyes on stalks, a big friendly smile, sitting in a purple flying saucer | bg=pale pink
+toy/moon | One small chunky toy crescent moon made of smooth painted plastic, yellow, with a sleepy face and a striped nightcap
+toy/rover | One small chunky toy moon buggy made of smooth painted plastic, silver and orange with six fat wheels | bg=pale pink
+toy/planet | One small chunky toy planet made of smooth painted plastic, orange and pink stripes with a wide teal ring round it and a smiling face
+# Sea toys
+toy/whale | One small chunky toy whale made of smooth painted plastic, blue, with a little yellow umbrella coming out of its blowhole | bg=pale pink
+toy/octopus | One small chunky toy octopus made of smooth painted plastic, purple, wearing eight tiny red boots
+toy/crab | One small chunky toy crab made of smooth painted plastic, red, holding two tiny drumsticks in its claws
+toy/submarine | One small chunky toy submarine made of smooth painted plastic, yellow with round windows and a red propeller | bg=pale pink
+toy/turtle | One small chunky toy turtle made of smooth painted plastic, green, with a tiny striped sail on its shell | bg=pale pink
+toy/penguin | One small chunky toy penguin made of smooth painted plastic, black and white, on an orange surfboard | bg=pale pink
+# Kitchen toys
+toy/teapot | One small chunky toy teapot made of smooth painted plastic, blue with a smiling face and two little walking feet | bg=pale pink
+toy/toaster | One small chunky toy toaster made of smooth painted plastic, red, with two smiling slices of toast popping up
+toy/pierog | One small chunky toy half-moon dumpling with crimped edges made of smooth painted plastic, cream, with a happy face, wearing a tall white chef's hat
+toy/spoon | One small chunky toy wooden spoon with a happy face, a red bow tie and little arms and legs, dancing
+toy/pan-frog | One small chunky toy frog made of smooth painted plastic, green, sitting in a little orange frying pan with wheels | bg=pale pink
+toy/cupcake | One small chunky toy cupcake made of smooth painted plastic, pink icing and a cherry, spinning on a teal base
+
+@ kind=thing tries=8 size=1024x1024 bg=pale blue refs=leokadia.jpg
+# So she can blink and walk
+leokadia/front-blink | Exactly the same picture as the reference: the same little girl in the same pose, same face, blonde bunches, red bows, yellow raincoat and red wellies, hugging the same teddy, but with both eyes gently closed
+leokadia/walk-a | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, walking to the right seen from the side, her left leg stepping far forward and her right leg stretched behind
+leokadia/walk-b | The same little girl as in the reference picture, same face, blonde bunches, red bows, yellow raincoat and red wellies, walking to the right seen from the side, both legs close together as they pass, one foot lifted a little
+leokadia/unwrap | The same little girl as in the reference picture, same face, blonde bunches, red bows and yellow raincoat, looking down with a delighted open-mouthed gasp, both hands held up to her cheeks, seen from the front from the waist up
