@@ -125,3 +125,19 @@ Proposed shape (one space world, opened from a rocket on Home and from the Space
 - Reward: a planet stamp for each stop and a space sticker for visiting all.
 - New Polish goes to Marta before recording. Every fact gets a recorded source.
 - Build after Find Leokadia Poland, together with the Space tab.
+
+## Added by Tom, 22 December 2026: alphabet game
+
+Tom noticed there was no alphabet game and asked for one. The picture A-Z in Encykleokadia stays; this is a separate game, opened from alphabet blocks on Home.
+Proposed shape:
+
+- Two alphabets, never mixed: English (26 letters) and Polish (32 letters: a ą b c ć d e ę f g h i j k l ł m n ń o ó p r s ś t u w y z ź ż).
+- Meet the letter: a big letter, its sound, and a funny picture for it. Polish letters that rarely or never start a word (ą, ę, ń, y) use a word with the letter inside it.
+- Find the letter: hear it, tap it. Choices grow from 2 to 6. Look-alikes (b/d, l/ł) only at the top level.
+- What does it start with?: match a picture to its letter.
+- Trace the letter: follow the dots with a finger. Very forgiving.
+- Build the word: drag letters into place, starting with her name, L-E-O-K-A-D-I-A.
+- Levels go up after 3 wins and back after 2 misses. No timer, no losing. A letter sticker for each letter.
+- The app draws every letter (Fredoka, with Polish marks checked); pictures never contain letters.
+- Letter SOUNDS need real recordings by Tom (English) and Marta (Polish): a computer voice cannot be trusted with single sounds. Marta approves all Polish words and sounds.
+- Build after Home and the existing games have their new look.
