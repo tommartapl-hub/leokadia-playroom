@@ -1,0 +1,55 @@
+# Batch space-1: the space exploration game (Tom, 22 Dec 2026).
+# The app draws the numbered stars, the join-up lines, the flames and every word. Planet order comes from the app, never from a picture.
+
+@ kind=scene tries=6 size=1360x1024
+space/sky | A deep plum and dark blue night sky full of small soft watercolour stars and a faint milky band of light, calm and mostly empty, no planets, no moon
+space/sky-warm | A dark night sky with a big soft pink and golden cloud of glowing space dust in one corner and tiny stars, calm and mostly empty, no planets
+space/launch | A grassy hill at dusk with a small wooden launch platform in the middle, a ladder and a few friendly lamps, wide empty evening sky above, nobody there, no rocket
+space/ground-moon | Standing on the Moon: pale grey dusty ground with round craters across the bottom third, black starry sky above, nobody there, wide and empty
+space/ground-mars | Standing on Mars: rusty red sand and rounded rocks across the bottom third, a dusty butterscotch sky above, nobody there, wide and empty
+space/ground-mercury | Standing on Mercury: dark grey cratered rock across the bottom third, black sky with a very large bright sun, nobody there, wide and empty
+space/ground-venus | Standing on Venus: flat cracked orange-brown rock across the bottom third, thick yellow clouds filling the sky, nobody there, wide and empty
+
+@ kind=thing tries=5 size=1024x1024 bg=pale lilac
+# The Sun, the Moon and the planets: clear and true to life, no faces
+space/sun | The Sun as one large glowing ball of golden yellow and orange with small soft flames curling at its edge, no face | bg=pale blue
+space/mercury | The planet Mercury as one round ball, grey-brown and covered in many small craters, no face
+space/venus | The planet Venus as one round ball wrapped in smooth swirling creamy yellow clouds, no face
+space/earth | The planet Earth as one round ball with blue oceans, green and brown land and white swirling clouds, no face
+space/moon | The full Moon as one round ball, pale grey with darker grey patches and round craters, no face
+space/mars | The planet Mars as one round ball, rusty red-orange with darker patches and a small white ice cap at the top, no face
+space/jupiter | The planet Jupiter as one round ball with wide cream, orange and brown stripes and one large red oval storm, no rings, no face
+space/saturn | The planet Saturn as one round pale golden ball with wide flat rings tilted around it, no face
+space/uranus | The planet Uranus as one round smooth pale blue-green ball, very plain, no face
+space/neptune | The planet Neptune as one round smooth blue ball with a few thin white wisps of cloud, no face
+# The rocket and useful things
+space/rocket | A small chubby red and cream toy-like rocket with one large round empty window and three yellow fins, pointing straight up, no flames, no writing | tries=8
+space/rocket-side | A small chubby red and cream toy-like rocket with one large round empty window and three yellow fins, lying level and pointing to the right, seen from the side, no flames, no writing | tries=8
+space/tile | A small chubby red rocket flying up past a golden planet with rings, with a curl of white smoke behind it | tries=8
+space/buggy | A funny little moon buggy with four big wire wheels and one seat, empty, seen from the side
+space/telescope | A brass telescope on a wooden tripod, pointing up to the right
+space/comet | A comet with an icy white head and a long soft pale blue tail, flying to the left | bg=pale pink
+space/satellite | A small friendly satellite with two blue solar panels and one round dish
+space/star | One plump golden five-pointed star with softly rounded points, no face
+# Something funny at every stop
+space/marshmallow | A long stick with one giant marshmallow toasted golden brown, slightly melting
+space/sunhat | A brown bear with big dark sunglasses, a huge straw sunhat and a dollop of sun cream on its nose, sitting in a deckchair
+space/egg | A frying pan with one sunny-side-up fried egg, steam rising
+space/dog | A small sandy astronaut dog in a white space suit with a round clear helmet, leaping slowly upwards with its ears floating
+space/alien | A small round green alien with three wobbly eyes and a very polite smile, waving with four short arms
+space/alien-hide | A small round green alien with three wobbly eyes peeping out of a grey crater, only its eyes and top showing
+space/robot | A dusty little robot explorer with six wheels and a long neck with two camera eyes, holding a sandcastle bucket
+space/cow | A black and white cow in a round clear space helmet floating upside down, completely calm, a daisy in its mouth
+space/duck | A yellow duck in a round clear space helmet sliding along on its tummy, delighted
+space/hoop | A pig balancing with a glowing golden hoop spinning round its middle, very proud
+space/umbrella | A hedgehog clinging to an inside-out red umbrella, blown sideways by a strong wind
+space/penguin | A penguin in a stripy scarf lying on its side on a block of ice, completely relaxed
+space/sock | One stripy sock floating by itself
+
+@ kind=thing tries=8 size=1024x1024 bg=pale blue refs=leokadia.jpg
+# Leokadia the pilot
+space/leo-pilot | Head and shoulders of the same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a round clear space helmet and a yellow space suit, big excited smile, seen from the front
+space/leo-float | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow space suit, red boots and a round clear space helmet, floating weightless with arms and legs spread out, giggling, her teddy floating beside her
+space/leo-stand | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow space suit, red boots and a round clear space helmet, standing and waving with one hand, teddy under the other arm, seen from the front
+space/leo-jump | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow space suit, red boots and a round clear space helmet, bouncing very high with knees bent and both arms up
+space/leo-look | The same little girl as in the reference picture, same face, blonde bunches and red bows, wearing a yellow space suit, red boots and a round clear space helmet, looking up and pointing at the sky, amazed, seen from the side
