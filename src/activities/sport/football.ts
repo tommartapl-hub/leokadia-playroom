@@ -10,6 +10,7 @@ import { activity, alive, celebrate, currentAct, praise, prompt, stars, type Act
 import { MAX, S, save, wordsHTML } from '../../core/settings';
 import { sfx } from '../../core/sfx';
 import { say } from '../../core/voice';
+import { earnEgg, eggsReady, openEgg } from '../eggs/basket';
 import { aim, badgeFor, judge, steer, step, type Outcome, type Rules, type Spot, type Target } from './shot';
 
 const P = (n: string) => 'football/' + n;
@@ -181,9 +182,10 @@ function play(a: Act, tok: number) {
   async function finish(words: string[], cheer: string, cup: boolean) {
     a.locked = true; busyRound = true;
     await say(words); if (!alive(tok)) return;
-    pose(p.leo, 'leo-trophy'); if (cup) { S.football.cups++; save(); }
+    pose(p.leo, 'leo-trophy'); if (cup) { S.football.cups++; S.football.level = 4; earnEgg(); }   // every cup earns a surprise egg
     showMedal();
     if (!await celebrate(cheer)) return;
+    if (cup && eggsReady()) { openEgg('football'); return; }
     need = 0; a.score = 0; stars(a); if (cup) prog = { level: 4, wins: 0, misses: 0 };
     p.root.querySelector('.medal')?.remove();
     busyRound = false; a.locked = false; setUp(null); setPhase('ready'); prompt(a, callKey);

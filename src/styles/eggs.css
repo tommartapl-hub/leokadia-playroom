@@ -1,0 +1,37 @@
+/* Surprise eggs and the toy shelf. */
+#egg .play{flex-wrap:nowrap}
+.eggstage{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.eggbtn{position:relative;flex:none;width:45vmin;height:58vmin;max-height:100%;touch-action:none;animation:eggwiggle 2.8s ease-in-out infinite}
+.eggbtn img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:fill}
+.eggbtn.capsule{width:30vmin;height:40vmin}
+.eggbtn.capsule .cap{object-fit:contain}
+@keyframes eggwiggle{0%,72%,100%{transform:none}78%{transform:rotate(-4deg)}84%{transform:rotate(4deg)}90%{transform:rotate(-2deg)}}
+.eggstage .half{position:absolute;left:50%;top:50%;width:45vmin;margin-left:-22.5vmin}
+.eggstage .half-top{margin-top:-29vmin}
+.eggstage .half-bottom{margin-top:-2vmin}
+.eggleo{position:absolute;left:3vmin;bottom:0;height:46vmin;max-height:90%;transition:opacity .3s}
+.eggleo.gone{opacity:0}
+@media (max-aspect-ratio:13/10){.eggleo{display:none}}
+.toynest{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.toynest img{width:100%;height:100%;object-fit:fill}
+.toynest .ghost{position:absolute;left:0;top:0;filter:brightness(0) opacity(.13)}
+.toypiece{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+.toypiece.set{transition:transform .26s var(--ease-pop);pointer-events:none}
+.toypiece.held{z-index:3}
+.toydone{display:block;width:100%;height:100%;animation:popin .5s var(--ease-pop)}
+.eggfoot{min-height:20vmin}
+.eggnav{position:relative;width:max(56px,15vmin);height:max(56px,15vmin)}
+.eggnav img{width:72%;height:72%;object-fit:contain}
+.eggwait b{position:absolute;right:-1vmin;top:-1vmin;min-width:5.4vmin;padding:0 1.2vmin;border-radius:4vmin;background:var(--berry);color:#fff;font-size:3.6vmin;line-height:5.4vmin}
+.eggwait img{animation:eggwiggle 2.8s ease-in-out infinite}
+
+.toyshelf{display:grid;gap:3vmin 3.4vmin;justify-content:center;align-content:center;padding:3vmin 4vmin 5vmin;border-radius:5vmin;background:linear-gradient(180deg,#fff6e3,#ffe9c4);box-shadow:inset 0 0 0 1.2vmin #c98a4b,var(--lift)}
+.toyshelf.space{background:linear-gradient(180deg,#dfe0ff,#c3c8ff)}
+.toyshelf.sea{background:linear-gradient(180deg,#d8f5ff,#aee3f5)}
+.toyshelf.kitchen{background:linear-gradient(180deg,#ffe8ee,#ffd0dc)}
+.toyslot{position:relative;display:flex;align-items:flex-end;justify-content:center;padding:4% 6% 7%}
+.toyslot::after{content:"";position:absolute;left:-1vmin;right:-1vmin;bottom:0;height:8%;border-radius:1vmin;background:linear-gradient(180deg,#e2a765,#b87638);box-shadow:0 .7vmin .8vmin rgba(90,50,10,.22)}
+.toyslot img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.toyslot.empty img{filter:brightness(0) opacity(.12)}
+.eggchip img{width:auto;height:6.4vmin}
+.eggchip[hidden]{display:none}

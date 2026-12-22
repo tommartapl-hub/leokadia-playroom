@@ -8,6 +8,8 @@ import { ACTS, go, registerScreen } from '../core/screens';
 import { S, label, save } from '../core/settings';
 import { sfx } from '../core/sfx';
 import { say } from '../core/voice';
+import { pic } from '../core/pictures';
+import { eggsReady, nextFoil } from '../activities/eggs/basket';
 
 export const TABS = [
   { id: 'numbers', key: 'tab_numbers', art: '1f522', games: ['count', 'find', 'howmany', 'train', 'bubbles'] },
@@ -25,6 +27,8 @@ export function initHome() {
     $('name').appendChild(s);
   });
   onTap($('stkChip'), () => { sfx.tap(); go('stickers').then(() => say('t_stickers')); });
+  const toys = el('button', 'stkchip eggchip'); toys.id = 'toyChip'; toys.hidden = true;
+  onTap(toys, () => { sfx.tap(); go('toys'); }); $('stkChip').before(toys);
   registerScreen('home', { keys: () => ['hello', 'home', ...TABS.map(t => t.key)], draw: drawHome });
 }
 
@@ -55,4 +59,7 @@ export function drawHome() {
   fitGrid(tiles, [{ cls: 'lay-row', aspect: 0.42, max: 72 }, { cls: 'lay-col', aspect: 1.05, max: 44, weight: 0.9 }]);
   $('stkCount').textContent = String(S.stickers);
   $('stkLabel').textContent = label('t_stickers')[0];
+  // The toy shelf appears with her first egg.
+  const chip = $('toyChip'), { waiting, toys } = S.eggs; chip.hidden = !eggsReady() || !(waiting || toys.length);
+  if (!chip.hidden) chip.innerHTML = `<img alt="" src="${pic('egg/foil-' + nextFoil())}"><span>${esc(label('eg_toys')[0])}</span><span class="count">${toys.length}</span>`;
 }

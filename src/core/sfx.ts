@@ -12,10 +12,10 @@ function tone(f: number, dur: number, type: OscillatorType = 'sine', vol = 0.18,
   o.connect(g).connect(sfxOut()); o.start(t); o.stop(t + dur + 0.05);
 }
 /** A soft wash of filtered noise: the net, the crowd. rise and dur in seconds. */
-function hiss(freq: number, dur: number, vol: number, rise = 0.01, q = 0.8) {
+function hiss(freq: number, dur: number, vol: number, rise = 0.01, q = 0.8, delay = 0) {
   if (S.sfx === 'off') return;
   const ac = audio(); if (!ac) return;
-  const len = Math.floor(ac.sampleRate * dur), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0), t = ac.currentTime;
+  const len = Math.floor(ac.sampleRate * dur), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0), t = ac.currentTime + delay;
   for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
   const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain();
   f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = q; s.buffer = buf;
@@ -28,6 +28,11 @@ export const sfx = {
   whistle: () => { tone(1760, 0.16, 'sine', 0.05, 1800); tone(1760, 0.3, 'sine', 0.05, 1840, 0.22); },
   /** A happy crowd, far away. It stays low, because the voice says "Goal!" over it. */
   crowd: () => { hiss(900, 1.7, 0.16, 0.25, 0.5); [392, 494, 587].forEach((f, i) => tone(f, 0.7, 'triangle', 0.03, f * 1.12, 0.05 * i)); },
+  /** Surprise eggs: foil, chocolate, the toy rattling in its capsule, two pieces clicking together. */
+  crinkle: () => { for (let i = 0; i < 9; i++) hiss(3000 + Math.random() * 4500, 0.03 + Math.random() * 0.05, 0.1 + Math.random() * 0.16, 0.004, 1.6, i * 0.035 + Math.random() * 0.02); },
+  crack: () => { hiss(1500, 0.07, 0.5, 0.002, 1); hiss(2600, 0.05, 0.3, 0.002, 1, 0.05); tone(190, 0.09, 'triangle', 0.2, 90); },
+  rattle: () => { for (let i = 0; i < 5; i++) tone(700 + Math.random() * 500, 0.05, 'triangle', 0.14, null, i * 0.07); },
+  click: () => { hiss(2400, 0.03, 0.45, 0.002, 1.2); tone(1250, 0.06, 'triangle', 0.16, 1700); },
   tap: () => tone(660, 0.12, 'triangle', 0.12, 990),
   step: (n: number) => tone(330 * Math.pow(2, ((n - 1) % 24) / 12), 0.22, 'triangle', 0.14),
   boing: () => tone(300, 0.42, 'sine', 0.18, 110),

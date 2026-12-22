@@ -99,3 +99,44 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Kick eight goals! | Strzel osiem goli! | |
 | Kick nine goals! | Strzel dziewięć goli! | |
 | Kick ten goals! | Strzel dziesięć goli! | |
+
+## Surprise eggs
+
+| English | Polish | Better Polish |
+|---|---|---|
+| Surprise egg! | Jajko z niespodzianką! | |
+| Peel off the paper! | Zdejmij papierek! | |
+| Tap the chocolate! | Stuknij w czekoladę! | |
+| What's inside? | Co jest w środku? | |
+| Put the toy together! | Złóż zabawkę! | |
+| A new toy! | Nowa zabawka! | |
+| You have all the toys! | Masz wszystkie zabawki! | |
+| My toys! | Moje zabawki! | |
+| Farm toys! | Zabawki z farmy! | |
+| Space toys! | Zabawki z kosmosu! | |
+| Sea toys! | Zabawki z morza! | |
+| Kitchen toys! | Zabawki z kuchni! | |
+| A cow on wheels! | Krowa na kółkach! | |
+| A pig in the bath! | Świnka w wannie! | |
+| A spinning hen! | Kura na bączku! | |
+| A sheep on a scooter! | Owca na hulajnodze! | |
+| A mouse in a tractor! | Myszka w traktorze! | |
+| A rocking horse! | Koń na biegunach! | |
+| A rocket! | Rakieta! | |
+| A space bear! | Miś astronauta! | |
+| A green alien! | Zielony kosmita! | |
+| A sleepy moon! | Śpiący księżyc! | |
+| A moon buggy! | Łazik księżycowy! | |
+| A planet with a ring! | Planeta z pierścieniem! | |
+| A whale with an umbrella! | Wieloryb z parasolką! | |
+| An octopus in boots! | Ośmiornica w kaloszach! | |
+| A drumming crab! | Krab z pałeczkami! | |
+| A submarine! | Łódź podwodna! | |
+| A turtle with a sail! | Żółw z żaglem! | |
+| A surfing penguin! | Pingwin na desce! | |
+| A happy teapot! | Wesoły czajniczek! | |
+| A toaster! | Toster! | |
+| A dumpling in a chef's hat! | Pieróg w czapce kucharza! | |
+| A dancing spoon! | Tańcząca łyżka! | |
+| A little frog on wheels! | Żabka na kółkach! | |
+| A cupcake! | Babeczka! | |

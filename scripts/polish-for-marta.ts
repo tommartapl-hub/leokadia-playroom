@@ -5,7 +5,7 @@ import { allClips } from '../src/content/content.ts';
 
 const root = new URL('../', import.meta.url);
 const manifest: Record<string, string> = JSON.parse(readFileSync(new URL('voice/manifest-piper.json', root), 'utf8'));
-const NAMES: Record<string, string> = { fb: 'Football', fl: 'Find Leokadia' };
+const NAMES: Record<string, string> = { eg: 'Surprise eggs', fb: 'Football', fl: 'Find Leokadia' };
 const waiting = Object.entries(allClips()).filter(([k]) => !manifest['pl:' + k]);
 let out = '# Polish for Marta to check\n\nThese lines are new. The family voices are made only after Marta says the Polish is right.\nWrite a better version in the last column, or leave it empty if the line is fine.\n';
 for (const group of new Set(waiting.map(([k]) => k.split('_')[0]))) {

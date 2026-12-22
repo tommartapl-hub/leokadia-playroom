@@ -1,0 +1,13 @@
+# Batch play-2: cooking and swimming pictures redrawn from play-1. Copied to their real names (redo/lettuce -> cook/lettuce) when finished.
+
+@ kind=thing tries=8 size=1024x1024 bg=pale blue
+redo/lettuce | One round green iceberg lettuce head, a ball of big crinkly overlapping leaves like a cabbage, no stalk showing | bg=pale pink
+redo/kiwi | Half of a kiwi fruit lying cut side up: smooth thin brown skin, flat bright green flesh, a small white middle and a ring of tiny black seeds
+redo/grated-cheese | A small fluffy pile of thin yellow shreds of grated cheese, like short noodles, no block and no holes
+redo/twarog | One soft snow-white wedge of cottage cheese with a crumbly surface on a small blue plate, pure white all over, no holes | bg=pale pink
+redo/float | One flat rectangular swimming board made of plain orange foam with rounded corners, like a small surfboard, no hole, seen from slightly above
+redo/walrus | A plump grey-brown walrus with two long white tusks and bushy white whiskers, sitting upright with flippers folded, a silver whistle on a red cord round its neck and a stripy towel over its shoulder | bg=pale pink
+
+@ kind=thing tries=10 size=1024x1024 bg=pale lilac refs=leokadia.jpg
+redo/leo-kick | The same little girl as in the reference picture, same face, blonde bunches and red bows, swimming flat on her tummy seen from the side, body stretched out level, both arms straight in front holding the edge of a flat rectangular orange foam board, bare feet kicking behind, wearing a yellow long-sleeved swimming suit with full-length legs, puffy orange armbands round her upper arms and blue swimming goggles
+redo/leo-ready | The same little girl as in the reference picture, same face, blonde bunches and red bows, standing barefoot with hands on hips, wearing a yellow long-sleeved swimming suit with full-length legs, two puffy inflatable orange armbands round her upper arms and blue swimming goggles pushed up on her forehead, seen from the front

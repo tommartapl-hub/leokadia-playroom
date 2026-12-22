@@ -1,0 +1,75 @@
+# Chosen from the play-1 sheets, 22 Dec 2026. Redrawn in play-2: cook/lettuce (broccoli), cook/kiwi (spiky), cook/grated-cheese (a block),
+#   cook/twarog (yellow with holes), swim/float (a ring), swim/walrus (no tusks), swim/leo-kick (wellies and a ring), swim/leo-ready (armbands missing)
+cook/kitchen 4
+cook/shop 3 1100
+cook/table 2
+swim/pool 3
+swim/under 6
+home/kitchen 4
+home/pool 1
+home/letters 3
+home/rocket 2
+home/music 3
+home/stories 2
+home/puzzles 3
+home/calm 2
+home/phrases 2
+cook/bowl 2
+cook/spoon 2
+cook/rolling-pin 1
+cook/pan 4
+cook/pot 1
+cook/tray 3
+cook/plate 3
+cook/board 2
+cook/basket 1
+cook/flour 2
+cook/egg 2
+cook/milk 2
+cook/butter 1
+cook/sugar 2
+cook/potato 3
+cook/onion 1
+cook/tomato 4
+cook/mushroom 4
+cook/basil 1
+cook/bread 1
+cook/ham 4
+cook/cucumber 4
+cook/strawberry 3
+cook/orange 1
+cook/grapes 4
+cook/pear 4
+cook/beetroot 2
+cook/chocolate 1
+cook/dough 2
+cook/dough-flat 3
+cook/done-pancakes 3
+cook/done-pierogi 3
+cook/done-pizza 2
+cook/done-cake 2
+cook/done-sandwich 4
+cook/done-fruit-salad 3
+cook/done-soup 2
+cook/babcia-bear 2 900
+cook/babcia-tray 2 900
+cook/hen 2
+cook/mouse-cheese 2
+cook/pig-flour 4
+swim/ring-red 2
+swim/ring-yellow 2
+swim/ring-blue 1
+swim/ring-green 2
+swim/flag 2
+swim/duck 1
+swim/hippo 1
+swim/cat 2
+swim/frog 2
+swim/fish 1
+find-any/look-puppy 2
+cook/leo-cook 1 900
+cook/leo-stir 2 900
+cook/leo-taste 7 900
+swim/leo-star 6 900
+swim/leo-jump 1 900
+swim/leo-bubbles 8
