@@ -168,3 +168,15 @@ Tom: "absoloutley add them". Details are in docs/LIBRARY_PLAN.md (Music, Stories
 - Home: a music box, a story chair, a jigsaw on the floor, a cosy tent. The room now holds many things, so make it wider than the screen, to slide gently left and right, with every object at least 64 px.
 - Order: after phrases: puzzles (they reuse finished art), music, calm corner, stories.
 - With these, every section of docs/LIBRARY_PLAN.md that Tom approved has a place in the build, except the extra number, word and colour games listed there. Look at those when the existing games get their new look.
+
+## Movement in every game (Tom asked, 22 December 2026)
+
+Tom expects the pictures to move as she plays. Each picture is a still painting, so the app brings it to life:
+
+- Main characters: swap between painted poses (ready, run, kick, cheer) with stretch, squash and hops in between. Idle breathing or swaying when nothing is happening.
+- Objects: bounce, wobble, spin, roll or fall when touched, with a sound.
+- Backgrounds: gentle drift only (clouds, water, leaves), kept calm behind the game.
+- Find Leokadia: a few things on screen move by themselves; everyone reacts when tapped. Never all 200+ at once, to stay smooth on the iPad.
+- Still to draw, with references: a blink and a second walking pose for Leokadia, so she looks alive when standing and walking.
+- Word pictures stay mostly still, so the picture is easy to recognise. Calm corner moves very slowly. Respect the device's reduced-motion setting.
+- Check smoothness on the real iPad.
