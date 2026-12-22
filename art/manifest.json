@@ -6,7 +6,8 @@
     "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
     "licence": "Apache-2.0",
     "steps": 4,
-    "guidance": 1.0
+    "guidance": 1.0,
+    "precision": "float16"
   },
   "stylePrefix": "Hand-inked children's picture-book illustration, warm dark-brown outlines, soft gouache and watercolour texture, bright cheerful colours, rounded friendly shapes, gentle light from the top left, original character design.",
   "pictures": [

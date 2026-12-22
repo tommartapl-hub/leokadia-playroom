@@ -45,18 +45,21 @@ def run(*command):
   note('## 1. Install the tools and check the graphics cards'),
   code(`run(sys.executable, '-m', 'pip', 'install', '-q', 'diffusers==0.43.0', 'transformers==5.27.1', 'accelerate==1.16.0', 'huggingface-hub==2.8.0', 'virtualenv')
 # The background remover needs different versions of shared parts, so it lives in its own folder.
+# It installs in the background while the drawing starts.
 run(sys.executable, '-m', 'virtualenv', '-q', '/tmp/cutout-env')
-run('/tmp/cutout-env/bin/python', '-m', 'pip', 'install', '-q', 'rembg[cpu]==2.0.88')
+cutout_install = subprocess.Popen(['/tmp/cutout-env/bin/python', '-m', 'pip', 'install', '-q', 'rembg[cpu]==2.0.88'])
 run(sys.executable, 'make_art.py', 'check')`),
   note('## 2. Read the descriptions'),
   code(`run(sys.executable, 'make_art.py', 'encode')`),
-  note('## 3. Find the number format that works best on this card'),
+  note('## 3. Choose the number format'),
   code(`run(sys.executable, 'make_art.py', 'precision')`),
   note('## 4. Draw, remove backgrounds and pack\n\nIf something goes wrong here, everything finished so far is still packed.'),
   code(`try:
     run(sys.executable, 'make_art.py', 'draw')
 finally:
     try:
+        if cutout_install.wait():
+            raise RuntimeError('STOP: the background remover did not install')
         run('/tmp/cutout-env/bin/python', 'make_art.py', 'cutout')
     finally:
         run(sys.executable, 'make_art.py', 'pack')`),

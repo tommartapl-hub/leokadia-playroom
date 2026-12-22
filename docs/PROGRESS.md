@@ -73,6 +73,8 @@ Allowing 2 to 3 attempts per finished picture: roughly 3,500 to 5,200 pictures t
 - Rebuild the notebook after changing `art/manifest.json` or `tools/make_art.py`: `node tools/build-notebook.ts`.
 - Cut-outs use the BiRefNet model (MIT). Never use rembg's default model: it is not free for all uses.
 - The `visual-rebuild` branch was only created at the start of step 2, on this PC. It is not on GitHub.
+- 22 Dec 2026: Tom wants to wait for the whole build before publishing. Take the time to get it right; no early release.
+- 22 Dec 2026: quality bar for Encyloekadia, the part that matters most to Tom: as if Britannica (trustworthy, rich real media) and Tinybop (beautiful, explorable, tap-to-discover pictures) had made it, with our own spin. Original art and layouts only, nothing copied from either.
 
 ## Privacy check of the public repository
 

@@ -37,7 +37,7 @@ def recipe(p):
     return {
         "prompt": full_prompt(p), "seed": p["seed"], "width": p["width"], "height": p["height"],
         "steps": MODEL["steps"], "guidance": MODEL["guidance"], "model": MODEL["repo"],
-        "revision": MODEL["revision"], "references": p.get("references", []),
+        "revision": MODEL["revision"], "precision": MODEL.get("precision"), "references": p.get("references", []),
     }
 
 
@@ -183,6 +183,10 @@ def cmd_precision():
     import numpy as np
     import torch
     choice = OUT / "tests" / "precision.json"
+    if MODEL.get("precision"):
+        # Settled by eye on 22 Dec 2026: float16 looks as good, is 7 times faster and needs less memory.
+        write_json(choice, {"chosen": MODEL["precision"]})
+        return print("Using", MODEL["precision"], "as set in the picture list")
     todo = pending()
     if not todo:
         return print("Nothing to draw, so no test needed")
@@ -232,7 +236,18 @@ def draw_worker(index, count, device):
             print(f"[{device}] Time is nearly up, stopping cleanly", flush=True)
             break
         try:
-            img, seconds = draw_one(pipe, p, device, dtype)
+            try:
+                img, seconds = draw_one(pipe, p, device, dtype)
+            except torch.OutOfMemoryError:
+                # Finish big pictures in overlapping pieces, which needs far less memory.
+                print(f"[{device}] {p['id']}: short of memory, trying again in pieces", flush=True)
+                gc.collect()
+                torch.cuda.empty_cache()
+                pipe.vae.enable_tiling()
+                try:
+                    img, seconds = draw_one(pipe, p, device, dtype)
+                finally:
+                    pipe.vae.disable_tiling()
         except (RuntimeError, FileNotFoundError) as err:
             print(f"[{device}] FAILED {p['id']}: {err}", flush=True)
             continue
@@ -240,7 +255,7 @@ def draw_worker(index, count, device):
         save_png(img, OUT / "raw" / f"{p['id']}.png")
         write_json(OUT / "raw" / f"{p['id']}.json", {
             "id": p["id"], "recipeId": recipe_id(p), "ok": ok, "seconds": round(seconds, 2),
-            "device": device, "precision": name, "torch": torch.__version__, **recipe(p)})
+            "device": device, "torch": torch.__version__, **recipe(p), "precision": name})
         print(f"[{device}] {p['id']}: {seconds:.1f}s{'' if ok else '  BLANK, will be made again next run'}", flush=True)
 
 
