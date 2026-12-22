@@ -447,7 +447,7 @@ def mend(img, alpha):
     from scipy import ndimage
     rgb, a = np.asarray(img).astype("float32"), np.asarray(alpha).astype("float32")
     edge = np.concatenate([rgb[:, :12].reshape(-1, 3), rgb[:, -12:].reshape(-1, 3)])
-    unlike = np.abs(rgb - np.median(edge, axis=0)).max(axis=2) > 34
+    unlike = np.abs(rgb - np.median(edge, axis=0)).max(axis=2) > 20
     inside = ndimage.binary_fill_holes(ndimage.binary_closing(a > 110, iterations=4))
     a = np.where(a < 24, 0, np.minimum(255, (a - 24) * 255 / 215))
     a = np.where(inside & unlike, 255, a)

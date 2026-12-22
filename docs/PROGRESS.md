@@ -110,3 +110,4 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 - Big picture batches are plain lists in `art/lists/<batch>.txt`. Build one with `node tools/build-notebook.ts <batch>`. Kaggle keeps the originals (`playroom-art-<batch>-originals.zip`); only the choosing sheets are downloaded.
 - Step 3 result: 72 of 72 made in 7 minutes of drawing (9.6 s each on one card). Stork try 1 is the stork reference; fox and bear references come from the test pictures. All 8 farmyard backgrounds had a rough white painted edge, so backgrounds are cropped by about 6% on each side.
 - Reference pictures live in `art/references` and travel inside the notebook.
+- 22 Dec 2026: Tom saw the design page (`docs/design/redesign.html`) and approved it ("brilliant"), including Home as a playroom whose objects are the buttons instead of tiles.
