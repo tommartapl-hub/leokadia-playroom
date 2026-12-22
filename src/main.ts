@@ -2,6 +2,7 @@
 import '@fontsource/fredoka/500.css';
 import '@fontsource/fredoka/600.css';
 import '@fontsource/fredoka/700.css';
+import './styles/polish-font.css';
 import '@fontsource/nunito/600.css';
 import '@fontsource/nunito/700.css';
 import '@fontsource/nunito/800.css';
@@ -17,6 +18,7 @@ import './styles/eggs.css';
 import './styles/cook.css';
 import './styles/swim.css';
 import './styles/space.css';
+import './styles/abc.css';
 import './styles/painted.css';
 
 import './activities/numbers/count';
@@ -42,6 +44,7 @@ import './activities/eggs/shelf';
 import './activities/cook/cook';
 import './activities/swim/swim';
 import './activities/space/space';
+import './activities/abc/abc';
 
 import { art, warmArt } from './core/art';
 import { audio } from './core/audio';

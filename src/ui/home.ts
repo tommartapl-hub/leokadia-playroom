@@ -25,6 +25,7 @@ const THINGS: Record<string, Thing> = {
   art: { id: 'art', pic: 'home/art', key: 'tab_art', tab: 'art' },
   family: { id: 'family', pic: 'home/family', key: 'tab_family', game: 'family' },
   stickers: { id: 'stickers', pic: 'home/stickers', key: 't_stickers', game: 'stickers' },
+  letters: { id: 'letters', pic: 'home/letters', key: 'ab_title', game: 'abc' },
   leo: { id: 'leo', pic: 'leokadia/jumping', says: 'hello' },
   cook: { id: 'cook', pic: 'cook/pot', key: 'ck_title', game: 'cook' },
   babcia: { id: 'babcia', pic: 'cook/babcia-bear', says: 'yum' },
@@ -35,7 +36,7 @@ const THINGS: Record<string, Thing> = {
   swim: { id: 'swim', pic: 'swim/duck', key: 'sw_title', game: 'swim' },
 };
 const ROOMS = [
-  { id: 'playroom', scene: 'screens/home-room', things: ['words', 'family', 'stickers', 'numbers', 'leo', 'art'] },
+  { id: 'playroom', scene: 'screens/home-room', things: ['words', 'family', 'stickers', 'letters', 'numbers', 'leo', 'art'] },
   { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys'] },
   { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'swim'] },
 ];

@@ -1,0 +1,55 @@
+# Batch play-2: the alphabet pictures we don't have yet, musical instruments, phrases and the calm corner.
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue
+# Alphabet (English and Polish)
+abc/juice | A tall glass of orange juice with a stripy straw and a slice of orange on the rim, seen from the front
+abc/nest | A cosy round bird's nest of brown twigs with three small speckled blue eggs in it, seen from slightly above
+abc/queen | A kind plump little queen in a long purple dress and a golden crown, holding a cup of tea, seen from the front
+abc/umbrella | One open umbrella with wide stripes in red, yellow and blue and a curved wooden handle, seen from the side | bg=pale green
+abc/violin | One brown wooden violin standing upright with its bow leaning beside it, seen from the front
+abc/yoyo | One round shiny red yo-yo with a yellow star on it, hanging on a curly white string
+abc/snake | A friendly long green snake with yellow spots, coiled in a loose spiral with its head up, smiling, seen from the front | bg=pale pink
+abc/moth | A fluffy cream and brown moth with wide patterned wings open, big dark eyes and feathery antennae, seen from the front
+abc/elf | A small cheerful elf in a green tunic, pointed green hat, stripy tights and pointed ears, waving, seen from the front | bg=pale pink
+abc/goose | A plump white goose with an orange beak and orange feet, wearing a blue bow round its neck, walking proudly, seen from the side
+abc/igloo | A round white igloo made of snow blocks with a small arched doorway, warm light glowing inside, seen from the front | bg=pale pink
+abc/scissors | One pair of small round-ended children's scissors with thick red handles, half open, seen from the front
+abc/beehive | An old-fashioned round yellow straw beehive with a small dark doorway and three happy bees around it, seen from the front
+abc/foal | A small fluffy brown foal with long wobbly legs and a white patch on its nose, standing, seen from the side
+# Music
+music/drum | One small round toy drum, red with white zigzag cords and a cream drum skin, two wooden drumsticks lying on top, seen from slightly above
+music/xylophone | One toy xylophone with eight wooden bars in eight different bright colours, seen from slightly above
+music/maracas | A pair of round wooden maracas painted red and yellow, crossed over each other
+music/trumpet | One shiny golden trumpet, seen exactly from the side
+music/guitar | One small wooden guitar with a round hole and six strings, standing upright, seen from the front
+music/tambourine | One wooden tambourine with little silver metal discs round its rim, seen from slightly above
+music/triangle | One silver metal triangle instrument hanging from a loop of red string, with its small metal beater beside it
+music/bell | One golden hand bell with a wooden handle, seen from the front
+music/bear-drum | A round brown bear sitting on the floor and beating a red drum with two sticks, eyes closed, completely lost in the music, seen from the front
+music/fox-guitar | An orange fox sitting on a small stool and playing a wooden guitar, head tilted, seen from the front
+music/stork-trumpet | A white stork with a long orange beak and black wing tips blowing into a golden trumpet so hard that its cheeks are round, seen from the side | bg=pale lilac
+music/hedgehog-maracas | A small hedgehog dancing on one leg and shaking a maraca in each paw, very happy, seen from the front
+# Phrases
+phrase/potty | One small round children's potty in sky blue with a yellow duck painted on it, seen from slightly above | bg=pale pink
+phrase/gift | A small mouse holding out a big present with a red ribbon in both paws, shy smile, seen from the side
+phrase/oops | A small rabbit looking sorry beside a tipped-over flowerpot with soil spilled on the floor, ears drooping, seen from the front
+phrase/hug | A big brown bear and a small rabbit hugging each other tightly with their eyes closed, seen from the front
+phrase/water | A small elephant holding an empty glass up in its trunk and looking at us hopefully, seen from the front
+phrase/hungry | A round pink pig sitting at a small table behind an empty plate, holding a fork and a spoon upright, waiting, seen from the front
+phrase/cold | A small penguin wrapped in a huge red woolly scarf, shivering, seen from the front
+phrase/stuck | A small hedgehog stuck upside down in a yellow bucket with its little legs in the air, seen from the side
+# Calm corner
+calm/cloud | One big soft round white cloud with sleepy closed eyes, rosy cheeks and a tiny smile, seen from the front | bg=sky blue
+calm/jar | One tall glass jar with a cork lid, full of clear pale blue water with a little silver and gold glitter resting at the bottom, seen from the front | bg=pale pink
+calm/lantern | One small round paper lantern glowing warm yellow, with a thin wire handle, seen from the front | bg=dark navy blue
+calm/firefly | One small round friendly firefly with a softly glowing yellow tail and two clear wings, seen from the side | bg=dark navy blue
+# Redraws: white plates were lost when these were cut out
+new-cook/butter | One thick block of yellow butter with one slice cut off, lying on a small bright blue plate, seen from slightly above | bg=pale pink
+new-cook/done-pancakes | Three rolled thin pancakes with strawberries on top, on a bright blue plate, seen from slightly above | bg=pale pink
+new-cook/board | One plain wooden chopping board with a round handle, seen from above, no shadow | bg=pale pink
+
+@ kind=scene tries=6 size=1360x1024
+calm/night | A quiet garden pond at night seen from the bank, a big pale moon and its reflection in the still water, water lilies, dark blue hills, warm glow from a small tent on the left, deep blue and violet colours, nobody there
+music/stage | A small wooden stage in a garden with open red curtains, strings of warm yellow lights and paper lanterns above, a wide empty wooden floor, nobody there
+abc/desk | A sunny wooden classroom floor in front of a big plain empty green chalkboard, wooden toy blocks with no letters on them stacked at the far left and right edges, a window with a plant, nobody there
+phrase/street | A cheerful small village street with a bakery, a flower stall and a bus stop, low houses in warm colours, a wide empty pavement along the bottom, no writing on any sign, nobody there

@@ -3,6 +3,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import * as C from '../src/content/content.ts';
+import { ABC, BUILDS } from '../src/content/abc-words.ts';
 
 const root = join(import.meta.dirname, '..');
 const manifest: Record<string, string> = JSON.parse(readFileSync(join(root, 'voice', 'manifest-piper.json'), 'utf8'));
@@ -12,7 +13,7 @@ for (const [key, [en, pl]] of Object.entries(clips)) {
   for (const [lang, text] of [['en', en], ['pl', pl]] as const) {
     const id = `${lang}:${key}`;
     // New Find Leokadia and football lines may not be voiced yet: the app uses the device voice for them meanwhile.
-    if (/^(f[lb]|eg|ck|sw|sp)_/.test(key) && !manifest[id]) { waiting.push(id); continue; }
+    if (/^(f[lb]|eg|ck|sw|sp|ab|al|aw)_/.test(key) && !manifest[id]) { waiting.push(id); continue; }
     if (!existsSync(join(root, 'public', 'audio', 'piper', lang, key + '.mp3'))) problems.push(`no clip ${id}`);
     else if (manifest[id] !== text) problems.push(`clip ${id} was made from "${manifest[id]}", content says "${text}"`);
   }
@@ -32,7 +33,7 @@ const has = (code: string) => {
   return false;
 };
 const used = [...C.STICKERS, ...C.BIGSMALL, ...C.CRITTERS.map(c => c[1]), ...C.ANIMALS.map(a => a.art), ...C.VEHICLES.map(v => v.art),
-  ...C.FEED.flatMap(f => [f.art, f.foodArt])];
+  ...C.FEED.flatMap(f => [f.art, f.foodArt]), ...ABC.en.map(l => l.pic), ...ABC.pl.map(l => l.pic), ...BUILDS.map(b => b.pic)];
 for (const code of used) if (!has(code)) problems.push(`missing picture ${code}`);
 const extra = Object.keys(manifest).filter(id => !clips[id.split(':')[1]]);
 console.log(`${Object.keys(clips).length} lines × 2 languages; ${extra.length} unused clips in manifest`);

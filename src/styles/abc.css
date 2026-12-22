@@ -1,0 +1,81 @@
+/* Letters: wooden blocks, a chalkboard to draw on, and words built from the same blocks. */
+.abc{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+#abc .play{position:relative}
+.abblock{position:relative;display:flex;align-items:baseline;justify-content:center;gap:.06em;width:100%;height:100%;border-radius:16%;background:var(--b);border:var(--line) solid var(--ink);box-shadow:inset 0 0 0 .7vmin rgba(255,250,240,.55),0 .9vmin 0 rgba(59,42,37,.28);color:#fffaf0;line-height:1;font-size:calc(var(--cw,20vmin) * .52)}
+.abblock b,.abblock i{font-style:normal;font-weight:700;-webkit-text-stroke:.14em var(--ink);paint-order:stroke fill;align-self:center}
+.abblock i{font-size:.82em}
+.abblock:active{transform:scale(.94)}
+
+/* Wall */
+.wall{display:flex;flex-direction:column}
+.abhost{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:1vmin 0}
+.abgrid{display:grid;gap:1.4vmin;justify-content:center;align-content:center}
+.wall .abblock b{font-size:1em}.wall .abblock i{font-size:.72em;margin-left:.08em}
+.abstar{position:absolute;right:-6%;top:-8%;width:36%;height:36%;background:var(--sun);border:max(1px,.3vmin) solid var(--ink);border-radius:50%}
+.abstar::after{content:"";position:absolute;left:36%;top:16%;width:22%;height:46%;border:solid var(--ink);border-width:0 .16em .16em 0;font-size:calc(var(--cw) * .3);transform:rotate(42deg)}
+.abtools{flex:none;display:flex;justify-content:center;gap:3vmin;padding-top:1vmin}
+.abtool{width:15vmin;height:15vmin;border-radius:50%;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:flex;align-items:center;justify-content:center;font-size:7vmin;font-weight:700;color:var(--ink)}
+.abtool:active{transform:scale(.94)}
+.abtool i{font-style:normal;color:var(--berry)}
+.abtool img{width:72%;height:72%;object-fit:contain}
+.abtool svg{width:58%;fill:none;stroke:var(--ink);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.abtool.flag svg{width:66%;stroke:none;border:max(1px,.35vmin) solid var(--ink);border-radius:1vmin}
+.abtool.flag.on{background:var(--glow);box-shadow:0 0 0 .9vmin var(--sun),var(--lift)}
+.abtool.flag:not(.on) svg{opacity:.55}
+
+/* One letter */
+.one .abpic{position:absolute;left:2%;top:4%;width:40%;height:74%;display:flex;align-items:center;justify-content:center}
+.one .abpic img{width:100%;height:100%;object-fit:contain;animation:breathe3 4s ease-in-out infinite;transform-origin:50% 100%}
+.one .abpic.do img{animation:hop3 .7s var(--ease-pop)}
+.one .abboard{position:absolute;right:2%;top:0;width:54%;height:100%;background:#2f6b52;border:1.4vmin solid #b9834f;border-radius:3vmin;outline:var(--line) solid var(--ink);box-shadow:0 0 0 var(--line) var(--ink) inset,var(--lift)}
+.one .abboard svg{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+.absmall{position:absolute;right:5%;top:2%;font-size:14vmin;font-weight:700;line-height:1;color:#fffaf0;opacity:.85;pointer-events:none}
+.abboard path{fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.ab-under{stroke:#1f4b39;stroke-width:22}
+.ab-track{stroke:#5d957d;stroke-width:18}
+.ab-guide{stroke:#fffaf0;stroke-width:1.8;stroke-dasharray:.1 7;transition:opacity .2s}
+.ab-ink{stroke:var(--b);stroke-width:17}
+.ab-under.thin{stroke-width:15}.ab-track.thin{stroke-width:11.5}.ab-ink.thin{stroke-width:11}
+.ab-dot circle{fill:var(--sun);stroke:var(--ink);stroke-width:2}
+.ab-dot path{fill:var(--ink)!important}
+.one.won .abboard svg{animation:hop3 .8s var(--ease-pop)}
+.one .abtool{position:absolute;bottom:0;z-index:4}
+.one .back{left:2%}.one .next{left:calc(42% - 15vmin)}
+.next.nudge{background:var(--sun);animation:abnudge .8s ease-in-out infinite alternate}
+@keyframes abnudge{to{transform:translateX(1.4vmin) scale(1.06)}}
+@media (orientation:portrait){
+  .one .abpic{left:22%;top:0;width:56%;height:27%}
+  .one .abboard{left:2%;right:2%;width:auto;top:29%;height:auto;bottom:18vmin}
+  .one .next{left:auto;right:2%}
+}
+
+/* Big and little */
+.match{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly}
+.abbig{display:flex;align-items:center;justify-content:center;gap:5vmin}
+.abbig .abblock{width:32vmin;height:32vmin;--cw:32vmin}
+.abbig img{width:32vmin;height:32vmin;object-fit:contain}
+.ablittle{display:flex;flex-wrap:wrap;justify-content:center;gap:3vmin;padding:0 2vmin 0 2vmin;max-width:100%}
+.abblock.little{width:20vmin;height:20vmin;--cw:28vmin}
+.abblock.little.out{opacity:.45}
+.abblock.little.yes{animation:hop3 .6s var(--ease-pop);background:var(--leaf)}
+.match .back,.make .back{position:absolute;left:0;bottom:0}
+.abbig .abblock i{animation:popin .4s var(--ease-pop)}
+@media (orientation:landscape){.ablittle{padding:0 17vmin}}
+
+/* Building words */
+.make{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;--s:min(17vmin,calc((100vw - 32px) / var(--n) - 1.4vmin))}
+.abthing img{width:28vmin;height:28vmin;object-fit:contain}
+.abslots,.abpile{display:flex;justify-content:center;gap:1.4vmin;flex-wrap:wrap}
+.abslot{position:relative;width:var(--s);height:var(--s);border-radius:16%;border:max(2px,.5vmin) dashed #fffaf0;background:rgba(59,42,37,.35);display:flex;align-items:center;justify-content:center;--cw:calc(var(--s) * 1.2)}
+.abslot em{font-style:normal;font-weight:700;font-size:calc(var(--s) * .6);color:#fffaf0;opacity:.5}
+.abslot.now{border-color:var(--sun);border-style:solid;box-shadow:0 0 0 .8vmin rgba(255,200,61,.45)}
+.abblock.in{animation:popin .35s var(--ease-pop)}
+.abpile{gap:2vmin;padding:0 2vmin 0 2vmin;min-height:20vmin}
+.abblock.piece{--p:16vmin;width:var(--p);height:var(--p);--cw:calc(var(--p) * 1.2);z-index:1}
+.abblock.piece.held{z-index:6}
+.abblock.piece.used{visibility:hidden}
+.abblock.piece.hey{animation:abhey .5s 3 alternate ease-in-out}
+@keyframes abhey{to{transform:translateY(-2vmin) scale(1.12) rotate(4deg)}}
+.cheerup .abslot{animation:hop3 .5s var(--d) var(--ease-pop) both}
+@media (orientation:landscape){.abpile{padding:0 17vmin}.abblock.piece{--p:min(16vmin,calc((100vw - 34vmin - 32px) / var(--n) - 2.2vmin))}}
+@media (orientation:portrait){.match{padding-bottom:16vmin}.make{padding-bottom:16vmin}}

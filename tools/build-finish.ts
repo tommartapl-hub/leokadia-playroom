@@ -26,7 +26,7 @@ const notebook = {
     code(`import os, subprocess, sys, time
 import glob
 found = glob.glob('/kaggle/input/**/*-originals.zip', recursive=True) + glob.glob('/kaggle/input/**/raw', recursive=True)
-assert any('playroom-art-${batch}-originals' in f for f in found), found
+assert any('playroom-art-${batch}-originals' in f for f in found) or glob.glob('/kaggle/input/**/raw/${picks[0].id}-t*.png', recursive=True), found   # small batches come as loose files
 os.chdir('/kaggle/working')
 os.environ.update(ART_OUT='/tmp/art', ART_PACK_TO='/kaggle/working', ART_MANIFEST='/kaggle/working/manifest.json', ART_STOP_AT=str(time.time() + 10 * 3600), PYTHONUNBUFFERED='1')
 for command in ([sys.executable, '-m', 'pip', 'install', '-q', 'virtualenv'], [sys.executable, '-m', 'virtualenv', '-q', '/tmp/cutout-env'],

@@ -27,15 +27,17 @@ export interface Settings {
   swim: Record<string, number>;
   /** Space: the stops she has a stamp for, the star pictures she has joined, and her blast-offs. */
   space: { stamps: string[]; stars: string[]; trips: number };
+  /** Letters: which alphabet is open, the letters she has drawn in each, words built, and her level at big and little letters (1-5). */
+  abc: { lang: '' | Lang; en: string[]; pl: string[]; words: number; level: number };
   /** Surprise eggs: waiting to be opened, opened so far, and the toys on her shelf. */
   eggs: { waiting: number; opened: number; toys: string[] };
   /** Settings version: 2 = family voices (Marta and Tom) became the default. */
   v: number;
 }
-const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: '', introDay: '', football: { level: 1, goals: 0, cups: 0 }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, v: 2 };
+const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: '', introDay: '', football: { level: 1, goals: 0, cups: 0 }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, v: 2 };
 const KEY = 'leokadia';
 export let S: Settings = { ...DEFAULTS };
-try { S = { ...DEFAULTS, football: { ...DEFAULTS.football }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, v: 1, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* private mode */ }
+try { S = { ...DEFAULTS, football: { ...DEFAULTS.football }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, v: 1, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* private mode */ }
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* full or private */ } };
 // Devices set up before the family voices existed had Piper saved; move them to Marta and Tom once.
 if (S.v < 2) { if (S.voicePl === 'piper') S.voicePl = 'marta-pl'; if (S.voiceEn === 'piper') S.voiceEn = 'tom-en'; S.v = 2; save(); }

@@ -276,3 +276,90 @@ Write a better version in the last column, or leave it empty if the line is fine
 | The Swan! | Łabędź! | |
 | The Big Dipper! | Wielki Wóz! | |
 | The Lion! | Lew! | |
+
+## Letters
+
+| English | Polish | Better Polish |
+|---|---|---|
+| Letters! | Literki! | |
+| Choose a letter! | Wybierz literkę! | |
+| Draw the letter with your finger! | Narysuj literkę palcem! | |
+| Five new letters! | Pięć nowych literek! | |
+| You know the whole alphabet! | Znasz cały alfabet! | |
+| Find the little letter! | Znajdź małą literkę! | |
+| Build the word! | Ułóż słowo! | |
+| Build your name! | Ułóż swoje imię! | |
+
+## Letters: words to build
+
+| English | Polish | Better Polish |
+|---|---|---|
+| Leokadia! | Leokadia! | |
+| Koala! | Koala! | |
+| Lion! | Lew! | |
+| Fox! | Lis! | |
+| Teddy! | Miś! | |
+| Fish! | Ryba! | |
+
+## Letters: one word for each
+
+| English | Polish | Better Polish |
+|---|---|---|
+| A is for apple! | Jabłko! | |
+| B is for balloon! | Balon! | |
+| C is for cat! | Kot! | |
+| D is for dog! | Pies! | |
+| E is for elephant! | Słoń! | |
+| F is for frog! | Żaba! | |
+| G is for giraffe! | Żyrafa! | |
+| H is for horse! | Koń! | |
+| I is for igloo! | Igloo! | |
+| J is for juice! | Sok! | |
+| K is for koala! | Koala! | |
+| L is for lion! | Lew! | |
+| M is for monkey! | Małpa! | |
+| N is for nest! | Gniazdo! | |
+| O is for orange! | Pomarańcza! | |
+| P is for pig! | Świnka! | |
+| Q is for queen! | Królowa! | |
+| R is for rocket! | Rakieta! | |
+| S is for sun! | Słońce! | |
+| T is for train! | Pociąg! | |
+| U is for umbrella! | Parasol! | |
+| V is for violin! | Skrzypce! | |
+| W is for whale! | Wieloryb! | |
+| X is in fox! | Lis! | |
+| Y is for yo-yo! | Jojo! | |
+| Z is for zebra! | Zebra! | |
+| Bus! | A jak autobus! | |
+| Snake! | Ą, jak w słowie wąż! | |
+| Balloon! | B jak balon! | |
+| Onion! | C jak cebula! | |
+| Moth! | Ć jak ćma! | |
+| Dolphin! | D jak delfin! | |
+| Elf! | E jak elf! | |
+| Goose! | Ę, jak w słowie gęś! | |
+| Flamingo! | F jak flaming! | |
+| Pear! | G jak gruszka! | |
+| Helicopter! | H jak helikopter! | |
+| Igloo! | I jak igloo! | |
+| Apple! | J jak jabłko! | |
+| Cat! | K jak kot! | |
+| Lion! | L jak lew! | |
+| Boat! | Ł jak łódka! | |
+| Monkey! | M jak małpa! | |
+| Scissors! | N jak nożyczki! | |
+| Horse! | Ń, jak w słowie koń! | |
+| Sheep! | O jak owca! | |
+| Turtle! | Ó, jak w słowie żółw! | |
+| Penguin! | P jak pingwin! | |
+| Fish! | R jak ryba! | |
+| Owl! | S jak sowa! | |
+| Pig! | Ś jak świnka! | |
+| Tiger! | T jak tygrys! | |
+| Beehive! | U jak ul! | |
+| Whale! | W jak wieloryb! | |
+| Butterfly! | Y, jak w słowie motyl! | |
+| Zebra! | Z jak zebra! | |
+| Foal! | Ź jak źrebak! | |
+| Frog! | Ż jak żaba! | |

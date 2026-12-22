@@ -1,0 +1,4 @@
+/* Fredoka has no ą ć ę ń ś ź ż. These are made from its own shapes by tools/make_font.py, so every Polish word is in one hand. */
+@font-face{font-family:'Fredoka';font-weight:500;font-display:block;src:url('../fonts/playroom-polish-500.woff') format('woff');unicode-range:U+104-107,U+118-119,U+143-144,U+15A-15B,U+179-17C}
+@font-face{font-family:'Fredoka';font-weight:600;font-display:block;src:url('../fonts/playroom-polish-600.woff') format('woff');unicode-range:U+104-107,U+118-119,U+143-144,U+15A-15B,U+179-17C}
+@font-face{font-family:'Fredoka';font-weight:700;font-display:block;src:url('../fonts/playroom-polish-700.woff') format('woff');unicode-range:U+104-107,U+118-119,U+143-144,U+15A-15B,U+179-17C}

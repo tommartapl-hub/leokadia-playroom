@@ -18,7 +18,7 @@ export function viewportsFromArgs(): [number, number][] {
 }
 
 export async function serve(port = 4173): Promise<{ url: string; server: PreviewServer }> {
-  const server = await preview({ root: ROOT, preview: { port, strictPort: false, host: '127.0.0.1' }, logLevel: 'silent' });
+  const server = await preview({ root: ROOT, build: { outDir: process.env.DIST || 'dist' }, preview: { port, strictPort: false, host: '127.0.0.1' }, logLevel: 'silent' });
   const addr = server.resolvedUrls!.local[0];
   return { url: addr, server };
 }
