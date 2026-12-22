@@ -1,0 +1,80 @@
+/* Leokadia's Playroom: start-up. */
+import '@fontsource/fredoka/500.css';
+import '@fontsource/fredoka/600.css';
+import '@fontsource/fredoka/700.css';
+import '@fontsource/nunito/600.css';
+import '@fontsource/nunito/700.css';
+import '@fontsource/nunito/800.css';
+import './styles/base.css';
+import './styles/home.css';
+import './styles/activities.css';
+import './styles/grownups.css';
+import './styles/guard.css';
+import './styles/intro.css';
+
+import './activities/numbers/count';
+import './activities/numbers/find';
+import './activities/numbers/howmany';
+import './activities/numbers/train';
+import './activities/numbers/bubbles';
+import './activities/words/animals';
+import './activities/words/vehicles';
+import './activities/words/body';
+import './activities/words/food';
+import './activities/words/opposites';
+import './activities/art/colours';
+import './activities/art/shapes';
+import './activities/art/paint';
+import './activities/art/memory';
+import './activities/family/family';
+
+import { art, warmArt } from './core/art';
+import { audio } from './core/audio';
+import { $, centre } from './core/dom';
+import { burst, initFx } from './core/fx';
+import { goFullscreen, installGuards, onTap } from './core/input';
+import { ACTS, go, scaffold } from './core/screens';
+import { sfx } from './core/sfx';
+import { keepStorage } from './core/store';
+import { preload, say } from './core/voice';
+import { initSpot } from './activities/words/deck';
+import { initGrownups } from './ui/grownups';
+import { TABS, initHome } from './ui/home';
+import { initPWA } from './ui/pwa';
+import { playIntro } from './ui/intro';
+import { loadRecordings } from './ui/recorder';
+import { initSession, session } from './ui/session';
+import { initStickers } from './ui/stickers';
+import { exposeForTests } from './testing';
+
+installGuards();
+initFx();
+document.querySelectorAll<HTMLImageElement>('img[data-art]').forEach(i => { i.src = art(i.dataset.art!); });
+Object.values(ACTS).forEach(scaffold);
+initHome(); initStickers(); initSession(); initSpot(); initGrownups();
+initPWA();
+keepStorage();
+exposeForTests();
+
+/* Get the start screen ready: fonts, pictures, family recordings and the first voice lines. */
+const ring = $('loadRing'), note = $('loadNote');
+const progress = (p: number) => { ring.style.strokeDashoffset = String(295 - 295 * p); note.textContent = `Loading voices… ${Math.round(p * 100)}%`; };
+let ready = false;
+const startUp = (async () => {
+  await Promise.all([document.fonts ? document.fonts.ready : null, warmArt(), loadRecordings()]);
+  document.body.classList.add('ready');
+  // Decoding needs an AudioContext; creating one before a tap is allowed (it just starts suspended).
+  audio();
+  await preload(['hello', 'home', ...TABS.map(t => t.key)], progress);
+  progress(1); note.textContent = 'Voices ready · Głosy gotowe'; ready = true;
+})();
+
+onTap($('goBtn'), async () => {
+  audio(); sfx.chime(); goFullscreen();
+  const [x, y] = centre($('goBtn')); burst(x, y, 70);
+  session.start = Date.now();
+  if (!ready) await startUp;
+  // Home is drawn underneath while the intro plays, so the intro opens straight onto it.
+  await Promise.all([playIntro(), go('home')]);
+  say('hello');
+});

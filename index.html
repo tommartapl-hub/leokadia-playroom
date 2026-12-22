@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=overlays-content">
+<title>Leokadia's Playroom</title>
+<meta name="description" content="A bilingual Polish–English playroom for Leokadia.">
+<meta name="theme-color" content="#6cc4ff">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Playroom">
+<meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="skin" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#ffe3cf"/><stop offset="1" stop-color="#f7c3a3"/></radialGradient>
+    <linearGradient id="rb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b5c"/><stop offset=".33" stop-color="#ffd21f"/><stop offset=".66" stop-color="#2fbf4a"/><stop offset="1" stop-color="#2f7bff"/></linearGradient>
+  </defs>
+</svg>
+
+<div class="sky" aria-hidden="true">
+  <div class="sun"><i></i><b></b></div>
+  <div class="cloud a"></div><div class="cloud b"></div>
+  <svg class="hills" viewBox="0 0 1000 200" preserveAspectRatio="none">
+    <path d="M0 118 Q160 38 330 108 T660 88 T1000 98 V200 H0Z" fill="#8fe08a"/>
+    <path d="M0 158 Q210 88 430 148 T810 128 T1000 138 V200 H0Z" fill="#55c463"/>
+    <g fill="#ff8fb0"><circle cx="120" cy="170" r="6"/><circle cx="380" cy="180" r="5"/><circle cx="700" cy="172" r="6"/><circle cx="905" cy="183" r="5"/></g>
+    <g fill="#ffd23f"><circle cx="232" cy="184" r="5"/><circle cx="560" cy="178" r="6"/><circle cx="822" cy="168" r="4"/></g>
+  </svg>
+</div>
+
+<section class="stage on" id="start" aria-label="Start">
+  <button class="go" id="goBtn" aria-label="Start playing">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 12 Q22 4 30 8 L88 44 Q95 50 88 56 L30 92 Q22 96 22 88 Z" fill="#fff"/></svg>
+    <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="none" stroke="#ffffff55" stroke-width="2.4"/><circle id="loadRing" cx="50" cy="50" r="47" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="295" stroke-dashoffset="295" transform="rotate(-90 50 50)"/></svg>
+  </button>
+  <div class="hint">Tap to play<small>Dotknij, żeby grać</small></div>
+  <div class="loadnote" id="loadNote">Loading voices…</div>
+</section>
+
+<section class="stage" id="home" aria-label="Home">
+  <div class="hometop"><div class="name" id="name" aria-label="Leokadia"></div><div class="tabs" id="tabs" role="tablist"></div></div>
+  <div class="homeplay"><div class="tiles" id="tiles"></div></div>
+  <div class="homefoot">
+    <button class="gear" id="gear" aria-label="Grown-ups' corner: press and hold">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#27264a" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1l-.4-2.7h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+      <svg class="hold" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/></svg>
+    </button>
+    <button class="stkchip" id="stkChip"><img alt="" draggable="false" data-art="1f31f"><span id="stkLabel">Stickers</span><span class="count" id="stkCount">0</span></button>
+  </div>
+</section>
+
+<div id="stages"></div>
+
+<section class="stage" id="pause" aria-label="Break time">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62 6 A44 44 0 1 0 94 70 A36 36 0 1 1 62 6 Z" fill="#ffe27a"/><circle cx="42" cy="58" r="4" fill="#f2c55c"/><circle cx="30" cy="40" r="3" fill="#f2c55c"/></svg>
+  <div class="hint">Time for a little break<small>Czas na małą przerwę</small></div>
+  <button class="holdbtn" id="resumeBtn"><span>Grown-ups: hold to keep playing</span></button>
+</section>
+
+<div class="spot" id="spot" hidden><div class="spotcard" id="spotcard"></div></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="cheer" id="cheer" hidden><div class="box" id="cheerBox"></div></div>
+<div class="busy" id="busy" hidden></div>
+<input type="file" id="recFile" accept="audio/*" capture="user" hidden>
+<input type="file" id="backupFile" accept="application/json,.json" hidden>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="pTitle">
+    <div class="banner" id="updateBanner" hidden>
+      <span>A new version of the Playroom is ready.</span>
+      <button class="btn" id="updateNow">Update now</button>
+    </div>
+    <h2 id="pTitle">Grown-ups' corner</h2>
+    <p class="sub">Press and hold the gear to get here. Leokadia can't open it by tapping.</p>
+    <div class="row"><span>Languages she hears</span><div class="seg" data-set="mode"><button data-v="both">English + Polski</button><button data-v="en">English only</button><button data-v="pl">Tylko polski</button></div></div>
+    <div class="row"><span>Which language comes first</span><div class="seg" data-set="first"><button data-v="pl">Polski first</button><button data-v="en">English first</button></div></div>
+    <div class="row"><span>Numbers go up to</span><div class="seg" data-set="max"><button data-v="10">10</button><button data-v="15">15</button><button data-v="20">20</button></div></div>
+    <div class="row"><span>Play time before a break</span><div class="seg" data-set="limit"><button data-v="0">No limit</button><button data-v="10">10 min</button><button data-v="15">15 min</button><button data-v="20">20 min</button></div></div>
+    <div class="row"><span>Polish voice</span><div class="seg" data-set="voicePl"><button data-v="marta-pl">Marta</button><button data-v="piper">Gosia (computer voice)</button></div></div>
+    <div class="row"><span>English voice</span><div class="seg" data-set="voiceEn"><button data-v="tom-en">Tom</button><button data-v="piper">Jenny (computer voice)</button></div></div>
+    <div class="row"><span>Sound effects</span><div class="seg" data-set="sfx"><button data-v="on">On</button><button data-v="off">Off</button></div></div>
+
+    <h3>Record our voices</h3>
+    <p class="note">Record any line in your own voice and Leokadia hears you instead of the built-in voice. Tap the red button, say the words, then tap it again to stop. If this screen can't use the microphone, the button opens your phone's voice recorder instead.</p>
+    <p class="note">Recordings are kept on this device. To use them on another screen, save a backup below and open it there.</p>
+    <div class="row" style="margin-top:12px"><span>Use our recordings</span><div class="seg" data-set="ownVoice"><button data-v="on">Yes, when we've recorded a line</button><button data-v="off">No, built-in voice only</button></div></div>
+    <div class="rec-tools"><select id="recGroup" aria-label="Which words"></select><span class="rec-count" id="recCount"></span></div>
+    <div class="rec-list" id="recList"></div>
+    <p class="note" id="recNote"></p>
+
+    <h3>Family photos</h3>
+    <div class="fam-list" id="famList"></div>
+    <form class="fam-add" id="famForm">
+      <label for="famRole">Who is it?
+        <select id="famRole">
+          <option value="mama">Mama · Mummy</option><option value="tata">Tata · Daddy</option>
+          <option value="babcia">Babcia · Grandma</option><option value="dziadek">Dziadek · Grandad</option>
+          <option value="brother">Brat · Brother</option><option value="sister">Siostra · Sister</option>
+          <option value="me">Leokadia herself</option><option value="other">Someone else (type a name)</option>
+        </select>
+      </label>
+      <label for="famName">Name to show (optional; needed for "someone else")<input id="famName" type="text" maxlength="24" placeholder="e.g. Ciocia Ania"></label>
+      <label for="famFile">Photo<input id="famFile" type="file" accept="image/*"></label>
+      <button class="btn" type="submit">Add photo</button>
+      <p class="note" id="famNote">Photos stay on this device. Nothing is uploaded.</p>
+    </form>
+
+    <h3>Backup: move photos and recordings</h3>
+    <p class="note">Save one file with all family photos and recordings, then open it on another phone, tablet or the StanbyME. Opening a backup adds to what is already there; it never deletes anything.</p>
+    <div class="rec-tools"><button class="btn" id="backupOut">Save a backup file</button><button class="btn quiet" id="backupIn">Open a backup file</button></div>
+    <p class="note" id="backupNote"></p>
+
+    <h3>This app</h3>
+    <p class="note" id="appState"></p>
+
+    <div class="actions">
+      <button class="btn quiet" id="resetStk">Clear sticker book</button>
+      <button class="btn" id="closeSheet">Done</button>
+    </div>
+    <h3>Credits</h3>
+    <ul class="credits">
+      <li>Main voices: Marta (Polish) and Tom (English), cloned from their own recordings with Chatterbox Multilingual (MIT) on this family's own computer.</li>
+      <li>Computer voices (backup) — English voice: “Jenny (Dioco)”, a Piper neural voice trained on the Jenny dataset by Dioco (attribution licence).</li>
+      <li>Polish voice: “Gosia”, a Piper neural voice (CC0). Both made with Piper (MIT) via sherpa-onnx (Apache-2.0).</li>
+      <li>Pictures: Fluent Emoji 3D by Microsoft, MIT licence.</li>
+      <li>Motion: GSAP by GreenSock (Webflow), standard no-charge licence.</li>
+      <li>Fonts: Fredoka and Nunito, SIL Open Font License 1.1, via Fontsource.</li>
+      <li>Offline support: Workbox (Google), MIT licence, via vite-plugin-pwa (MIT).</li>
+      <li>No ads, no accounts, no tracking. Nothing leaves this device.</li>
+    </ul>
+  </div>
+</div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

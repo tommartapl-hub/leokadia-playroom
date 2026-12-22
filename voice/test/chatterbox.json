@@ -1,0 +1,66 @@
+{
+ "engine": "chatterbox",
+ "load_seconds": 101.2,
+ "lines": {
+  "pl1": {
+   "lang": "pl",
+   "text": "Gdzie jest żółty balon?",
+   "gen_seconds": 34.6,
+   "audio_seconds": 2.92
+  },
+  "pl2": {
+   "lang": "pl",
+   "text": "Szesnaście, siedemnaście, osiemnaście, dziewiętnaście, dwadzieścia.",
+   "gen_seconds": 38.0,
+   "audio_seconds": 4.86
+  },
+  "pl3": {
+   "lang": "pl",
+   "text": "Dziesięć, dwadzieścia, trzydzieści, czterdzieści, pięćdziesiąt, sześćdziesiąt, siedemdziesiąt, osiemdziesiąt, dziewięćdziesiąt, sto.",
+   "gen_seconds": 42.8,
+   "audio_seconds": 5.31
+  },
+  "pl4": {
+   "lang": "pl",
+   "text": "Cześć, Leokadio! Bawimy się!",
+   "gen_seconds": 32.6,
+   "audio_seconds": 3.6
+  },
+  "pl5": {
+   "lang": "pl",
+   "text": "Nakarm króliczka marchewką!",
+   "gen_seconds": 41.7,
+   "audio_seconds": 4.01
+  },
+  "en1": {
+   "lang": "en",
+   "text": "Hello Leokadia! Let's play!",
+   "gen_seconds": 27.4,
+   "audio_seconds": 1.92
+  },
+  "en2": {
+   "lang": "en",
+   "text": "Where is the yellow balloon?",
+   "gen_seconds": 30.3,
+   "audio_seconds": 1.24
+  },
+  "en3": {
+   "lang": "en",
+   "text": "Sixteen, seventeen, eighteen, nineteen, twenty.",
+   "gen_seconds": 42.2,
+   "audio_seconds": 3.08
+  },
+  "en4": {
+   "lang": "en",
+   "text": "Ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.",
+   "gen_seconds": 85.9,
+   "audio_seconds": 7.78
+  },
+  "en5": {
+   "lang": "en",
+   "text": "Feed the bunny a carrot!",
+   "gen_seconds": 22.8,
+   "audio_seconds": 1.75
+  }
+ }
+}

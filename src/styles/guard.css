@@ -1,0 +1,27 @@
+/* Toddler-proofing and the new bits added in the rebuild. Loaded last. */
+html, body { touch-action: none; overscroll-behavior: none; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; position: fixed; inset: 0; }
+* { -webkit-user-drag: none; }
+img, svg { -webkit-user-drag: none; user-select: none; }
+/* The grown-ups' panel is the only place that scrolls, selects text and takes typing. */
+.panel { touch-action: pan-y; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.panel input, .panel select, .panel textarea { user-select: text; -webkit-user-select: text; touch-action: manipulation; }
+
+/* Fonts and pictures are ready before the start screen shows, so nothing shifts or pops in. */
+#start > * { opacity: 0; transition: opacity .35s ease; }
+body.ready #start > * { opacity: 1; }
+/* While the next screen gets ready, the old one can't be played (prevents taps landing mid-switch). */
+body.switching .stage, body.switching .sheet { pointer-events: none; }
+
+/* Press-and-hold Home: a ring fills while held; a quick tap only shows the ring briefly. */
+.round.holdable { position: relative; }
+.round.holdable svg.hold { position: absolute; inset: -0.6vmin; width: calc(100% + 1.2vmin); height: calc(100% + 1.2vmin); transform: rotate(-90deg); pointer-events: none; }
+.round.holdable svg.hold circle { fill: none; stroke: var(--violet); stroke-width: 6; stroke-dasharray: 290; stroke-dashoffset: 290; stroke-linecap: round; }
+.round.holdable.holding svg.hold circle { transition: stroke-dashoffset .9s linear; stroke-dashoffset: 0; }
+.round.holdable.hint svg.hold circle { animation: holdhint .9s ease-out; }
+@keyframes holdhint { 30% { stroke-dashoffset: 200; } 100% { stroke-dashoffset: 290; } }
+
+/* Grown-ups' corner additions */
+.banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: calc(10px * var(--pz, 1)); background: #e9fbe5; border: calc(2px * var(--pz, 1)) solid #9ee08f; border-radius: calc(14px * var(--pz, 1)); padding: calc(12px * var(--pz, 1)) calc(14px * var(--pz, 1)); margin-bottom: calc(14px * var(--pz, 1)); font-weight: 800; font-size: calc(15px * var(--pz, 1)); }
+.banner[hidden] { display: none !important; }
+ul.credits { padding-left: 1.2em; }
+ul.credits li { margin: 0 0 calc(4px * var(--pz, 1)); }

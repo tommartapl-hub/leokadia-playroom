@@ -1,0 +1,32 @@
+{
+  "name": "leokadia-playroom",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Leokadia's Playroom: a bilingual Polish-English learning app (PWA)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "icons": "node scripts/make-icons.ts",
+    "check-content": "node scripts/check-content.ts",
+    "test:layout": "node tests/layout-audit.ts",
+    "test:play": "node tests/playthrough.ts",
+    "test:touch": "node tests/touch-guard.ts",
+    "test:pwa": "node tests/pwa-offline.ts",
+    "test": "npm run check-content && npm run build && npm run test:layout && npm run test:play && npm run test:touch && npm run test:pwa"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "gsap": "^3.15.1"
+  }
+}

@@ -1,0 +1,32 @@
+/* Soft synthesised effects (ported). They run through the effects bus, which sits under the voice and
+   behind the limiter. Kenney CC0 samples replace these in the sound-design stage. */
+import { audio, sfxOut } from './audio';
+import { S } from './settings';
+
+function tone(f: number, dur: number, type: OscillatorType = 'sine', vol = 0.18, to: number | null = null, delay = 0) {
+  if (S.sfx === 'off') return;
+  const ac = audio(); if (!ac) return;
+  const t = ac.currentTime + delay, o = ac.createOscillator(), g = ac.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + dur);
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g).connect(sfxOut()); o.start(t); o.stop(t + dur + 0.05);
+}
+export const sfx = {
+  tap: () => tone(660, 0.12, 'triangle', 0.12, 990),
+  step: (n: number) => tone(330 * Math.pow(2, ((n - 1) % 24) / 12), 0.22, 'triangle', 0.14),
+  boing: () => tone(300, 0.42, 'sine', 0.18, 110),
+  chime: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.32, 'sine', 0.11, null, i * 0.08)),
+  fanfare: () => [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, 0.26, 'square', 0.045, null, i * 0.12)),
+  whoosh: () => tone(200, 0.5, 'sawtooth', 0.04, 900),
+  toot: () => { tone(440, 0.35, 'square', 0.05); tone(554, 0.35, 'square', 0.04, null, 0.38); },
+  pop: () => {
+    if (S.sfx === 'off') return;
+    const ac = audio(); if (!ac) return;
+    const len = Math.floor(ac.sampleRate * 0.12), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
+    const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain();
+    f.type = 'bandpass'; f.frequency.value = 1800; g.gain.value = 0.7;
+    s.buffer = buf; s.connect(f).connect(g).connect(sfxOut()); s.start();
+    tone(900, 0.1, 'sine', 0.1, 300);
+  },
+};

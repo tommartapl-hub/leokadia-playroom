@@ -1,0 +1,19 @@
+node_modules/
+dist/
+screenshots/
+*.log
+
+# Secrets: never commit (a screenshot of an access token was once saved here)
+*token*.png
+*token*.txt
+.env*
+
+# Voice tools: environments, unpacked tools, model caches and scratch output stay on this machine
+voice/.venv/
+voice/.venv-neutts/
+voice/.tools/
+voice/work/
+voice/**/__pycache__/
+# The family's own reference recordings are private: never commit them
+voice/refs/*
+!voice/refs/README.md

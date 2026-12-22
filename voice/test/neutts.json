@@ -1,0 +1,36 @@
+{
+ "engine": "neutts",
+ "load_seconds": 1352.2,
+ "lines": {
+  "pl1": {
+   "lang": "pl",
+   "text": "Gdzie jest żółty balon?",
+   "gen_seconds": 15.4,
+   "audio_seconds": 2.0
+  },
+  "pl2": {
+   "lang": "pl",
+   "text": "Szesnaście, siedemnaście, osiemnaście, dziewiętnaście, dwadzieścia.",
+   "gen_seconds": 28.5,
+   "audio_seconds": 4.99
+  },
+  "pl3": {
+   "lang": "pl",
+   "text": "Dziesięć, dwadzieścia, trzydzieści, czterdzieści, pięćdziesiąt, sześćdziesiąt, siedemdziesiąt, osiemdziesiąt, dziewięćdziesiąt, sto.",
+   "gen_seconds": 40.6,
+   "audio_seconds": 7.38
+  },
+  "pl4": {
+   "lang": "pl",
+   "text": "Cześć, Leokadio! Bawimy się!",
+   "gen_seconds": 18.9,
+   "audio_seconds": 3.36
+  },
+  "pl5": {
+   "lang": "pl",
+   "text": "Nakarm króliczka marchewką!",
+   "gen_seconds": 16.8,
+   "audio_seconds": 3.05
+  }
+ }
+}

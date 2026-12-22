@@ -1,0 +1,906 @@
+{
+ "hello": {
+  "en": "Hello Leokadia! Let's play!",
+  "pl": "Cześć, Leokadio! Bawimy się!"
+ },
+ "home": {
+  "en": "Home!",
+  "pl": "Do domu!"
+ },
+ "t_count": {
+  "en": "Let's count!",
+  "pl": "Liczymy!"
+ },
+ "t_find": {
+  "en": "Find the number!",
+  "pl": "Znajdź liczbę!"
+ },
+ "t_howmany": {
+  "en": "How many?",
+  "pl": "Ile jest?"
+ },
+ "t_animals": {
+  "en": "Animals!",
+  "pl": "Zwierzęta!"
+ },
+ "t_colours": {
+  "en": "Colours!",
+  "pl": "Kolory!"
+ },
+ "t_shapes": {
+  "en": "Shapes!",
+  "pl": "Kształty!"
+ },
+ "t_stickers": {
+  "en": "My stickers!",
+  "pl": "Moje naklejki!"
+ },
+ "tapcount": {
+  "en": "Tap to count!",
+  "pl": "Dotknij i licz!"
+ },
+ "tryagain": {
+  "en": "Try again!",
+  "pl": "Spróbuj jeszcze raz!"
+ },
+ "sticker": {
+  "en": "You got a sticker!",
+  "pl": "Masz naklejkę!"
+ },
+ "break": {
+  "en": "Time for a little break. Bye bye!",
+  "pl": "Czas na małą przerwę. Pa pa!"
+ },
+ "fivestars": {
+  "en": "Five stars!",
+  "pl": "Pięć gwiazdek!"
+ },
+ "fiveballoons": {
+  "en": "Five balloons!",
+  "pl": "Pięć balonów!"
+ },
+ "count10": {
+  "en": "Ten! Well done!",
+  "pl": "Dziesięć! Brawo!"
+ },
+ "count20": {
+  "en": "Twenty! Well done!",
+  "pl": "Dwadzieścia! Brawo!"
+ },
+ "listen": {
+  "en": "Listen!",
+  "pl": "Posłuchaj!"
+ },
+ "whereis": {
+  "en": "Where is it?",
+  "pl": "Gdzie jest?"
+ },
+ "tab_numbers": {
+  "en": "Numbers!",
+  "pl": "Liczby!"
+ },
+ "tab_words": {
+  "en": "Words!",
+  "pl": "Słowa!"
+ },
+ "tab_art": {
+  "en": "Colours and shapes!",
+  "pl": "Kolory i kształty!"
+ },
+ "tab_family": {
+  "en": "My family!",
+  "pl": "Moja rodzina!"
+ },
+ "t_train": {
+  "en": "Number train!",
+  "pl": "Pociąg z liczbami!"
+ },
+ "train_go": {
+  "en": "All aboard! Choo choo!",
+  "pl": "Wsiadamy! Ciuch ciuch!"
+ },
+ "t_bubbles": {
+  "en": "Pop in order!",
+  "pl": "Po kolei!"
+ },
+ "bubbles_go": {
+  "en": "Pop the bubbles in order!",
+  "pl": "Przebijaj bańki po kolei!"
+ },
+ "t_body": {
+  "en": "My face!",
+  "pl": "Moja buzia!"
+ },
+ "t_vehicles": {
+  "en": "Vehicles!",
+  "pl": "Pojazdy!"
+ },
+ "t_food": {
+  "en": "Feeding time!",
+  "pl": "Karmimy!"
+ },
+ "yum": {
+  "en": "Yum yum!",
+  "pl": "Mniam mniam!"
+ },
+ "t_opposites": {
+  "en": "Big and small!",
+  "pl": "Duży i mały!"
+ },
+ "which_big": {
+  "en": "Which one is big?",
+  "pl": "Który jest duży?"
+ },
+ "which_small": {
+  "en": "Which one is small?",
+  "pl": "Który jest mały?"
+ },
+ "big": {
+  "en": "Big!",
+  "pl": "Duży!"
+ },
+ "small": {
+  "en": "Small!",
+  "pl": "Mały!"
+ },
+ "t_paint": {
+  "en": "Let's paint!",
+  "pl": "Malujemy!"
+ },
+ "paint_go": {
+  "en": "Pick a colour and paint!",
+  "pl": "Wybierz kolor i maluj!"
+ },
+ "c_rainbow": {
+  "en": "Rainbow!",
+  "pl": "Tęcza!"
+ },
+ "t_memory": {
+  "en": "Find the pairs!",
+  "pl": "Znajdź pary!"
+ },
+ "memory_go": {
+  "en": "Find two the same!",
+  "pl": "Znajdź dwa takie same!"
+ },
+ "match": {
+  "en": "A pair!",
+  "pl": "Para!"
+ },
+ "t_family": {
+  "en": "Who's this?",
+  "pl": "Kto to jest?"
+ },
+ "n1": {
+  "en": "One!",
+  "pl": "Jeden!"
+ },
+ "find1": {
+  "en": "Find one!",
+  "pl": "Znajdź jeden!"
+ },
+ "thats1": {
+  "en": "That's one.",
+  "pl": "To jest jeden."
+ },
+ "n2": {
+  "en": "Two!",
+  "pl": "Dwa!"
+ },
+ "find2": {
+  "en": "Find two!",
+  "pl": "Znajdź dwa!"
+ },
+ "thats2": {
+  "en": "That's two.",
+  "pl": "To jest dwa."
+ },
+ "n3": {
+  "en": "Three!",
+  "pl": "Trzy!"
+ },
+ "find3": {
+  "en": "Find three!",
+  "pl": "Znajdź trzy!"
+ },
+ "thats3": {
+  "en": "That's three.",
+  "pl": "To jest trzy."
+ },
+ "n4": {
+  "en": "Four!",
+  "pl": "Cztery!"
+ },
+ "find4": {
+  "en": "Find four!",
+  "pl": "Znajdź cztery!"
+ },
+ "thats4": {
+  "en": "That's four.",
+  "pl": "To jest cztery."
+ },
+ "n5": {
+  "en": "Five!",
+  "pl": "Pięć!"
+ },
+ "find5": {
+  "en": "Find five!",
+  "pl": "Znajdź pięć!"
+ },
+ "thats5": {
+  "en": "That's five.",
+  "pl": "To jest pięć."
+ },
+ "n6": {
+  "en": "Six!",
+  "pl": "Sześć!"
+ },
+ "find6": {
+  "en": "Find six!",
+  "pl": "Znajdź sześć!"
+ },
+ "thats6": {
+  "en": "That's six.",
+  "pl": "To jest sześć."
+ },
+ "n7": {
+  "en": "Seven!",
+  "pl": "Siedem!"
+ },
+ "find7": {
+  "en": "Find seven!",
+  "pl": "Znajdź siedem!"
+ },
+ "thats7": {
+  "en": "That's seven.",
+  "pl": "To jest siedem."
+ },
+ "n8": {
+  "en": "Eight!",
+  "pl": "Osiem!"
+ },
+ "find8": {
+  "en": "Find eight!",
+  "pl": "Znajdź osiem!"
+ },
+ "thats8": {
+  "en": "That's eight.",
+  "pl": "To jest osiem."
+ },
+ "n9": {
+  "en": "Nine!",
+  "pl": "Dziewięć!"
+ },
+ "find9": {
+  "en": "Find nine!",
+  "pl": "Znajdź dziewięć!"
+ },
+ "thats9": {
+  "en": "That's nine.",
+  "pl": "To jest dziewięć."
+ },
+ "n10": {
+  "en": "Ten!",
+  "pl": "Dziesięć!"
+ },
+ "find10": {
+  "en": "Find ten!",
+  "pl": "Znajdź dziesięć!"
+ },
+ "thats10": {
+  "en": "That's ten.",
+  "pl": "To jest dziesięć."
+ },
+ "n11": {
+  "en": "Eleven!",
+  "pl": "Jedenaście!"
+ },
+ "find11": {
+  "en": "Find eleven!",
+  "pl": "Znajdź jedenaście!"
+ },
+ "thats11": {
+  "en": "That's eleven.",
+  "pl": "To jest jedenaście."
+ },
+ "n12": {
+  "en": "Twelve!",
+  "pl": "Dwanaście!"
+ },
+ "find12": {
+  "en": "Find twelve!",
+  "pl": "Znajdź dwanaście!"
+ },
+ "thats12": {
+  "en": "That's twelve.",
+  "pl": "To jest dwanaście."
+ },
+ "n13": {
+  "en": "Thirteen!",
+  "pl": "Trzynaście!"
+ },
+ "find13": {
+  "en": "Find thirteen!",
+  "pl": "Znajdź trzynaście!"
+ },
+ "thats13": {
+  "en": "That's thirteen.",
+  "pl": "To jest trzynaście."
+ },
+ "n14": {
+  "en": "Fourteen!",
+  "pl": "Czternaście!"
+ },
+ "find14": {
+  "en": "Find fourteen!",
+  "pl": "Znajdź czternaście!"
+ },
+ "thats14": {
+  "en": "That's fourteen.",
+  "pl": "To jest czternaście."
+ },
+ "n15": {
+  "en": "Fifteen!",
+  "pl": "Piętnaście!"
+ },
+ "find15": {
+  "en": "Find fifteen!",
+  "pl": "Znajdź piętnaście!"
+ },
+ "thats15": {
+  "en": "That's fifteen.",
+  "pl": "To jest piętnaście."
+ },
+ "n16": {
+  "en": "Sixteen!",
+  "pl": "Szesnaście!"
+ },
+ "find16": {
+  "en": "Find sixteen!",
+  "pl": "Znajdź szesnaście!"
+ },
+ "thats16": {
+  "en": "That's sixteen.",
+  "pl": "To jest szesnaście."
+ },
+ "n17": {
+  "en": "Seventeen!",
+  "pl": "Siedemnaście!"
+ },
+ "find17": {
+  "en": "Find seventeen!",
+  "pl": "Znajdź siedemnaście!"
+ },
+ "thats17": {
+  "en": "That's seventeen.",
+  "pl": "To jest siedemnaście."
+ },
+ "n18": {
+  "en": "Eighteen!",
+  "pl": "Osiemnaście!"
+ },
+ "find18": {
+  "en": "Find eighteen!",
+  "pl": "Znajdź osiemnaście!"
+ },
+ "thats18": {
+  "en": "That's eighteen.",
+  "pl": "To jest osiemnaście."
+ },
+ "n19": {
+  "en": "Nineteen!",
+  "pl": "Dziewiętnaście!"
+ },
+ "find19": {
+  "en": "Find nineteen!",
+  "pl": "Znajdź dziewiętnaście!"
+ },
+ "thats19": {
+  "en": "That's nineteen.",
+  "pl": "To jest dziewiętnaście."
+ },
+ "n20": {
+  "en": "Twenty!",
+  "pl": "Dwadzieścia!"
+ },
+ "find20": {
+  "en": "Find twenty!",
+  "pl": "Znajdź dwadzieścia!"
+ },
+ "thats20": {
+  "en": "That's twenty.",
+  "pl": "To jest dwadzieścia."
+ },
+ "praise0": {
+  "en": "Well done!",
+  "pl": "Brawo!"
+ },
+ "praise1": {
+  "en": "Great job!",
+  "pl": "Świetnie!"
+ },
+ "praise2": {
+  "en": "Yes!",
+  "pl": "Tak!"
+ },
+ "praise3": {
+  "en": "Amazing!",
+  "pl": "Wspaniale!"
+ },
+ "praise4": {
+  "en": "Brilliant!",
+  "pl": "Super!"
+ },
+ "praise5": {
+  "en": "Perfect!",
+  "pl": "Doskonale!"
+ },
+ "a_dog": {
+  "en": "Dog! Woof woof!",
+  "pl": "Pies! Hau hau!"
+ },
+ "where_dog": {
+  "en": "Where is the dog?",
+  "pl": "Gdzie jest pies?"
+ },
+ "a_cat": {
+  "en": "Cat! Meow!",
+  "pl": "Kot! Miau!"
+ },
+ "where_cat": {
+  "en": "Where is the cat?",
+  "pl": "Gdzie jest kot?"
+ },
+ "a_cow": {
+  "en": "Cow! Moo!",
+  "pl": "Krowa! Muuu!"
+ },
+ "where_cow": {
+  "en": "Where is the cow?",
+  "pl": "Gdzie jest krowa?"
+ },
+ "a_duck": {
+  "en": "Duck! Quack quack!",
+  "pl": "Kaczka! Kwa kwa!"
+ },
+ "where_duck": {
+  "en": "Where is the duck?",
+  "pl": "Gdzie jest kaczka?"
+ },
+ "a_pig": {
+  "en": "Pig! Oink oink!",
+  "pl": "Świnka! Chrum chrum!"
+ },
+ "where_pig": {
+  "en": "Where is the pig?",
+  "pl": "Gdzie jest świnka?"
+ },
+ "a_sheep": {
+  "en": "Sheep! Baa baa!",
+  "pl": "Owca! Beee!"
+ },
+ "where_sheep": {
+  "en": "Where is the sheep?",
+  "pl": "Gdzie jest owca?"
+ },
+ "a_frog": {
+  "en": "Frog! Ribbit!",
+  "pl": "Żaba! Kum kum!"
+ },
+ "where_frog": {
+  "en": "Where is the frog?",
+  "pl": "Gdzie jest żaba?"
+ },
+ "a_horse": {
+  "en": "Horse! Neigh!",
+  "pl": "Koń! Iihaha!"
+ },
+ "where_horse": {
+  "en": "Where is the horse?",
+  "pl": "Gdzie jest koń?"
+ },
+ "a_chicken": {
+  "en": "Chicken! Cluck cluck!",
+  "pl": "Kura! Ko ko ko!"
+ },
+ "where_chicken": {
+  "en": "Where is the chicken?",
+  "pl": "Gdzie jest kura?"
+ },
+ "a_owl": {
+  "en": "Owl! Twit twoo!",
+  "pl": "Sowa! Hu hu!"
+ },
+ "where_owl": {
+  "en": "Where is the owl?",
+  "pl": "Gdzie jest sowa?"
+ },
+ "c_red": {
+  "en": "Red!",
+  "pl": "Czerwony!"
+ },
+ "pop_red": {
+  "en": "Pop the red balloons!",
+  "pl": "Przebij czerwone balony!"
+ },
+ "c_blue": {
+  "en": "Blue!",
+  "pl": "Niebieski!"
+ },
+ "pop_blue": {
+  "en": "Pop the blue balloons!",
+  "pl": "Przebij niebieskie balony!"
+ },
+ "c_green": {
+  "en": "Green!",
+  "pl": "Zielony!"
+ },
+ "pop_green": {
+  "en": "Pop the green balloons!",
+  "pl": "Przebij zielone balony!"
+ },
+ "c_yellow": {
+  "en": "Yellow!",
+  "pl": "Żółty!"
+ },
+ "pop_yellow": {
+  "en": "Pop the yellow balloons!",
+  "pl": "Przebij żółte balony!"
+ },
+ "c_purple": {
+  "en": "Purple!",
+  "pl": "Fioletowy!"
+ },
+ "pop_purple": {
+  "en": "Pop the purple balloons!",
+  "pl": "Przebij fioletowe balony!"
+ },
+ "c_orange": {
+  "en": "Orange!",
+  "pl": "Pomarańczowy!"
+ },
+ "pop_orange": {
+  "en": "Pop the orange balloons!",
+  "pl": "Przebij pomarańczowe balony!"
+ },
+ "c_pink": {
+  "en": "Pink!",
+  "pl": "Różowy!"
+ },
+ "pop_pink": {
+  "en": "Pop the pink balloons!",
+  "pl": "Przebij różowe balony!"
+ },
+ "s_circle": {
+  "en": "Circle!",
+  "pl": "Koło!"
+ },
+ "where_s_circle": {
+  "en": "Where is the circle?",
+  "pl": "Gdzie jest koło?"
+ },
+ "s_square": {
+  "en": "Square!",
+  "pl": "Kwadrat!"
+ },
+ "where_s_square": {
+  "en": "Where is the square?",
+  "pl": "Gdzie jest kwadrat?"
+ },
+ "s_triangle": {
+  "en": "Triangle!",
+  "pl": "Trójkąt!"
+ },
+ "where_s_triangle": {
+  "en": "Where is the triangle?",
+  "pl": "Gdzie jest trójkąt?"
+ },
+ "s_star": {
+  "en": "Star!",
+  "pl": "Gwiazdka!"
+ },
+ "where_s_star": {
+  "en": "Where is the star?",
+  "pl": "Gdzie jest gwiazdka?"
+ },
+ "s_heart": {
+  "en": "Heart!",
+  "pl": "Serce!"
+ },
+ "where_s_heart": {
+  "en": "Where is the heart?",
+  "pl": "Gdzie jest serce?"
+ },
+ "s_moon": {
+  "en": "Moon!",
+  "pl": "Księżyc!"
+ },
+ "where_s_moon": {
+  "en": "Where is the moon?",
+  "pl": "Gdzie jest księżyc?"
+ },
+ "an_dog": {
+  "en": "Dog!",
+  "pl": "Pies!"
+ },
+ "an_cat": {
+  "en": "Cat!",
+  "pl": "Kot!"
+ },
+ "an_cow": {
+  "en": "Cow!",
+  "pl": "Krowa!"
+ },
+ "an_duck": {
+  "en": "Duck!",
+  "pl": "Kaczka!"
+ },
+ "an_pig": {
+  "en": "Pig!",
+  "pl": "Świnka!"
+ },
+ "an_sheep": {
+  "en": "Sheep!",
+  "pl": "Owca!"
+ },
+ "an_frog": {
+  "en": "Frog!",
+  "pl": "Żaba!"
+ },
+ "an_horse": {
+  "en": "Horse!",
+  "pl": "Koń!"
+ },
+ "an_chicken": {
+  "en": "Chicken!",
+  "pl": "Kura!"
+ },
+ "an_owl": {
+  "en": "Owl!",
+  "pl": "Sowa!"
+ },
+ "v_car": {
+  "en": "Car! Beep beep!",
+  "pl": "Autko! Brum brum!"
+ },
+ "where_v_car": {
+  "en": "Where is the car?",
+  "pl": "Gdzie jest autko?"
+ },
+ "v_train": {
+  "en": "Train! Choo choo!",
+  "pl": "Pociąg! Ciuch ciuch!"
+ },
+ "where_v_train": {
+  "en": "Where is the train?",
+  "pl": "Gdzie jest pociąg?"
+ },
+ "v_plane": {
+  "en": "Plane! Zoom!",
+  "pl": "Samolot! Wziuuum!"
+ },
+ "where_v_plane": {
+  "en": "Where is the plane?",
+  "pl": "Gdzie jest samolot?"
+ },
+ "v_boat": {
+  "en": "Boat! Toot toot!",
+  "pl": "Łódka! Tu tu!"
+ },
+ "where_v_boat": {
+  "en": "Where is the boat?",
+  "pl": "Gdzie jest łódka?"
+ },
+ "v_bus": {
+  "en": "Bus! Ding ding!",
+  "pl": "Autobus! Dzyń dzyń!"
+ },
+ "where_v_bus": {
+  "en": "Where is the bus?",
+  "pl": "Gdzie jest autobus?"
+ },
+ "v_fire": {
+  "en": "Fire engine! Nee naw!",
+  "pl": "Wóz strażacki! Ijo ijo!"
+ },
+ "where_v_fire": {
+  "en": "Where is the fire engine?",
+  "pl": "Gdzie jest wóz strażacki?"
+ },
+ "v_tractor": {
+  "en": "Tractor! Chug chug!",
+  "pl": "Traktor! Pyr pyr!"
+ },
+ "where_v_tractor": {
+  "en": "Where is the tractor?",
+  "pl": "Gdzie jest traktor?"
+ },
+ "v_heli": {
+  "en": "Helicopter! Whirr!",
+  "pl": "Helikopter! Wrrrr!"
+ },
+ "where_v_heli": {
+  "en": "Where is the helicopter?",
+  "pl": "Gdzie jest helikopter?"
+ },
+ "feed_bunny": {
+  "en": "Feed the bunny a carrot!",
+  "pl": "Nakarm króliczka marchewką!"
+ },
+ "f_carrot": {
+  "en": "Carrot!",
+  "pl": "Marchewka!"
+ },
+ "feed_monkey": {
+  "en": "Feed the monkey a banana!",
+  "pl": "Nakarm małpkę bananem!"
+ },
+ "f_banana": {
+  "en": "Banana!",
+  "pl": "Banan!"
+ },
+ "feed_mouse": {
+  "en": "Feed the mouse some cheese!",
+  "pl": "Nakarm myszkę serem!"
+ },
+ "f_cheese": {
+  "en": "Cheese!",
+  "pl": "Ser!"
+ },
+ "feed_bear": {
+  "en": "Feed the bear some honey!",
+  "pl": "Nakarm misia miodem!"
+ },
+ "f_honey": {
+  "en": "Honey!",
+  "pl": "Miód!"
+ },
+ "feed_puppy": {
+  "en": "Feed the puppy a bone!",
+  "pl": "Nakarm pieska kostką!"
+ },
+ "f_bone": {
+  "en": "Bone!",
+  "pl": "Kostka!"
+ },
+ "b_nose": {
+  "en": "Nose!",
+  "pl": "Nos!"
+ },
+ "where_b_nose": {
+  "en": "Where is the nose?",
+  "pl": "Gdzie jest nos?"
+ },
+ "b_eyes": {
+  "en": "Eyes!",
+  "pl": "Oczy!"
+ },
+ "where_b_eyes": {
+  "en": "Where are the eyes?",
+  "pl": "Gdzie są oczy?"
+ },
+ "b_mouth": {
+  "en": "Mouth!",
+  "pl": "Buzia!"
+ },
+ "where_b_mouth": {
+  "en": "Where is the mouth?",
+  "pl": "Gdzie jest buzia?"
+ },
+ "b_ears": {
+  "en": "Ears!",
+  "pl": "Uszy!"
+ },
+ "where_b_ears": {
+  "en": "Where are the ears?",
+  "pl": "Gdzie są uszy?"
+ },
+ "b_hair": {
+  "en": "Hair!",
+  "pl": "Włosy!"
+ },
+ "where_b_hair": {
+  "en": "Where is the hair?",
+  "pl": "Gdzie są włosy?"
+ },
+ "countto3": {
+  "en": "Count to three!",
+  "pl": "Policz do trzech!"
+ },
+ "countto4": {
+  "en": "Count to four!",
+  "pl": "Policz do czterech!"
+ },
+ "countto5": {
+  "en": "Count to five!",
+  "pl": "Policz do pięciu!"
+ },
+ "countto6": {
+  "en": "Count to six!",
+  "pl": "Policz do sześciu!"
+ },
+ "countto7": {
+  "en": "Count to seven!",
+  "pl": "Policz do siedmiu!"
+ },
+ "countto8": {
+  "en": "Count to eight!",
+  "pl": "Policz do ośmiu!"
+ },
+ "countto9": {
+  "en": "Count to nine!",
+  "pl": "Policz do dziewięciu!"
+ },
+ "countto10": {
+  "en": "Count to ten!",
+  "pl": "Policz do dziesięciu!"
+ },
+ "countto11": {
+  "en": "Count to eleven!",
+  "pl": "Policz do jedenastu!"
+ },
+ "countto12": {
+  "en": "Count to twelve!",
+  "pl": "Policz do dwunastu!"
+ },
+ "countto13": {
+  "en": "Count to thirteen!",
+  "pl": "Policz do trzynastu!"
+ },
+ "countto14": {
+  "en": "Count to fourteen!",
+  "pl": "Policz do czternastu!"
+ },
+ "countto15": {
+  "en": "Count to fifteen!",
+  "pl": "Policz do piętnastu!"
+ },
+ "countto16": {
+  "en": "Count to sixteen!",
+  "pl": "Policz do szesnastu!"
+ },
+ "countto17": {
+  "en": "Count to seventeen!",
+  "pl": "Policz do siedemnastu!"
+ },
+ "countto18": {
+  "en": "Count to eighteen!",
+  "pl": "Policz do osiemnastu!"
+ },
+ "countto19": {
+  "en": "Count to nineteen!",
+  "pl": "Policz do dziewiętnastu!"
+ },
+ "countto20": {
+  "en": "Count to twenty!",
+  "pl": "Policz do dwudziestu!"
+ },
+ "fam_mama": {
+  "en": "Mummy!",
+  "pl": "Mama!"
+ },
+ "fam_tata": {
+  "en": "Daddy!",
+  "pl": "Tata!"
+ },
+ "fam_babcia": {
+  "en": "Grandma!",
+  "pl": "Babcia!"
+ },
+ "fam_dziadek": {
+  "en": "Grandad!",
+  "pl": "Dziadek!"
+ },
+ "fam_brother": {
+  "en": "Brother!",
+  "pl": "Brat!"
+ },
+ "fam_sister": {
+  "en": "Sister!",
+  "pl": "Siostra!"
+ },
+ "fam_me": {
+  "en": "It's you, Leokadia!",
+  "pl": "To ty, Leokadio!"
+ }
+}

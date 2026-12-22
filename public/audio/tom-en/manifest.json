@@ -1,0 +1,93 @@
+{
+ "lines": {
+  "hello": {
+   "text": "Hello Leokadia! Let's play!",
+   "sig": "a6fb2b2495ab95c1",
+   "engine": "chatterbox",
+   "seconds": 3.67,
+   "take": 0,
+   "checked": true
+  },
+  "home": {
+   "text": "Home!",
+   "sig": "0a72d94a36cb1fd6",
+   "engine": "chatterbox",
+   "seconds": 0.83,
+   "take": 0,
+   "checked": true
+  },
+  "t_count": {
+   "text": "Let's count!",
+   "sig": "d774f7578b9dd643",
+   "engine": "chatterbox",
+   "seconds": 1.83,
+   "take": 0,
+   "checked": true
+  },
+  "t_find": {
+   "text": "Find the number!",
+   "sig": "0e868617d3bf952a",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true
+  },
+  "t_howmany": {
+   "text": "How many?",
+   "sig": "38913657887d5ee4",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true
+  },
+  "t_animals": {
+   "text": "Animals!",
+   "sig": "ac6d2959503c19f5",
+   "engine": "chatterbox",
+   "seconds": 1.63,
+   "take": 0,
+   "checked": true
+  },
+  "t_colours": {
+   "text": "Colours!",
+   "sig": "617e74b9832f7685",
+   "engine": "chatterbox",
+   "seconds": 0.84,
+   "take": 0,
+   "checked": true
+  },
+  "t_shapes": {
+   "text": "Shapes!",
+   "sig": "56ce1733808917c7",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true
+  },
+  "t_stickers": {
+   "text": "My stickers!",
+   "sig": "90115ec6bc097367",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true
+  },
+  "tapcount": {
+   "text": "Tap to count!",
+   "sig": "e81ae370f46a5231",
+   "engine": "chatterbox",
+   "seconds": 2.44,
+   "take": 0,
+   "checked": true
+  }
+ },
+ "voice": "tom-en",
+ "lang": "en",
+ "engine": "chatterbox",
+ "settings": {
+  "exaggeration": 0.55,
+  "cfg_weight": 0.35,
+  "temperature": 0.75
+ },
+ "reference": "18be80a959651393"
+}
