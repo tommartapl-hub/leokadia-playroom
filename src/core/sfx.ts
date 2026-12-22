@@ -11,7 +11,23 @@ function tone(f: number, dur: number, type: OscillatorType = 'sine', vol = 0.18,
   g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   o.connect(g).connect(sfxOut()); o.start(t); o.stop(t + dur + 0.05);
 }
+/** A soft wash of filtered noise: the net, the crowd. rise and dur in seconds. */
+function hiss(freq: number, dur: number, vol: number, rise = 0.01, q = 0.8) {
+  if (S.sfx === 'off') return;
+  const ac = audio(); if (!ac) return;
+  const len = Math.floor(ac.sampleRate * dur), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0), t = ac.currentTime;
+  for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+  const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain();
+  f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = q; s.buffer = buf;
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + rise); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  s.connect(f).connect(g).connect(sfxOut()); s.start(t);
+}
 export const sfx = {
+  kick: () => { tone(150, 0.16, 'sine', 0.4, 55); hiss(900, 0.06, 0.25); },
+  net: () => hiss(3200, 0.35, 0.22),
+  whistle: () => { tone(1760, 0.16, 'sine', 0.05, 1800); tone(1760, 0.3, 'sine', 0.05, 1840, 0.22); },
+  /** A happy crowd, far away. It stays low, because the voice says "Goal!" over it. */
+  crowd: () => { hiss(900, 1.7, 0.16, 0.25, 0.5); [392, 494, 587].forEach((f, i) => tone(f, 0.7, 'triangle', 0.03, f * 1.12, 0.05 * i)); },
   tap: () => tone(660, 0.12, 'triangle', 0.12, 990),
   step: (n: number) => tone(330 * Math.pow(2, ((n - 1) % 24) / 12), 0.22, 'triangle', 0.14),
   boing: () => tone(300, 0.42, 'sine', 0.18, 110),

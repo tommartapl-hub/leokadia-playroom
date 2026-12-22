@@ -1,11 +1,14 @@
 /* Pictures: Microsoft Fluent Emoji 3D (MIT), 256 px WebP, one small file each (src/art/fluent/<code>.webp).
    The service worker precaches them all, and every picture is decoded at start-up,
    so nothing pops in half-loaded and nothing needs the network after the first visit. */
+import { pic } from './pictures';
+
 const urls = import.meta.glob('../art/fluent/*.webp', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;
 const ART: Record<string, string> = {};
 for (const [path, url] of Object.entries(urls)) ART[path.split('/').pop()!.replace('.webp', '')] = url;
 
-export const art = (code: string) => ART[code] || '';
+/** A small picture by its emoji code, or a painted one by name ('football/tile'). */
+export const art = (code: string) => ART[code] || pic(code);
 export const img = (code: string, cls = '') => `<img alt="" draggable="false" class="${cls}" src="${art(code)}">`;
 export const hasArt = (code: string) => code in ART;
 

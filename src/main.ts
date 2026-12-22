@@ -12,6 +12,7 @@ import './styles/grownups.css';
 import './styles/guard.css';
 import './styles/intro.css';
 import './styles/find.css';
+import './styles/football.css';
 
 import './activities/numbers/count';
 import './activities/numbers/find';
@@ -30,6 +31,7 @@ import './activities/art/memory';
 import './activities/family/family';
 import './activities/find/scene';
 import './activities/find/pages-screen';
+import './activities/sport/football';
 
 import { art, warmArt } from './core/art';
 import { audio } from './core/audio';

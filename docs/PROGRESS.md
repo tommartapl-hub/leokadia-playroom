@@ -92,6 +92,8 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 - The `visual-rebuild` branch was only created at the start of step 2, on this PC. It is not on GitHub.
 - 22 Dec 2026: Tom wants to wait for the whole build before publishing. Take the time to get it right; no early release.
 - 22 Dec 2026: quality bar for Encyloekadia, the part that matters most to Tom: as if Britannica (trustworthy, rich real media) and Tinybop (beautiful, explorable, tap-to-discover pictures) had made it, with our own spin. Original art and layouts only, nothing copied from either.
+- 22 Dec 2026: Tom does not want to check pictures or stop after each step: "I can change what I dont like after so just proceed to build the entire project". This replaces the STOPs in section 16. Still kept: every picture is looked at before use, the live website changes only after Tom says yes, and Marta approves new Polish before it is recorded.
+- 22 Dec 2026: Tom picked Leokadia version C (cheeky, messy fringe, small sticking-out bunches) from the descriptions.
 
 ## Privacy check of the public repository
 

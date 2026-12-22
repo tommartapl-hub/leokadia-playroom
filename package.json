@@ -16,9 +16,10 @@
     "test:touch": "node tests/touch-guard.ts",
     "test:pwa": "node tests/pwa-offline.ts",
     "test:find": "node tests/find.ts",
+    "test:football": "node tests/football.ts",
     "test:intro": "node tests/intro.ts",
     "test:voices": "node tests/voices.ts",
-    "test": "npm run check-content && npm run build && npm run test:layout && npm run test:play && npm run test:touch && npm run test:pwa && npm run test:find && npm run test:intro && npm run test:voices"
+    "test": "npm run check-content && npm run build && npm run test:layout && npm run test:play && npm run test:touch && npm run test:pwa && npm run test:find && npm run test:football && npm run test:intro && npm run test:voices"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

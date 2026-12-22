@@ -18,13 +18,15 @@ export interface Settings {
   tab: string;
   /** The day the full intro last played (it plays in full once a day, short after that). */
   introDay: string;
+  /** Football: her level (1-5), goals ever scored, and shoot-outs won. */
+  football: { level: number; goals: number; cups: number };
   /** Settings version: 2 = family voices (Marta and Tom) became the default. */
   v: number;
 }
-const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: 'numbers', introDay: '', v: 2 };
+const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: 'numbers', introDay: '', football: { level: 1, goals: 0, cups: 0 }, v: 2 };
 const KEY = 'leokadia';
 export let S: Settings = { ...DEFAULTS };
-try { S = { ...DEFAULTS, v: 1, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* private mode */ }
+try { S = { ...DEFAULTS, football: { ...DEFAULTS.football }, v: 1, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* private mode */ }
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* full or private */ } };
 // Devices set up before the family voices existed had Piper saved; move them to Marta and Tom once.
 if (S.v < 2) { if (S.voicePl === 'piper') S.voicePl = 'marta-pl'; if (S.voiceEn === 'piper') S.voiceEn = 'tom-en'; S.v = 2; save(); }
