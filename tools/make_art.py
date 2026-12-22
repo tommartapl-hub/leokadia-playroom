@@ -436,6 +436,29 @@ def cmd_pack():
     print(f"\nFINISHED. Download this file: {target.name} ({target.stat().st_size / 2**20:.0f} MB)")
 
 
+def mend(img, alpha):
+    """Repairs a cut-out: drops faint haze and specks, and fills patches the remover wrongly made see-through.
+
+    A patch inside the outline is filled only if its colour differs from the plain background, so real gaps
+    (between legs, inside a handle) stay open.
+    """
+    import numpy as np
+    from PIL import Image
+    from scipy import ndimage
+    rgb, a = np.asarray(img).astype("float32"), np.asarray(alpha).astype("float32")
+    edge = np.concatenate([rgb[:, :12].reshape(-1, 3), rgb[:, -12:].reshape(-1, 3)])
+    unlike = np.abs(rgb - np.median(edge, axis=0)).max(axis=2) > 34
+    inside = ndimage.binary_fill_holes(ndimage.binary_closing(a > 110, iterations=4))
+    a = np.where(a < 24, 0, np.minimum(255, (a - 24) * 255 / 215))
+    a = np.where(inside & unlike, 255, a)
+    parts, count = ndimage.label(a > 40)
+    if count > 1:
+        sizes = ndimage.sum(a > 40, parts, range(1, count + 1))
+        specks = [i + 1 for i, s in enumerate(sizes) if s < 0.002 * sizes.max()]
+        a[np.isin(parts, specks)] = 0
+    return Image.fromarray(a.round().astype("uint8"), "L")
+
+
 def cmd_finish():
     """Turns the chosen tries into finished app pictures: cut out, trimmed, sized for the iPad, saved as WebP.
 
@@ -470,8 +493,7 @@ def cmd_finish():
                 session = new_session(CUTOUT_MODEL)
             from rembg import remove
             cut = remove(img, session=session)
-            # Drop the faint haze a cut-out leaves behind, then trim the empty space.
-            alpha = cut.getchannel("A").point(lambda a: 0 if a < 24 else min(255, round((a - 24) * 255 / 215)))
+            alpha = mend(img, cut.getchannel("A"))
             cut.putalpha(alpha)
             box = alpha.point(lambda a: 255 if a > 40 else 0).getbbox()
             if not box:
