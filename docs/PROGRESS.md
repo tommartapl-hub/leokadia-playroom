@@ -9,7 +9,10 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 | 1 | Save the brief, branch, PC check, screen list, picture estimate | Approved by Tom, 22 December 2026 |
 | 2 | Notebook, Kaggle steps, 10 test pictures | Approved by Tom, 22 December 2026, including the picture style |
 | 3 | Four style samples, then four Leokadia versions | In progress: batch `step-3` (72 tries) |
-| 4-12 | See section 16 of the brief | Not started |
+| 4 | Character sheets | Waiting for step 3 pictures |
+| 6 | Football | Game, five levels and tests written; waiting for pictures, so not on Home yet |
+| 5, 7-8 | Pictures for the screens, games and Find Leokadia Poland | Batch `main-1` (260 pictures, 1,200 tries) sent to Kaggle 22 December 2026 |
+| 9-12 | See section 16 of the brief | Not started |
 
 ## This PC (22 December 2026)
 
@@ -84,7 +87,7 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 - Section name is spelled "Encyloekadia", as in the brief.
 - In Poland, the item "white eagle flag" becomes "Polish flag" at step 8.
 - Smallest button is now 64 px (the app currently guarantees 48 px). To be raised as each screen is rebuilt.
-- Polish waiting for Marta: `docs/FIND_POLISH_FOR_MARTA.md`.
+- Polish waiting for Marta: `docs/POLISH_FOR_MARTA.md` (rebuild with `node scripts/polish-for-marta.ts`.
 - Pushing to `main` publishes the live website automatically, so nothing is pushed to `main` until Tom says yes.
 
 - Rebuild the notebook after changing `art/manifest.json` or `tools/make_art.py`: `node tools/build-notebook.ts`.
@@ -103,3 +106,5 @@ Two private Kaggle runs. Pictures are in `art/source/test-10` (slow setting, bfl
 ## Problems to settle later
 
 - Size: the brief allows up to 300 MB of artwork and 500 MB of Encyloekadia media. That is close to the usual 1 GB limit for a GitHub Pages site. Check the limits before step 10.
+
+- Big picture batches are plain lists in `art/lists/<batch>.txt`. Build one with `node tools/build-notebook.ts <batch>`. Kaggle keeps the originals (`playroom-art-<batch>-originals.zip`); only the choosing sheets are downloaded.

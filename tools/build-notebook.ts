@@ -1,7 +1,8 @@
 // Builds tools/make-art.ipynb from tools/make_art.py and art/manifest.json.
 // Both are copied inside, so there is only one file to upload to Kaggle.
-// Run: node tools/build-notebook.ts
+// Run: node tools/build-notebook.ts [batch]
 import { readFileSync, writeFileSync } from 'node:fs';
+import { readLists } from './picture-lists.ts';
 
 const root = new URL('../', import.meta.url);
 const read = (path: string) => readFileSync(new URL(path, root), 'utf8').replace(/\r\n/g, '\n');
@@ -9,11 +10,15 @@ const script = read('tools/make_art.py');
 const manifest = JSON.parse(read('art/manifest.json'));
 
 type Picture = { id: string; batch: string; width: number; height: number; tries?: number; cutout: boolean };
-const all: Picture[] = manifest.pictures;
+// The early batches are written out in the manifest; the big ones live in art/lists.
+const all: Picture[] = [...manifest.pictures, ...readLists()];
+if (process.argv[2]) manifest.batch = process.argv[2];
 if (new Set(all.map((p) => p.id)).size !== all.length) throw new Error('Two pictures share an id');
 // Only the current batch goes into the notebook.
 manifest.pictures = all.filter((p) => p.batch === manifest.batch);
 const total = (manifest.pictures as Picture[]).reduce((sum, p) => sum + (p.tries ?? 1), 0);
+// A big batch keeps its originals on Kaggle: only the choosing sheets are downloaded.
+const bulk = total > 200;
 const cutouts = (manifest.pictures as Picture[]).some((p) => p.cutout);
 if (!total) throw new Error(`No pictures in batch ${manifest.batch}`);
 for (const p of manifest.pictures) {
@@ -34,7 +39,8 @@ STOP_HOURS = 9
 import os, subprocess, sys, time
 os.chdir('/kaggle/working')
 start = time.time()
-os.environ.update(ART_DRAW_UNTIL=str(start + DRAW_HOURS * 3600), ART_STOP_AT=str(start + STOP_HOURS * 3600),
+${bulk ? `os.environ.update(ART_OUT='/tmp/art', ART_PACK_TO='/kaggle/working', ART_BULK='1', ART_MAX_PICTURES='${total}')
+` : ''}os.environ.update(ART_DRAW_UNTIL=str(start + DRAW_HOURS * 3600), ART_STOP_AT=str(start + STOP_HOURS * 3600),
                   ART_MANIFEST='/kaggle/working/manifest.json', PYTHONUNBUFFERED='1', HF_HUB_DISABLE_PROGRESS_BARS='1',
                   HF_HUB_DISABLE_TELEMETRY='1', TOKENIZERS_PARALLELISM='false')
 
@@ -71,7 +77,7 @@ ${cutouts ? `    try:
         run(sys.executable, 'make_art.py', 'pack')` : `    run(sys.executable, 'make_art.py', 'pack')`}`),
   code(`import glob
 from IPython.display import Image, display
-for sheet in sorted(glob.glob('/kaggle/working/art/contact-sheet-*.jpg'))[:5]:
+for sheet in sorted(glob.glob(os.environ.get('ART_OUT', '/kaggle/working/art') + '/contact-sheet-*.jpg'))[:5]:
     display(Image(sheet))`),
 ];
 

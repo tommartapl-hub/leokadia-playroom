@@ -1,0 +1,285 @@
+# Batch main-1: everything that needs no reference picture. Format:  folder/name | description | options
+# Options: bg=<background colour>  tries=<n>  size=<w>x<h>  kind=thing|scene|crowd   (a section sets the defaults with @)
+# "thing" and "crowd" get the plain background sentence added; "scene" gets the edge-to-edge sentence.
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+football/ball | One old-fashioned leather football made of cream and warm brown stitched panels, perfectly round, seen straight on | bg=pale green
+football/goal | One empty football goal seen exactly from the front: two white wooden posts, a white crossbar, and a neat white string net stretched behind them. Only the goal frame and net | bg=leaf green size=1360x768 tries=6
+football/bucket | A tin bucket tipped on its side with a leather football stuck in its mouth, a few drops of water splashing out | bg=pale pink
+football/trophy | One shiny golden trophy cup with two big curly handles and a red ribbon tied around its stem
+football/tile | A leather football resting on bright green grass beside a small pair of red football boots
+football/medal-bronze | One round bronze medal with a raised football pattern on it, hanging from a red ribbon
+football/medal-silver | One round silver medal with a raised football pattern on it, hanging from a blue ribbon | bg=pale pink
+football/medal-gold | One round shining gold medal with a raised football pattern on it, hanging from a green ribbon
+football/crowd-pig | A round pink pig football fan standing up on two legs, wearing a red knitted scarf, cheering with both arms up and a huge open smile, seen from the front
+football/crowd-rabbit | A fluffy brown rabbit football fan standing up on two legs, wearing a yellow knitted scarf, clapping its front paws, one ear flopping over, seen from the front
+football/crowd-cow | A black and white cow football fan standing up on two legs, wearing a red knitted hat between its horns, waving a small plain yellow flag, seen from the front
+football/crowd-hedgehog | A small brown hedgehog football fan standing up on two legs, wearing a green knitted scarf, jumping with joy, seen from the front
+football/crowd-cat | A stripy ginger cat football fan standing up on two legs, wearing a blue knitted scarf, shouting happily with paws around its mouth, seen from the front | bg=pale pink
+football/crowd-duck | A white duck football fan wearing a red bobble hat, flapping both wings with excitement, beak wide open, seen from the front
+
+@ kind=scene size=1360x1024 tries=8
+football/pitch | A sunny village football pitch seen from low down behind the penalty spot: a wide empty striped green pitch filling the lower half, a low white wooden fence and a small empty wooden stand with a red roof far behind, tall round trees on both sides, church tower and rolling hills on the horizon, blue sky with soft clouds. The middle of the pitch is completely clear and empty
+screens/home-room | A magical cosy children's playroom seen straight on: warm cream walls, a big round window with sunny garden behind it, wooden floor with a soft round rug, long low empty wooden shelves along the wall, a garden door standing half open on the right, a sloping attic ceiling with strings of paper stars and bunting. The middle of the floor is clear and empty
+screens/home-door | A round-topped yellow wooden playroom door seen straight on in a warm cream wall, slightly open with golden light glowing out of the gap, a doormat in front, two small potted plants beside it
+screens/count-farm | A sunny farmyard seen from slightly above: a red barn and a wooden fence along the top, haystacks at the far edges, a wide open empty area of short bright grass filling the middle and bottom
+screens/find-funfair | A cheerful evening funfair along the bottom edge: striped tents, a small big wheel, a helter-skelter and strings of warm lamps, with a huge empty soft peach and sky blue sky filling the upper three quarters
+screens/howmany-market | A village market stall seen from the front: a red and cream striped awning along the top, wooden posts at both sides, baskets of hay at the far edges, and one very large empty wooden counter top filling the middle and bottom
+screens/train-valley | A wide green valley with a straight empty railway track running level across the lower part from the left edge to the right edge, a small country station with flower baskets on the far left, rolling hills, a windmill and soft clouds
+screens/bubbles-sea | A calm underwater world: soft coral, swaying green seaweed and smooth pebbles along the bottom edge and lower corners, sunbeams coming down through a huge empty clear turquoise sea filling the rest
+screens/words-meadow | A very calm, simple meadow: a pale cream and soft green field with a few tiny wild flowers along the bottom edge, one distant hill and a large empty pale sky
+screens/words-road | A very calm, simple countryside: an empty winding pale road along the bottom, one distant hill with three round trees and a large empty pale sky
+screens/face-mirror | A child's bedroom wall in soft cream and pale yellow, with one very large empty round wooden mirror in the middle, a small shelf with a hairbrush and a potted plant at the lower edges
+screens/food-picnic | A long picnic table with a red checked tablecloth across the bottom, seen from the front, empty of food, in a sunny orchard with apple trees at both sides and a clear space in the middle
+screens/size-hill | A gentle bright green hill top seen from the front with a few daisies at the edges, a wide empty sky and a tiny village far away
+screens/colours-town | A little old European town along the bottom edge: crooked colourful houses with red roofs and a clock tower, with a huge empty bright sky filling the upper three quarters
+screens/shapes-workshop | A cosy wooden toy workshop seen from the front: shelves with hand tools and pots of paint along the top and sides, wood shavings, and one big empty wooden workbench filling the middle and bottom
+screens/memory-rug | A large soft round rug with a plain cream middle and a patterned border on a warm wooden floor, seen from directly above, a few building blocks and a toy car at the far corners
+screens/paint-table | An artist's wooden table seen from directly above: jars of brushes, crayons, paint pots and paint splashes around the edges, a very large blank sheet of cream paper filling the middle
+screens/family-wall | A warm living-room wall in soft cream with a pale leafy pattern, seen straight on, a cosy sofa back and a lamp along the bottom edge, the wall completely bare and empty
+screens/stickers-desk | A wooden desk top seen from directly above, with a pot of glue, scissors, scraps of coloured paper and a small plant at the edges, the middle clear and empty
+screens/break-night | A quiet attic bedroom at dusk: a large round window with a crescent moon and stars, deep plum and blue shadows, a warm small lamp, a big soft empty patchwork cushion on the floor in the middle
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+count/chick | One fluffy yellow baby chick standing, tiny orange beak, happy face
+count/ladybird | One round red ladybird with black spots walking, tiny smiling face, seen from the side
+count/fish | One round orange fish with white stripes, big friendly eyes, seen from the side | bg=pale green
+count/apple | One shiny red apple with a short brown stalk and one green leaf
+count/strawberry | One plump red strawberry with green leaves on top
+count/bee | One round fuzzy yellow and black bumblebee flying, small white wings, smiling
+count/butterfly | One butterfly with open wings patterned in orange and plum, seen from above | bg=pale green
+count/duckling | One small yellow duckling waddling, seen from the side
+count/star | One chubby golden five-pointed star with soft rounded points, no face
+count/balloon | One round red balloon with a short curly string | bg=pale green
+animals/dog | A friendly brown and white dog sitting, tongue out, head tilted, one ear up and one ear down
+animals/cat | A grey stripy cat sitting neatly, tail curled around its paws, smug little smile
+animals/cow | A white cow with brown patches standing on four legs, chewing a daisy, one tail hanging behind, seen from the side with its head turned to the front | tries=6
+animals/duck | A white duck with an orange beak standing on two orange feet, looking curious
+animals/pig | A round pink pig standing on four short legs with a curly tail, mud splashes on its tummy, very happy
+animals/sheep | A very fluffy cream sheep with a dark face standing on four legs, surprised eyes
+animals/frog | A bright green frog sitting on one round lily pad, big wide smile | bg=pale pink
+animals/horse | A chestnut brown horse with a cream mane standing on four legs, seen from the side, kind eyes | tries=6
+animals/chicken | A plump russet hen with a red comb standing on two legs, looking very proud
+animals/owl | A round brown owl with enormous amber eyes perched on a short branch
+vehicles/car | A small round red old-fashioned car, seen from the side
+vehicles/train | A little green steam engine with red wheels and a puff of white steam, seen from the side | bg=pale pink tries=6
+vehicles/plane | A small cream and red propeller aeroplane flying, seen from the side
+vehicles/boat | A small wooden sailing boat with one yellow sail, seen from the side | bg=pale pink
+vehicles/bus | A cheerful yellow town bus with four windows, seen from the side
+vehicles/fire | A red fire engine with a ladder on its roof and a coiled hose, seen from the side
+vehicles/tractor | A sturdy green tractor with big muddy back wheels, seen from the side | bg=pale pink
+vehicles/heli | A round orange helicopter with one large rotor on top and a small tail rotor, seen from the side | tries=6
+food/bunny | A soft grey bunny sitting behind nothing, seen from the front from the waist up, mouth open, paws together, hoping for a snack
+food/monkey | A small brown monkey seen from the front from the waist up, mouth open, paws reaching out, hoping for a snack
+food/mouse | A tiny cream mouse with huge round ears seen from the front from the waist up, mouth open, paws clasped, hoping for a snack
+food/bear | A chubby brown bear cub seen from the front from the waist up, licking its lips, paws on its tummy, hoping for a snack
+food/puppy | A golden puppy seen from the front from the waist up, tongue out, paws up, hoping for a snack
+food/carrot | One big orange carrot with a bushy green top
+food/banana | One ripe yellow banana, half peeled
+food/cheese | One wedge of yellow cheese with round holes
+food/honey | One round clay pot full of golden honey with a wooden honey dipper dripping
+food/bone | One big cream dog bone
+size/elephant | A gentle grey elephant standing on four legs, trunk curled up, seen from the side | bg=pale yellow tries=6
+size/teddy | A soft brown teddy bear sitting, with a red ribbon round its neck
+size/dog | A shaggy sandy dog standing on four legs, seen from the side, wagging its tail
+size/cat | A black cat with white paws standing on four legs, seen from the side, tail straight up
+size/lion | A friendly golden lion with a big orange mane standing on four legs, seen from the side
+train/engine | A chunky red toy steam engine with a gold chimney and four round wheels, seen exactly from the side, facing right, empty driver's cab
+train/wagon | One long open empty wooden train wagon painted blue, low sides, two round wheels at each end, seen exactly from the side | bg=pale pink
+train/lamp | One old station lamp post with a hanging basket of flowers
+home/numbers | A pile of colourful wooden toy building blocks with blank plain sides, stacked into a wobbly tower
+home/words | A small wooden shelf holding a toy duck, a toy car, a wooden apple and two picture books with blank covers
+home/art | A small wooden paint table with open paint pots, brushes in a jar and a big colourful splash
+home/family | Three empty wooden picture frames of different shapes hanging together from a ribbon
+home/football | A leather football and a pair of red boots beside a small watering can
+home/find | One large brass magnifying glass with a wooden handle standing on a folded plain map
+home/encyclopedia | A globe on a wooden stand beside one thick closed book with a blank plum cover and gold corners
+home/stickers | An open sticker album with blank cream pages, colourful star and flower stickers falling around it
+rewards/book | One big open blank picture book seen from directly above, cream pages, thick plum cover with gold corners | size=1360x1024
+rewards/passport | One small closed plum-coloured passport booklet with a gold sun shape on its blank cover
+rewards/cardback | One rounded playing card seen straight on, coral red with a cream border and a pattern of small yellow stars and leaves
+rewards/frame-round | One empty round wooden picture frame with carved leaves, seen straight on, plain cream inside
+rewards/frame-square | One empty square golden wooden picture frame with small carved flowers, seen straight on, plain cream inside
+rewards/frame-oval | One empty oval dark wooden picture frame with a red bow on top, seen straight on, plain cream inside
+rewards/crayon | One thick white wax crayon standing upright with a plain white paper wrapper, seen from the front | bg=pale green
+rewards/sponge | One yellow bath sponge with soap bubbles
+
+# Sticker book: 32 stickers
+stickers/star | A glowing golden star wearing a tiny red party hat, dancing
+stickers/heart | A plump coral red heart with a happy sleepy face
+stickers/rainbow | A small rainbow standing between two fluffy white clouds
+stickers/unicorn | A small round white unicorn with a yellow mane, prancing | tries=6
+stickers/dolphin | A smiling blue dolphin jumping out of a small splash | bg=pale pink
+stickers/fox | A little orange fox curled up asleep in its own tail
+stickers/panda | A baby panda hugging a green bamboo stick, sitting
+stickers/lion | A lion cub with a fluffy mane made of yellow flower petals
+stickers/penguin | A penguin in a red scarf sliding on its tummy
+stickers/turtle | A green turtle carrying a tiny teapot on its shell | bg=pale pink
+stickers/snail | A snail with a striped yellow shell wearing one red welly boot
+stickers/sunflower | A tall smiling sunflower in a clay pot
+stickers/rocket | A small red and cream rocket flying up with a trail of yellow stars
+stickers/icecream | A tall ice cream cone with three scoops and one cherry
+stickers/cupcake | A cupcake with swirly pink icing and one strawberry on top
+stickers/crown | A golden crown with coral red jewels sitting on a small cushion
+stickers/longdino | A long-necked green dinosaur eating leaves, seen from the side, on four legs | bg=pale pink
+stickers/trex | A small orange tyrannosaurus roaring happily with tiny arms, standing on two legs
+stickers/octopus | A plum-coloured octopus juggling small yellow balls
+stickers/whale | A round blue whale spouting a fountain of water | bg=pale pink
+stickers/parrot | A bright red and green parrot dancing on one leg
+stickers/flamingo | A pink flamingo wearing round sunglasses, standing on one leg | bg=pale green
+stickers/koala | A sleepy grey koala hugging a branch
+stickers/tiger | A tiger cub walking on tiptoe on four legs, seen from the side
+stickers/giraffe | A small giraffe with a very long knitted scarf wound around its neck
+stickers/zebra | A zebra with one stripe unravelling like a ribbon, standing on four legs
+stickers/clover | A lucky four-leaf clover with a ladybird on it | bg=pale pink
+stickers/lollipop | A big swirly round lollipop in yellow and coral red
+stickers/cake | A birthday cake with three candles and dripping icing
+stickers/present | A parcel in yellow paper with a huge red bow, a teddy ear poking out
+stickers/sun | A round smiling sun with thick wobbly rays, yawning
+stickers/carousel | One white carousel horse with a golden pole and a red saddle
+
+# Find Leokadia, Poland: the 15 things to find
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+find-poland/dragon | A tiny round green baby dragon with two small wings, two short arms, two short legs and one tail, sneezing a puff of golden sparks, seen from slightly above | bg=pale pink
+find-poland/pierogi | A big blue-rimmed plate piled high with steaming half-moon pierogi dumplings and a blob of cream, seen from slightly above | bg=pale green
+find-poland/pretzel | One large round twisted braided bread ring with poppy seeds, golden brown, seen from slightly above
+find-poland/stork | One white stork with black wing tips, a long orange beak and two long orange legs, standing in a big round nest of sticks, seen from slightly above
+find-poland/accordion | One red and cream accordion with its bellows open, seen from slightly above
+find-poland/trumpeter | One man in a dark blue coat and cap with silver buttons playing a long golden trumpet, cheeks puffed out, seen from slightly above | bg=pale yellow
+find-poland/doll | One wooden folk doll in a flowery red skirt, black embroidered waistcoat, coloured ribbons and a wreath of flowers on her hair, standing
+find-poland/egg | One big wooden Easter egg painted with bright folk flowers and leaves
+find-poland/pickles | One tall glass jar full of green pickled cucumbers with dill, cloth lid tied with string | bg=pale pink
+find-poland/bison | One shaggy dark brown European bison with short curved horns standing on four legs, wearing a small daisy behind its ear, seen from slightly above
+find-poland/heart | One big heart-shaped gingerbread with white and red icing swirls, hanging from a red ribbon
+find-poland/crown | One round flower crown woven from poppies, daisies and cornflowers with long coloured ribbons | bg=pale yellow
+find-poland/carriage | One white horse pulling a small open black carriage with red seats, seen from the side and slightly above | tries=8 size=1360x1024
+find-poland/mushrooms | One wicker basket full of brown forest mushrooms, seen from slightly above
+find-poland/flag | One plain flag of two equal level stripes, white on top and red underneath, waving on a wooden pole | bg=pale green
+
+# Poland: the square itself (props stand on it in code)
+@ kind=scene tries=8 size=1360x1024
+find-poland/ground | An empty old town market square in Poland seen from high above at a slight tilt, like a bird's view: warm pale cobblestones filling the whole picture, a few puddles, scattered straw and fallen petals, no buildings
+find-poland/ground-park | A green town park seen from high above at a slight tilt, like a bird's view: short grass with winding sandy paths, flower beds and a few low bushes, filling the whole picture
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+find-poland/house-red | One tall narrow old town house painted coral red with a stepped gable, small windows with flower boxes and an arched door, seen from the front and slightly above
+find-poland/house-yellow | One tall narrow old town house painted sunny yellow with a curly gable, a tiny balcony with a sleeping cat, seen from the front and slightly above
+find-poland/house-green | One tall narrow old town house painted soft green with folk flowers around its windows, washing hanging from one window, seen from the front and slightly above | bg=pale pink
+find-poland/house-blue | One tall narrow old town house painted sky blue with a pointed roof and a stork's nest on its chimney, seen from the front and slightly above | bg=pale yellow
+find-poland/house-cream | One wide old town house in cream with a red tiled roof, three arches along the ground floor, seen from the front and slightly above
+find-poland/church | One brick church with two tall towers of different heights with green pointed tops, seen from the front and slightly above | size=1024x1360
+find-poland/hall | One long old cloth market hall in warm cream stone with a row of arches and a red roof, seen from the front and slightly above | size=1360x1024
+find-poland/fountain | One round stone fountain with a duck family bathing in it, seen from slightly above | bg=pale pink
+find-poland/tree | One big round leafy linden tree with a wooden bench around its trunk, seen from slightly above
+find-poland/stall-bread | One wooden market stall with a red striped awning, stacked with loaves and rolls, a cat stealing a roll, seen from slightly above
+find-poland/stall-toys | One wooden market stall with a yellow awning, hung with wooden toys, birds and rattles, seen from slightly above
+find-poland/stall-fruit | One wooden market stall with a green awning, piled with apples, cherries and cabbages, some rolling off, seen from slightly above
+find-poland/stall-flowers | One wooden market stall with a blue awning, overflowing with sunflowers and tulips, seen from slightly above | bg=pale pink
+find-poland/stall-cheese | One wooden market stall with a white awning, selling small patterned smoked cheeses, a mouse sitting on the top one, seen from slightly above
+find-poland/stage | One small round wooden bandstand with bunting and steps, empty, seen from slightly above
+find-poland/cart-hay | One wooden cart heaped with hay, two boots sticking out of the top, seen from slightly above
+find-poland/barrels | Three wooden barrels, one tipped over and spilling cabbage, seen from slightly above
+find-poland/table | One long wooden table with a white embroidered cloth, bowls of red soup and bread, seen from slightly above
+find-poland/bench | One green park bench with a forgotten accordion case and three pigeons, seen from slightly above | bg=pale pink
+find-poland/ladder | One tall wooden ladder leaning on nothing, with a paint pot balanced on the top step, seen from slightly above
+find-poland/pram | One old-fashioned blue pram full of cabbages, seen from slightly above | bg=pale yellow
+find-poland/bicycle | One red bicycle with a basket full of long loaves, standing, seen from the side and slightly above
+find-poland/cake | One very tall layered cream cake, leaning, with a cherry on top, on a wheeled table, seen from slightly above
+find-poland/balloons | One big bunch of colourful round balloons tied to a small wooden stool, seen from slightly above
+find-poland/umbrellas | Two café tables under yellow umbrellas with spilled coffee cups, seen from slightly above
+find-poland/suitcase | One brown suitcase burst open with socks flying out, seen from slightly above
+find-poland/drum | One big red and cream drum with two sticks, seen from slightly above
+find-poland/pumpkin | One enormous orange pumpkin on a tiny cart, seen from slightly above
+find-poland/lamp | One curly black street lamp with a bird's nest on top, seen from slightly above
+find-poland/puddle | One big puddle with a rubber duck and a single welly boot in it, seen from slightly above | bg=pale yellow
+find-poland/well | One old wooden village well with a little roof and a bucket, a frog on its edge, seen from slightly above
+find-poland/sheep-cheese | One big basket of straw with three sleeping piglets, seen from slightly above
+find-poland/washing | One washing line between two poles with folk skirts, long socks and one huge pair of spotted pants, seen from slightly above
+find-poland/laundry-basket | One wicker basket with a kitten wearing a sock on its head, seen from slightly above
+find-poland/signpost | One wooden signpost with four blank arrows and a crow sitting on top, seen from slightly above
+
+# Poland: single people and animals
+@ kind=crowd tries=4 size=768x768 bg=pale blue
+find-poland/one-baker | A round baker in a white hat and apron carrying a wobbling tower of bread rolls
+find-poland/one-granny | A small granny in a flowery headscarf running with a rolling pin, long skirt flying
+find-poland/one-grandpa | A tall grandpa with a big white moustache asleep standing up, leaning on his walking stick
+find-poland/one-postman | A postman in a plain blue uniform with letters flying out of his bag | bg=pale yellow
+find-poland/one-dancer-girl | A young woman in a red flowery folk skirt and ribbons spinning so fast her plaits stick out
+find-poland/one-dancer-boy | A young man in striped folk trousers and a hat with a peacock feather jumping high
+find-poland/one-painter | A painter with a beret and a palette who has painted his own nose blue | bg=pale yellow
+find-poland/one-photographer | A woman taking a photo with an old camera, walking backwards towards nothing in particular
+find-poland/one-juggler | A juggler in a stripy shirt juggling five red apples, one stuck on his head
+find-poland/one-policeman | A police officer in a plain navy uniform and white gloves with a pigeon sitting on the hat | bg=pale yellow
+find-poland/one-firefighter | A firefighter in a yellow helmet tangled up in a long hose
+find-poland/one-farmer | A farmer in dungarees chasing after his own rolling cabbage
+find-poland/one-beekeeper | A beekeeper in a white hat with a net, licking honey off a spoon
+find-poland/one-violinist | A violinist with wild hair playing so hard that the strings are springing off
+find-poland/one-drummer | A boy banging two saucepan lids together, very proud
+find-poland/one-skater | A girl on roller skates zooming with arms wide, about to lose her balance
+find-poland/one-balloonman | A small man lifted off the ground by one enormous yellow balloon
+find-poland/one-knight | A knight in dented armour eating an ice cream through his open helmet
+find-poland/one-king | A sleepy king in a red cloak and crooked crown wearing slippers, carrying a hot water bottle
+find-poland/one-princess | A princess in muddy wellies carrying a frog
+find-poland/one-highlander | A mountain man in a white wool coat, black hat with shells and embroidered trousers, carrying a lamb on his shoulders
+find-poland/one-scout | A boy hiker with a huge rucksack taller than himself, saucepans hanging off it
+find-poland/one-icecream | A little girl crying with laughter as her ice cream lands on her shoe
+find-poland/one-cyclist | A man riding a tiny child's tricycle with his knees up to his ears
+find-poland/one-window | A window cleaner carrying a ladder, his bucket upside down on his head
+find-poland/one-chef | A chef sniffing a big ladle of red soup, moustache curled with delight
+find-poland/one-wizard | An astronomer in a long blue robe looking through a telescope the wrong way round | bg=pale yellow
+find-poland/one-twin | A boy in a stripy jumper hiding inside a large wooden barrel, only his head and hands showing
+find-poland/one-bride | A bride in a long white dress running with her shoes in her hands
+find-poland/one-groom | A groom in a grey suit running with a bunch of flowers, bow tie undone
+find-poland/one-goose | A cross white goose in a tiny apron marching
+find-poland/one-pig | A pink pig running with a string of sausages in its mouth
+find-poland/one-goat | A cream goat standing on four legs, eating a straw hat
+find-poland/one-hen | A brown hen wearing a tea cosy, running
+find-poland/one-dog | A sausage dog wearing a long knitted jumper, very dignified
+find-poland/one-cat | A fat ginger cat asleep on its back in a frying pan
+find-poland/one-hedgehog | A hedgehog walking with apples stuck all over its spines
+find-poland/one-squirrel | A red squirrel dragging a walnut bigger than itself
+find-poland/one-pigeon | A plump grey pigeon wearing a small bow tie
+find-poland/one-donkey | A donkey wearing a flowery hat, sitting down and refusing to move
+
+# Poland: funny groups
+@ kind=crowd tries=5 size=1024x1024 bg=pale blue
+find-poland/two-pierogi-chase | A round cook with a wooden spoon chasing a cheeky brown dog that has a dumpling in its mouth
+find-poland/two-ladder | Two painters carrying one long ladder in opposite directions, both pulling hard
+find-poland/two-sofa | Two moving men carrying a sofa while a granny sits on it knitting
+find-poland/two-seesaw | A big bear and a tiny mouse on a wooden seesaw, the mouse high in the air, delighted
+find-poland/two-chess | Two old men playing chess on a small table while a hen sits on the board
+find-poland/two-hat | A gust of wind stealing a lady's big hat while a small boy jumps to catch it
+find-poland/two-goose-chase | A cross white goose chasing a frightened knight in armour
+find-poland/two-hug | Two grannies in flowery headscarves hugging so hard their glasses are crooked
+find-poland/two-photo | A father taking a photo of a small boy while a goat licks the boy's ear
+find-poland/two-umbrella | Two people squeezed under one tiny umbrella, both getting wet
+find-poland/two-dance | An old couple dancing a lively polka, both off the ground
+find-poland/two-pig-ride | A little boy riding on the back of a delighted pink pig
+find-poland/two-barber | A barber cutting the hair of a very shaggy sheep sitting in a chair with a towel round its neck
+find-poland/two-dentist | A tiny dentist on a stool looking into a big smiling horse's mouth
+find-poland/two-melon | A man slipping on a banana skin while a friend catches his flying cake
+find-poland/two-tug | A small girl and a puppy pulling a long string of sausages like tug-of-war
+find-poland/two-sleep | A shepherd asleep on a heap of straw with a sheep asleep on top of him
+find-poland/two-paint | An artist painting a portrait of a very serious goose that sits on a stool
+find-poland/two-knot | Two dancers in folk costume tangled together in their own long ribbons
+find-poland/two-swim | A man in a stripy swimsuit and rubber ring standing next to a confused police officer
+find-poland/three-band | Three folk musicians in embroidered waistcoats playing a violin, a double bass and a clarinet
+find-poland/three-tower | Three acrobats standing on each other's shoulders, the top one waving
+find-poland/three-kids-mud | Three children jumping in one muddy puddle, splashes everywhere
+find-poland/three-queue | Three people waiting in a line, the last one is a cow holding a shopping basket
+find-poland/three-geese | A mother goose leading two goslings, all wearing tiny scarves
+find-poland/three-cake | Three bakers carrying one very long cake, the middle one eating it
+find-poland/three-bike | Three children on one long bicycle, all pointing in different directions
+find-poland/three-rope | Two girls turning a skipping rope for a jumping cow
+find-poland/three-hide | Three children hiding badly behind one very thin lamp post
+find-poland/three-cards | Three cats playing cards around an upturned bucket
+find-poland/three-tea | Three grannies having tea on a rug while a mole pops up in the middle
+find-poland/three-snore | A father and two children asleep in a heap on a bench, a bird on his nose
+find-poland/three-wheelbarrow | A farmer pushing two giggling children in a wheelbarrow
+find-poland/three-fishing | Three children fishing in a fountain, one has caught a boot
+find-poland/three-wedding | A bride and groom running from a cheeky goat that is eating the bride's veil
+find-poland/three-sack | Three people hopping in a sack race, one has fallen over laughing
+find-poland/three-balloon | A small dog floating away on three balloons while two children reach up for it
+find-poland/three-carpet | Two men beating a hanging carpet, clouds of dust, a third man sneezing
+find-poland/four-parade | Four children marching in a row with paper hats, saucepans and wooden spoons
+find-poland/four-pyramid | Four pigs piled into a pyramid, the top one wearing a crown

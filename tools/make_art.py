@@ -21,6 +21,8 @@ MANIFEST = Path(os.environ.get("ART_MANIFEST", "manifest.json"))
 LOCAL_MODEL = os.environ.get("ART_MODEL_DIR")  # used only for testing on a PC
 CUTOUT_MODEL = os.environ.get("ART_CUTOUT_MODEL", "birefnet-general")
 DRAW_UNTIL = float(os.environ.get("ART_DRAW_UNTIL", "inf"))
+PACK_TO = Path(os.environ.get("ART_PACK_TO", str(OUT.parent)))
+BULK = os.environ.get("ART_BULK") == "1"  # thousands of pictures: small sheets, and the originals in their own ZIP
 STOP_AT = float(os.environ.get("ART_STOP_AT", "inf"))
 MAX_PICTURES = int(os.environ.get("ART_MAX_PICTURES", "600"))
 
@@ -357,6 +359,8 @@ def choice_sheets(made):
     families = {}
     for p in made:
         families.setdefault(p["id"].rsplit("-t", 1)[0], []).append(p)
+    if BULK:
+        return row_sheets(families)
     for name, group in families.items():
         rows = (len(group) + across - 1) // across
         sheet = Image.new("RGB", (size * across, (size + label) * rows), "white")
@@ -368,6 +372,35 @@ def choice_sheets(made):
             img.thumbnail((size, size))
             sheet.paste(img, (left, top + label))
         sheet.save(OUT / f"contact-sheet-{name}.jpg", quality=90)
+
+
+def row_sheets(families):
+    """Many pictures per sheet, one row each, with every try beside each other."""
+    from PIL import Image, ImageDraw
+    size, label, rows = 300, 20, 6
+    names = list(families)
+    for start in range(0, len(names), rows):
+        group = names[start:start + rows]
+        sheet = Image.new("RGB", (size * max(len(families[n]) for n in group), (size + label) * len(group)), "white")
+        pen = ImageDraw.Draw(sheet)
+        for row, name in enumerate(group):
+            top = row * (size + label)
+            pen.text((4, top + 4), name, fill="black")
+            for col, p in enumerate(families[name]):
+                pen.text((size * (col + 1) - 26, top + 4), p["id"][-3:], fill="black")
+                img = Image.open(OUT / "raw" / f"{p['id']}.png").convert("RGB")
+                img.thumbnail((size, size))
+                sheet.paste(img, (size * col, top + label))
+        sheet.save(OUT / f"contact-sheet-{start // rows + 1:03d}.jpg", quality=88)
+
+
+def zip_up(target, files):
+    part = target.with_suffix(".part")
+    with zipfile.ZipFile(part, "w", zipfile.ZIP_STORED) as z:
+        for f in files:
+            z.write(f, f.relative_to(OUT))
+        z.write(MANIFEST, "manifest.json")
+    part.replace(target)
 
 
 def cmd_pack():
@@ -388,14 +421,14 @@ def cmd_pack():
     }
     write_json(OUT / "report.json", report)
     contact_sheets()
-    target = OUT.parent / f"playroom-art-{manifest['batch']}.zip"
-    part = target.with_suffix(".part")
-    with zipfile.ZipFile(part, "w", zipfile.ZIP_STORED) as z:
-        for f in sorted(OUT.rglob("*")):
-            if f.is_file() and f.suffix != ".part":
-                z.write(f, f.relative_to(OUT))
-        z.write(MANIFEST, "manifest.json")
-    part.replace(target)
+    name = f"playroom-art-{manifest['batch']}"
+    files = [f for f in sorted(OUT.rglob("*")) if f.is_file() and f.suffix != ".part"]
+    if BULK:
+        # Kaggle keeps at most 500 loose files, so the originals travel as one ZIP that stays there.
+        zip_up(PACK_TO / f"{name}-originals.zip", [f for f in files if f.parent != OUT])
+        files = [f for f in files if f.parent == OUT or f.parent.name == "tests"]
+    target = PACK_TO / f"{name}.zip"
+    zip_up(target, files)
     print(json.dumps(report, indent=2))
     print(f"\nFINISHED. Download this file: {target.name} ({target.stat().st_size / 2**20:.0f} MB)")
 

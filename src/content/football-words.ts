@@ -1,5 +1,5 @@
 /* Football: every line it says, in English and Polish. Pure data, so the voice pipeline and the content check can read it.
-   Polish to be checked by Marta before the family voices are generated (docs/FOOTBALL_POLISH_FOR_MARTA.md). */
+   Polish to be checked by Marta before the family voices are generated (docs/POLISH_FOR_MARTA.md). */
 type Pair = readonly [en: string, pl: string];
 
 export const FOOTBALL_PHRASES: Record<string, Pair> = {
