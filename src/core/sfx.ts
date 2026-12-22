@@ -28,6 +28,16 @@ export const sfx = {
   whistle: () => { tone(1760, 0.16, 'sine', 0.05, 1800); tone(1760, 0.3, 'sine', 0.05, 1840, 0.22); },
   /** A happy crowd, far away. It stays low, because the voice says "Goal!" over it. */
   crowd: () => { hiss(900, 1.7, 0.16, 0.25, 0.5); [392, 494, 587].forEach((f, i) => tone(f, 0.7, 'triangle', 0.03, f * 1.12, 0.05 * i)); },
+  /** The pool. */
+  splash: () => { hiss(900, 0.9, 0.5, 0.01, 0.5); hiss(2600, 0.6, 0.22, 0.03, 0.7, 0.05); tone(130, 0.3, 'sine', 0.25, 60); },
+  paddle: () => hiss(1500 + Math.random() * 700, 0.12, 0.2, 0.01, 0.8),
+  bubble: () => { tone(320, 0.12, 'sine', 0.14, 700); tone(480, 0.1, 'sine', 0.1, 1000, 0.09); },
+  /** The kitchen: into the bowl, stirring, the hot pan, the oven bell, a big bite. */
+  plop: () => { tone(420, 0.14, 'sine', 0.22, 160); hiss(700, 0.08, 0.2); },
+  swish: () => hiss(1300, 0.22, 0.13, 0.08, 0.7),
+  sizzle: () => hiss(5200, 0.7, 0.07, 0.1, 0.6),
+  ding: () => { tone(1568, 0.7, 'sine', 0.14); tone(2093, 0.6, 'sine', 0.06, null, 0.02); },
+  munch: () => { hiss(1900, 0.07, 0.4, 0.004, 1); hiss(1300, 0.08, 0.35, 0.004, 1, 0.11); hiss(1700, 0.06, 0.25, 0.004, 1, 0.23); },
   /** Surprise eggs: foil, chocolate, the toy rattling in its capsule, two pieces clicking together. */
   crinkle: () => { for (let i = 0; i < 9; i++) hiss(3000 + Math.random() * 4500, 0.03 + Math.random() * 0.05, 0.1 + Math.random() * 0.16, 0.004, 1.6, i * 0.035 + Math.random() * 0.02); },
   crack: () => { hiss(1500, 0.07, 0.5, 0.002, 1); hiss(2600, 0.05, 0.3, 0.002, 1, 0.05); tone(190, 0.09, 'triangle', 0.2, 90); },

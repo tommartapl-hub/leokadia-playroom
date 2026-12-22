@@ -140,3 +140,92 @@ Write a better version in the last column, or leave it empty if the line is fine
 | A dancing spoon! | Tańcząca łyżka! | |
 | A little frog on wheels! | Żabka na kółkach! | |
 | A cupcake! | Babeczka! | |
+
+## Cooking
+
+| English | Polish | Better Polish |
+|---|---|---|
+| Let's cook! | Gotujemy! | |
+| What shall we cook? | Co dziś ugotujemy? | |
+| That one isn't in the recipe! | Tego nie ma w przepisie! | |
+| Stir, stir, stir! | Mieszaj, mieszaj, mieszaj! | |
+| Roll out the dough! | Rozwałkuj ciasto! | |
+| Careful, hot! Grandma Bear will help! | Uwaga, gorące! Pomoże nam babcia Misia! | |
+| It's ready! | Gotowe! | |
+| Enjoy your meal! Let's eat! | Smacznego! Jemy! | |
+| Add the flour! | Dodaj mąkę! | |
+| Add one egg! | Dodaj jedno jajko! | |
+| Add two eggs! | Dodaj dwa jajka! | |
+| Add three eggs! | Dodaj trzy jajka! | |
+| Add the milk! | Dodaj mleko! | |
+| Add the butter! | Dodaj masło! | |
+| Add the sugar! | Dodaj cukier! | |
+| Add two potatoes! | Dodaj dwa ziemniaki! | |
+| Add three potatoes! | Dodaj trzy ziemniaki! | |
+| Add the onion! | Dodaj cebulę! | |
+| Add the white cheese! | Dodaj twaróg! | |
+| Add two tomatoes! | Dodaj dwa pomidory! | |
+| Add the cheese! | Dodaj ser! | |
+| Add three mushrooms! | Dodaj trzy pieczarki! | |
+| Add the basil! | Dodaj bazylię! | |
+| Add the ham! | Dodaj szynkę! | |
+| Add the cucumber! | Dodaj ogórek! | |
+| Add the lettuce! | Dodaj sałatę! | |
+| Add two strawberries! | Dodaj dwie truskawki! | |
+| Add three strawberries! | Dodaj trzy truskawki! | |
+| Add four strawberries! | Dodaj cztery truskawki! | |
+| Add the orange! | Dodaj pomarańczę! | |
+| Add the grapes! | Dodaj winogrona! | |
+| Add the kiwi! | Dodaj kiwi! | |
+| Add two pears! | Dodaj dwie gruszki! | |
+| Add two beetroots! | Dodaj dwa buraki! | |
+| Add the chocolate! | Dodaj czekoladę! | |
+| A sandwich! | Kanapka! | |
+| You made a sandwich! | Zrobiłaś kanapkę! | |
+| Fruit salad! | Sałatka owocowa! | |
+| You made a fruit salad! | Zrobiłaś sałatkę owocową! | |
+| Pancakes! | Naleśniki! | |
+| You made pancakes! | Zrobiłaś naleśniki! | |
+| Pizza! | Pizza! | |
+| You made a pizza! | Zrobiłaś pizzę! | |
+| Beetroot soup! | Barszcz! | |
+| You made beetroot soup! | Zrobiłaś barszcz! | |
+| Chocolate cake! | Ciasto czekoladowe! | |
+| You made a cake! | Zrobiłaś ciasto! | |
+| Pierogi! | Pierogi! | |
+| You made pierogi! | Zrobiłaś pierogi! | |
+
+## Swimming
+
+| English | Polish | Better Polish |
+|---|---|---|
+| Swimming! | Pływamy! | |
+| What shall we do in the pool? | Co robimy na basenie? | |
+| Jump! | Hop! | |
+| What a splash! | Ale plusk! | |
+| Hold it a little longer! | Przytrzymaj troszkę dłużej! | |
+| You reached the flag! | Jesteś przy chorągiewce! | |
+| Shh… nice and calm! | Ciii… spokojnie! | |
+| You got it! | Masz je! | |
+| Five metres! | Pięć metrów! | |
+| Ten metres! | Dziesięć metrów! | |
+| Twenty-five metres! | Dwadzieścia pięć metrów! | |
+| Jump in! | Skok do wody! | |
+| Tap and count, then jump! | Dotykaj i licz, a potem hop! | |
+| Your splash badge! | Odznaka za wielki plusk! | |
+| Blow bubbles! | Puszczamy bąbelki! | |
+| Press, hold, and let go! | Naciśnij, przytrzymaj i puść! | |
+| Your bubble badge! | Odznaka za bąbelki! | |
+| Kick to the flag! | Płyniemy do chorągiewki! | |
+| Tap, tap, tap! Kick your legs! | Dotykaj szybko! Machaj nogami! | |
+| Your swimming badge! | Odznaka za pływanie! | |
+| Float like a starfish! | Leżymy jak rozgwiazda! | |
+| Shh! Hold your finger still! | Ciii! Przytrzymaj palec! | |
+| Your starfish badge! | Odznaka rozgwiazdy! | |
+| Dive for the ring! | Nurkujemy po kółko! | |
+| Look under the water! | Zobacz, co jest pod wodą! | |
+| Your diving badge! | Odznaka nurka! | |
+| Get the red ring! | Złap czerwone kółko! | |
+| Get the yellow ring! | Złap żółte kółko! | |
+| Get the blue ring! | Złap niebieskie kółko! | |
+| Get the green ring! | Złap zielone kółko! | |

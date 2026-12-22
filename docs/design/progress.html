@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Playroom: where we are</title>
+<style>
+body{margin:0;background:#fdf6e9;color:#27264a;font:17px/1.5 'Segoe UI',system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:34px;margin:0 0 4px}h2{font-size:23px;margin:40px 0 4px}p{margin:0 0 14px;max-width:70ch}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.pics figure{margin:0;background:#fff;border-radius:14px;padding:8px;text-align:center;font-size:14px}
+.pics img{width:100%;height:130px;object-fit:contain;display:block;border-radius:8px}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:14px;overflow:hidden}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid #eee3cf;vertical-align:top}th{background:#f3e6cc}
+.d{color:#1d7a3a;font-weight:600}.n{color:#a85b00;font-weight:600}.l{color:#6b6a86;font-weight:600}
+</style></head><body><main>
+<h1>Where we are</h1>
+<p>22 December 2026, evening. The live app has not changed. Everything here is on this computer only.</p>
+
+<h2>Pictures finished and in the new version</h2>
+<p>56 of these: Leokadia in every pose, the stork, the fox and the sleepy bear.</p>
+<div class="pics" id="done"></div>
+
+<h2>Pictures chosen, being cut out now</h2>
+<p>323 more, including football, Poland, Home, cooking and swimming. These are some of the cooking and swimming ones.</p>
+<div class="pics" id="next"></div>
+
+<h2>Each part of the app</h2>
+<table>
+<tr><th>Part</th><th>Where it is</th></tr>
+<tr><td>The 15 games she has now</td><td><span class="d">Working.</span> They still have their old pictures; the new ones go in with the new Home.</td></tr>
+<tr><td>Football</td><td><span class="d">Built and tested.</span> Waiting for its painted pictures.</td></tr>
+<tr><td>Find Leokadia</td><td><span class="d">Game built.</span> Poland is first, and its pictures are being cut out now.</td></tr>
+<tr><td>Surprise eggs and the toy shelf</td><td><span class="n">Written today, not played yet.</span> The eggs and 24 toys are being drawn now.</td></tr>
+<tr><td>Cooking, 7 dishes</td><td><span class="n">Written today, not played yet.</span> Waiting for its pictures.</td></tr>
+<tr><td>Swimming, 5 pool games with badges</td><td><span class="n">Written today, not played yet.</span> Waiting for its pictures.</td></tr>
+<tr><td>Space exploration</td><td><span class="n">Pictures being drawn now.</span> Game not started.</td></tr>
+<tr><td>New Home playroom</td><td><span class="n">Designed, and you approved it.</span> Not built yet.</td></tr>
+<tr><td>Alphabet, guess the egg, phrases, puzzles, music, calm corner, stories</td><td><span class="l">Planned, not started.</span></td></tr>
+<tr><td>Encykleokadia</td><td><span class="l">Planned, not started.</span> This is the biggest part, and the one getting the most care.</td></tr>
+<tr><td>The other Find Leokadia places</td><td><span class="l">London, Egypt and the Aztecs are listed, ready to draw.</span> Six more places still need their lists.</td></tr>
+<tr><td>Family voices for the new words</td><td><span class="l">Later.</span> 202 new Polish lines are waiting for Marta to check first.</td></tr>
+</table>
+</main><script>
+const add=(id,list,base,ext)=>{document.getElementById(id).innerHTML=list.map(([f,t])=>`<figure><img alt="" src="${base}${f}${ext}">${t}</figure>`).join('')};
+add('done',[['leokadia/front','Leokadia'],['leokadia/jumping','Jumping'],['leokadia/reading','Reading'],['leokadia/magnifying','Searching'],['leokadia/asleep','Asleep'],['football/leo-kick','Football'],['football/leo-trophy','The cup'],['football/stork-ready','The goalkeeper'],['football/stork-sit','Stork on the ball'],['cast/fox-sneak','Sausage thief'],['cast/fox-full','Very full fox'],['cast/bear-yawn','Sleepy bear'],['find-moon/leokadia','Moon'],['find-poland/leokadia','Poland']],'../../src/art/painted/','.webp');
+add('next',[['kitchen','The kitchen'],['cook','Leokadia the cook'],['stir','Stirring'],['babcia','Grandma Bear'],['hen','Shocked hen'],['pancakes','Pancakes'],['pierogi','Pierogi'],['pizza','Pizza'],['cake','Cake'],['pool','The pool'],['jump','Jumping in'],['bubbles','Blowing bubbles'],['star','Starfish'],['hippo','Ballet hippo'],['duck','Duck in goggles'],['letters','Alphabet blocks'],['rocket','Rocket'],['calm','Calm tent']],'progress/','.jpg');
+</script></body></html>

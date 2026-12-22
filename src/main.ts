@@ -14,6 +14,8 @@ import './styles/intro.css';
 import './styles/find.css';
 import './styles/football.css';
 import './styles/eggs.css';
+import './styles/cook.css';
+import './styles/swim.css';
 
 import './activities/numbers/count';
 import './activities/numbers/find';
@@ -35,6 +37,8 @@ import './activities/find/pages-screen';
 import './activities/sport/football';
 import './activities/eggs/egg';
 import './activities/eggs/shelf';
+import './activities/cook/cook';
+import './activities/swim/swim';
 
 import { art, warmArt } from './core/art';
 import { audio } from './core/audio';
