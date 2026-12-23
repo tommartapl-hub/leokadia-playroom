@@ -1,0 +1,231 @@
+# Batch find-5: Find Leokadia scenes 9 and 10 (Arctic winter games, Mermaid city under the sea). Everything is seen from slightly above.
+
+# ==================== THE ARCTIC, WINTER GAMES ====================
+@ kind=scene tries=8 size=1360x1024
+find-arctic/ground | Soft white snow seen from high above at a slight tilt, like a bird's view: gentle pale blue shadows, small snow drifts, ski tracks and a few paw prints, filling the whole picture, no trees, no buildings and no people
+find-arctic/ground-ice | Smooth pale turquoise frozen ice seen from high above at a slight tilt with fine white skate scratches, filling the whole picture, no snow banks
+find-arctic/ground-sea | Cold deep blue-green sea water seen from high above at a slight tilt with small floating pieces of white ice, filling the whole picture
+
+@ kind=thing tries=5 size=1024x1024 bg=pale yellow
+find-arctic/polarbear | One big fluffy white polar bear in a red swimming cap sitting down, seen from slightly above | bg=pale pink
+find-arctic/igloo | One round igloo of snow blocks with a red front door and a letter box, seen from slightly above | bg=pale pink
+find-arctic/sled | One wooden sled pulled by two grey and white husky dogs, seen from the side and slightly above | size=1360x1024
+find-arctic/walrus | One round brown walrus with two long white tusks and a big moustache lying down, seen from slightly above
+find-arctic/snowman | One snowman with a carrot nose, a green scarf and a cooking pot on his head, seen from slightly above | bg=pale pink
+find-arctic/skates | One pair of white ice skates with pink laces, seen from slightly above | bg=pale blue
+find-arctic/narwhal | One grey spotted narwhal with a long twisted horn coming up out of a hole in the ice, seen from slightly above
+find-arctic/rod | One fishing rod with a red float and a tiny surprised fish on the hook, seen from the side
+find-arctic/woollyhat | One stripy red and blue woolly hat with an enormous yellow pompom, seen from slightly above
+find-arctic/hotchocolate | One big blue mug of hot chocolate with whipped cream and marshmallows, steam rising, seen from slightly above
+find-arctic/seal | One silver-grey seal balancing a ball on its nose, seen from the side and slightly above
+find-arctic/reindeer | One brown reindeer with big antlers with a string of coloured lights tangled in them, standing on four legs, seen from the side and slightly above
+find-arctic/owl | One round white snowy owl with yellow eyes wearing ear muffs, seen from the front | bg=pale pink
+find-arctic/skis | One pair of green skis and two poles crossed and standing in a little snow, seen from slightly above
+find-arctic/mitten | One single red knitted mitten with a white snowflake, seen from slightly above
+
+@ kind=thing tries=4 size=1024x1024 bg=pale yellow
+find-arctic/house-red | One red wooden northern house with snow on the roof and a smoking chimney, seen from slightly above
+find-arctic/house-yellow | One yellow wooden northern house on short stilts with snow on the roof, seen from slightly above
+find-arctic/house-blue | One blue wooden northern house with skis leaning on it and snow on the roof, seen from slightly above
+find-arctic/igloo-big | One very large igloo with three chimneys and windows glowing yellow, seen from slightly above | bg=pale pink
+find-arctic/ice-castle | One castle built of clear blue ice with towers and a slide coming down from it, seen from slightly above | bg=pale yellow
+find-arctic/iceberg | One tall blue-white iceberg with a deckchair on top, seen from slightly above
+find-arctic/skijump | One tall wooden ski jump with a snowy slope and ladder, empty, seen from the side and slightly above | size=1360x1024
+find-arctic/podium | One winners' stand with three steps made of snow and blank fronts, seen from slightly above
+find-arctic/fir | One tall dark green fir tree heavy with snow, seen from slightly above
+find-arctic/fir-hat | One small round fir tree with snow and a woolly scarf round it, seen from slightly above
+find-arctic/tent-round | One round brown hide tent with poles sticking out at the top and smoke, snow around it, seen from slightly above
+find-arctic/stall-cocoa | One small wooden stall with a huge steaming kettle and mugs, blank sign, snow on the roof, seen from slightly above
+find-arctic/stall-mittens | One wooden stall hung with colourful mittens and hats, snow on the roof, seen from slightly above
+find-arctic/ship | One red and white ice-breaking ship with a tall funnel, blank sides, seen from slightly above | size=1360x1024
+find-arctic/kayak | One long narrow yellow kayak with a paddle, empty, seen from slightly above
+find-arctic/campfire | One campfire on snow with a big pot of soup and three log seats, seen from slightly above
+find-arctic/hole-fish | One round hole in the ice with a fish looking out and a small sign without writing, seen from slightly above
+find-arctic/ice-sofa | One sofa and an armchair carved out of ice with fluffy blankets, seen from slightly above
+find-arctic/sauna | One round wooden barrel sauna with steam puffing out of its door, seen from slightly above
+find-arctic/snow-sculpture | One giant snow sculpture of a cat, seen from slightly above | bg=pale pink
+find-arctic/snowball-pile | One neat pile of snowballs behind a small snow wall, seen from slightly above | bg=pale pink
+find-arctic/radio | One small weather station with a spinning dish, a flag and icicles, seen from slightly above
+find-arctic/snowmobile | One purple snowmobile with a teddy strapped to the back, seen from slightly above
+find-arctic/lamp | One iron street lamp wearing a woolly hat, with snow at its foot, seen from slightly above
+find-arctic/crates | A stack of wooden crates full of fish with a gull on top, seen from slightly above
+find-arctic/bunting | One long string of coloured triangle flags between two ski poles, seen from the front | size=1360x1024
+
+@ kind=crowd tries=4 size=768x768 bg=pale yellow
+find-arctic/one-skater-star | An ice skater in a sparkly purple coat and woolly tights spinning on one leg
+find-arctic/one-skater-wobble | A big man in a bobble hat on ice skates, arms and legs going in all directions
+find-arctic/one-skater-pillow | A boy skating with a pillow tied to his bottom
+find-arctic/one-skier-fast | A skier crouching very low, her scarf flying straight out behind
+find-arctic/one-skier-tree | A skier with a whole small fir tree stuck on his front
+find-arctic/one-skier-split | A skier whose two skis are going different ways, very worried
+find-arctic/one-jumper | A ski jumper flying through the air eating a sandwich
+find-arctic/one-snowball | A child rolling a snowball twice as big as she is
+find-arctic/one-snow-legs | Only two legs in red boots sticking up out of a heap of snow
+find-arctic/one-inuit-fisher | An Inuit man in a warm fur-trimmed parka fishing calmly, sitting on a folding chair
+find-arctic/one-inuit-girl | A smiling Inuit girl in a blue fur-trimmed parka throwing a snowball
+find-arctic/one-inuit-grandma | An Inuit grandmother in a red parka sewing an enormous mitten
+find-arctic/one-sami-herder | A Sami reindeer herder in blue and red clothes with a lasso round his own feet
+find-arctic/one-scientist | A scientist in a thick orange coat measuring a snowflake with a ruler
+find-arctic/one-explorer | An explorer with a frozen beard full of icicles, holding a map
+find-arctic/one-toomany | A child in so many coats that he is round like a ball and cannot put his arms down
+find-arctic/one-swimmer | A brave old man in swimming trunks and a woolly hat, blue with cold, saying it is lovely
+find-arctic/one-hockey | A hockey player with a stick, one front tooth missing, laughing
+find-arctic/one-goalie | A hockey goalkeeper in huge pads, asleep on his feet
+find-arctic/one-trumpet | A trumpet player whose trumpet is frozen with an icicle hanging from it
+find-arctic/one-chef | A cook in a white hat carrying a snowman cake
+find-arctic/one-judge | A sports judge in a fur coat holding up a blank card, very strict
+find-arctic/one-photographer | A photographer frozen solid inside a block of ice, still smiling
+find-arctic/one-sledge-dad | A dad sitting on a tiny sledge with his knees at his ears
+find-arctic/one-bear-skate | A polar bear on ice skates in a pink tutu
+find-arctic/one-bear-honey | A polar bear cub with its head stuck in a bucket
+find-arctic/one-bear-sun | A polar bear lying on a deckchair in sunglasses
+find-arctic/one-husky | A grey husky dog lying upside down in its harness and refusing to move
+find-arctic/one-fox | A white arctic fox diving head first into snow, only its tail and back legs showing
+find-arctic/one-hare | A white arctic hare in racing goggles on tiny skis
+find-arctic/one-puffin | A puffin with a beak full of fish wearing a waistcoat
+find-arctic/one-seal-slide | A seal sliding on its tummy on a tea tray
+find-arctic/one-walrus-comb | A walrus combing its moustache in a hand mirror
+find-arctic/one-moose | A moose with a teapot and cups hanging from its antlers
+find-arctic/one-lemming | A tiny lemming in a scarf holding a huge snowflake
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale yellow
+find-arctic/two-dance | A tall lady and a short man dancing on ice skates, his nose in her scarf
+find-arctic/two-snowman | A child putting a hat on a snowman that is really another child covered in snow
+find-arctic/two-snowball | Two old ladies having a fierce snowball fight
+find-arctic/two-tongue | A boy with his tongue stuck to an icicle, his friend pouring warm tea on it
+find-arctic/two-bear-hug | A polar bear hugging a surprised explorer
+find-arctic/two-fishing | A fisherman pulling hard on a line, a seal underneath pulling the other way through the ice
+find-arctic/two-scarf | Two friends wrapped in one very long scarf, trying to walk in different directions
+find-arctic/two-tow | A small dog pulling a fat man on skis at great speed
+find-arctic/two-push | A mother pushing a sledge with a whole family of teddies and one child on it
+find-arctic/two-penalty | A walrus as goalkeeper filling the whole hockey goal in front of a despairing player
+find-arctic/two-ski-lift | A grandma and a goat sitting side by side on one ski lift chair
+find-arctic/two-sauna | Two red steaming men in towels jumping into the snow
+find-arctic/two-igloo | A builder putting the last snow block on an igloo with his friend shut inside looking out
+find-arctic/two-reindeer | A reindeer wearing a man's bobble hat on one antler while the man jumps to reach it
+find-arctic/three-bob | Three friends in helmets in one bobsleigh, the last one hanging out behind
+find-arctic/three-band | Three musicians in fur hats playing a drum, an accordion and a fiddle in mittens
+find-arctic/three-medals | Three winners on a snow podium, a hen in first place
+find-arctic/three-curling | Three men sweeping the ice very seriously in front of a sliding kettle
+find-arctic/three-skiers | Three skiers fallen in one knot of skis and poles
+find-arctic/three-bears | Three polar bear cubs on one sledge going downhill, paws in the air
+find-arctic/three-seals | Three seals singing together round one song sheet with no writing
+find-arctic/three-angels | Three children lying in a row making snow angels, a dog making one too
+find-arctic/three-cocoa | Three friends on a bench with cream moustaches holding mugs
+find-arctic/three-huskies | Three husky puppies tangled up in one rope
+find-arctic/four-skate-line | Four skaters holding on to each other in a row, the last one flying in the air
+
+# ==================== UNDER THE SEA, MERMAID CITY ====================
+@ kind=scene tries=8 size=1360x1024
+find-sea/ground | Pale sandy sea floor seen from high above at a slight tilt, like a bird's view: soft sand ripples, tiny shells, small stones and dancing light patterns in turquoise water, filling the whole picture, no plants, no fish and no buildings
+find-sea/ground-deep | Deep blue sea water with soft light rays and small round bubbles, filling the whole picture, no fish and no plants
+
+@ kind=thing tries=5 size=1024x1024 bg=pale yellow
+find-sea/octopus | One orange octopus knitting eight socks at once, seen from slightly above
+find-sea/chest | One open wooden treasure chest full of gold coins and jewels with a sleepy eel in it, seen from slightly above
+find-sea/submarine | One small round yellow submarine with a periscope and two round windows, blank sides, seen from the side and slightly above
+find-sea/seahorse | One purple seahorse with a tiny saddle, seen from the side
+find-sea/crab | One big red crab holding a pair of scissors and a comb, seen from slightly above
+find-sea/mermaid | One mermaid with long dark curly hair, a sparkling green tail and a purple long-sleeved top, holding a hairbrush, seen from slightly above
+find-sea/shipwreck | One old broken wooden ship lying on its side with holes and seaweed, seen from slightly above | size=1360x1024
+find-sea/starfish | One pink starfish with a cheerful face, seen from above | bg=pale blue
+find-sea/diver | One old-fashioned diver in a round copper helmet and a brown diving suit, seen from slightly above
+find-sea/whale | One enormous friendly blue whale with a small house on its back, seen from the side and slightly above | size=1360x1024
+find-sea/pearl | One open pink shell with a big shining white pearl in it, seen from slightly above | bg=pale blue
+find-sea/anchor | One big grey iron anchor with a knotted rope, seen from slightly above
+find-sea/turtle | One green sea turtle carrying a small suitcase on its shell, seen from slightly above
+find-sea/clownfish | One orange and white striped clownfish wearing a red clown nose, seen from the side
+find-sea/bottle | One glass bottle with a cork and a rolled paper inside, seen from the side
+
+@ kind=thing tries=4 size=1024x1024 bg=pale yellow
+find-sea/palace | One big mermaid palace made of pink and white spiral shells with round windows, seen from slightly above
+find-sea/tower-shell | One tall tower made from a single long spiral shell with little balconies, seen from slightly above | size=768x1360
+find-sea/house-shell | One small round house in an orange snail shell with a blue door, seen from slightly above
+find-sea/house-teapot | One small house made out of an old sunken teapot with a window and a chimney, seen from slightly above
+find-sea/house-boot | One small house made out of an old sunken boot with curtains in the window, seen from slightly above
+find-sea/house-coral | One small house grown out of purple coral with a round door, seen from slightly above
+find-sea/coral-red | One big branching red coral, seen from slightly above
+find-sea/coral-fan | One wide purple fan coral, seen from slightly above
+find-sea/coral-brain | One round yellow coral with a wavy pattern and a little hat, seen from slightly above
+find-sea/kelp | One tall clump of waving green seaweed, seen from slightly above | size=768x1360
+find-sea/anemone | One big pink sea anemone with two tiny fish peeping out, seen from slightly above
+find-sea/stage-shell | One open giant shell used as a music stage, empty, seen from slightly above
+find-sea/stall-bubbles | One small market stall selling bubbles of all sizes, blank sign, seen from slightly above
+find-sea/stall-shells | One small market stall selling shells and combs with a seaweed roof, seen from slightly above
+find-sea/stall-hair | One mermaid hairdresser's with a big mirror and shell chairs, empty, seen from slightly above
+find-sea/carriage | One round carriage made of a pumpkin-shaped shell with wheels of starfish, empty, seen from slightly above
+find-sea/car | One old rusty sunken car full of fish sitting on the seats, seen from slightly above
+find-sea/bathtub | One bathtub on the sea floor with a crab trying to have a dry bath with a towel, seen from slightly above
+find-sea/statue | One old stone statue of a sea king with a fish sleeping in his crown, seen from slightly above
+find-sea/columns | Three broken old stone columns with seaweed, seen from slightly above
+find-sea/vent | One small underwater volcano puffing out bubbles, seen from slightly above
+find-sea/cannon | One old iron cannon with an octopus eye looking out, seen from slightly above
+find-sea/playground | One seesaw and slide made of shells and driftwood, seen from slightly above
+find-sea/lamp | One street lamp with a glowing jellyfish instead of a bulb, seen from slightly above
+find-sea/piano | One sunken grand piano with coral growing on it, seen from slightly above
+find-sea/garden | One neat garden of coloured sea anemones with a shell fence, seen from slightly above
+find-sea/bunting | One long string of shells and starfish between two coral branches, seen from the front | size=1360x1024
+
+@ kind=crowd tries=4 size=768x768 bg=pale yellow
+find-sea/one-mermaid-hair | A mermaid in a yellow top with extremely long red hair wrapped round her like a blanket
+find-sea/one-mermaid-shop | A mermaid in a striped top with far too many shopping bags
+find-sea/one-mermaid-hoop | A mermaid girl in a blue top spinning four bubbles round her waist
+find-sea/one-mermaid-granny | A white-haired mermaid granny in a flowery cardigan with a walking stick
+find-sea/one-mermaid-baby | A mermaid baby in a tiny vest blowing one enormous bubble
+find-sea/one-mermaid-trumpet | A mermaid in a purple top blowing a big spiral shell, cheeks round
+find-sea/one-merman-weights | A merman in a red vest lifting a heavy anchor with a shaking face
+find-sea/one-merman-sleep | A fat merman in a striped shirt asleep in a giant shell
+find-sea/one-merman-waiter | A merman waiter in a black jacket, his tray and cups all floating away
+find-sea/one-merman-police | A merman policeman in a blue jacket stopping a tiny fish
+find-sea/one-merman-cook | A merman cook in a white hat stirring a pot, bubbles everywhere
+find-sea/one-merman-king | A round old sea king in a crown with his long beard caught in his fork
+find-sea/one-merboy-skate | A mermaid-tailed boy in a green shirt riding on a stingray like a skateboard
+find-sea/one-diver-camera | A modern diver with flippers and a big camera, a fish sitting on his mask
+find-sea/one-diver-lost | A modern diver holding a street map upside down
+find-sea/one-diver-tickle | A modern diver being tickled by seaweed, bubbles bursting out
+find-sea/one-pirate | A lost pirate in a bubble helmet digging for treasure with a teaspoon
+find-sea/one-captain | A ship's captain with a white beard walking on the sea floor in rubber boots and a bubble helmet
+find-sea/one-octopus-drum | A blue octopus playing eight drums at once
+find-sea/one-octopus-juggle | A pink octopus juggling plates, one already broken on its head
+find-sea/one-octopus-tie | A purple octopus who has tied its own arms in a knot
+find-sea/one-shark-dentist | A big shark with a toothache and a bandage round its head, looking sorry
+find-sea/one-shark-tutu | A grey shark in a pink ballet skirt
+find-sea/one-puffer | A round yellow pufferfish holding its breath, stuck in a rubber ring
+find-sea/one-swordfish | A swordfish with a row of doughnuts on its long nose
+find-sea/one-lobster | A red lobster in a top hat leaning on a stick
+find-sea/one-jelly | A see-through pink jellyfish wearing eight little boots
+find-sea/one-turtle-old | A very old turtle with glasses and a grey moustache
+find-sea/one-dolphin | A grey dolphin in a cap with a post bag delivering letters
+find-sea/one-seahorse-dad | A seahorse father with ten tiny babies all round him
+find-sea/one-angler | An anglerfish with a reading lamp on its head reading a blank book
+find-sea/one-eel | A long green eel wearing a very long stripy sock
+find-sea/one-hermit | A hermit crab with a teacup for a house
+find-sea/one-ray | A smiling stingray in a bow tie
+find-sea/one-snail | A sea snail pulling a tiny caravan
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale yellow
+find-sea/two-hair | A crab cutting the hair of a mermaid in a green top, who looks horrified
+find-sea/two-dance | A mermaid in a red top and an octopus dancing, she does not know which arm to hold
+find-sea/two-race | Two mermaid-tailed children in bright shirts racing on seahorses
+find-sea/two-diver-kiss | A shocked diver getting a kiss from a big fish
+find-sea/two-dentist | A tiny shrimp brushing the teeth of a huge shark
+find-sea/two-tug | A lobster and a diver pulling at one flipper
+find-sea/two-chess | Two old mermen in cardigans playing chess with shells, a fish has eaten a piece
+find-sea/two-hide | A big whale calf hiding behind a very thin seaweed from a mermaid child
+find-sea/two-photo | A diver taking a photo of a clam that has closed on his hand
+find-sea/two-wedding | Two seahorses getting married, one with a veil
+find-sea/two-octo-hug | An octopus hugging a surprised merman in a striped shirt with all its arms
+find-sea/two-pearl | A mermaid in a blue top and a crab both pulling at one enormous pearl
+find-sea/two-taxi | A mermaid in a hat riding on a turtle like a taxi, checking the time
+find-sea/two-umbrella | A mermaid holding up an umbrella under the water, a jellyfish thinking it is a friend
+find-sea/three-band | Three fish playing a double bass, a trumpet and a drum
+find-sea/three-school | A mermaid teacher in a neat jacket with two tiny fish pupils, one upside down
+find-sea/three-tower | Three turtles standing on top of one another, the bottom one squashed
+find-sea/three-choir | Three mermaids in different coloured tops singing with their mouths wide open
+find-sea/three-crabs | Three crabs walking sideways in a row, one going the wrong way
+find-sea/three-divers | Three divers all pointing at a treasure while a fish swims off with it
+find-sea/three-sardines | Three silver fish lying side by side in an open tin like a bed with one blanket
+find-sea/three-pufferball | Three mermaid-tailed children in shirts playing ball with a dizzy pufferfish
+find-sea/three-tea | Three sea horses having a tea party, the tea floating up out of the cups
+find-sea/three-dolphins | Three dolphins balancing one beach ball between their noses
+find-sea/four-conga | A mermaid, a crab, a turtle and an octopus dancing in one line

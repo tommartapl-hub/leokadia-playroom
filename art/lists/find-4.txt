@@ -1,0 +1,230 @@
+# Batch find-4: Find Leokadia scenes 7 and 8 (Japan blossom festival, Brazil carnival). Everything is seen from slightly above.
+
+# ==================== JAPAN, BLOSSOM FESTIVAL ====================
+@ kind=scene tries=8 size=1360x1024
+find-japan/ground | Soft green park grass seen from high above at a slight tilt, like a bird's view: short fresh grass with many small pink cherry petals scattered over it, filling the whole picture, no trees, no buildings and no people
+find-japan/ground-pond | Calm clear blue-green pond water seen from high above at a slight tilt with soft ripples and a few pink petals floating, filling the whole picture, no banks
+
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+find-japan/sushi | One wooden board with four big pieces of sushi with orange salmon, prawn and egg, seen from slightly above
+find-japan/train | One white bullet train engine with a long smooth nose and a blue stripe, blank sides, seen from the side and slightly above | size=1360x1024
+find-japan/lantern | One round red paper lantern with a black rim and a tassel, no writing, seen from the front
+find-japan/koi | One fat orange and white koi fish jumping with a splash, seen from the side
+find-japan/sumo | One very large friendly sumo wrestler in a blue belt, stamping with one leg high in the air, seen from slightly above
+find-japan/kite | One long paper kite shaped like a red carp fish with big eyes, seen from the side
+find-japan/fan | One open folding fan with a painted blue wave, seen from the front | bg=pale yellow
+find-japan/luckycat | One white china lucky cat with a red collar and a gold bell, one paw up waving, no writing, seen from the front
+find-japan/noodles | One big bowl of noodle soup with half an egg, spring onions and two chopsticks, steam rising, seen from slightly above
+find-japan/crane | One purple folded paper crane bird, seen from the side and slightly above | bg=pale yellow
+find-japan/snowmonkey | One fluffy grey snow monkey with a pink face sitting in a round wooden hot tub with a small towel on its head, seen from slightly above
+find-japan/drum | One big round red Japanese taiko drum on a wooden stand with two sticks, seen from slightly above
+find-japan/goldfish | One clear round water balloon shaped bag with a small orange goldfish swimming inside, tied with a red ribbon, seen from the front | bg=pale yellow
+find-japan/gate | One tall bright red wooden Japanese shrine gate with two posts and a curved top beam, seen from slightly above
+find-japan/sandals | One pair of wooden Japanese sandals with red straps, seen from slightly above
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+find-japan/cherry-big | One very big old cherry tree covered in clouds of pink blossom, seen from slightly above | size=1360x1024
+find-japan/cherry-small | One small round cherry tree full of pink blossom, seen from slightly above
+find-japan/pagoda | One tall red pagoda tower with five curved roofs, seen from slightly above | size=768x1360
+find-japan/castle | One white Japanese castle with grey curved roofs on a stone base, seen from slightly above
+find-japan/house-wood | One old wooden Japanese house with paper sliding doors and a grey tiled roof, seen from slightly above
+find-japan/house-tea | One small wooden tea house with an open front, mats and a kettle, seen from slightly above
+find-japan/house-shop | One narrow Japanese shop with a blue door curtain and paper lanterns, no writing, seen from slightly above
+find-japan/bridge | One round red wooden bridge, seen from the side and slightly above | size=1360x1024
+find-japan/stall-octopus | One festival food stall with a red roof and a big cheerful octopus on top, no writing, seen from slightly above
+find-japan/stall-goldfish | One festival stall with a wide blue tub full of goldfish, seen from slightly above
+find-japan/stall-masks | One festival stall hung with cartoon animal masks of foxes, cats and bears, seen from slightly above
+find-japan/stall-ice | One festival stall with giant bowls of coloured shaved ice, blank sign, seen from slightly above
+find-japan/lanterns | A row of six pink and white paper lanterns on a string between two bamboo poles, no writing, seen from the front | size=1360x1024
+find-japan/stone-lantern | One grey stone garden lantern with moss and a sleeping frog on top, seen from slightly above
+find-japan/bamboo | One clump of tall green bamboo with a panda's ears showing behind it, seen from slightly above
+find-japan/bonsai | One tiny pine tree in a blue pot with a tiny swing hanging from it, seen from slightly above
+find-japan/picnic-mat | One blue picnic mat with lunch boxes, rice balls and tea, seen from slightly above
+find-japan/floats | One festival cart with big wooden wheels, gold roof and red cloth, seen from slightly above
+find-japan/boat | One small wooden rowing boat with a paper umbrella in it, seen from slightly above
+find-japan/bath | One round stone hot spring pool with steam and a rubber duck, seen from slightly above
+find-japan/sand-garden | One small square garden of raked white sand with three stones and cat paw prints across it, seen from slightly above
+find-japan/vending | One tall shiny vending machine full of toy eggs, no writing, seen from slightly above
+find-japan/dumplings | One tower of bamboo steamer baskets with steam and round white dumplings, seen from slightly above
+find-japan/umbrellas | A group of four open paper umbrellas in red, purple, green and yellow, seen from slightly above
+find-japan/bicycle | One old bicycle with a very tall stack of noodle bowls on the back, seen from slightly above
+find-japan/snowman-daruma | One round red Japanese doll without arms with a grumpy bearded face, wobbling, seen from the front
+
+@ kind=crowd tries=4 size=768x768 bg=pale blue
+find-japan/one-kimono-dance | A Japanese woman in a pink kimono dancing gracefully with a fan, one sandal flying off
+find-japan/one-kimono-run | A Japanese girl in a yellow kimono running with a stick of three coloured dumplings
+find-japan/one-boy-net | A Japanese boy with a torn paper net and a very surprised face
+find-japan/one-boy-mask | A small boy in a blue festival coat with a fox mask on the back of his head
+find-japan/one-chef-noodle | A noodle chef pulling one noodle longer than himself
+find-japan/one-chef-sushi | A sushi chef proudly holding up a sushi roll as big as a log
+find-japan/one-waiter-bowls | A waiter balancing a tower of soup bowls on one hand
+find-japan/one-sumo-ballet | A large sumo wrestler standing on tiptoe like a ballet dancer
+find-japan/one-sumo-tricycle | A large sumo wrestler riding a very small tricycle
+find-japan/one-samurai-sneeze | A man in old samurai armour sneezing so that his helmet flies up
+find-japan/one-samurai-butterfly | A man in old samurai armour frightened of a tiny butterfly
+find-japan/one-ninja-hide | A ninja in dark blue badly hidden behind one thin flower
+find-japan/one-ninja-stuck | A ninja in black hanging upside down by one foot from a string of lanterns
+find-japan/one-gardener | An old gardener cutting a tiny tree with enormous scissors
+find-japan/one-grandpa-sleep | An old Japanese grandpa asleep on his back with petals covering him like a blanket
+find-japan/one-grandma-tea | A tiny Japanese grandma pouring tea from very high up
+find-japan/one-painter | A Japanese painter with a brush as long as a broom, paint on her nose
+find-japan/one-drummer | A Japanese drummer in a headband jumping high with two sticks
+find-japan/one-stationmaster | A neat station guard in white gloves pointing very seriously at nothing
+find-japan/one-businessman | A man in a grey suit with a briefcase dancing with a tie round his head
+find-japan/one-photographer | A man with five cameras round his neck photographing one petal
+find-japan/one-tourist | A tall tourist bent over under a tiny paper umbrella
+find-japan/one-calligrapher | A woman walking with ink footprints behind her, not noticing
+find-japan/one-iceboy | A boy with a green tongue eating green shaved ice
+find-japan/one-robot | A small friendly toy robot carrying a tray of tea
+find-japan/one-monkey-bath | A snow monkey washing its armpit with a brush, singing
+find-japan/one-raccoon | A round brown raccoon dog in a straw hat patting its big tummy
+find-japan/one-fox | An orange fox in a purple kimono bowing politely
+find-japan/one-cat-fish | A stripy cat running away with a whole fish as long as itself
+find-japan/one-dog | A fluffy orange Japanese dog with a curled tail wearing a flower crown
+find-japan/one-deer | A spotted deer eating a paper map
+find-japan/one-crane | A white crane bird standing on one leg holding an umbrella with its beak
+find-japan/one-panda | A panda rolling downhill like a ball
+find-japan/one-frog | A green frog sitting under a leaf umbrella playing a tiny flute
+find-japan/one-carp | A big red fish walking on its tail with a suitcase
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale blue
+find-japan/two-bow | Two men bowing so low to each other that their heads have bumped
+find-japan/two-sumo-push | Two large sumo wrestlers pushing each other with their tummies
+find-japan/two-sumo-seesaw | A large sumo wrestler on one end of a seesaw and a tiny girl high in the air on the other
+find-japan/two-noodle | Two children slurping the two ends of one long noodle, noses almost touching
+find-japan/two-umbrella | A tiny grandma holding an umbrella up for a very tall man who is still getting wet
+find-japan/two-photo | A girl in a kimono posing while a goat eats her sleeve
+find-japan/two-ninja-tea | Two ninjas having tea politely with their masks on, tea running down
+find-japan/two-sleeve | Two ladies in kimonos tied together by their belts, walking opposite ways
+find-japan/two-petals | A boy throwing armfuls of pink petals over his sister
+find-japan/two-monkey-hat | A snow monkey wearing the station guard's cap while the guard searches
+find-japan/two-fishing | A man fishing in a pond with a cat eating from his bucket behind him
+find-japan/two-paint | A child painting whiskers on a sleeping grandpa
+find-japan/two-lift | A tiny grandma lifting a large sumo wrestler above her head
+find-japan/two-rickshaw | A dog pulling a two-wheeled cart in which a proud cat is sitting
+find-japan/three-band | Three Japanese musicians playing a drum, a flute and a long string instrument
+find-japan/three-picnic | Three friends on a mat singing loudly with rice balls in their hands
+find-japan/three-dragon | Three pairs of legs running under one long green festival dragon costume, the back pair going the wrong way
+find-japan/three-shrine | Three men in short blue coats carrying a small golden cart on poles, one is hanging in the air
+find-japan/three-pyramid | Three children standing on each other's shoulders to reach a blossom
+find-japan/three-schoolkids | Three school children in yellow hats walking in a row holding one rope, the last one asleep
+find-japan/three-masks | Three children in bear, cat and rabbit masks jumping out from behind one small fan
+find-japan/three-sumo-nap | Three large sumo wrestlers asleep in a heap with a kitten on top
+find-japan/three-bath | Three snow monkeys sharing one wooden bathtub, one wearing goggles
+find-japan/three-hop | Three frogs jumping over each other, one in a top hat
+find-japan/four-parade | Four dancers in round straw hats dancing in a line, one facing backwards
+
+# ==================== BRAZIL, CARNIVAL ====================
+@ kind=scene tries=8 size=1360x1024
+find-brazil/ground | Sunny pavement seen from high above at a slight tilt, like a bird's view: small cream stones with soft wavy grey bands and scattered bright paper confetti, filling the whole picture, no buildings and no people
+find-brazil/ground-beach | Warm pale yellow beach sand seen from high above at a slight tilt, with small ripples, a few shells and footprints, filling the whole picture, no water
+find-brazil/ground-sea | Bright turquoise sea water seen from high above at a slight tilt with soft white wave lines, filling the whole picture, no beach
+
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+find-brazil/toucan | One black and white toucan with a huge orange beak, sitting on a short branch, seen from the side | bg=pale yellow
+find-brazil/samba | One happy Brazilian samba dancer in a long ruffled green and yellow dress with a tall feather crown, dancing with arms up, seen from slightly above
+find-brazil/football | One football with black and white patches wearing yellow sunglasses, seen from the front | bg=pale yellow
+find-brazil/coconut | One green coconut with a straw and a paper umbrella in it, seen from slightly above
+find-brazil/sloth | One smiling brown sloth hanging upside down from a branch, seen from the front
+find-brazil/tambourine | One round tambourine with gold jingles and coloured ribbons, seen from slightly above
+find-brazil/float | One big carnival cart shaped like a purple and gold peacock, with steps and flowers, empty, seen from the side and slightly above | size=1360x1024
+find-brazil/pineapple | One big yellow pineapple with a spiky green top, seen from slightly above
+find-brazil/butterfly | One very big bright blue butterfly with black wing edges, wings open, seen from slightly above | bg=pale yellow
+find-brazil/hammock | One red and yellow striped hammock hanging between two short posts, empty, seen from slightly above
+find-brazil/surfboard | One orange surfboard with a white flower on it standing upright, seen from the front
+find-brazil/kite | One pink and green diamond kite with a long tail of bows, seen from the front | bg=pale yellow
+find-brazil/mask | One carnival eye mask in turquoise and gold with tall purple feathers, seen from the front
+find-brazil/whistle | One shiny silver whistle on a red ribbon, seen from slightly above
+find-brazil/capybara | One big brown capybara sitting very calmly with an orange on its head, seen from the side and slightly above
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+find-brazil/house-pink | One narrow pink Brazilian house with green shutters and a balcony full of flowers, seen from slightly above
+find-brazil/house-yellow | One narrow yellow Brazilian house with blue doors and a cat on the roof, seen from slightly above
+find-brazil/house-blue | One narrow bright blue Brazilian house with white window frames and washing on the balcony, seen from slightly above
+find-brazil/house-stack | Four small colourful square houses stacked up a little hill with stairs between them, seen from slightly above
+find-brazil/church | One small white and yellow Brazilian church with two towers, seen from slightly above
+find-brazil/tram | One small old yellow open tram, blank sides, seen from the side and slightly above
+find-brazil/hill | One tall rounded grey-green mountain with a small cable car hanging from a line to its top, seen from slightly above
+find-brazil/palm | One tall bending palm tree with green coconuts and a monkey's tail hanging down, seen from slightly above | size=768x1360
+find-brazil/tree-flowers | One round tree full of yellow flowers, seen from slightly above
+find-brazil/jungle | One thick clump of giant green jungle leaves with two yellow eyes inside, seen from slightly above
+find-brazil/stage | One open music stage with big loudspeakers and coloured flags, empty, no writing, seen from slightly above
+find-brazil/float-fish | One carnival cart shaped like a giant laughing pink fish with bubbles, empty, seen from the side and slightly above | size=1360x1024
+find-brazil/float-fruit | One carnival cart piled high with giant bananas, melons and grapes, seen from the side and slightly above | size=1360x1024
+find-brazil/stall-juice | One small wooden juice stand with rows of coloured juices and oranges, blank sign, seen from slightly above
+find-brazil/stall-snack | One small street cart selling round golden cheese breads, blank sign, seen from slightly above
+find-brazil/stall-hats | One market stall with a mountain of feather hats, seen from slightly above
+find-brazil/parasol-beach | One big striped beach umbrella with two deckchairs and a sleeping crab, seen from slightly above
+find-brazil/sandcastle | One huge sandcastle with towers and a tiny flag, seen from slightly above
+find-brazil/boat | One small wooden fishing boat painted yellow and blue with a net, seen from slightly above
+find-brazil/drums | A group of three big carnival drums in red, green and blue with sticks, seen from slightly above
+find-brazil/goal | One small football goal with a net full of holes and a hen sitting in it, seen from slightly above
+find-brazil/fruit | A heap of mangoes, papayas and bananas in a big basket, seen from slightly above
+find-brazil/bunting | One long string of bright paper flags between two poles, seen from the front | size=1360x1024
+find-brazil/confetti | One golden confetti cannon shooting coloured paper, seen from slightly above
+find-brazil/fountain | One round fountain with a stone fish spitting water sideways, seen from slightly above
+find-brazil/pond-lily | One small pond with giant round green lily leaves and a pink flower, a frog on each leaf, seen from slightly above
+
+@ kind=crowd tries=4 size=768x768 bg=pale blue
+find-brazil/one-samba-man | A Brazilian man in a white suit and straw hat dancing samba with his shoes smoking
+find-brazil/one-samba-girl | A little Brazilian girl in a yellow ruffled dress spinning like a top
+find-brazil/one-peacock | A man in a giant peacock costume stuck between two of his own feathers
+find-brazil/one-pineapple | A man dressed as a pineapple running for a bus
+find-brazil/one-banana | A child dressed as a banana slipping on a banana skin
+find-brazil/one-stilts | A carnival dancer in striped trousers on very tall stilts
+find-brazil/one-drummer | A Brazilian drummer with a drum so big that only his legs and arms show
+find-brazil/one-whistle | A round band leader with a whistle, cheeks puffed out
+find-brazil/one-trumpet | A trumpet player with a parrot sitting inside his trumpet
+find-brazil/one-guitar | A man playing a guitar with his eyes closed, all the strings popping off
+find-brazil/one-footballer | A Brazilian boy in a yellow shirt balancing a ball on his nose, no numbers or letters
+find-brazil/one-keeper | A goalkeeper diving sideways and catching a melon
+find-brazil/one-surfer | A surfer lying on her board on dry sand, paddling hard
+find-brazil/one-surfer-shark | A surfer walking with his board, a huge bite out of it, still smiling
+find-brazil/one-granny-samba | A white-haired Brazilian granny dancing wildly with a walking stick in the air
+find-brazil/one-grandpa-sun | A grandpa in long red striped bathing clothes asleep in a rubber ring
+find-brazil/one-juice | A juice seller juggling five oranges, one on his head
+find-brazil/one-coconut | A man trying to open a coconut by hitting it with his own shoe
+find-brazil/one-fruit-hat | A lady with a hat of real fruit, a small monkey eating it
+find-brazil/one-explorer | A jungle explorer with a very long beard full of butterflies
+find-brazil/one-photographer | A photographer buried to his neck in sand, still taking pictures
+find-brazil/one-policeman | A Brazilian traffic policeman directing with samba moves
+find-brazil/one-baby | A baby in a tiny feather crown shaking a rattle very seriously
+find-brazil/one-sweeper | A street sweeper in orange dancing with his broom like a partner
+find-brazil/one-kite-boy | A boy being lifted off the ground by his kite
+find-brazil/one-parrot-red | A big red parrot in sunglasses riding a skateboard
+find-brazil/one-monkey-drum | A tiny golden monkey banging two pan lids
+find-brazil/one-anteater | A giant anteater drinking a milkshake with its long nose
+find-brazil/one-armadillo | An armadillo rolled in a ball with a party hat on
+find-brazil/one-sloth-race | A sloth with a race medal, very slowly crossing a finishing ribbon
+find-brazil/one-crab | A red crab wearing one flip-flop and snapping its claws like castanets
+find-brazil/one-jaguar | A spotted jaguar in a hammock-shaped sun hat painting its claws pink
+find-brazil/one-frog | A bright green tree frog hanging on to a microphone and singing
+find-brazil/one-dog | A brown street dog wearing a feather mask and very pleased with itself
+find-brazil/one-flamingo | A pink bird with long legs in a frilly skirt dancing
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale blue
+find-brazil/two-samba | A tall thin woman and a short round man dancing samba, his feet not touching the ground
+find-brazil/two-limbo | A man bending backwards under a stick held by a bored parrot
+find-brazil/two-bury | Two children burying their sleeping father in sand shaped like a mermaid tail
+find-brazil/two-football | Two boys heading one ball at the same time, heads bumped, stars
+find-brazil/two-fight-dance | Two Brazilian capoeira dancers in white trousers kicking gracefully in the air
+find-brazil/two-coconut | A monkey in a tree dropping a coconut on to a man's trumpet below
+find-brazil/two-horse | Two people in one horse costume arguing, the back half walking away
+find-brazil/two-capybara | A small girl asleep on the back of a calm capybara
+find-brazil/two-toucan-lunch | A toucan stealing a sandwich out of a reading man's hand
+find-brazil/two-feathers | A dancer sneezing because of another dancer's feathers
+find-brazil/two-drum-ride | A child sitting on a rolling drum with a dog running on top of it
+find-brazil/two-icecream | A sloth offering an ice cream that has completely melted to a waiting boy
+find-brazil/two-surf | Two sisters standing on one surfboard, one holding on to the other's hair
+find-brazil/two-sew | A tailor sewing a costume while the dancer inside it is already dancing away
+find-brazil/three-band | Three Brazilian musicians with a drum, a tambourine and a small guitar
+find-brazil/three-tower | Three acrobats in bright costumes standing on each other's shoulders, the top one eating a mango
+find-brazil/three-snake-costume | Three pairs of legs under one long rainbow snake costume, going round in a knot
+find-brazil/three-sloths | Three sloths asleep on one branch, a snail overtaking them
+find-brazil/three-monkeys | Three small monkeys inside one long carnival coat and a top hat
+find-brazil/three-beach | Three friends carrying a surfboard with a fat cat lying on it
+find-brazil/three-queens | Three grannies in giant feather crowns sharing one bench, crowns all tangled
+find-brazil/three-goal | Three children cheering, one shirt pulled over a head, blank shirts
+find-brazil/three-parrots | Three parrots in blue, green and red gossiping behind one fan
+find-brazil/three-crabs | Three crabs carrying off a beach towel with a sleeping man on it
+find-brazil/four-conga | Four carnival dancers in different animal costumes dancing in a line holding hips

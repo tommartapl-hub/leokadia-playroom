@@ -276,3 +276,9 @@ find-safari/three-photo | Three photographers with huge cameras all taking pictu
 find-safari/three-quilt | Three grandmothers sewing a jumper for a giraffe
 find-safari/four-stack | Four monkeys standing on one another to reach a banana, the top one asleep
 find-safari/four-conga | A lion, an ostrich, a monkey and a little girl dancing in a line
+
+# ==================== PUT RIGHT FROM EARLIER BATCHES ====================
+@ kind=thing tries=8 size=1024x1024 bg=pale yellow
+fix-space/jupiter | The planet Jupiter as one plain perfectly round ball with soft cream, orange and brown stripes going across and one large red oval storm spot, nothing on it and nothing beside it
+@ kind=scene tries=6 size=1360x1024
+fix-find/river | A wide calm blue-grey river seen from high above at a slight tilt with small ripples and rain drops, filling the whole picture, no banks, no boats

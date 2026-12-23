@@ -67,3 +67,58 @@ de-organ | 1 5
 de-market | 3 5 4
 de-dress | 6
 de-school | 1
+
+# Italy, Egypt, Kenya (23 Dec 2026). Left out: photos from another country or people than the words say.
+it-colosseum | 8 3 6
+it-venice | 2 7 4
+it-pisa | 7 2 5
+it-etna | 4 3 2
+it-ibex | 4 5 3
+it-dolphin | 7 3 4
+it-porcupine | 4 2 6
+it-gecko | 1 3
+it-pizza | 1 4 3
+it-spaghetti | 6 3 8
+it-gelato | 6 4 3
+it-lasagne | 3 1
+it-mandolin | 4 6 2
+it-tambourine | 6 3
+it-violin | 4 5
+it-carnival | 1 8 5
+it-palio | 2 7 1
+it-flags | 1
+eg-pyramids | 3 6 1
+eg-sphinx | 2 8
+eg-nile | 1
+eg-abusimbel | 7 1 4
+eg-camel | 4 8 6
+eg-fennec | 2 3
+eg-ibis | 1 5 4
+eg-turtle | 7 5 4
+eg-koshari | 1
+eg-falafel | 2 3
+eg-bread | 2
+eg-dates | 3 6 1
+eg-oud | 5 1 4
+eg-tabla | 5 1 2
+eg-tanoura | 2 1
+eg-lantern | 4 1
+eg-market | 7 8 1
+eg-children | 3 2
+ke-mount | 6 1 7
+ke-mara | 6 4 3
+ke-nairobi | 1 4 2
+ke-beach | 2 3
+ke-lion | 5 2 6
+ke-elephant | 1 5 4
+ke-giraffe | 1 2
+ke-flamingo | 3 2 1
+ke-ugali | 2 3
+ke-chapati | 2 4
+ke-samosa | 6 2 3
+ke-mandazi | 2 4
+ke-drum | 4 8 1
+ke-kalimba | 1 3 5
+ke-nyatiti | 1
+ke-maasai | 8 3 6
+ke-kanga | 5 2 1

@@ -43,7 +43,11 @@ async function aim(p: Page): Promise<{ x: number; y: number; debounce: number }>
       const r = e.getBoundingClientRect(); return r.width > 20 && r.height > 20 && r.top >= 0 && r.left >= 0 && r.bottom <= innerHeight && r.right <= innerWidth;
     });
     const e = ok[Math.floor(ok.length / 2)];
-    if (!e) return { x: innerWidth / 2, y: innerHeight / 2, debounce: 320 };
+    if (!e) {   // nothing to tap here: use the middle, but never a grown-ups' hold button (holding that is meant to work)
+      for (const y of [0.5, 0.3, 0.2, 0.12]) { const near = [...root.querySelectorAll('.holdbtn')].some(h => { const r = h.getBoundingClientRect(); return innerHeight * y > r.top - 60 && innerHeight * y < r.bottom + 60; });   // a touch close to a button counts as on it
+        if (!near) return { x: innerWidth / 2, y: innerHeight * y, debounce: 320 }; }
+      throw new Error('no free spot');
+    }
     const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, debounce: +(e.dataset.tap || 320) };
   });
 }
@@ -115,7 +119,9 @@ for (const [W, H] of views) {
       else if (most > Math.max(1, allow)) fail(`${name}: one control fired ${most} times (allowed ${Math.max(1, allow)})`);
       if (screens.size > 1) fail(`${name}: taps carried through to the next screen (${[...screens].join(' → ')})`);
       if (!mayChangeScreen && (after.screen !== before.screen || after.sheet !== before.sheet)) fail(`${name}: screen changed ${before.screen} → ${after.screen}`);
-      if (after.screen !== before.screen || after.sheet !== before.sheet) await reach(p, s);
+      // The start screen is only shown again by the test, so the app still calls it home: wait for home to settle, then show start again.
+      if (s === 'start' && (after.screen !== before.screen || fires.length)) { await p.waitForFunction(() => document.getElementById('home')!.classList.contains('on') && !document.body.classList.contains('switching')); await p.waitForTimeout(600); await reach(p, s); }
+      else if (after.screen !== before.screen || after.sheet !== before.sheet) await reach(p, s);
       await p.evaluate(() => getSelection()?.removeAllRanges());
     };
     let t = await aim(p);
