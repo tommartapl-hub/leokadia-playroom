@@ -47,6 +47,10 @@ export function isRejected(e: PointerEvent): boolean {
 const QUIET_MS = 350;
 let quietUntil = 0, changedAt = 0;
 export function quiet(ms = QUIET_MS) { const n = performance.now(); changedAt = n; quietUntil = Math.max(quietUntil, n + ms); }
+/** Sections that change pages inside themselves say so here. A different kind of page gets the same quiet moment as a new screen;
+    the next page of the same kind (next letter, next animal) does not, so turning pages quickly still works. */
+let lastPage = '';
+export function turned(name: string) { if (name !== lastPage) quiet(); lastPage = name; }
 export const isQuiet = (downAt: number) => { const n = performance.now(); return n < quietUntil || downAt < changedAt; };
 const OVERLAYS = new Set(['spot', 'cheer', 'sheet']);
 function watchScreens() {

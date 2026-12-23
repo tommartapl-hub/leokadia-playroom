@@ -9,7 +9,7 @@ import { isMuted, setMuted } from '../../core/audio';
 import { camera, type Camera } from '../../core/camera';
 import { centre, el, esc, reducedMotion, rnd, shuffle } from '../../core/dom';
 import { burst, shake } from '../../core/fx';
-import { onTap } from '../../core/input';
+import { onTap, turned } from '../../core/input';
 import { fitGrid } from '../../core/layout';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { ACTS, activity, alive, celebrate, currentAct, go, prompt, type Act } from '../../core/screens';
@@ -75,7 +75,7 @@ function page(a: Act, tok: number, draw: () => void) {
 }
 /** The page's name for the tests and the style sheet, and the mute button, which is always there. */
 function frame(a: Act, id: string, back?: () => void): HTMLElement {
-  a.root.dataset.page = id; a.test = { page: id };
+  turned('encyk ' + id); a.root.dataset.page = id; a.test = { page: id };
   const box = el('div', 'ekpage ek-' + id); a.play.appendChild(box);
   if (id !== 'map' && pic('encyk/page')) box.appendChild(Object.assign(el('img', 'ekpaper'), { src: pic('encyk/page'), alt: '' }));
   if (back) a.foot.appendChild(btn('ekback', I.back, 'Back', () => { sfx.tap(); back(); }));

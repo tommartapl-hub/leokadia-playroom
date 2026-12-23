@@ -3,7 +3,7 @@
 import { STORIES, type Page, type Story } from '../../content/story-words';
 import { centre, el } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { onTap } from '../../core/input';
+import { onTap, turned } from '../../core/input';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, prompt, type Act } from '../../core/screens';
 import { S, save, wordsHTML } from '../../core/settings';
@@ -24,7 +24,7 @@ activity({
 });
 
 function shelf(a: Act, tok: number) {
-  a.repeat = undefined; a.locked = false; dropPics('story'); a.play.innerHTML = ''; a.test = { page: 'shelf' }; a.pillBox.classList.remove('small');
+  a.repeat = undefined; a.locked = false; dropPics('story'); turned('stories shelf'); a.play.innerHTML = ''; a.test = { page: 'shelf' }; a.pillBox.classList.remove('small');
   const root = el('div', 'storyshelf'); a.play.appendChild(root);
   ready().forEach((s, i) => {
     const b = el('button', 'storybook grow b' + i, `<img alt="" src="${pic(s.pic)}"><span>${wordsHTML('st_' + s.id)}</span>`); b.dataset.story = s.id; b.setAttribute('aria-label', s.en); b.style.setProperty('--g', i * 0.08 + 's');
@@ -35,7 +35,7 @@ function shelf(a: Act, tok: number) {
 }
 
 function read(a: Act, tok: number, s: Story, n: number, dir: number) {
-  const p: Page = s.pages[n], last = n === s.pages.length - 1, key = `st_${s.id}_${n}`; a.play.innerHTML = '';
+  const p: Page = s.pages[n], last = n === s.pages.length - 1, key = `st_${s.id}_${n}`; turned('stories page'); a.play.innerHTML = '';
   const root = el('div', 'story'), book = el('div', 'book3 ' + (dir > 0 ? 'fwd' : 'bwd'), `<div class="page"><img class="bg" alt="" src="${pic(p.scene)}"></div>`), cap = el('div', 'caption words', wordsHTML(key)); root.append(book, cap); a.play.appendChild(root);
   a.pill.innerHTML = wordsHTML('st_' + s.id); a.promptKey = key; a.repeat = () => { say(key, { hl: cap }); }; a.test = { page: n, of: s.pages.length, story: s.id, done: false };
   const page = book.firstElementChild as HTMLElement;

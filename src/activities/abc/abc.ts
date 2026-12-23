@@ -4,7 +4,7 @@ import { ABC, BUILDS, letterKey, type AbcLang, type Letter } from '../../content
 import { centre, el, rnd, shuffle, sleep } from '../../core/dom';
 import { burst, shake } from '../../core/fx';
 import { carry } from '../../core/carry';
-import { isRejected, onTap } from '../../core/input';
+import { isRejected, onTap, turned } from '../../core/input';
 import { fitGrid } from '../../core/layout';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, miss, prompt, stars, win, type Act } from '../../core/screens';
@@ -31,7 +31,7 @@ activity({
 
 function scene(a: Act, cls: string, html: string, counted = false) {
   a.stop?.(); a.stop = undefined; a.repeat = undefined; a.locked = false; a.score = 0; a.noStars = !counted; stars(a);
-  a.play.innerHTML = ''; const root = el('div', 'abc ' + cls, html); a.play.appendChild(root); return root;
+  turned('abc ' + cls); a.play.innerHTML = ''; const root = el('div', 'abc ' + cls, html); a.play.appendChild(root); return root;
 }
 /** A letter's own line first in its alphabet's language, then what the word is in the other one. */
 const order = (): Lang[] => { const l = lang(); return S.mode === 'both' ? [l, l === 'en' ? 'pl' : 'en'] : [l]; };

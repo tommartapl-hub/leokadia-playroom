@@ -4,7 +4,7 @@ import { PHRASES, PLACES, WHO } from '../../content/phrase-words';
 import { carry } from '../../core/carry';
 import { centre, el, rnd, shuffle, sleep } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { onTap } from '../../core/input';
+import { onTap, turned } from '../../core/input';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, currentAct, miss, prompt, stars, win, type Act } from '../../core/screens';
 import { S, save, wordsHTML } from '../../core/settings';
@@ -22,7 +22,7 @@ activity({
   start(tok: number) { menu(this, tok); },
 });
 
-function scene(a: Act, cls: string, counted = false) { a.repeat = undefined; a.locked = false; a.score = 0; a.noStars = !counted; stars(a); a.play.innerHTML = ''; const r = el('div', 'phr ' + cls); a.play.appendChild(r); return r; }
+function scene(a: Act, cls: string, counted = false) { a.repeat = undefined; a.locked = false; a.score = 0; a.noStars = !counted; stars(a); turned('phrases ' + cls); a.play.innerHTML = ''; const r = el('div', 'phr ' + cls); a.play.appendChild(r); return r; }
 function back(a: Act, tok: number, root: HTMLElement) { const b = el('button', 'muscorner back', `<img alt="" src="${pic('home/phrases')}">`); b.setAttribute('aria-label', 'All the talking games'); onTap(b, () => { if (a.locked) return; sfx.tap(); menu(a, tok); }); root.appendChild(b); }
 
 function menu(a: Act, tok: number) {

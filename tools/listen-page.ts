@@ -20,7 +20,8 @@ const rows = ITEMS.filter(i => got[i.id]?.length).map(i => {
 
 // One gentle copy at a time: Wikimedia turns away anyone who asks for many at once.
 mkdirSync(new URL('../listen/audio/', import.meta.url), { recursive: true }); const end = Date.now() + Number(process.argv[3] || 0) * 1000; let late = 0;
-for (const r of chosen) { if (existsSync(here(r))) continue; if (Date.now() > end) { late++; continue; } const a = await fetch(r.url, { headers: { 'User-Agent': 'PictureEncyclopediaBuilder/1.0 (offline educational app)' } }).catch(() => null); if (a?.ok) writeFileSync(here(r), Buffer.from(await a.arrayBuffer())); else late++; await new Promise(s => setTimeout(s, a?.ok ? 900 : 6000)); }
+for (const r of chosen) { if (existsSync(here(r))) continue; if (Date.now() > end) { late++; continue; } const a = await fetch(r.url, { headers: { 'User-Agent': 'PictureEncyclopediaBuilder/1.0 (offline educational app)' } }).catch(() => null); if (a?.ok) writeFileSync(here(r), Buffer.from(await a.arrayBuffer())); else { late++; const rest = Number(a?.headers.get('retry-after')) || 0; if (a?.status === 429) { console.log(`told to rest ${rest || 600} seconds`); break; } } await new Promise(s => setTimeout(s, 5000)); }
+late = chosen.filter(r => !existsSync(here(r))).length;
 const body = rows.join('').replace(/@@(.*?)\|(.*?)@@/g, (_, mine, far) => existsSync(new URL('../listen/' + mine, import.meta.url)) ? mine : far);
 writeFileSync(new URL('../listen/index.html', import.meta.url), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playroom sounds to check</title><style>
 body{font:18px/1.45 system-ui,sans-serif;background:#fffaf0;color:#3b2a2a;margin:0 auto;max-width:980px;padding:24px 24px 120px}h1{margin:0 0 4px}h2{margin:34px 0 8px;font-size:26px}h2 small{color:#6d4fa0;font-weight:600}

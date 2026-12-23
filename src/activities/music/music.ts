@@ -4,7 +4,7 @@ import { BAND, BARS, INSTRUMENTS, TUNES, type Sound, type Tune } from '../../con
 import { note, sample } from '../../core/band';
 import { centre, el, rnd, shuffle, sleep } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { onTap } from '../../core/input';
+import { onTap, turned } from '../../core/input';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, miss, prompt, stars, win, type Act } from '../../core/screens';
 import { S, save } from '../../core/settings';
@@ -23,7 +23,7 @@ activity({
 
 function scene(a: Act, cls: string, counted = false) {
   a.stop?.(); a.stop = undefined; a.repeat = undefined; a.locked = false; a.score = 0; a.noStars = !counted; stars(a);
-  a.play.innerHTML = ''; const root = el('div', 'mus ' + cls); a.play.appendChild(root); return root;
+  turned('music ' + cls); a.play.innerHTML = ''; const root = el('div', 'mus ' + cls); a.play.appendChild(root); return root;
 }
 function corner(root: HTMLElement, cls: string, name: string, src: string, fn: () => void) {
   const b = el('button', 'muscorner ' + cls, `<img alt="" src="${pic(src)}">`); b.setAttribute('aria-label', name); onTap(b, fn); root.appendChild(b); return b;

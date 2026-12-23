@@ -2,7 +2,7 @@
    and only soft, low sounds. It looks after itself: nothing here asks her to do anything. */
 import { note } from '../../core/band';
 import { el } from '../../core/dom';
-import { onTap } from '../../core/input';
+import { onTap, turned } from '../../core/input';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, currentAct, prompt, type Act } from '../../core/screens';
 
@@ -16,7 +16,7 @@ activity({
   start(tok: number) { menu(this, tok); },
 });
 
-function scene(a: Act, cls: string) { a.stop?.(); a.stop = undefined; a.play.innerHTML = ''; const r = el('div', 'calmbox ' + cls); a.play.appendChild(r); return r; }
+function scene(a: Act, cls: string) { a.stop?.(); a.stop = undefined; turned('calm ' + cls); a.play.innerHTML = ''; const r = el('div', 'calmbox ' + cls); a.play.appendChild(r); return r; }
 function back(a: Act, tok: number, root: HTMLElement) { const b = el('button', 'muscorner back', `<img alt="" src="${pic('home/calm')}">`); b.setAttribute('aria-label', 'The quiet corner'); onTap(b, () => menu(a, tok)); root.appendChild(b); }
 
 function menu(a: Act, tok: number) {
