@@ -284,3 +284,4 @@ br-football | 5 8 | p6
 bo-skeleton | 1 | p6
 di-brachi | 8 2 4 | p6
 jp-shaku | 1 2 | p6
+it-football | 2 | p8

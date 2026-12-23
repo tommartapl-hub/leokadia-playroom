@@ -19,7 +19,7 @@ Everything in Leokadia's Playroom that somebody else made, with its licence. Mad
 
 Changes made to all of them: cut to fit the screen, made smaller and saved again as WebP (photographs) or MP4 (films). Films were also shortened and their sound was taken off. Pictures under a ShareAlike licence stay under that licence in the changed form used here.
 
-How many of each: CC BY-SA 4.0: 220; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 2.0: 46; Public domain: 41; CC0: 35; CC BY 4.0: 27; CC BY 3.0: 24; CC BY-SA 2.5: 7; CC BY 2.5: 7; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
+How many of each: CC BY-SA 4.0: 220; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 2.0: 46; Public domain: 42; CC0: 35; CC BY 4.0: 27; CC BY 3.0: 24; CC BY-SA 2.5: 7; CC BY 2.5: 7; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
 
 | Where | Title and source | Maker | Licence |
 |---|---|---|---|
@@ -401,6 +401,7 @@ How many of each: CC BY-SA 4.0: 220; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 
 | it-etna | [Mount Etna from the south 060313](https://commons.wikimedia.org/wiki/File:Mount_Etna_from_the_south_060313.JPG) | Wilson44691 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | it-etna (film) | [Paroxysm at Etna, 16-17 November 2013](https://commons.wikimedia.org/wiki/File:Paroxysm_at_Etna,_16-17_November_2013.webm) | Boris Behncke | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | it-flags | [Sbandieratori 3](https://commons.wikimedia.org/wiki/File:Sbandieratori_3.JPG) | Immagini dell' Archivio Istituzione Giostra del Saracino del Comune di Arezzo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| it-football | [Children play Europe's most popular sport, soccer](https://commons.wikimedia.org/wiki/File:Children_play_Europe%27s_most_popular_sport,_soccer.jpg) | Photographer's Mate 3rd Class Antoine Themistocleous (U.S. Navy magazine "All Hands", May 2004, pg. 26) | Public domain |
 | it-gecko | [Podarcis sicula taking morning sunbath (Italian wall lizard)](https://commons.wikimedia.org/wiki/File:Podarcis_sicula_taking_morning_sunbath_(Italian_wall_lizard).jpg) | Petar Milošević | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | it-gecko | [Podarcis siculus near Entella river 116](https://commons.wikimedia.org/wiki/File:Podarcis_siculus_near_Entella_river_116.jpg) | Mariomassone | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | it-gelato | [Gelato ice cream](https://commons.wikimedia.org/wiki/File:Gelato_ice_cream.jpg) | rawpixel | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |

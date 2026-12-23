@@ -51,6 +51,9 @@ if 'sky' in plan:     # above the roofs: a pale painted sky instead of paving
     end, top, low = plan['sky']; fade = Image.linear_gradient('L').resize((W, end)); sky = Image.composite(Image.new('RGB', (W, end), low), Image.new('RGB', (W, end), top), fade)
     clouds = Image.new('L', (W // 8, end // 8)); g = ImageDraw.Draw(clouds)
     for _ in range(26): cx, cy, r = rnd.randrange(W // 8), rnd.randrange(end // 14), rnd.randrange(7, 17); g.ellipse((cx - r * 2, cy - r * 0.6, cx + r * 2, cy + r * 0.6), fill=150)
+    if plan.get('rays'):     # under the sea: slanting sunlight in place of clouds
+        clouds = Image.new('L', (W // 8, end // 8)); g = ImageDraw.Draw(clouds)
+        for cx in range(20, W // 8, 58): r = rnd.randrange(5, 13); g.polygon([(cx - r, -4), (cx + r, -4), (cx + r * 2 - 22, end // 8), (cx - r * 2 - 22, end // 8)], fill=rnd.randrange(38, 72))
     sky.paste('#ffffff', mask=clouds.filter(ImageFilter.GaussianBlur(3)).resize((W, end), Image.BICUBIC)); ground.paste(sky, (0, 0))
 if 'space' in plan:   # on the Moon: the painted stars, with the Earth hanging above
     p = plan['space']; ground.paste(tiled(p).crop((0, 0, W, p['end'])), (0, 0)); x, y, h = p['earth']
