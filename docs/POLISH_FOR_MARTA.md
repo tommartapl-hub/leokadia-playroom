@@ -155,8 +155,6 @@ Write a better version in the last column, or leave it empty if the line is fine
 | English | Polish | Better Polish |
 |---|---|---|
 | Space! | Kosmos! | |
-| Tap the rocket and count down! | Dotykaj rakiety i odliczaj! | |
-| Blast off! | Start! | |
 | Tap the rocket to fly on! | Dotknij rakiety, lecimy dalej! | |
 | A stamp for your space passport! | Pieczątka do kosmicznego paszportu! | |
 | You have been everywhere in space! | Zwiedziłaś cały kosmos! | |
@@ -174,9 +172,6 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Earth! | Ziemia! | |
 | Fly to Earth! | Lecimy na Ziemię! | |
 | Earth is our home! | Ziemia to nasz dom! | |
-| The Moon! | Księżyc! | |
-| Fly to the Moon! | Lecimy na Księżyc! | |
-| On the Moon you can jump very high! | Na Księżycu skacze się bardzo wysoko! | |
 | Mars! | Mars! | |
 | Fly to Mars! | Lecimy na Marsa! | |
 | Mars is red, and robots drive on it! | Mars jest czerwony i jeżdżą po nim roboty! | |
@@ -429,13 +424,11 @@ Write a better version in the last column, or leave it empty if the line is fine
 | English | Polish | Better Polish |
 |---|---|---|
 | Encykleokadia! | Encykleokadia! | |
-| Where shall we go? | Dokąd jedziemy? | |
 | What shall we explore? | Co odkrywamy? | |
 | Choose a letter! | Wybierz literę! | |
 | My passport! | Mój paszport! | |
 | My favourites! | Moje ulubione! | |
 | Tap a heart to keep a picture here! | Dotknij serca, a obrazek tu zostanie! | |
-| A new stamp in your passport! | Nowa pieczątka w paszporcie! | |
 | A gold stamp! You have seen it all! | Złota pieczątka! Wszystko obejrzane! | |
 | Where is it? Find the picture! | Gdzie to jest? Znajdź obrazek! | |
 | You know so much! | Ale dużo wiesz! | |
@@ -451,7 +444,6 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Ireland! | Irlandia! | |
 | Germany! | Niemcy! | |
 | Italy! | Włochy! | |
-| Egypt! | Egipt! | |
 | Kenya! | Kenia! | |
 | India! | Indie! | |
 | Australia! | Australia! | |
@@ -554,12 +546,10 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Carnival of Venice! | Karnawał w Wenecji! | |
 | Palio di Siena! | Palio w Sienie! | |
 | Flag throwers! | Rzucanie flagami! | |
-| The pyramids of Giza! | Piramidy w Gizie! | |
 | The Great Sphinx! | Wielki Sfinks! | |
 | The River Nile! | Rzeka Nil! | |
 | Abu Simbel! | Abu Simbel! | |
 | Camel! | Wielbłąd! | |
-| Fennec fox! | Fenek! | |
 | Hoopoe! | Dudek! | |
 | Green sea turtle! | Żółw zielony! | |
 | Koshary! | Koszari! | |
@@ -814,12 +804,10 @@ Write a better version in the last column, or leave it empty if the line is fine
 | In Siena horses race round the town square. | W Sienie konie ścigają się wokół rynku. | |
 | Flag throwers toss flags high into the air. | Chorążowie wyrzucają flagi wysoko w powietrze. | |
 | Children play football in squares and streets. | Dzieci grają w piłkę na placach i ulicach. | |
-| The pyramids were built for kings called pharaohs. | Piramidy zbudowano dla królów, czyli faraonów. | |
 | The Sphinx has a lion’s body and a human head. | Sfinks ma ciało lwa i głowę człowieka. | |
 | The Nile is one of the longest rivers in the world. | Nil to jedna z najdłuższych rzek na świecie. | |
 | Giant stone statues sit in front of this temple. | Przed tą świątynią siedzą olbrzymie kamienne posągi. | |
 | This camel has one hump, full of fat. | Ten wielbłąd ma jeden garb pełen tłuszczu. | |
-| The fennec is the smallest fox in the world. | Fenek to najmniejszy lis na świecie. | |
 | The hoopoe can open its feathers like a crown. | Dudek rozkłada pióra jak koronę. | |
 | Green turtles swim in the Red Sea. | Żółwie zielone pływają w Morzu Czerwonym. | |
 | Koshary has rice, pasta and lentils all together. | W koszari jest razem ryż, makaron i soczewica. | |

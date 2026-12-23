@@ -1,5 +1,5 @@
 {
- "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta.",
+ "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026.",
  "lines": [
   [
    "Explore!",
@@ -808,6 +808,54 @@
   [
    "Get the green ring!",
    "Złap zielone kółko!"
+  ],
+  [
+   "Where shall we go?",
+   "Dokąd jedziemy?"
+  ],
+  [
+   "Egypt!",
+   "Egipt!"
+  ],
+  [
+   "A new stamp in your passport!",
+   "Nowa pieczątka w paszporcie!"
+  ],
+  [
+   "The pyramids of Giza!",
+   "Piramidy w Gizie!"
+  ],
+  [
+   "The pyramids were built for kings called pharaohs.",
+   "Piramidy zbudowano dla królów, czyli faraonów."
+  ],
+  [
+   "Fennec fox!",
+   "Fenek!"
+  ],
+  [
+   "The fennec is the smallest fox in the world.",
+   "Fenek to najmniejszy lis na świecie."
+  ],
+  [
+   "Tap the rocket and count down!",
+   "Dotykaj rakiety i odliczaj!"
+  ],
+  [
+   "Blast off!",
+   "Start!"
+  ],
+  [
+   "Fly to the Moon!",
+   "Lecimy na Księżyc!"
+  ],
+  [
+   "The Moon!",
+   "Księżyc!"
+  ],
+  [
+   "On the Moon you can jump very high!",
+   "Na Księżycu skacze się bardzo wysoko!"
   ]
  ]
 }

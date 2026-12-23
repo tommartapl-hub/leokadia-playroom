@@ -1,7 +1,7 @@
 /* The scenes of the short film: real play, one after another.
      node tools/film/scenes.ts <folder> <ffmpeg.exe> <scene>          intro, animals, find, space, football, cook, egg, end */
 import { mkdirSync } from 'node:fs';
-import { film, type Film } from './rig.ts';
+import { BOTH, film, type Film } from './rig.ts';
 
 const [out, ffmpeg, which] = process.argv.slice(2); mkdirSync(out, { recursive: true });
 const silent = '!__app.isSpeaking()', go = (f: Film, id: string) => f.p.evaluate(i => { void (window as any).__app.go(i); }, id);
@@ -11,6 +11,8 @@ async function glide(f: Film, x: number, y: number, s: number, seconds: number) 
   await f.run(seconds, k => { const e = k * k * k * (k * (k * 6 - 15) + 10); return f.p.evaluate(([x, y, s]) => { void (window as any).__findFly(x, y, s); }, [a.x + (x - a.x) * e, a.y + (y - a.y) * e, a.s * (s / a.s) ** e]); });
   await f.run(0.45);
 }
+/** With two languages nobody touches anything until the second one has been said. */
+const polite = async (f: Film) => { if (BOTH) { await f.run(0.25); await f.until(silent, 16); } };
 const thing = (f: Film, k: string) => f.p.evaluate(k => (window as any).__findThings().find((t: any) => t.k === k), k) as Promise<{ x: number; y: number }>;
 
 /** From the world map to Egypt, and on to the pyramids. */
@@ -27,7 +29,7 @@ const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> 
     await f.tap('[data-game="encyk"]', 0.6); f.hide(); await f.until(`__app.current==='encyk'`, 5); await egypt(f);
   } },
   find: { play: async f => {
-    await go(f, 'findmap'); await f.skip(3.2); await f.roll(); await f.run(0.25);
+    await go(f, 'findmap'); await f.skip(3.2); if (BOTH) await f.until(silent, 16); await f.roll(); await f.run(0.25);
     await f.tap('.fl-page', 0.6); f.hide(); await f.until(`__app.current==='findscene'&&!!window.__findSharp&&!!window.__findSharp()&&window.__findSharp().w<3300`, 10); await f.run(0.5);
     for (const [k, s] of [['item:dragon', 1.4], ['leokadia', 1.7]] as const) {
       const t = await thing(f, k); await glide(f, t.x, t.y - 20, s, k === 'leokadia' ? 1.6 : 1.15);
@@ -51,7 +53,7 @@ const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> 
   football: { play: async f => {
     await go(f, 'football'); await f.until(`__app.current==='football'`, 15); await f.until(`__app.ACTS.football.test&&__app.ACTS.football.test.phase==='ready'`, 12); await f.skip(0.6); await f.until(silent, 16); await f.roll(); await f.run(0.2);
     for (const u of [0.45, -0.5]) {
-      await f.until(`__app.ACTS.football.test.phase==='ready'`, 9);
+      await f.until(`__app.ACTS.football.test.phase==='ready'`, 9); await polite(f);
       const at = await f.p.evaluate(u => { const t = (window as any).__app.ACTS.football.test, r = document.querySelector('.pitch')!.getBoundingClientRect(), [x, y] = t.place({ u, v: 0.55 }); return [r.left + x, r.top + y] as [number, number]; }, u);
       await f.tap(at, 0.45); f.hide(); await f.run(1.9);
     }
@@ -60,17 +62,17 @@ const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> 
   cook: { play: async f => {
     await go(f, 'cook'); await f.until(`__app.current==='cook'`, 15); await f.skip(0.6); await f.p.evaluate(() => { document.querySelector<HTMLElement>('[data-dish="sandwich"]')!.id = 'pickdish'; }); await f.until(silent, 16);
     await f.tap('#pickdish', 0.45); await f.until(`__app.ACTS.cook.test.recipe==='sandwich'&&!!__app.ACTS.cook.test.want`, 9); await f.run(0.9);
-    for (const [n, food] of ['ham', 'grated-cheese', 'cucumber', 'lettuce'].entries()) { await f.until(`__app.ACTS.cook.test.want==='${food}'`, 6); if (n === 2) { await f.until(silent, 16); await f.roll(); await f.run(0.1); } else if (n) await f.run(0.15); await f.drag(`.kfood[data-food="${food}"]`, '.kpot', 0.5); await f.run(0.55); }
+    for (const [n, food] of ['ham', 'grated-cheese', 'cucumber', 'lettuce'].entries()) { await f.until(`__app.ACTS.cook.test.want==='${food}'`, 6); if (n === 2) { await f.until(silent, 16); await f.roll(); await f.run(0.1); } else if (n) { await f.run(0.15); await polite(f); } await f.drag(`.kfood[data-food="${food}"]`, '.kpot', 0.5); await f.run(0.55); }
     f.hide(); await f.until(`__app.ACTS.cook.test.step==='show'`, 9); await f.run(1.0); await f.until(silent, 16);
   } },
   egg: { saved: { eggs: { waiting: 1, opened: 0, toys: [] } }, play: async f => {
     await go(f, 'egg'); await f.until(`__app.current==='egg'`, 15); await f.skip(0.7); await f.until(silent, 16); await f.roll(); await f.run(0.15);
-    for (let i = 0; i < 4; i++) { await f.tap('.eggbtn', i ? 0.08 : 0.4); await f.run(0.16); } await f.run(0.3);
-    for (let i = 0; i < 3; i++) { await f.tap('.eggbtn', 0.08); await f.run(0.3); } await f.run(0.9);
+    for (let i = 0; i < 4; i++) { await f.tap('.eggbtn', i ? 0.08 : 0.4); await f.run(0.16); } await f.run(0.3); await polite(f);
+    for (let i = 0; i < 3; i++) { await f.tap('.eggbtn', 0.08); await f.run(0.3); } await f.run(0.9); await polite(f);
     for (let i = 0; i < 2; i++) { await f.tap('.eggbtn', 0.08); await f.run(0.35); } await f.run(0.75);
     for (let i = 0; i < 3; i++) {
       const s = await f.p.evaluate(i => { const e = document.querySelectorAll<HTMLElement>('.toypiece')[i], at = [[50, 25], [22, 75], [78, 75]][i], n = document.querySelector('.toynest')!.getBoundingClientRect(), q = new DOMPoint((at[0] / 100 - 0.5) * n.width, (at[1] / 100 - 0.5) * n.height).matrixTransform(new DOMMatrix(getComputedStyle(e).transform)); return [n.left + n.width / 2 + q.x, n.top + n.height / 2 + q.y] as [number, number]; }, i);
-      await f.tap(s, 0.35); await f.run(0.3);
+      if (i === 2) await polite(f); await f.tap(s, 0.35); await f.run(0.3);
     }
     f.hide(); await f.until(`__app.ACTS.egg.test.step==='done'`, 5); await f.run(1.2); await f.until(silent, 16);
   } },
@@ -86,7 +88,7 @@ const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> 
         + ([['cook/babcia-bear', 250, 400, 0.55], ['toy/astronaut-bear', 560, 300, 0.7], ['leokadia/jumping', 790, 520, 0.4], ['space/alien', 1140, 280, 0.75], ['space/dog', 1455, 340, 0.6]] as const).map(([p, x, h, d], i) => `<div class="p" style="--x:${x}px;--h:${h}px;--d:${d}s;--b:${i === 2 ? 40 : 60}px"><img alt="" style="--j:${i * 0.17}s" src="/film-art/${p}.webp"></div>`).join('') + '<small>Pyramids photo: Ricardo Liberato, CC BY-SA 2.0 · Fox photo: Drew Avery, CC BY 2.0</small>';
       document.body.appendChild(e); return Promise.all([...e.querySelectorAll('img')].map(i => i.decode())).then(() => 1);
     });
-    await f.roll(); await f.run(4.6);
+    await f.roll(); await f.run(BOTH ? 6.4 : 4.6);
   } },
 };
 const s = SCENES[which]; if (!s) throw new Error('which scene? ' + Object.keys(SCENES).join(', '));

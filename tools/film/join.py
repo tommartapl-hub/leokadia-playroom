@@ -28,7 +28,8 @@ for name, s, L in zip(names, start, length):
     if name == 'animals':      # the fox's name starts with the scene: lay its own recording in, so that the fade does not soften it
         a[:int(1.0 * R)] = 0; q = load(f'{d}/fennec.m4a'); q *= np.abs(a).max() / np.abs(q).max(); at = int(0.12 * R); a[at:at + len(q)] += q[:len(a) - at]
     i = int(s * R); a = a[:n - i]; game[i:i + len(a)] += a
-for key, at in (('film_title', 0.9), ('film_end', 2.5)):
+for key, at in (('film_title', 0.9), ('film_end', 2.5), ('film_end_pl', 3.9)):
+    if not os.path.exists(f'{d}/{key}.m4a'): continue
     a = load(f'{d}/{key}.m4a') * 0.95; i = int((start[-1] + at) * R); a = a[:n - i]; game[i:i + len(a)] += a
 subprocess.run([sys.executable, '-I', music, f'{d}/music.wav', f'{total:.3f}'], check=True); tune = load(f'{d}/music.wav')[:n]; tune = np.pad(tune, ((0, n - len(tune)), (0, 0)))
 # How loud the game is, moment by moment: the tune steps back quickly and comes back slowly.

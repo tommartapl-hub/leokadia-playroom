@@ -148,7 +148,7 @@
    "text": "Gdzie jest?",
    "sig": "9fba32c8d601e5e4",
    "engine": "chatterbox",
-   "seconds": 1.0,
+   "seconds": 1,
    "take": 0,
    "checked": true
   },
@@ -1828,7 +1828,7 @@
    "text": "Znalazłaś Leokadię!",
    "sig": "2d21a739343bc02f",
    "engine": "chatterbox",
-   "seconds": 3.98,
+   "seconds": 1.7,
    "take": 0,
    "checked": true
   },
@@ -2268,7 +2268,7 @@
    "text": "Traf w pomarańczową tarczę!",
    "sig": "7fbb15bc43b09ae3",
    "engine": "chatterbox",
-   "seconds": 4.0,
+   "seconds": 4,
    "take": 0,
    "checked": true
   },
@@ -2524,7 +2524,7 @@
    "text": "Stuknij w czekoladę!",
    "sig": "79976e441886fe15",
    "engine": "chatterbox",
-   "seconds": 2.94,
+   "seconds": 1.6,
    "take": 0,
    "checked": true
   },
@@ -2540,7 +2540,7 @@
    "text": "Złóż zabawkę!",
    "sig": "ce8e20b92c7194ac",
    "engine": "chatterbox",
-   "seconds": 3.14,
+   "seconds": 1.55,
    "take": 0,
    "checked": true
   },
@@ -2660,7 +2660,7 @@
    "text": "Miś astronauta!",
    "sig": "e6737b8003c76f18",
    "engine": "chatterbox",
-   "seconds": 3.33,
+   "seconds": 1.65,
    "take": 0,
    "checked": true
   },
@@ -2900,7 +2900,7 @@
    "text": "Dodaj masło!",
    "sig": "68279cd3d4578747",
    "engine": "chatterbox",
-   "seconds": 3.0,
+   "seconds": 3,
    "take": 0,
    "checked": true
   },
@@ -2996,7 +2996,7 @@
    "text": "Dodaj sałatę!",
    "sig": "e265109548d2ec09",
    "engine": "chatterbox",
-   "seconds": 2.21,
+   "seconds": 1.65,
    "take": 0,
    "checked": true
   },
@@ -3100,7 +3100,7 @@
    "text": "Zrobiłaś sałatkę owocową!",
    "sig": "5401504034fdef87",
    "engine": "chatterbox",
-   "seconds": 3.0,
+   "seconds": 3,
    "take": 0,
    "checked": true
   },
@@ -3421,6 +3421,102 @@
    "sig": "2553090e6405187e",
    "engine": "chatterbox",
    "seconds": 1.8,
+   "take": 0,
+   "checked": true
+  },
+  "sp_count": {
+   "text": "Dotykaj rakiety i odliczaj!",
+   "sig": "c74663f778874b5f",
+   "engine": "chatterbox",
+   "seconds": 2.3,
+   "take": 0,
+   "checked": true
+  },
+  "sp_off": {
+   "text": "Start!",
+   "sig": "6abf2f56706abf22",
+   "engine": "chatterbox",
+   "seconds": 0.91,
+   "take": 0,
+   "checked": true
+  },
+  "sp_n_moon": {
+   "text": "Księżyc!",
+   "sig": "dbcb6fd982c90e3c",
+   "engine": "chatterbox",
+   "seconds": 0.9,
+   "take": 0,
+   "checked": true
+  },
+  "sp_go_moon": {
+   "text": "Lecimy na Księżyc!",
+   "sig": "5dbdd4779b853f6d",
+   "engine": "chatterbox",
+   "seconds": 1.8,
+   "take": 0,
+   "checked": true
+  },
+  "sp_f_moon": {
+   "text": "Na Księżycu skacze się bardzo wysoko!",
+   "sig": "5ad52907ca2c8dfa",
+   "engine": "chatterbox",
+   "seconds": 3.21,
+   "take": 0,
+   "checked": true
+  },
+  "ek_map": {
+   "text": "Dokąd jedziemy?",
+   "sig": "7f971028c6bef2a6",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true
+  },
+  "ek_stamp": {
+   "text": "Nowa pieczątka w paszporcie!",
+   "sig": "c612f31256352ae3",
+   "engine": "chatterbox",
+   "seconds": 2.8,
+   "take": 0,
+   "checked": true
+  },
+  "ek_l_eg": {
+   "text": "Egipt!",
+   "sig": "674f2e7184587496",
+   "engine": "chatterbox",
+   "seconds": 0.7,
+   "take": 0,
+   "checked": true
+  },
+  "en_eg_pyramids": {
+   "text": "Piramidy w Gizie!",
+   "sig": "2d394381c1f6ce51",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true
+  },
+  "es_eg_pyramids": {
+   "text": "Piramidy zbudowano dla królów, czyli faraonów.",
+   "sig": "b47b0fa9d05f6fd8",
+   "engine": "chatterbox",
+   "seconds": 3.21,
+   "take": 0,
+   "checked": true
+  },
+  "en_eg_fennec": {
+   "text": "Fenek!",
+   "sig": "1c8565eed02dfe25",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true
+  },
+  "es_eg_fennec": {
+   "text": "Fenek to najmniejszy lis na świecie.",
+   "sig": "f2df3133cc8891f0",
+   "engine": "chatterbox",
+   "seconds": 2.5,
    "take": 0,
    "checked": true
   }
