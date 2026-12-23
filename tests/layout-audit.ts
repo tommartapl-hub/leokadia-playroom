@@ -1,6 +1,6 @@
 // Layout audit (ported from the original): every screen and state at the 10 viewports.
 // Checks off-screen, clipping, text overflow, overlap, child tap-target size (≥ 9 vmin) and any scrolling.
-// Usage: node tests/layout-audit.ts [1920x1080 ...]      (needs a build in dist/)
+// Usage: node tests/layout-audit.ts [1920x1080 ...] [--part=1/3]      (needs a build in dist/; the parts can run side by side)
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { SHOTS, TAP_JS, launch, openApp, serve, viewportsFromArgs } from './lib.ts';
@@ -112,6 +112,12 @@ const CHECK = () => {
   return [...new Set(fails)];
 };
 
+// A part is a run of neighbouring states: a state that needs the one before it always stays with it.
+const [part, parts] = (process.argv.find(a => a.startsWith('--part='))?.slice(7) || '1/1').split('/').map(Number);
+const groups: (typeof STATES)[] = [];
+for (const s of STATES) { const g = groups.at(-1), base = (x: string) => x.split('-')[0]; if (g && (s[3] || base(g[0][0]) === base(s[0]))) g.push(s); else groups.push([s]); }
+const mine: typeof STATES = []; let count = 0;
+for (const g of groups) { if (Math.min(parts, Math.floor(count / STATES.length * parts) + 1) === part) mine.push(...g); count += g.length; }
 const { url, server } = await serve();
 const b = await launch();
 const report: Record<string, string[]> = {};
@@ -126,7 +132,7 @@ for (const [w, h] of views) {
     A.hooks.say = async () => true; A.hooks.preload = async () => {};
     A.hooks.celebrate = (k: string) => { const c = document.getElementById('cheer')!; document.getElementById('cheerBox')!.innerHTML = `<div class="words">${A.wordsHTML(k)}</div><div class="stk">${A.img('1f31f')}</div>`; c.hidden = false; return new Promise(() => {}); };
   });
-  for (const [id, js, wait = 1200, keep] of STATES) {
+  for (const [id, js, wait = 1200, keep] of mine) {
     if (id === 'start') await p.evaluate(() => document.querySelectorAll('.stage').forEach(s => s.classList.toggle('on', s.id === 'start')));
     else {
       if (!keep) await p.evaluate(() => { ['sheet', 'cheer', 'spot'].forEach(i => { document.getElementById(i)!.hidden = true; }); });
@@ -141,10 +147,10 @@ for (const [w, h] of views) {
   }
   if (errs.length) report[`${vp} errors`] = errs;
   await ctx.close();
-  console.log(vp, Object.keys(report).filter(k => k.startsWith(vp)).length ? 'FAIL' : 'ok');
+  console.log(vp, mine.length + ' of ' + STATES.length + ' states', Object.keys(report).filter(k => k.startsWith(vp)).length ? 'FAIL' : 'ok');
 }
 await b.close(); await server.close();
-writeFileSync(join(SHOTS, process.argv.length > 2 ? `layout-report-${views.map(v => v.join('x')).join('_')}.json` : 'layout-report.json'), JSON.stringify(report, null, 1));
+writeFileSync(join(SHOTS, process.argv.length > 2 ? `layout-report-${views.map(v => v.join('x')).join('_')}${parts > 1 ? '-' + part : ''}.json` : 'layout-report.json'), JSON.stringify(report, null, 1));
 const n = Object.values(report).reduce((s, f) => s + f.length, 0);
 console.log(`${Object.keys(report).length} failing states; ${n} failures`);
 if (n) { for (const [k, v] of Object.entries(report).slice(0, 20)) console.log(k, '\n  ' + v.slice(0, 4).join('\n  ')); process.exit(1); }

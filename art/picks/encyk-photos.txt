@@ -239,7 +239,7 @@ we-clouds | 5 3
 bo-xray | 6 5 7
 bo-eye | 2 4 3
 bo-ear | 5 8 6
-bo-teeth | 3 5
+bo-teeth | 3 | p6
 bo-finger | 5 4
 
 # Second search (left out: Hungarian eggs, a brass band from Nebraska, a lamington from New Zealand, a koto trio in St Petersburg, children in a refugee camp)
@@ -280,3 +280,7 @@ jp-fuji | 5 1 | p4
 in-diwali | 2 | p4
 in-sitar | 5 | p4
 ke-beads | 3 7 | p4
+br-football | 5 8 | p6
+bo-skeleton | 1 | p6
+di-brachi | 8 2 4 | p6
+jp-shaku | 1 2 | p6

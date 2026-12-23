@@ -19,7 +19,7 @@ Everything in Leokadia's Playroom that somebody else made, with its licence. Mad
 
 Changes made to all of them: cut to fit the screen, made smaller and saved again as WebP (photographs) or MP4 (films). Films were also shortened and their sound was taken off. Pictures under a ShareAlike licence stay under that licence in the changed form used here.
 
-How many of each: CC BY-SA 4.0: 215; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 2.0: 46; Public domain: 40; CC0: 34; CC BY 4.0: 27; CC BY 3.0: 24; CC BY-SA 2.5: 7; CC BY 2.5: 7; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
+How many of each: CC BY-SA 4.0: 220; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 2.0: 46; Public domain: 41; CC0: 35; CC BY 4.0: 27; CC BY 3.0: 24; CC BY-SA 2.5: 7; CC BY 2.5: 7; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
 
 | Where | Title and source | Maker | Licence |
 |---|---|---|---|
@@ -93,8 +93,8 @@ How many of each: CC BY-SA 4.0: 215; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 
 | bo-eye | [Close up shot of the human eye, 9 August 2024](https://commons.wikimedia.org/wiki/File:Close_up_shot_of_the_human_eye,_9_August_2024.jpg) | Kookaaa | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | bo-finger | [Fingerprint detail on male finger in Třebíč, Třebíč District](https://commons.wikimedia.org/wiki/File:Fingerprint_detail_on_male_finger_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg) | Frettie | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | bo-finger | [Fingerprint scanner identification](https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg) | Rachmaninoff | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
-| bo-teeth | [Toothbrush 20050716 004](https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg) | Jonas Bergsten | Public domain |
-| bo-teeth | [Man brushing teeth](https://commons.wikimedia.org/wiki/File:Man_brushing_teeth.jpg) | Bill Branson (Photographer) | Public domain |
+| bo-skeleton | [Human Skeleton 2](https://commons.wikimedia.org/wiki/File:Human_Skeleton_2.jpg) | Mr Khubaib Sani | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| bo-teeth | [Deciduous teeths](https://commons.wikimedia.org/wiki/File:Deciduous_teeths.jpg) | Sebastian Wallroth | Public domain |
 | bo-xray | [X-ray of normal hand by dorsoplantar projection](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg) | Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | bo-xray | [X-ray of normal right foot by lateral projection](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg) | Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | bo-xray | [X-ray of normal elbow by lateral projection](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg) | Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
@@ -119,6 +119,8 @@ How many of each: CC BY-SA 4.0: 215; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 
 | br-christ | [Unique Moment with the Moon and Christ the Redeemer 3](https://commons.wikimedia.org/wiki/File:Unique_Moment_with_the_Moon_and_Christ_the_Redeemer_3.jpg) | Donatas Dabravolskas | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-feijoada | [Feijoada à brasileira -02](https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_brasileira_-02.jpg) | Bradleyzm | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-feijoada | [فيجوادا feijoada](https://commons.wikimedia.org/wiki/File:%D9%81%D9%8A%D8%AC%D9%88%D8%A7%D8%AF%D8%A7_feijoada.jpg) | إيان | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| br-football | [Cabo frio beach and boy playing futbol](https://commons.wikimedia.org/wiki/File:Cabo_frio_beach_and_boy_playing_futbol.jpg) | Wilfredo Rodríguez (Wilfredor) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| br-football | [Les jeunes jouent sur la plage de Leblon (Praia do Leblon)](https://commons.wikimedia.org/wiki/File:Les_jeunes_jouent_sur_la_plage_de_Leblon_(Praia_do_Leblon).jpg) | Pierre André Leclercq | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-iguazu | [Aerial Foz de Iguaçu 26 Nov 2005](https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg) | Mariordo (Mario Roberto Durán Ortiz) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-iguazu | [Iguazu National Park Falls](https://commons.wikimedia.org/wiki/File:Iguazu_National_Park_Falls.jpg) | Tomfriedel | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | br-iguazu | [CATARATAS DEL IGUAZU. GARGANTA DEL DIABLO](https://commons.wikimedia.org/wiki/File:CATARATAS_DEL_IGUAZU._GARGANTA_DEL_DIABLO.jpg) | Nataliaeconomia2008 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -198,6 +200,9 @@ How many of each: CC BY-SA 4.0: 215; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 
 | de-zither | [Citrar v Mariboru](https://commons.wikimedia.org/wiki/File:Citrar_v_Mariboru.JPG) | Andrejj | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | di-ammonite | [Pleuroceras solare, Little Switzerland, Bavaria, Germany](https://commons.wikimedia.org/wiki/File:Pleuroceras_solare,_Little_Switzerland,_Bavaria,_Germany.jpg) | Llez (H. Zell) . | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | di-ammonite | [Parapuzosia seppenradensis 3](https://commons.wikimedia.org/wiki/File:Parapuzosia_seppenradensis_3.jpg) | Gunnar Ries | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| di-brachi | [Giraffatitan MfN 2018 11](https://commons.wikimedia.org/wiki/File:Giraffatitan_MfN_2018_11.jpg) | Etemenanki3 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| di-brachi | [Giraffatitan skeleton in Museum für Naturkunde Berlin 0816](https://commons.wikimedia.org/wiki/File:Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0816.jpg) | Dosseman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| di-brachi | [Giraffatitan skeleton in Museum für Naturkunde Berlin 0817](https://commons.wikimedia.org/wiki/File:Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0817.jpg) | Dosseman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | di-foot | [Dinosaurstracks Otjihaenamaparero Namibia](https://commons.wikimedia.org/wiki/File:Dinosaurstracks_Otjihaenamaparero_Namibia.JPG) | F igy | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | di-stego | [Stegosaurus ungulatus](https://commons.wikimedia.org/wiki/File:Stegosaurus_ungulatus.jpg) | Perry Quan from Oakville, Canada | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | di-stego | [Stegosaurus leg bones in situ, Shell Wyoming, July 2004](https://commons.wikimedia.org/wiki/File:Stegosaurus_leg_bones_in_situ,_Shell_Wyoming,_July_2004.jpg) | Robert "Bosco" Boscarelli | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
@@ -466,6 +471,8 @@ How many of each: CC BY-SA 4.0: 215; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 
 | jp-school | [Primera Kendama Cobweb Manufacturing](https://commons.wikimedia.org/wiki/File:Primera_Kendama_Cobweb_Manufacturing.jpg) | JeanPCarrilloG | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | jp-school | [Kendama](https://commons.wikimedia.org/wiki/File:Kendama.jpg) | Tomomarusan | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
 | jp-school | [Kendama Cobweb Manufacturing Colección KWC](https://commons.wikimedia.org/wiki/File:Kendama_Cobweb_Manufacturing_Colecci%C3%B3n_KWC.jpg) | JeanPCarrilloG | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| jp-shaku | [Tokyo Geisha with Shamisen c1870s,](https://commons.wikimedia.org/wiki/File:Tokyo_Geisha_with_Shamisen_c1870s,.jpg) | Unknown Artist, Unknown School | Public domain |
+| jp-shaku | [Shamisen crafter with a customer](https://commons.wikimedia.org/wiki/File:Shamisen_crafter_with_a_customer.jpg) | Wolcott, Katherine | Public domain |
 | jp-sushi | [Sushi Kanagawa Japan (2013)](https://commons.wikimedia.org/wiki/File:Sushi_Kanagawa_Japan_(2013).JPG) | Nandaro | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | jp-sushi | [Salmon sushi](https://commons.wikimedia.org/wiki/File:Salmon_sushi.jpg) | Think Draw from Dubai, UAE | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | jp-sushi | [Sushi Nemuro Hanamaru Tokei Dai (184517515)](https://commons.wikimedia.org/wiki/File:Sushi_Nemuro_Hanamaru_Tokei_Dai_(184517515).jpeg) | Sorah Fukumori | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |

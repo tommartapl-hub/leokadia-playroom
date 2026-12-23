@@ -538,20 +538,22 @@
 "page": "https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg"
 }
 ],
+"bo-skeleton": [
+{
+"title": "Human Skeleton 2",
+"author": "Mr Khubaib Sani",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Human_Skeleton_2.jpg"
+}
+],
 "bo-teeth": [
 {
-"title": "Toothbrush 20050716 004",
-"author": "Jonas Bergsten",
+"title": "Deciduous teeths",
+"author": "Sebastian Wallroth",
 "licence": "Public domain",
 "licenceUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg"
-},
-{
-"title": "Man brushing teeth",
-"author": "Bill Branson (Photographer)",
-"licence": "Public domain",
-"licenceUrl": "",
-"page": "https://commons.wikimedia.org/wiki/File:Man_brushing_teeth.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Deciduous_teeths.jpg"
 }
 ],
 "bo-xray": [
@@ -740,6 +742,22 @@
 "licence": "CC BY-SA 4.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:%D9%81%D9%8A%D8%AC%D9%88%D8%A7%D8%AF%D8%A7_feijoada.jpg"
+}
+],
+"br-football": [
+{
+"title": "Cabo frio beach and boy playing futbol",
+"author": "Wilfredo Rodríguez (Wilfredor)",
+"licence": "CC0",
+"licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Cabo_frio_beach_and_boy_playing_futbol.jpg"
+},
+{
+"title": "Les jeunes jouent sur la plage de Leblon (Praia do Leblon)",
+"author": "Pierre André Leclercq",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Les_jeunes_jouent_sur_la_plage_de_Leblon_(Praia_do_Leblon).jpg"
 }
 ],
 "br-iguazu": [
@@ -1358,6 +1376,29 @@
 "licence": "CC BY-SA 3.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Parapuzosia_seppenradensis_3.jpg"
+}
+],
+"di-brachi": [
+{
+"title": "Giraffatitan MfN 2018 11",
+"author": "Etemenanki3",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Giraffatitan_MfN_2018_11.jpg"
+},
+{
+"title": "Giraffatitan skeleton in Museum für Naturkunde Berlin 0816",
+"author": "Dosseman",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0816.jpg"
+},
+{
+"title": "Giraffatitan skeleton in Museum für Naturkunde Berlin 0817",
+"author": "Dosseman",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0817.jpg"
 }
 ],
 "di-foot": [
@@ -3414,6 +3455,22 @@
 "licence": "CC BY 4.0",
 "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Kendama_Cobweb_Manufacturing_Colecci%C3%B3n_KWC.jpg"
+}
+],
+"jp-shaku": [
+{
+"title": "Tokyo Geisha with Shamisen c1870s,",
+"author": "Unknown Artist, Unknown School",
+"licence": "Public domain",
+"licenceUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tokyo_Geisha_with_Shamisen_c1870s,.jpg"
+},
+{
+"title": "Shamisen crafter with a customer",
+"author": "Wolcott, Katherine",
+"licence": "Public domain",
+"licenceUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shamisen_crafter_with_a_customer.jpg"
 }
 ],
 "jp-sushi": [
