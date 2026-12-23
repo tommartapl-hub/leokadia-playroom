@@ -3,7 +3,7 @@
 import { RINGS, SWIM_GAMES, type SwimGame } from '../../content/swim-words';
 import { centre, el, esc, rnd, shuffle, sleep, vmin } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { isQuiet, isRejected, onTap } from '../../core/input';
+import { isQuiet, isRejected, onTap, when } from '../../core/input';
 import { fitGrid } from '../../core/layout';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, prompt, type Act } from '../../core/screens';
@@ -91,7 +91,7 @@ const dots = (p: Pool, size: number, got: number) => { p.count.innerHTML = Array
 /** Finger down and up on the pool. Palms and touches left over from the last screen don't count. */
 function press(p: Pool, down: (e: PointerEvent) => void, up: () => void) {
   let id = -1;
-  const d = (e: PointerEvent) => { if (id !== -1 || isRejected(e) || isQuiet(performance.now())) return; id = e.pointerId; down(e); };
+  const d = (e: PointerEvent) => { if (id !== -1 || isRejected(e) || isQuiet(when(e), when(e))) return; id = e.pointerId; down(e); };
   const u = (e: PointerEvent) => { if (e.pointerId !== id) return; id = -1; up(); };
   p.root.addEventListener('pointerdown', d); addEventListener('pointerup', u); addEventListener('pointercancel', u);
   p.off.push(() => { p.root.removeEventListener('pointerdown', d); removeEventListener('pointerup', u); removeEventListener('pointercancel', u); });

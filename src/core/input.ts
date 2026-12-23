@@ -21,7 +21,7 @@ const isPalm = (e: PointerEvent) => e.pointerType === 'touch' && Math.max(e.widt
 const MAX_PRESS_MS = 2500;
 /** When the finger really touched. While a big picture is being drawn, touches wait in a queue: judged by the clock when their turn comes,
     an old tap would look like a new one. (A browser with an odd clock gets the time now.) */
-const when = (e: Event) => { const n = performance.now(), t = e.timeStamp; return t > 0 && t <= n && n - t < 10000 ? t : n; };
+export const when = (e: Event) => { const n = performance.now(), t = e.timeStamp; return t > 0 && t <= n && n - t < 10000 ? t : n; };
 
 function track() {
   addEventListener('pointerdown', e => {
@@ -49,7 +49,10 @@ export function isRejected(e: PointerEvent): boolean {
    that appears under her finger, then the picture that opens, and so on. */
 const QUIET_MS = 350;
 let quietUntil = 0, changedAt = 0;
-export function quiet(ms = QUIET_MS) { const n = performance.now(); changedAt = n; quietUntil = Math.max(quietUntil, n + ms); }
+export function quiet(ms = QUIET_MS) {
+  const more = () => { quietUntil = Math.max(quietUntil, performance.now() + ms); }; changedAt = performance.now(); more();
+  requestAnimationFrame(() => setTimeout(more));     // counted from when she can see the new screen: a big picture takes a moment to draw
+}
 /** Sections that change pages inside themselves say so here. A different kind of page gets the same quiet moment as a new screen;
     the next page of the same kind (next letter, next animal) does not, so turning pages quickly still works. */
 let lastPage = '';

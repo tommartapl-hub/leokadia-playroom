@@ -4,7 +4,7 @@
 import { STAR_PICS, STOPS, type StarPic, type Stop } from '../../content/space-words';
 import { centre, el, esc, rnd, sleep, vmin } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { isQuiet, isRejected, onTap } from '../../core/input';
+import { isQuiet, isRejected, onTap, when } from '../../core/input';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, prompt, type Act } from '../../core/screens';
 import { S, label, save } from '../../core/settings';
@@ -89,7 +89,7 @@ function fly(a: Act, tok: number) {
 
   let x = home.x * v, y = yOf(home), vx = 0, vy = 0, cam = 0, face = 1, rest = 0, busy = false;
   let to: (Stop & { x: number }) | null = null, finger: { id: number; x: number; y: number } | null = null, asleep = a.at;
-  const down = (e: PointerEvent) => { if (finger || busy || isRejected(e) || isQuiet(performance.now()) || (e.target as Element).closest('button')) return; finger = { id: e.pointerId, x: e.clientX, y: e.clientY }; to = null; };
+  const down = (e: PointerEvent) => { if (finger || busy || isRejected(e) || isQuiet(when(e), when(e)) || (e.target as Element).closest('button')) return; finger = { id: e.pointerId, x: e.clientX, y: e.clientY }; to = null; };
   const move = (e: PointerEvent) => { if (finger && e.pointerId === finger.id) { finger.x = e.clientX; finger.y = e.clientY; } };
   const up = (e: PointerEvent) => { if (finger && e.pointerId === finger.id) finger = null; };
   root.addEventListener('pointerdown', down); addEventListener('pointermove', move); addEventListener('pointerup', up); addEventListener('pointercancel', up);

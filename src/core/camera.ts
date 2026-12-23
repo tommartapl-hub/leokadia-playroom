@@ -3,7 +3,7 @@
 import { gsap } from 'gsap';
 import { reducedMotion } from './dom';
 import { hooks } from './hooks';
-import { isQuiet, isRejected } from './input';
+import { isQuiet, isRejected, when } from './input';
 
 export interface Camera { fly: (x: number, y: number, s: number, seconds?: number) => Promise<void>; zoom: (by: number) => void; at: () => { x: number; y: number; s: number }; min: () => number; stop: () => void }
 export function camera(view: HTMLElement, world: HTMLElement, W: number, H: number, onTap: (x: number, y: number) => void, more: { max?: number; moved?: () => void } = {}): Camera {
@@ -29,7 +29,7 @@ export function camera(view: HTMLElement, world: HTMLElement, W: number, H: numb
   };
   view.addEventListener('pointerdown', e => {
     if (isRejected(e)) return; halt(); try { view.setPointerCapture(e.pointerId); } catch { /* fine */ }
-    pts.set(e.pointerId, local(e)); if (pts.size === 1) down = { id: e.pointerId, ...local(e), t: performance.now(), many: false }; else if (down) down.many = true; begin();
+    pts.set(e.pointerId, local(e)); if (pts.size === 1) down = { id: e.pointerId, ...local(e), t: when(e), many: false }; else if (down) down.many = true; begin();
   });
   view.addEventListener('pointermove', e => {
     if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, local(e)); const [a, b] = [...pts.values()];
@@ -38,7 +38,7 @@ export function camera(view: HTMLElement, world: HTMLElement, W: number, H: numb
   });
   const up = (e: PointerEvent, off: boolean) => {
     if (!pts.has(e.pointerId)) return; const q = pts.get(e.pointerId)!, d = down; pts.delete(e.pointerId); if (pts.size) { begin(); return; } down = pan = pinch = null;
-    if (!off && d && d.id === e.pointerId && !d.many && Math.hypot(q.x - d.x, q.y - d.y) < Math.max(12, Math.min(vw, vh) * 0.025) && performance.now() - d.t < 2500 && !isRejected(e) && !isQuiet(d.t)) { hooks.onTap?.(view); onTap(e.clientX, e.clientY); }
+    if (!off && d && d.id === e.pointerId && !d.many && Math.hypot(q.x - d.x, q.y - d.y) < Math.max(12, Math.min(vw, vh) * 0.025) && when(e) - d.t < 2500 && !isRejected(e) && !isQuiet(d.t, when(e))) { hooks.onTap?.(view); onTap(e.clientX, e.clientY); }
   };
   view.addEventListener('pointerup', e => up(e, false)); view.addEventListener('pointercancel', e => up(e, true));
   view.addEventListener('wheel', e => { const q = local(e), wx = (q.x - cam.x) / cam.s, wy = (q.y - cam.y) / cam.s; cam.s = Math.min(max, Math.max(min, cam.s * Math.exp(-e.deltaY * 0.0016))); cam.x = q.x - wx * cam.s; cam.y = q.y - wy * cam.s; apply(); }, { passive: true });

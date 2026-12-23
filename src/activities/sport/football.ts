@@ -4,7 +4,7 @@
 import { COLOURS } from '../../content/content';
 import { el, rnd, shuffle, sleep } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { isQuiet, isRejected } from '../../core/input';
+import { isQuiet, isRejected, when } from '../../core/input';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, praise, prompt, stars, type Act } from '../../core/screens';
 import { MAX, S, save, wordsHTML } from '../../core/settings';
@@ -244,7 +244,7 @@ function play(a: Act, tok: number) {
   p.root.addEventListener('pointerdown', e => {
     down.add(e.pointerId);
     if (down.size > 1 || isRejected(e)) { f = null; return; }              // a second finger or a palm: no shot from any of them
-    const [x, y] = here(e); f = { id: e.pointerId, x, y, t: performance.now(), onBall: Math.hypot(x - box.bx, y - box.by) < box.r * 2.4, trail: [[x, y, performance.now()]] };
+    const [x, y] = here(e); f = { id: e.pointerId, x, y, t: when(e), onBall: Math.hypot(x - box.bx, y - box.by) < box.r * 2.4, trail: [[x, y, performance.now()]] };
   });
   p.root.addEventListener('pointermove', e => {
     if (!f || e.pointerId !== f.id) return;
@@ -259,7 +259,7 @@ function play(a: Act, tok: number) {
     if (e.type === 'pointercancel' || isRejected(e)) { f = null; return; }
     const [x, y] = here(e), far = Math.hypot(x - g.x, y - g.y);
     if (far > 5 * box.vm) { if (g.onBall) flick(g, x, y); else f = null; return; }
-    f = null; if (isQuiet(g.t)) return;
+    f = null; if (isQuiet(g.t, when(e))) return;
     const u = (x - box.gx) / (box.gw / 2), v = (box.ground - y) / (box.gh * 0.86);
     if (g.onBall) kick({ u: -(box.gx - box.bx) / (box.gw / 2) * 0.2, v: 0.35 }, 0.3);               // tapping the ball: a gentle kick at the goal
     else if (Math.abs(u) < 1.25 && v > -0.35 && v < 1.35) kick({ u: Math.max(-0.84, Math.min(0.84, u)), v: Math.max(0.1, Math.min(0.85, v)) }, 0.45);

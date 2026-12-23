@@ -4,7 +4,7 @@ import { type Toy } from '../../content/egg-words';
 import { centre, el, rnd, sleep, vmin } from '../../core/dom';
 import { img } from '../../core/art';
 import { burst, shower } from '../../core/fx';
-import { isQuiet, isRejected, onTap, quiet } from '../../core/input';
+import { isQuiet, isRejected, onTap, quiet, when } from '../../core/input';
 import { dropPics, holdPics, pic } from '../../core/pictures';
 import { ACTS, activity, alive, go, prompt, type Act } from '../../core/screens';
 import { S } from '../../core/settings';
@@ -49,16 +49,16 @@ function jigsaw(): string[] {
 function onPoke(e: HTMLElement, fn: (dir: number) => void) {
   let d: { id: number; x: number; y: number; t: number; used: boolean } | null = null, last = -1e9;
   const fire = (dir: number) => { const n = performance.now(); if (n - last < 160) return; last = n; fn(dir); };
-  e.addEventListener('pointerdown', ev => { if (!isRejected(ev) && !d) d = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, t: performance.now(), used: false }; });
+  e.addEventListener('pointerdown', ev => { if (!isRejected(ev) && !d) d = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, t: when(ev), used: false }; });
   e.addEventListener('pointermove', ev => {
     if (!d || ev.pointerId !== d.id) return;
     if (isRejected(ev)) { d = null; return; }
-    if (Math.hypot(ev.clientX - d.x, ev.clientY - d.y) < 14 * vmin() || isQuiet(d.t)) return;
+    if (Math.hypot(ev.clientX - d.x, ev.clientY - d.y) < 14 * vmin() || isQuiet(d.t, when(ev))) return;
     const dir = ev.clientX >= d.x ? 1 : -1; d.x = ev.clientX; d.y = ev.clientY; d.used = true; fire(dir);
   });
   const up = (ev: PointerEvent) => {
     const g = d; if (!g || ev.pointerId !== g.id) return; d = null;
-    if (ev.type === 'pointerup' && !g.used && !isRejected(ev) && !isQuiet(g.t)) { const [x] = centre(e); fire(ev.clientX >= x ? 1 : -1); }
+    if (ev.type === 'pointerup' && !g.used && !isRejected(ev) && !isQuiet(g.t, when(ev))) { const [x] = centre(e); fire(ev.clientX >= x ? 1 : -1); }
   };
   e.addEventListener('pointerup', up); e.addEventListener('pointercancel', up); e.addEventListener('pointerleave', up);
   e.addEventListener('click', ev => { if (ev.detail === 0) fire(1); });   // keyboard

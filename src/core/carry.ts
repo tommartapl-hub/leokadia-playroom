@@ -1,7 +1,7 @@
 /* Picking something up with one finger. Small children tap, drag and half-drag, so all three count:
    a tap, or letting go anywhere nearer the target than where it started, is a drop. Otherwise it floats back. */
 import { centre } from './dom';
-import { isQuiet, isRejected } from './input';
+import { isQuiet, isRejected, when } from './input';
 
 export interface CarryOpts {
   /** Where it should go. */
@@ -17,7 +17,7 @@ export function carry(e: HTMLElement, o: CarryOpts) {
   e.style.touchAction = 'none';
   e.addEventListener('pointerdown', ev => {
     if (g || isRejected(ev) || (o.enabled && !o.enabled())) return;
-    g = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, t: performance.now(), far: 0, home: centre(e) };
+    g = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, t: when(ev), far: 0, home: centre(e) };
     e.classList.add('held'); o.pick?.();
     try { e.setPointerCapture(ev.pointerId); } catch { /* no such pointer */ }
   });
@@ -28,7 +28,7 @@ export function carry(e: HTMLElement, o: CarryOpts) {
   const end = (ev: PointerEvent) => {
     if (!g || ev.pointerId !== g.id) return;
     const { x, y, t, far, home } = g; g = null; e.classList.remove('held'); put(0, 0);
-    if (ev.type === 'pointercancel' || isRejected(ev) || isQuiet(t)) return;
+    if (ev.type === 'pointercancel' || isRejected(ev) || isQuiet(t, when(ev))) return;
     const goal = o.target(); if (!goal) return;
     const [tx, ty] = centre(goal), left = Math.hypot(tx - home[0] - (ev.clientX - x), ty - home[1] - (ev.clientY - y)), all = Math.hypot(tx - home[0], ty - home[1]);
     if (far < 24 || left < all * 0.62) o.drop();

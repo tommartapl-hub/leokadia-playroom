@@ -11,11 +11,13 @@ const fits = async (p: Page, sels: string[], tag: string) => { checks++; fails.p
   const out: string[] = [], vm = Math.min(innerWidth, innerHeight) / 100, boxes: [string, DOMRect][] = [], head = document.querySelector('.stage.on .bar')!.getBoundingClientRect().bottom, foot = document.querySelector('.stage.on .foot')!.getBoundingClientRect().top;
   for (const s of sels) for (const e of document.querySelectorAll<HTMLElement>('#encyk ' + s)) {
     const r = e.getBoundingClientRect(); if (!r.width) continue; boxes.push([s, r]);
-    if (r.left < -2 || r.right > innerWidth + 2 || r.bottom > innerHeight + 2 || r.top < 0 || (!e.closest('.foot') && (r.top < head - 3 || r.bottom > foot + 6))) out.push(`${tag}: ${s} is outside [${[r.left, r.top, r.right, r.bottom].map(Math.round)}] between ${Math.round(head)} and ${Math.round(foot)}`);
+    if (r.left < -2 || r.right > innerWidth + 2 || r.bottom > innerHeight + 2 || r.top < 0 || (!e.closest('.foot,.ektools') && (r.top < head - 3 || r.bottom > foot + 6))) out.push(`${tag}: ${s} is outside [${[r.left, r.top, r.right, r.bottom].map(Math.round)}] between ${Math.round(head)} and ${Math.round(foot)}`);
     if (e.tagName === 'BUTTON' && Math.min(r.width, r.height) < Math.max(44, vm * 8.5)) out.push(`${tag}: ${s} too small ${Math.round(r.width)}x${Math.round(r.height)}`);
     if (e.scrollWidth > e.clientWidth + 2 && s === '.ekcap') out.push(`${tag}: ${s} words run over`);
   }
   boxes.forEach(([s, r], i) => boxes.slice(i + 1).forEach(([q, o]) => { if (Math.min(r.right, o.right) - Math.max(r.left, o.left) > 4 && Math.min(r.bottom, o.bottom) - Math.max(r.top, o.top) > 4) out.push(`${tag}: ${s} and ${q} overlap`); }));
+  // The zoom buttons sit in the corner of the bottom row: when the map opens on a tablet or a television they may not cover a country.
+  if (Math.min(innerWidth, innerHeight) > 500) for (const l of document.querySelectorAll<HTMLElement>('#encyk .ekland')) for (const z of document.querySelectorAll('#encyk .ektools button')) { const r = l.getBoundingClientRect(), o = z.getBoundingClientRect(); if (Math.min(r.right, o.right) - Math.max(r.left, o.left) > 4 && Math.min(r.bottom, o.bottom) - Math.max(r.top, o.top) > 4) out.push(`${tag}: a zoom button covers ${l.dataset.land}`); }
   document.querySelectorAll<HTMLElement>('#encyk .ekcard .nm').forEach(e => { if (e.scrollWidth > e.clientWidth + 2) out.push(`${tag}: "${e.textContent}" is cut off`); });
   document.querySelectorAll<HTMLImageElement>('#encyk .ekpage img').forEach(i => { if (!i.complete || !i.naturalWidth) out.push(`${tag}: a picture is missing (${i.src.split('/').pop()})`); });
   return [...new Set(out)].slice(0, 5);
