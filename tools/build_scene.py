@@ -52,6 +52,9 @@ if 'sky' in plan:     # above the roofs: a pale painted sky instead of paving
     clouds = Image.new('L', (W // 8, end // 8)); g = ImageDraw.Draw(clouds)
     for _ in range(26): cx, cy, r = rnd.randrange(W // 8), rnd.randrange(end // 14), rnd.randrange(7, 17); g.ellipse((cx - r * 2, cy - r * 0.6, cx + r * 2, cy + r * 0.6), fill=150)
     sky.paste('#ffffff', mask=clouds.filter(ImageFilter.GaussianBlur(3)).resize((W, end), Image.BICUBIC)); ground.paste(sky, (0, 0))
+if 'space' in plan:   # on the Moon: the painted stars, with the Earth hanging above
+    p = plan['space']; ground.paste(tiled(p).crop((0, 0, W, p['end'])), (0, 0)); x, y, h = p['earth']
+    e = Image.open(root / 'src/art/painted/space/earth.webp').convert('RGBA').resize((h, h), Image.LANCZOS); ground.paste(e, (x - h // 2, y - h // 2), e)
 for patch in plan.get('patches', []):
     mask = Image.new('L', (W // 4, H // 4)); ImageDraw.Draw(mask).polygon([(x / 4, y / 4) for x, y in patch['shape']], fill=255)
     mask = mask.filter(ImageFilter.GaussianBlur(14)).point(lambda v: 255 if v > 127 else 0).filter(ImageFilter.GaussianBlur(1.2)).resize((W, H), Image.BICUBIC)
