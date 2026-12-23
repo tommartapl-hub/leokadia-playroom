@@ -1,0 +1,53 @@
+/* The music room: a garden stage, a wooden xylophone and an animal band. */
+#music .play{position:relative}
+.mus{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+.muscorner{position:absolute;bottom:0;z-index:5;width:15vmin;height:15vmin;border-radius:50%;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:flex;align-items:center;justify-content:center}
+.muscorner.back{left:0}.muscorner img{width:70%;height:70%;object-fit:contain}
+.muscorner:active,.muscard:active,.song:active,.earpick:active{transform:scale(.95)}
+.musmenu{display:flex;flex-wrap:wrap;align-items:center;align-content:center;justify-content:center;gap:4vmin}
+.muscard{width:40vmin;height:36vmin;border-radius:6vmin;border:var(--line) solid var(--ink);box-shadow:0 1.2vmin 0 rgba(59,42,37,.28);display:flex;align-items:center;justify-content:center;padding:3vmin}
+.muscard img{width:100%;height:100%;object-fit:contain}
+.c-band{background:#ffe9b8}.c-xylo{background:#dcecff}.c-ear{background:#ffdfe6}
+@media (orientation:portrait){.musmenu{gap:3vmin}.muscard{width:68vmin;height:min(36vmin,29%)}}
+
+.bandrow{position:absolute;left:0;right:0;top:0;bottom:3vmin;display:flex;align-items:flex-end;justify-content:center;gap:2vmin}
+.player{flex:1;min-width:0;max-width:44vmin;height:min(100%,52vmin);display:flex;align-items:flex-end;justify-content:center;position:relative}
+.player img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:.5;filter:grayscale(.75);transition:transform .11s ease-out,opacity .3s,filter .3s;transform-origin:50% 100%}
+.player.on img{opacity:1;filter:none}
+.player::before{content:"";position:absolute;left:4%;right:4%;bottom:-1.4vmin;height:7vmin;border-radius:50%;background:rgba(59,42,37,.2)}
+.player.on::before{background:rgba(255,214,92,.9);box-shadow:0 0 6vmin 3vmin rgba(255,226,140,.75)}
+@media (orientation:landscape){.bandrow{left:16vmin;right:16vmin}}
+@media (orientation:portrait){.bandrow{flex-wrap:wrap;align-content:space-evenly;bottom:16vmin}.player{flex:none;width:42vmin;height:min(48vmin,46%)}}
+
+.xylo{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly}
+.songs{display:flex;gap:2.4vmin}
+.song{position:relative;width:15vmin;height:15vmin;border-radius:4vmin;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:flex;align-items:center;justify-content:center}
+.song img{width:78%;height:78%;object-fit:contain}
+.song.on{background:var(--sun)}
+.song.done::after{content:"";position:absolute;right:-1vmin;top:-1vmin;width:4.4vmin;height:4.4vmin;border-radius:50%;background:#5fae4e;border:var(--line) solid var(--ink)}
+.tuneline{display:flex;align-items:center;gap:1.8vmin;height:6vmin}
+.tuneline i{width:3.6vmin;height:3.6vmin;border-radius:50%;border:var(--line) solid var(--ink);opacity:.75}
+.tuneline .now{width:5.6vmin;height:5.6vmin;opacity:1}
+.bars{position:relative;display:flex;align-items:center;justify-content:center;gap:1.4vmin;width:min(100%,130vmin);height:46%}
+.bars::before,.bars::after{content:"";position:absolute;left:1%;right:1%;height:2.6vmin;border-radius:2vmin;background:#a86a3a;border:var(--line) solid var(--ink)}
+.bars::before{top:24%}.bars::after{bottom:24%}
+.xbar{position:relative;z-index:1;flex:1;min-width:0;max-width:15vmin;height:calc(100% - var(--i) * 6%);border-radius:3vmin;background:linear-gradient(90deg,rgba(255,255,255,.28),rgba(255,255,255,0) 40%,rgba(0,0,0,.1)),var(--c);border:var(--line) solid var(--ink);box-shadow:var(--lift)}
+.xbar i{position:absolute;left:50%;width:1.8vmin;height:1.8vmin;margin-left:-.9vmin;border-radius:50%;background:var(--ink);opacity:.55}
+.xbar i:first-child{top:9%}.xbar i:last-child{bottom:9%}
+.xbar.lit{box-shadow:0 0 0 1vmin #fff6c9,0 0 5vmin 2.4vmin #ffd95e;animation:barlit 1s ease-in-out infinite}
+.xbar.hit{animation:barhit .26s ease-out}
+@keyframes barlit{50%{transform:translateY(-2.5%) scale(1.03)}}
+@keyframes barhit{30%{transform:translateY(3%) scale(.97)}}
+@media (orientation:landscape){.xylo .songs{padding:0 16vmin}.bars{width:min(calc(100% - 34vmin),130vmin)}}
+@media (orientation:portrait){.xylo{padding-bottom:16vmin}.xbar{border-radius:2.4vmin}}
+
+.ear{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly}
+.earbtn{width:32vmin;height:32vmin;border-radius:50%;background:var(--sun);border:var(--line) solid var(--ink);box-shadow:0 1.2vmin 0 rgba(59,42,37,.28);display:flex;align-items:center;justify-content:center}
+.earbtn img{width:74%;height:74%;object-fit:contain}
+.earbtn.sing{animation:hop3 .5s var(--ease-pop) 2}
+.earrow{display:flex;flex-wrap:wrap;justify-content:center;gap:2.4vmin}
+.earpick{width:26vmin;height:26vmin;border-radius:5vmin;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:flex;align-items:center;justify-content:center}
+.earpick img{width:84%;height:84%;object-fit:contain}
+.earpick.right{background:var(--glow);animation:hop3 .6s var(--ease-pop)}
+@media (orientation:landscape){.earrow{padding:0 16vmin}.earpick{width:min(26vmin,calc((100vw - 32vmin - 32px) / 5 - 2.4vmin));height:min(26vmin,calc((100vw - 32vmin - 32px) / 5 - 2.4vmin))}}
+@media (orientation:portrait){.ear{padding-bottom:16vmin}}

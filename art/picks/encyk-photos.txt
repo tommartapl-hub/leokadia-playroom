@@ -1,0 +1,69 @@
+# Encykleokadia photographs, chosen by looking at each one. id | numbers from candidates.json (first = the main picture) [| folder: p1 unless named]
+pl-wawel | 4 6
+pl-tatry | 3 2 6
+pl-warsaw | 1 4 8
+pl-gdansk | 6 3
+pl-bison | 4 1 8
+pl-stork | 3 1 8
+pl-squirrel | 8 5 1
+pl-pierogi | 2 4 1
+pl-barszcz | 1 3
+pl-obwarzanek | 1 2
+pl-paczki | 1
+pl-accordion | 6 3
+pl-fiddle | 8 3
+pl-krakow | 6 3
+pl-lajkonik | 2
+en-bigben | 5 1 3
+en-stonehenge | 3 5
+en-towerbridge | 4 7 3
+en-lakes | 4 5 8
+en-hedgehog | 5 1 3
+en-robin | 8 7 6
+en-badger | 1 4
+en-fox | 7 2
+en-fishchips | 3 2
+en-roast | 2 1
+en-scones | 2 1
+en-toast | 2
+en-bells | 3 4
+en-recorder | 3 4
+en-guards | 2 3
+en-morris | 6 3 5
+en-bonfire | 4
+en-cricket | 5 1
+ie-moher | 3 2 6
+ie-causeway | 4 2 6
+ie-dublin | 1 4
+ie-skellig | 7 6 5
+ie-puffin | 3 1 2
+ie-deer | 1 6
+ie-seal | 6 3 2
+ie-stew | 1 2
+ie-soda | 1
+ie-colcannon | 1
+ie-chowder | 2 4
+ie-harp | 1 6
+ie-whistle | 2 3
+ie-bodhran | 7 8 1
+ie-patrick | 1
+ie-dance | 5 3
+ie-hurling | 5
+de-castle | 4 6 1
+de-gate | 3
+de-forest | 1 6
+de-hamburg | 2 4 3
+de-boar | 6
+de-dachshund | 1 2 8
+de-woodpecker | 1 3 4
+de-marmot | 2 3 7
+de-pretzel | 2 3
+de-sausage | 2
+de-cake | 1
+de-gingerbread | 1 5
+de-alphorn | 3 1
+de-zither | 3
+de-organ | 1 5
+de-market | 3 5 4
+de-dress | 6
+de-school | 1

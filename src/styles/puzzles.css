@@ -1,0 +1,53 @@
+/* Puzzles: a wooden table, a frame to fill, and pieces to pick up. */
+.pz{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+#puzzles .play{position:relative}
+.pzback{position:absolute;left:0;bottom:0;z-index:5;width:15vmin;height:15vmin;border-radius:50%;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:flex;align-items:center;justify-content:center}
+.pzback img{width:74%;height:74%;object-fit:contain}
+.pzback:active,.pzcard:active{transform:scale(.95)}
+.pz .dark{filter:brightness(0) opacity(.72)}
+.pzmenu{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;gap:4vmin}
+.pzcard{width:40vmin;height:36vmin;border-radius:6vmin;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:0 1.2vmin 0 rgba(59,42,37,.28);display:flex;align-items:center;justify-content:center;gap:1vmin;padding:3vmin}
+.pzcard img{min-width:0;flex:1;height:100%;object-fit:contain}
+.pzcard b{font-size:11vmin;color:var(--berry);line-height:1}
+.c-jigsaw{background:#d9f0d0}.c-shadow{background:#ffe9b8}.c-next{background:#dcecff}
+@media (orientation:portrait){.pzmenu{gap:3vmin}.pzcard{width:68vmin;height:36vmin}}
+
+/* Jigsaw. --fw is the frame's width; a piece is drawn at the same scale in the tray as in the frame, or a little smaller. */
+.jig{--fw:min(54vw,calc((100vh - 30vmin) * 1.25),92vmin);--fh:calc(var(--fw) * .75)}
+.pzframe{position:absolute;left:1vmin;top:0;width:var(--fw);height:var(--fh);border-radius:2vmin;background:#fffaf0;box-shadow:0 0 0 1.4vmin #b9834f,0 0 0 calc(1.4vmin + var(--line)) var(--ink);margin:1.8vmin}
+.pzghost{position:absolute;left:0;top:0;width:100%;height:100%;opacity:.26;border-radius:1.4vmin}
+.pzhole{position:absolute}
+.pzpiece{position:relative;width:calc(var(--fw) * var(--pw) * var(--k,1));height:calc(var(--fh) * var(--ph) * var(--k,1));flex:none}
+.pzpiece canvas{width:100%;height:100%;display:block;filter:drop-shadow(0 .5vmin 0 rgba(59,42,37,.3))}
+.pzpiece.held{z-index:9}
+.pzpiece.in{--k:1!important;position:absolute;left:50%;top:50%;margin-left:calc(var(--fw) * var(--pw) / -2);margin-top:calc(var(--fh) * var(--ph) / -2);animation:popin .3s var(--ease-pop)}
+.pzpiece.in canvas{filter:none}
+.whole .pzframe{animation:hop3 .8s var(--ease-pop)}
+.pztray{position:absolute;right:0;top:0;bottom:0;left:calc(var(--fw) + 5.6vmin);display:grid;align-content:center;justify-content:center;--k:.6}
+.pzslot{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
+/* On a wide, low screen the round button gets its own column, so it never covers the picture. */
+@media (min-aspect-ratio:3/2){.pzframe{left:17vmin}.pztray{left:calc(var(--fw) + 22vmin)}.jig{--fw:min(50vw,calc((100vh - 30vmin) * 1.25))}}
+@media (orientation:landscape) and (max-aspect-ratio:3/2){.pztray{bottom:0}.jig .pzback{left:auto;right:0;bottom:0}.pztray{bottom:16vmin}}
+@media (orientation:portrait){
+  .jig{--fw:min(calc(100vw - 32px - 5.6vmin),calc((100vh - 60vmin) * .8))}
+  .pzframe{left:50%;margin-left:calc(var(--fw) / -2)}
+  .pztray{left:0;right:0;top:calc(var(--fh) + 5vmin);bottom:12vmin}
+}
+
+/* Shadows and patterns */
+.match2,.pattern{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly}
+.pzbig{width:42vmin;height:40vmin;display:flex;align-items:center;justify-content:center;border-radius:6vmin;background:rgba(255,250,240,.82);border:var(--line) solid var(--ink)}
+.pzbig img{width:86%;height:86%;object-fit:contain;transition:filter .35s}
+.pzbig.do img{animation:hop3 .7s var(--ease-pop)}
+.pzrow{display:flex;flex-wrap:wrap;justify-content:center;gap:2.4vmin;min-height:24vmin}
+.pzthing{width:23vmin;height:23vmin;border-radius:5vmin;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.pzthing img{width:84%;height:84%;object-fit:contain}
+.pzthing.held{z-index:6}
+.pzthing.used{visibility:hidden}
+.pzline{display:flex;justify-content:center;gap:1.2vmin;padding:2.4vmin;border-radius:6vmin;background:rgba(255,250,240,.85);border:var(--line) solid var(--ink);--b:min(17vmin,calc((100vw - 32px - 6vmin) / var(--n) - 1.4vmin))}
+.pzbead{width:var(--b);height:var(--b);display:flex;align-items:center;justify-content:center}
+.pzbead img{width:100%;height:100%;object-fit:contain}
+.pzbead.what{border:max(2px,.6vmin) dashed var(--berry);border-radius:3vmin;font-size:calc(var(--b) * .62);font-weight:700;color:var(--berry);animation:spglow 1.6s ease-in-out infinite}
+.pzline.dance .pzbead{animation:hop3 .5s var(--d) var(--ease-pop) both}
+@media (orientation:landscape){.pzrow{padding:0 17vmin}.pzbig{width:38vmin;height:34vmin}.match2 .pzthing{width:min(23vmin,calc((100vw - 34vmin - 32px) / 5 - 2.4vmin));height:min(23vmin,calc((100vw - 34vmin - 32px) / 5 - 2.4vmin))}}
+@media (orientation:portrait){.match2,.pattern{padding-bottom:16vmin}}

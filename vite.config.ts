@@ -44,7 +44,9 @@ export default defineConfig({
       workbox: {
         cacheId: 'leokadia-playroom',
         globPatterns: ['**/*.{html,js,css,woff2,svg,png,webp,avif,mp3,m4a,opus,ogg,json,webmanifest}'],
-        globIgnores: ['**/node_modules/**'],
+        globIgnores: ['**/node_modules/**', 'encyk/**'],
+        // Encykleokadia's photographs, sounds and films are far too many to fetch at once: each is kept on the device once it has been seen.
+        runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.includes('/encyk/'), handler: 'CacheFirst', options: { cacheName: 'leokadia-encyk', expiration: { maxEntries: 900 }, cacheableResponse: { statuses: [200] }, rangeRequests: true } }],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',

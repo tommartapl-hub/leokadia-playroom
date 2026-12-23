@@ -1,0 +1,10 @@
+# Batch play-3: four pictures that went wrong in play-2, and the sitting room for the cosy corner.
+
+@ kind=thing tries=8 size=1024x1024 bg=pale blue
+new-music/tambourine | A flat thin round tambourine held up by one brown bear paw, a narrow wooden hoop with pairs of small shiny metal discs set in slots all round the hoop, no drum body, seen from the front like a circle
+new-phrase/potty | A child's plastic potty chair, bright sky blue, with a low back rest, a round empty hole in the seat and two small side handles, empty, seen from the front and slightly above | bg=pale pink
+new-abc/yoyo | A classic wooden toy yo-yo turned slightly to the side, two thick red round discs with a narrow gap between them, white string wound in the gap and running up to a small finger loop | bg=pale green
+new-music/stork-trumpet | A white stork with black wing tips and long red legs standing on a stool and holding a shiny golden trumpet with both wings in front of its chest, long thin closed orange beak pointing up, proud, seen from the side | bg=pale lilac
+
+@ kind=scene tries=6 size=1360x1024
+home/cosy | A cosy sitting room in the evening, a big soft orange armchair at the far left, a tall bookshelf with coloured books and no writing at the far right, a round patterned rug on a wide empty wooden floor, a window with a sunset, warm lamp light, nobody there

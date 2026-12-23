@@ -19,6 +19,13 @@ import './styles/cook.css';
 import './styles/swim.css';
 import './styles/space.css';
 import './styles/abc.css';
+import './styles/puzzles.css';
+import './styles/guess.css';
+import './styles/music.css';
+import './styles/stories.css';
+import './styles/calm.css';
+import './styles/phrases.css';
+import './styles/encyk.css';
 import './styles/painted.css';
 
 import './activities/numbers/count';
@@ -45,6 +52,13 @@ import './activities/cook/cook';
 import './activities/swim/swim';
 import './activities/space/space';
 import './activities/abc/abc';
+import './activities/puzzles/puzzles';
+import './activities/eggs/guess';
+import './activities/music/music';
+import './activities/stories/stories';
+import './activities/calm/calm';
+import './activities/phrases/phrases';
+import './activities/encyk/encyk';
 
 import { art, warmArt } from './core/art';
 import { audio } from './core/audio';

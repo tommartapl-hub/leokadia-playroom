@@ -13,7 +13,7 @@ for (const [key, [en, pl]] of Object.entries(clips)) {
   for (const [lang, text] of [['en', en], ['pl', pl]] as const) {
     const id = `${lang}:${key}`;
     // New Find Leokadia and football lines may not be voiced yet: the app uses the device voice for them meanwhile.
-    if (/^(f[lb]|eg|ck|sw|sp|ab|al|aw)_/.test(key) && !manifest[id]) { waiting.push(id); continue; }
+    if (/^(f[lb]|eg|ck|sw|sp|ab|al|aw|pz|eq|mu|mi|mb|mt|st|cc|ph|ek|en|es|em)_/.test(key) && !manifest[id]) { waiting.push(id); continue; }
     if (!existsSync(join(root, 'public', 'audio', 'piper', lang, key + '.mp3'))) problems.push(`no clip ${id}`);
     else if (manifest[id] !== text) problems.push(`clip ${id} was made from "${manifest[id]}", content says "${text}"`);
   }

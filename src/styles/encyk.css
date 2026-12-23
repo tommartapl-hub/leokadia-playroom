@@ -1,0 +1,109 @@
+/* ---------- Encykleokadia ---------- */
+#encyk .progress{display:none}
+#encyk{grid-template-rows:auto minmax(0,1fr) auto}
+#encyk .play{flex-wrap:nowrap}
+#encyk .foot{gap:2.4vmin;padding:1.2vmin 0 2.4vmin;position:relative;z-index:7;flex-wrap:nowrap}
+#encyk .pill .words .w1{font-size:4.6vmin}
+.ekbtn svg{width:64%;height:64%;display:block}
+.ekbtn>b{font-size:7vmin;line-height:1;font-weight:700;color:var(--ink);margin-top:-.6vmin}
+.ekaz{font-size:4.6vmin!important;margin:0!important;color:#d9483b!important}.ekaz i{font-style:normal;color:#3f9bd1}
+#encyk .foot .ekbtn{width:max(48px,11vmin);height:max(48px,11vmin);flex:none}
+.ekpage{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
+.ekpaper{position:fixed;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover;z-index:-1}
+
+/* The map fills the screen; the header and the buttons float on it */
+#encyk[data-page="map"]{padding-left:0;padding-right:0}
+#encyk[data-page="map"] .bar{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));pointer-events:none}
+#encyk[data-page="map"] .bar>*{pointer-events:auto}
+#encyk[data-page="map"] .play{position:absolute;left:0;right:0;top:0;bottom:0;z-index:1}
+#encyk[data-page="map"] .foot{position:absolute;left:0;right:0;bottom:0;pointer-events:none}
+#encyk[data-page="map"] .foot>*{pointer-events:auto}
+.ekmap{background:#8ecbe6}
+.ekworld{position:absolute;left:0;top:0;transform-origin:0 0}
+.ekworld svg{position:absolute;left:0;top:0;display:block}
+.eksea{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.ekworld svg path{stroke:#fff8ea;stroke-width:.9;stroke-linejoin:round}
+.ekworld .shade path{fill:#3b6f8c;stroke:#3b6f8c;stroke-width:1.500;opacity:.3}
+.ekworld svg .ekcountry{stroke:#3b2a25;stroke-width:1.500;cursor:pointer}
+.ekworld svg .ekcountry.lift{stroke-width:3.500}
+.ekworld svg .ekline{stroke:#3b2a25;stroke-width:2.200;stroke-dasharray:5 5;fill:none}
+.ekpin{fill:#ffc83d;stroke:#3b2a25;stroke-width:1.800}
+.ekland,.ekdecor{position:absolute;display:block;font-style:normal;cursor:pointer}
+.ekdecor img{width:100%;height:100%;object-fit:contain}
+.ekland{width:130px;height:140px;transition:transform .5s var(--ease-pop);transform-origin:50% 90%}
+.ekland img{width:112px;height:104px;margin:0 auto;object-fit:contain;filter:drop-shadow(0 4px 0 rgba(59,42,37,.25))}
+.ekland b{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap;font-size:calc(21px * var(--k,1));line-height:1.1;font-weight:700;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:1px 9px 3px}
+.ekland.been b{background:#ffe08a}
+.ekland.lift{transform:translateY(-16px) scale(1.25);z-index:3}
+.ektools{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:2vmin;z-index:3}
+.ekripple{position:absolute;width:8vmin;height:8vmin;margin:-4vmin;border-radius:50%;border:.6vmin solid #fff;pointer-events:none;animation:ekripple .85s ease-out both}
+@keyframes ekripple{from{transform:scale(.1);opacity:1}to{transform:scale(1.3);opacity:0}}
+.ekopen{position:absolute;left:0;right:0;top:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:center;background:#fbeed5;pointer-events:none;overflow:hidden}
+.ekopen img{width:56vmin;height:56vmin;object-fit:contain}
+
+/* Photo cards */
+.ekin{display:flex;width:100%;height:100%;gap:3vmin;align-items:center}
+.ekwrap{flex:1;min-width:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:1vmin}
+.ekgrid{display:grid;gap:2.4vmin;justify-content:center;align-content:center}
+.ekcard{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;background:var(--paper);border:var(--line) solid var(--ink);border-radius:calc(var(--cw) * .09);overflow:hidden;box-shadow:var(--lift)}
+.ekcard:active{transform:scale(.95)}
+.ekcard .im{flex:1;min-height:0;width:100%;overflow:hidden;display:block;background:#e9dcc3}
+.ekcard .im img{width:100%;height:100%;object-fit:cover}
+.ekcard .im.flag{background:#d8eef7}.ekcard .im.flag img{object-fit:contain}
+.ekcard .nm{flex:none;width:100%;padding:calc(var(--cw) * .025) calc(var(--cw) * .03) calc(var(--cw) * .035);line-height:1.08;text-align:center;border-top:var(--line) solid var(--ink)}
+.ekcard .nm b{display:block;font-size:calc(var(--cw) * .098);font-weight:700}
+.ekcard .nm small{display:block;font-size:calc(var(--cw) * .076);font-weight:600;color:var(--violet)}
+.ekcard.seen::after{content:"";position:absolute;right:4%;top:4%;width:calc(var(--cw) * .15);height:calc(var(--cw) * .15);border-radius:50%;border:var(--line) solid var(--ink);background:var(--sun)}
+.ekcard.yes{background:#dff3d4;box-shadow:0 0 0 1.2vmin #6bbf59}
+
+/* A country: its painted friends on one side, its photographs on the other */
+.ekhero{position:relative;flex:none;width:30%;height:88%}
+.ekhero img{position:absolute;object-fit:contain;object-position:50% 100%}
+.ekhero .h-place{left:0;top:0;width:100%;height:62%}
+.ekhero .h-animal{left:0;bottom:0;width:58%;height:46%;animation:sway3 3.8s ease-in-out infinite;transform-origin:50% 100%}
+.ekhero .h-move{right:0;bottom:0;width:52%;height:36%}
+.ekhero.go .h-animal{animation:hop3 .6s var(--ease-pop)}.ekhero.go .h-move{animation:ekdrive .9s ease-in-out}
+@keyframes ekdrive{40%{transform:translateX(-22%) rotate(-3deg)}}
+.ekstamped{position:absolute;left:50%;top:50%;width:46vmin;height:46vmin;margin:-23vmin;pointer-events:none;z-index:4;animation:ekstampin 2.6s both}
+@keyframes ekstampin{0%{transform:scale(2.4) rotate(-26deg);opacity:0}14%,82%{transform:rotate(-10deg);opacity:1}100%{transform:rotate(-10deg) scale(.6);opacity:0}}
+.ekstamp{--w:100%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;background:#fffaf0;border:1vmin double var(--c);color:var(--c);overflow:hidden}
+.ekstamp img{width:62%;height:56%;object-fit:contain}
+.ekstamp b{font-size:4.6vmin;line-height:1.1;font-weight:700}
+.ekpass .ekstamp b{font-size:calc(var(--cw) * .13)}
+.ekstamp.gold{background:radial-gradient(circle at 40% 30%,#fff3b8,#ffc83d);border-color:#a8721a;color:#6b430c}
+.ekvisa .ekstamp{transform:rotate(var(--tilt))}
+.ekvisa:not(.got) .ekstamp{filter:grayscale(1);opacity:.5;border-style:dashed}
+
+/* Hello */
+.ekhello{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.6vmin;width:100%;height:100%}
+.ekflag{width:min(62vmin,70%);height:42%;object-fit:contain;animation:sway3 3.4s ease-in-out infinite}
+.ekword{display:flex;align-items:center;gap:2.4vmin;background:var(--paper);border:var(--line) solid var(--ink);border-radius:6vmin;box-shadow:var(--lift);padding:1.4vmin 5vmin 1.8vmin;font-size:7vmin;line-height:1.15;font-weight:700;max-width:100%}
+.ekword svg{width:7vmin;height:7vmin;flex:none}
+
+/* One big photograph */
+.ekview{position:relative;display:flex;flex-direction:column;align-items:center;width:100%;height:100%;gap:1.4vmin}
+.ekphoto{flex:1;min-height:0;width:calc(100% - 32vmin);max-width:150vmin;overflow:hidden;border:.9vmin solid var(--paper);outline:var(--line) solid var(--ink);border-radius:3vmin;background:#e9dcc3;box-shadow:var(--lift)}
+.ekphoto img,.ekphoto video{width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity .35s;display:block}
+.ekphoto.in img,.ekphoto video{opacity:1}
+.ekphoto.in img{animation:eklook 16s ease-in-out infinite alternate}
+.ekphoto.near{animation:popin .45s var(--ease-pop)}
+@keyframes eklook{from{transform:scale(1)}to{transform:scale(1.09)}}
+.ekcap{flex:none;min-height:13vmin;justify-content:center;background:var(--paper);border:var(--line) solid var(--ink);border-radius:3.6vmin;padding:1vmin 2.4vmin;max-width:100%}
+.ekcap .w1{font-size:4vmin!important}.ekcap .w2{font-size:3vmin!important}
+.ekprev,.eknext{position:absolute;top:calc(50% - 6.500vmin);transform:translateY(-50%);z-index:3}
+.ekprev{left:0}.eknext{right:0}
+.ekfav svg path{fill:#fffaf0}.ekfav.on svg path{fill:#f2594b}
+.eknofav{width:44vmin;height:44vmin;animation:breathe3 2.4s ease-in-out infinite}.eknofav svg{width:100%;height:100%}
+.ekdots{display:flex;gap:1.6vmin}.ekdots i{width:4vmin;height:4vmin;border-radius:50%;border:var(--line) solid var(--ink);background:var(--paper)}.ekdots i.on{background:var(--sun)}
+.ekletter{border-radius:22%;background:var(--b);border:var(--line) solid var(--ink);color:#fffaf0;font-size:calc(var(--cw) * .62);line-height:1;font-weight:700;-webkit-text-stroke:calc(var(--cw) * .05) var(--ink);paint-order:stroke fill;box-shadow:var(--lift)}
+.ekletters{gap:1.8vmin}.ekbigletter{font-size:7vmin!important}
+
+@media (orientation:portrait){
+  .ekin{flex-direction:column;gap:1.4vmin}
+  .ekhero{width:100%;height:27%}
+  .ekhero .h-place{left:30%;width:40%;height:100%}.ekhero .h-animal{width:29%;height:80%}.ekhero .h-move{width:29%;height:70%}
+  .ekphoto{width:100%}
+  .ekview{padding:0}
+  .ekcap{max-width:calc(100% - 28vmin)}
+  .ekprev,.eknext{top:auto;bottom:0;transform:none}
+}

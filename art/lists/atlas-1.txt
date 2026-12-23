@@ -1,0 +1,65 @@
+# Batch atlas-1: Encykleokadia. The book, the desk behind it, and the decorations that live on the world map.
+# Real photographs do the teaching inside each country; these paintings are only for finding the way.
+
+@ kind=scene tries=6 size=1360x1024
+encyk/library | A cosy explorer's library at golden hour: tall curved bookshelves on both sides, a round window with evening light, a big empty wooden table in the middle foreground, hanging model planets and a paper boat, soft and uncluttered in the middle, no people and no writing
+encyk/sea | A soft pale turquoise watercolour sea seen from straight above, gentle hand-painted waves and lighter patches filling the whole picture evenly, very calm and light, no land, no boats, no animals
+encyk/page | Plain warm cream handmade paper with a few very faint watercolour leaves and stars only along the outer edges, empty in the middle
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue
+encyk/book | One huge thick closed storybook standing upright, deep teal cover with golden corners and one big round golden globe picture in the middle, a red ribbon bookmark, no writing at all, seen from the front
+encyk/globe | One round desk globe on a curved golden stand with soft green lands and blue seas, a tiny red plane flying round it on a ring, no writing, seen from the front | bg=pale yellow
+encyk/passport | One small closed dark maroon passport booklet with a golden smiling globe on its cover, slightly tilted, no writing | bg=pale yellow
+encyk/compass | One round golden compass with a red and white needle and a blue face, no letters and no numbers, seen from above | bg=pale yellow
+encyk/suitcase | One small old brown leather suitcase covered in plain colourful round stickers without writing, seen from the front
+encyk/camera | One friendly old-fashioned film projector with two reels, shining a soft beam of light to the right, seen from the side
+encyk/dice | One paper fortune-teller toy folded from colourful paper, with stars on it, seen from above
+
+@ kind=thing tries=5 size=1024x1024 bg=pale pink
+encyk/map-ship | One small old wooden sailing ship with three cream sails, on a tiny patch of waves, seen from the side
+encyk/map-whale | One happy blue whale blowing a fountain of water, on a tiny patch of waves, seen from the side
+encyk/map-balloon | One striped hot-air balloon in red and cream with a wicker basket, empty, seen from the side
+encyk/map-plane | One small red propeller plane with a plain white scarf flying behind it, seen from the side
+encyk/map-iceberg | One small iceberg with three penguins standing on top, on a tiny patch of waves, seen from the side
+encyk/map-polar | One polar bear standing on a small piece of ice, four legs, seen from the side
+encyk/map-turtle | One green sea turtle swimming, seen from slightly above
+encyk/map-octopus | One orange octopus waving three arms out of a tiny patch of waves, seen from the front | bg=pale blue
+
+# Three for each country: a place, an animal, something that moves
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+encyk/pl-place | One red brick medieval castle on a small green hill with three towers and green copper roofs, seen from the front and slightly above
+encyk/pl-animal | One big brown European bison standing on four legs, seen from the side
+encyk/pl-move | One red and cream city tram, rounded, blank signs, seen from the side and slightly above
+encyk/en-place | One tall golden stone clock tower with a pointed roof and a plain clock face, seen from the front and slightly above
+encyk/en-animal | One small brown hedgehog on four short legs with a leaf on its back, seen from the side | bg=pale green
+encyk/en-move | One bright red double-decker bus, rounded, blank signs, seen from the side and slightly above
+encyk/ie-place | One steep green sea cliff with a small round stone tower on top and waves at the bottom, seen from the side | bg=pale pink
+encyk/ie-animal | One black and white puffin with a big orange beak standing on two orange feet, seen from the side
+encyk/ie-move | One small wooden cart pulled by one white pony, empty, seen from the side
+encyk/de-place | One white fairy-tale castle with tall thin blue-roofed towers on a small rocky hill with pine trees, seen from the front and slightly above | bg=pale pink
+encyk/de-animal | One long low brown dachshund standing on four very short legs, seen from the side
+encyk/de-move | One small old steam train engine, black and red, puffing white smoke, seen from the side
+encyk/it-place | One round ancient stone arena with rows of arches, one side higher than the other, seen from the front and slightly above
+encyk/it-animal | One grey wolf standing calmly on four legs, seen from the side
+encyk/it-move | One small light green motor scooter, empty, seen from the side | bg=pale pink
+encyk/eg-place | Three sandy stone pyramids, one large and two small, seen from slightly above
+encyk/eg-animal | One sandy camel with one hump sitting down with folded legs, seen from the side
+encyk/eg-move | One small wooden river boat with one tall white triangular sail, seen from the side | bg=pale pink
+encyk/ke-place | One high snowy mountain behind yellow grassland with one flat-topped tree in front, seen from the front | bg=pale pink
+encyk/ke-animal | One tall giraffe standing on four long legs, seen from the side
+encyk/ke-move | One small colourful minibus painted with stripes and plain shapes, blank signs, seen from the side and slightly above
+encyk/in-place | One white marble palace tomb with a big round dome and four thin towers, seen from the front and slightly above
+encyk/in-animal | One blue peacock with its green and gold tail fully open, standing on two legs, seen from the front | bg=pale pink
+encyk/in-move | One small yellow and green three-wheeled auto rickshaw, empty, seen from the side and slightly above | bg=pale pink
+encyk/jp-place | One perfect cone-shaped blue mountain with a snowy top and pink cherry blossom in front, seen from the front | bg=pale yellow
+encyk/jp-animal | One brown monkey with a red face sitting in a small round steaming pool, seen from the front
+encyk/jp-move | One sleek white bullet train with a long pointed nose and a blue stripe, seen from the side | bg=pale pink
+encyk/au-place | One huge flat-topped red rock standing in a red desert with small green bushes, seen from the front and slightly above
+encyk/au-animal | One brown kangaroo standing upright with a baby looking out of her pouch, seen from the side
+encyk/au-move | One small wooden surfboard with orange and white stripes riding on one blue wave, seen from the side | bg=pale yellow
+encyk/br-place | One tall rounded green and grey mountain rising out of a blue bay with a small cable car, seen from the front and slightly above | bg=pale pink
+encyk/br-animal | One black and white toucan with a huge orange beak standing on a branch, seen from the side
+encyk/br-move | One long wooden river canoe with green leaves and fruit in it, seen from the side
+encyk/mx-place | One stepped stone pyramid with a wide staircase and a small temple on top, seen from the front and slightly above
+encyk/mx-animal | One pink axolotl with feathery gills and a gentle smile, four small legs and a tail, seen from the side | bg=pale blue
+encyk/mx-move | One flat wooden boat with a painted arch of colourful flowers, empty, seen from the side

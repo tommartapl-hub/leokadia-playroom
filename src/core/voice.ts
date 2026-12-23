@@ -3,7 +3,7 @@
    say() resolves when the last clip has really finished (true), or when
    something newer interrupted it (false). Game flow awaits it.
    ====================================================================== */
-import { audio, decodeBuffer, voiceOut } from './audio';
+import { audio, decodeBuffer, isMuted, voiceOut } from './audio';
 import { $ } from './dom';
 import { hooks } from './hooks';
 import { S, T, langs, pick2, type Lang } from './settings';
@@ -124,7 +124,7 @@ function speakText(items: [Lang, string][], my: number, hl: Element | null | und
     u.lang = l === 'en' ? 'en-GB' : 'pl-PL';
     const v = vs.find(v => v.lang.replace('_', '-').toLowerCase() === u.lang.toLowerCase()) || vs.find(v => v.lang.toLowerCase().startsWith(l));
     if (v) u.voice = v;
-    u.rate = 0.85; u.pitch = 1.1;
+    u.rate = 0.85; u.pitch = 1.1; u.volume = isMuted() ? 0 : 1;
     u.onstart = () => lightUp(hl, l, my);
     u.onend = u.onerror = () => { if (--left <= 0) finish(); };
     speechSynthesis.speak(u);
@@ -135,6 +135,29 @@ function browserSay(items: [Lang, string][], my: number, hl?: Element | null): P
   return new Promise(resolve => {
     resolveCurrent = resolve;
     speakText(items, my, hl, () => { if (resolveCurrent === resolve) resolveCurrent = null; clearHighlight(); resolve(true); });
+  });
+}
+/** A real recording (an animal, an instrument). Like the voice, it stops whatever was sounding, and stops when anything newer begins. */
+export async function playFile(url: string): Promise<boolean> {
+  if (hooks.onSay) hooks.onSay(screenName(), [url]);
+  if (hooks.say) return hooks.say([url], {});
+  hush(); const my = voiceGen, ac = audio();
+  const b = await fetch(url).then(r => r.ok ? r.arrayBuffer() : null).then(d => d && decodeBuffer(d)).catch(() => null);
+  if (!b || !ac || my !== voiceGen) return false;
+  return new Promise(resolve => {
+    resolveCurrent = resolve; const s = ac.createBufferSource(); s.buffer = b; s.connect(voiceOut()); sources.push(s);
+    s.onended = () => { if (my !== voiceGen) return; sources = []; if (resolveCurrent === resolve) resolveCurrent = null; resolve(true); }; s.start();
+  });
+}
+const foreign = (code: string) => { const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [], at = (v: SpeechSynthesisVoice) => v.lang.replace('_', '-').toLowerCase(); return vs.find(v => at(v) === code.toLowerCase()) || vs.find(v => at(v).split('-')[0] === code.split('-')[0].toLowerCase()); };
+/** Has this device a voice for that language? Without one, the word is shown and not spoken wrongly. */
+export const speaksForeign = (code: string) => !!foreign(code);
+export async function sayForeign(text: string, code: string): Promise<boolean> {
+  if (hooks.say) return hooks.say([text], {});
+  hush(); const my = voiceGen, v = foreign(code); if (!v) return false;
+  return new Promise(resolve => {
+    resolveCurrent = resolve; const u = new SpeechSynthesisUtterance(text), done = () => { if (my !== voiceGen) return; if (resolveCurrent === resolve) resolveCurrent = null; resolve(true); };
+    u.voice = v; u.lang = v.lang; u.rate = 0.8; u.volume = isMuted() ? 0 : 1; u.onend = u.onerror = done; speechSynthesis.speak(u); setTimeout(done, 6000);
   });
 }
 export function sayText(items: [Lang, string][], hl?: Element | null) { hush(); return browserSay(items, voiceGen, hl); }

@@ -1,0 +1,278 @@
+# Batch find-3: Find Leokadia scenes 5 and 6 (Moon base, Safari). Everything is seen from slightly above.
+
+# ==================== SPACE, BUSY MOON BASE ====================
+@ kind=scene tries=8 size=1360x1024
+find-moon/ground | Pale silver-grey moon ground seen from high above at a slight tilt, like a bird's view: soft dust, many round craters of different sizes, small stones and boot prints filling the whole picture, no buildings and no people
+find-moon/ground-sky | Deep violet-blue night sky filled with many small white and yellow stars and soft clouds of stardust, filling the whole picture, no planets
+
+@ kind=thing tries=5 size=1024x1024 bg=pale yellow
+find-moon/rocket | One fat red and white rocket standing on three fins with a round window and a ladder, blank sides, seen from slightly above
+find-moon/alien | One small round green alien with three eyes and two wobbly feelers, waving, seen from slightly above | bg=pale pink
+find-moon/buggy | One orange moon buggy with four big knobbly wheels, one seat and a dish aerial, empty, seen from slightly above
+find-moon/dog | One brown and white puppy in a white space suit with a round clear helmet, standing on four legs, seen from slightly above | bg=pale blue
+find-moon/saucer | One shiny purple flying saucer with a glass dome and a ring of yellow lights, seen from slightly above
+find-moon/telescope | One brass telescope on three wooden legs pointing up, seen from slightly above
+find-moon/robot | One square blue robot with a lamp on its head and springy arms, carrying a tray of cupcakes, seen from slightly above
+find-moon/planet | One small orange planet with a wide yellow ring round it, seen from the front | bg=pale blue
+find-moon/cheese | One huge wedge of yellow cheese full of round holes with a mouse looking out, seen from slightly above | bg=pale blue
+find-moon/satellite | One round silver satellite with two wide blue solar panels, seen from slightly above
+find-moon/burger | One enormous hamburger with a small flag on a stick and a silver ring round it like a planet, seen from slightly above | bg=pale blue
+find-moon/comet | One bright yellow comet with a sleepy face and a long blue and white tail, seen from the side | bg=pale pink
+find-moon/sock | One single stripy red and green woolly sock with a hole in the toe, seen from the side
+find-moon/jetpack | One silver jetpack with two tanks, leather straps and a little puff of smoke, seen from the front
+find-moon/flag | One plain yellow triangular flag with a smiling moon on it, on a silver pole, seen from slightly above | bg=pale blue
+
+@ kind=thing tries=4 size=1024x1024 bg=pale yellow
+find-moon/dome-big | One very big glass dome with a whole green garden and an apple tree inside, seen from slightly above | size=1360x1024
+find-moon/dome-swim | One glass dome with a round swimming pool and a diving board inside, water drops floating in the air, seen from slightly above
+find-moon/dome-bed | One small round white moon house with a red door, a round window and a chimney, seen from slightly above
+find-moon/launchpad | One round metal launch platform with yellow lamps round the edge and a tall ladder tower, empty, seen from slightly above
+find-moon/tower | One tall control tower with big round windows and spinning dishes on top, seen from slightly above | size=768x1360
+find-moon/tubes | One long clear glass walking tube held up on short legs, seen from the side and slightly above | size=1360x1024
+find-moon/greenhouse | One low glass greenhouse full of giant tomatoes pushing out of the roof, seen from slightly above
+find-moon/cafe | One small space cafe with a striped awning, round stools and floating cups, blank sign, seen from slightly above
+find-moon/garage | One open round garage with a half-built rocket and many tools, seen from slightly above
+find-moon/school | One small yellow school bus with rocket engines instead of wheels, blank sides, seen from slightly above
+find-moon/playground | One moon playground with a slide going down into a crater, seen from slightly above
+find-moon/trampoline | One round blue trampoline in a crater, seen from slightly above
+find-moon/swing | One tall swing set with a very long rope, seen from slightly above
+find-moon/washing | One washing line with white space suits and one pair of pink pyjamas hung upside down, seen from slightly above
+find-moon/bathtub | One old white bathtub with golden feet full of floating soap bubbles, seen from slightly above
+find-moon/crater-slime | One round crater full of bubbling pink slime, seen from slightly above
+find-moon/crater-cream | One round crater full of strawberry ice cream with a giant spoon in it, seen from slightly above
+find-moon/crater-eyes | One dark crater with six pairs of friendly eyes looking out, seen from slightly above
+find-moon/machine | One big funny machine with pipes, gauges, levers and popcorn shooting out, no writing, seen from slightly above
+find-moon/dish | One very large white radio dish on a stand with a stork's nest in it, seen from slightly above
+find-moon/petrol | One old-fashioned round fuel pump with a hose tied in a knot, no writing, seen from slightly above
+find-moon/crates | A wobbly stack of five metal crates with an octopus arm sticking out of one, seen from slightly above
+find-moon/moonrocks | One pile of round grey moon rocks with googly eyes, seen from slightly above
+find-moon/crystals | One group of tall shiny purple and turquoise crystals, seen from slightly above
+find-moon/plant | One tall curly blue space plant with orange lantern flowers, seen from slightly above
+find-moon/piano | One grand piano floating a little above its own shadow with the stool upside down, seen from slightly above
+find-moon/digger | One small yellow digger scooping up moon dust, empty seat, seen from slightly above
+find-moon/bed | One brass bed floating with a patchwork quilt drifting off it, seen from slightly above
+find-moon/lamp | One tall street lamp bent into a curl with a glowing star instead of a bulb, seen from slightly above
+find-moon/post | One small red letter box with wings, seen from slightly above
+find-moon/broken-ufo | One small green flying saucer crashed upside down in the dust with a bandage on it, seen from slightly above
+
+@ kind=crowd tries=4 size=768x768 bg=pale yellow
+find-moon/one-astro-float | An astronaut in a white suit floating away holding on to one balloon
+find-moon/one-astro-broom | An astronaut in a white suit sweeping moon dust with a broom, more dust flying up behind him
+find-moon/one-astro-sleep | An astronaut in an orange suit fast asleep in the air, curled up with a teddy
+find-moon/one-astro-dance | An astronaut in a white suit doing a ballet pose in a pink tutu
+find-moon/one-astro-pizza | An astronaut in an orange suit trying to catch a floating pizza with a net
+find-moon/one-astro-skate | An astronaut in a white suit wobbling on roller skates
+find-moon/one-astro-hula | An astronaut in a blue suit spinning a planet ring round her waist like a hoop
+find-moon/one-astro-tea | An astronaut in a white suit pouring tea that floats up in round blobs
+find-moon/one-astro-sneeze | An astronaut whose whole helmet is filled with green sneeze, very surprised eyes
+find-moon/one-astro-jump | An astronaut in an orange suit jumping enormously high with a big grin
+find-moon/one-astro-paint | An astronaut in a blue suit painting a face on a moon rock
+find-moon/one-astro-dig | An astronaut in a white suit digging a deep hole, only his bottom showing
+find-moon/one-granny | A white-haired granny in a flowery space suit knitting a scarf that floats round her
+find-moon/one-baby | A baby in a tiny space suit crawling on the inside of a big bubble
+find-moon/one-professor | A professor with wild white hair in a lab coat holding a smoking flask, face black with soot
+find-moon/one-mechanic | A mechanic in blue overalls with a spanner as long as she is
+find-moon/one-chef | A chef in a tall white hat tossing a pancake that never comes down, looking up
+find-moon/one-postman | A postman with a jetpack dropping letters everywhere
+find-moon/one-diver | A man in swimming trunks, armbands and a space helmet, ready to dive
+find-moon/one-king | A tiny king with a huge crown sitting on a tiny planet
+find-moon/one-alien-blue | A long thin blue alien with six arms, juggling six teacups
+find-moon/one-alien-pink | A round fluffy pink alien with one big eye, licking a lollipop
+find-moon/one-alien-orange | An orange alien with a trumpet for a nose, playing itself
+find-moon/one-alien-spots | A yellow alien with purple spots wearing five shoes on five feet
+find-moon/one-alien-tourist | A purple alien with a camera and a sun hat taking a picture of its own foot
+find-moon/one-alien-hide | A small turquoise alien badly hidden under a cooking pot
+find-moon/one-alien-cry | A big grey alien crying over a dropped ice cream
+find-moon/one-robot-dance | A round red robot dancing on one wheel
+find-moon/one-robot-clean | A small white robot vacuuming its own cable
+find-moon/one-robot-old | A rusty old robot with a walking stick and a grey moustache
+find-moon/one-robot-love | A pink robot holding out a flower made of screws
+find-moon/one-cat | A black and white cat in a round space helmet, furious, all four legs stretched out in the air
+find-moon/one-cow | A brown and white cow in a round space helmet floating upside down and chewing calmly
+find-moon/one-chicken | A white chicken in a tiny jetpack, feathers flying
+find-moon/one-hamster | A hamster running inside a clear round ball
+find-moon/one-penguin | A penguin in a silver space suit sliding on its tummy
+find-moon/one-monkey | A monkey in an orange space suit eating a banana through the helmet and failing
+find-moon/one-pig | A pink pig with little wings and flying goggles
+find-moon/one-sheep | A very fluffy sheep floating like a cloud, tied to a string
+find-moon/one-snail | A snail with a tiny rocket fixed to its shell, going very fast
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale yellow
+find-moon/two-handshake | An astronaut shaking hands with an alien who has far too many hands
+find-moon/two-tug | An astronaut and a dog pulling on the two ends of one long sausage
+find-moon/two-leapfrog | Two astronauts playing leapfrog, one flying much too high
+find-moon/two-hairdresser | An alien hairdresser combing the three hairs of another alien
+find-moon/two-chess | A robot and a small girl in a space suit playing chess, the pieces floating away
+find-moon/two-knot | Two astronauts tangled together in one long air hose
+find-moon/two-wedding | Two robots getting married, one with a white veil
+find-moon/two-doctor | A doctor listening to the chest of a robot with a stethoscope
+find-moon/two-carry | Two astronauts carrying one feather together as if it were very heavy
+find-moon/two-photo | An astronaut taking a photo of an alien who is standing on its head
+find-moon/two-dentist | A dentist looking into the mouth of an alien with a hundred tiny teeth
+find-moon/two-dog-walk | An astronaut being pulled through the air by a dog with a jetpack
+find-moon/two-picnic | Two aliens having a picnic with the blanket floating above them
+find-moon/two-slip | An astronaut slipping on a banana skin and knocking over a robot
+find-moon/two-cuddle | A big shy alien hugging a surprised astronaut, lifting him off his feet
+find-moon/two-barber | A child in a space suit cutting the grass on an alien's green head with scissors
+find-moon/two-race | A tortoise in a space helmet winning a race against a very slow robot
+find-moon/two-lift | A tiny alien lifting a huge astronaut with one finger
+find-moon/two-plant | An astronaut watering a flower that is spraying water back at him
+find-moon/two-fishing | Two astronauts sitting on a crater's edge fishing for stars, one has caught a boot
+find-moon/three-band | Three aliens playing a drum, a saxophone and a triangle
+find-moon/three-pile | Three astronauts fallen in a heap, boots in the air
+find-moon/three-totem | Three small aliens standing on one another's shoulders inside one long coat
+find-moon/three-queue | Three astronauts waiting cross-legged outside a small wooden toilet hut
+find-moon/three-kite | Three children in space suits flying a kite, the smallest one being carried away
+find-moon/three-football | An astronaut, a robot and an alien all jumping for one ball
+find-moon/three-map | Three explorers in space suits each pointing in a different direction over one map
+find-moon/three-pancake | Three aliens wearing pancakes on their heads by accident
+find-moon/three-rocket-push | Three astronauts pushing a small rocket that will not start
+find-moon/three-ducks | A mother duck and two ducklings in round helmets walking in a row
+find-moon/three-seesaw | Two small children in space suits and one large alien on a seesaw
+find-moon/three-tickle | Two little aliens tickling a robot until its springs come out
+find-moon/three-sing | Three robots singing loudly round one microphone
+find-moon/three-scouts | Three children in space suits roasting marshmallows over a tiny shooting star
+find-moon/three-ice | Two aliens and a cow licking one very big ice cream
+find-moon/three-hop | Three astronauts having a sack race in sleeping bags
+find-moon/three-paint | Three painters in space suits painting stars, paint drops floating round them
+find-moon/three-surprise | Two aliens jumping out of a birthday cake in front of a shocked astronaut
+find-moon/four-conga | Four astronauts and aliens dancing in a long line holding each other's hips
+find-moon/four-rope | Four children in space suits skipping with one long rope, far too high
+
+# ==================== AFRICAN SAFARI, WATERING HOLE ====================
+@ kind=scene tries=8 size=1360x1024
+find-safari/ground | Warm golden African grassland seen from high above at a slight tilt, like a bird's view: short dry yellow grass, patches of orange earth, a few small stones and animal tracks filling the whole picture, no trees, no animals and no people
+find-safari/ground-water | A wide shallow muddy blue-brown watering hole seen from high above at a slight tilt, with soft ripples and reeds only along the edges, filling the whole picture, no animals
+
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+find-safari/lion | One proud lion with a huge fluffy brown mane full of pink hair curlers, sitting, seen from slightly above
+find-safari/elephant | One big grey elephant spraying water over its own head with its trunk, standing on four legs, seen from the side and slightly above | bg=pale yellow
+find-safari/giraffe | One tall giraffe wearing a very long stripy red and white woolly scarf round its whole neck, seen from slightly above | size=768x1360
+find-safari/zebra | One zebra with black and white stripes standing on four legs, looking puzzled at one stripe that is coming loose like a ribbon, seen from the side and slightly above | bg=pale green
+find-safari/hippo | One round purple-grey hippo with its enormous mouth wide open and a small bird cleaning its teeth, seen from slightly above | bg=pale yellow
+find-safari/rhino | One big grey rhino with a tiny blue butterfly sitting on its horn, standing on four legs, seen from the side and slightly above | bg=pale yellow
+find-safari/meerkat | One small sandy meerkat standing up very straight on its back legs, looking out with one paw above its eyes, seen from slightly above
+find-safari/ostrich | One ostrich with black and white feathers and a long pink neck, running on two long legs with its beak open, seen from the side and slightly above
+find-safari/monkey | One small brown monkey holding a camera up to its eye the wrong way round, seen from slightly above
+find-safari/jeep | One dusty green open safari jeep with a spare wheel on the front, empty, seen from slightly above
+find-safari/binoculars | One pair of black binoculars with a leather strap, seen from slightly above
+find-safari/tent | One big cream canvas safari tent with its door tied open, seen from slightly above
+find-safari/flamingo | One bright pink flamingo standing on one leg with its neck tied in a loose knot, seen from the side
+find-safari/warthog | One bristly brown warthog with two curved white tusks and a flower behind its ear, standing on four legs, seen from the side and slightly above
+find-safari/picnic | One open brown wicker picnic basket with a red checked cloth, sandwiches and a bottle of lemonade, seen from slightly above
+
+@ kind=thing tries=4 size=1024x1024 bg=pale blue
+find-safari/acacia | One wide flat-topped green acacia tree with a thin trunk and three weaver birds' nests, seen from the side and slightly above | size=1360x1024
+find-safari/baobab | One very fat grey-brown baobab tree with a little door in its trunk, seen from slightly above
+find-safari/hut-round | One round clay hut with a pointed straw roof and a painted pattern, seen from slightly above
+find-safari/hut-shop | One small wooden shop hut with a tin roof, baskets and fruit outside, blank sign, seen from slightly above
+find-safari/tower | One tall wooden lookout tower with a ladder and a straw roof, seen from slightly above | size=768x1360
+find-safari/rock | One group of big smooth orange rocks with a lizard sunbathing on top, seen from slightly above
+find-safari/rock-cave | One rocky cave with two sleepy yellow eyes inside, seen from slightly above
+find-safari/balloon | One hot-air balloon with red, orange and yellow stripes and a basket, seen from slightly above | size=768x1360
+find-safari/plane | One small yellow propeller plane parked with a stork's nest on its wing, blank sides, seen from slightly above
+find-safari/truck | One big safari truck with open sides and rows of empty seats, seen from slightly above
+find-safari/mud | One round bubbling mud bath with a rubber duck in it, seen from slightly above
+find-safari/termites | One tall red termite hill shaped like a castle with a tiny flag, seen from slightly above
+find-safari/campfire | One small campfire with a black kettle hanging over it, seen from slightly above
+find-safari/hammock-tree | One hammock made of leaves between two short trees, empty, seen from slightly above
+find-safari/shower | One bucket shower hanging from a wooden frame with a curtain of leaves, seen from slightly above
+find-safari/bridge | One wobbly rope bridge with wooden planks, seen from the side and slightly above | size=1360x1024
+find-safari/boat | One long dug-out wooden canoe with two paddles, seen from slightly above
+find-safari/bush | One round green thorn bush with a zebra's striped tail sticking out, seen from slightly above
+find-safari/bush-eyes | One round leafy bush with five pairs of eyes looking out, seen from slightly above
+find-safari/grass | One tall clump of golden grass with two lion cub ears showing, seen from slightly above
+find-safari/reeds | One clump of green reeds with a blue dragonfly, seen from slightly above
+find-safari/flowers | One patch of orange and purple daisies, seen from slightly above
+find-safari/log | One fallen log with a row of six sleepy green frogs on it, seen from slightly above
+find-safari/melons | One pile of green striped melons with one bite taken out of each, seen from slightly above
+find-safari/drums | A group of three tall carved wooden drums, seen from slightly above
+find-safari/pots | One group of painted clay pots with beads round their necks, seen from slightly above
+find-safari/luggage | A heap of brown leather suitcases with a snake asleep round them like a belt, seen from slightly above
+find-safari/easel | One painter's easel with a very bad painting of an elephant on it, seen from slightly above
+find-safari/nest | One huge messy nest on the ground with three giant spotted eggs, seen from slightly above
+find-safari/signpost | One wooden signpost with five blank arrows pointing everywhere, a vulture on top, seen from slightly above
+
+@ kind=crowd tries=4 size=768x768 bg=pale blue
+find-safari/one-ranger | A safari ranger in khaki shorts looking through a rolled-up newspaper
+find-safari/one-explorer | An explorer in a round sun helmet asleep standing up, a bird on his helmet
+find-safari/one-photographer | A photographer lying on her tummy taking a picture of an ant
+find-safari/one-photo-chase | A photographer running away and still taking pictures over his shoulder
+find-safari/one-scientist | A scientist with thick glasses measuring a very small beetle with a long tape
+find-safari/one-dancer | A Kenyan dancer in red cloth and many colourful beads jumping straight up in the air
+find-safari/one-drummer | A Kenyan drummer in a bright patterned shirt beating a tall drum, eyes closed
+find-safari/one-basket | A Kenyan woman in a bright yellow and blue dress balancing an enormous basket of bananas on her head
+find-safari/one-shepherd | A Kenyan herdsman in a red checked cloth with a long stick, a goat chewing his cloth
+find-safari/one-runner | A Kenyan runner in bright shorts running smiling and very fast
+find-safari/one-girl-hoop | A little Kenyan girl in a green dress rolling a hoop with a stick
+find-safari/one-boy-melon | A little boy with a melon skin on his head like a helmet
+find-safari/one-granny | A white-haired granny in khaki shorts swinging on a rope with a whoop
+find-safari/one-toilet-roll | A tourist in a sun hat tiptoeing to a bush with a roll of toilet paper
+find-safari/one-sunburn | A tourist as red as a tomato with white marks where his sunglasses were
+find-safari/one-hammock | A fat man wrapped up in a hammock like a sausage
+find-safari/one-pilot | A pilot in goggles folding a huge map that will not fold
+find-safari/one-vet | An animal doctor holding a toothbrush as big as a broom
+find-safari/one-net | A butterfly catcher with a net over his own head, three butterflies sitting on it
+find-safari/one-canoe | A man paddling a canoe on dry land
+find-safari/one-hyena | A spotted hyena laughing on its back, legs in the air
+find-safari/one-cheetah | A cheetah in running shoes stretching before a race
+find-safari/one-leopard | A leopard putting a sticking plaster on one of its spots
+find-safari/one-lioncub | A lion cub trying to roar, only a tiny bubble coming out
+find-safari/one-babyelephant | A baby elephant sitting down on its bottom, tripping over its own trunk
+find-safari/one-crocodile | A crocodile brushing its many teeth
+find-safari/one-snake | A long green snake tied in a bow
+find-safari/one-porcupine | A porcupine with an apple stuck on every quill
+find-safari/one-aardvark | An aardvark with a cold and a very long handkerchief
+find-safari/one-vulture | A bald vulture trying on a curly blond wig
+find-safari/one-chameleon | A chameleon in checked colours sitting on a checked blanket, very proud
+find-safari/one-tortoise | An old tortoise with a teapot and a cup on its shell
+find-safari/one-gorilla | A big gorilla gently sniffing a tiny daisy
+find-safari/one-baboon | A baboon sitting in a camping chair reading a newspaper with blank pages
+find-safari/one-bushbaby | A tiny bushbaby with enormous eyes holding a cup of coffee
+find-safari/one-dungbeetle | A dung beetle in a cap pushing a ball ten times its own size
+find-safari/one-antelope | An antelope with washing hung to dry on its long horns
+find-safari/one-ostrich-hide | An ostrich with its head in a bucket
+find-safari/one-parrot | A grey parrot wearing headphones and dancing
+find-safari/one-egret | A white bird riding on the back of a small buffalo like a cowboy
+
+@ kind=crowd tries=5 size=1024x1024 bg=pale blue
+find-safari/two-tug | An elephant and an explorer playing tug-of-war with a trunk and a rope
+find-safari/two-hat | A giraffe eating the straw hat off a tourist's head
+find-safari/two-hide | A tourist hiding behind a thin tree from a lion that is hiding behind the same tree
+find-safari/two-hairdresser | A monkey combing the mane of a very pleased lion
+find-safari/two-portrait | A painter painting a warthog that poses with one leg up
+find-safari/two-piggyback | A meerkat riding on the head of a hippo and steering by its ears
+find-safari/two-stripes | A zebra and a man in striped pyjamas staring at each other in surprise
+find-safari/two-doctor | A vet putting a very long bandage round a giraffe's neck, standing on a ladder
+find-safari/two-bath | A little girl scrubbing a baby rhino in a tin bath
+find-safari/two-tea | A granny pouring tea for a polite crocodile in a napkin
+find-safari/two-race | A cheetah and a tortoise at a starting line, the tortoise in a helmet
+find-safari/two-selfie | A tourist taking a picture of himself, not seeing the big lion grinning behind him
+find-safari/two-snore | A ranger and a leopard asleep back to back, both snoring
+find-safari/two-dance | A Kenyan dancer teaching a tall ostrich to jump
+find-safari/two-football | A small boy kicking a melon to a baby elephant in goal
+find-safari/two-splash | A hippo jumping into a pond and soaking a neat man with a newspaper
+find-safari/two-ice | A monkey stealing the ice cream of a boy who is looking the other way
+find-safari/two-carry | Two men carrying a pole with a hammock in which a lazy warthog is lying
+find-safari/two-lift | An elephant lifting a delighted grandpa up to reach a mango
+find-safari/two-map | Two explorers holding a map upside down, a snake looking over their shoulders
+find-safari/three-band | A Kenyan band of three playing a drum, a flute and a string instrument
+find-safari/three-meerkats | Three meerkats in one row all looking in different directions
+find-safari/three-monkeys | Three monkeys, one with a pan on its head, one eating soap and one ringing a bell
+find-safari/three-jeep-push | Three tourists pushing an invisible car, very tired, a zebra watching
+find-safari/three-totem | A frog on a bird on a crocodile, all very serious
+find-safari/three-line | Three children pretending to be an elephant under one grey blanket
+find-safari/three-picnic | Three lion cubs in napkins waiting politely at a picnic blanket
+find-safari/three-flamingos | Three flamingos dancing ballet in a row, one the wrong way round
+find-safari/three-swing | Three small monkeys hanging in a chain by their tails
+find-safari/three-mud | Three children covered from head to toe in mud, only their eyes and smiles showing
+find-safari/three-basket | Three Kenyan women in bright dresses laughing with baskets on their heads, a chicken in one basket
+find-safari/three-explorers | Three explorers walking in a line, the last one a penguin in a sun helmet
+find-safari/three-nap | A lion, a zebra and a rabbit asleep in one heap
+find-safari/three-ants | Three giant ants carrying away a whole chocolate cake
+find-safari/three-warthogs | A warthog family with two piglets running in a line, tails straight up
+find-safari/three-tightrope | Three mice crossing on the stretched trunk of a patient elephant
+find-safari/three-photo | Three photographers with huge cameras all taking pictures of one tiny mouse
+find-safari/three-quilt | Three grandmothers sewing a jumper for a giraffe
+find-safari/four-stack | Four monkeys standing on one another to reach a banana, the top one asleep
+find-safari/four-conga | A lion, an ostrich, a monkey and a little girl dancing in a line

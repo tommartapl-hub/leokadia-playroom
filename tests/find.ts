@@ -31,7 +31,7 @@ for (const [w, h] of VIEWS) {
   await p.evaluate(() => { const a = (window as any).__app; a.hooks.celebrate = async () => true; });
   // Home → Explore tab → Find Leokadia → Poland
   await p.waitForTimeout(1200);
-  await p.evaluate(() => (window as any).__app.walk(2));
+  await p.evaluate(() => (window as any).__app.walk(3));
   await p.waitForTimeout(400);
   await p.waitForSelector('[data-game="findmap"]', { timeout: 5000 });
   await p.waitForTimeout(900);

@@ -29,15 +29,28 @@ export interface Settings {
   space: { stamps: string[]; stars: string[]; trips: number };
   /** Letters: which alphabet is open, the letters she has drawn in each, words built, and her level at big and little letters (1-5). */
   abc: { lang: '' | Lang; en: string[]; pl: string[]; words: number; level: number };
+  /** Puzzles: jigsaws finished, and her level in each puzzle. */
+  puzzles: { pictures: number; jigsaw: number; shadow: number; next: number };
+  /** Guess the egg: her level. */
+  guess: { level: number };
+  /** Music: tunes she has played to the end, and her level in the listening game. */
+  music: { tunes: string[]; level: number };
+  /** Phrases: her level. */
+  talk: { level: number };
+  /** Encykleokadia: countries visited, countries seen completely, pages opened ("pl:food") and favourite pictures. */
+  encyk: { stamps: string[]; gold: string[]; seen: string[]; favs: string[] };
+  /** Stories she has read to the end. */
+  stories: string[];
   /** Surprise eggs: waiting to be opened, opened so far, and the toys on her shelf. */
   eggs: { waiting: number; opened: number; toys: string[] };
   /** Settings version: 2 = family voices (Marta and Tom) became the default. */
   v: number;
 }
-const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: '', introDay: '', football: { level: 1, goals: 0, cups: 0 }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, v: 2 };
+const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: '', introDay: '', football: { level: 1, goals: 0, cups: 0 }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, puzzles: { pictures: 0, jigsaw: 0, shadow: 1, next: 1 }, guess: { level: 1 }, music: { tunes: [], level: 1 }, talk: { level: 1 }, stories: [], encyk: { stamps: [], gold: [], seen: [], favs: [] }, v: 2 };
 const KEY = 'leokadia';
 export let S: Settings = { ...DEFAULTS };
-try { S = { ...DEFAULTS, football: { ...DEFAULTS.football }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, v: 1, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* private mode */ }
+// A fresh copy of the defaults (so nothing is shared), then whatever this device has saved on top.
+try { S = { ...(JSON.parse(JSON.stringify(DEFAULTS)) as Settings), v: 1, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* private mode */ }
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* full or private */ } };
 // Devices set up before the family voices existed had Piper saved; move them to Marta and Tom once.
 if (S.v < 2) { if (S.voicePl === 'piper') S.voicePl = 'marta-pl'; if (S.voiceEn === 'piper') S.voiceEn = 'tom-en'; S.v = 2; save(); }

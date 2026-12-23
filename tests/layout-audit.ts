@@ -13,7 +13,7 @@ const goto = (id: string, pre = '') => `(async()=>{${A}${pre};await A.go('${id}'
 // [state id, js to reach it, wait ms, keep overlays from previous state]
 export const STATES: [string, string | null, number?, boolean?][] = [
   ['start', null, 400],
-  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-room', goto('home', `A.S.tab=''`)], ['home-kitchen', `${A}A.walk(1)`, 900, true], ['home-garden', `${A}A.walk(2)`, 900, true], ['findmap', goto('findmap'), 1600],
+  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-room', goto('home', `A.S.tab=''`)], ['home-cosy', `${A}A.walk(1)`, 900, true], ['home-kitchen', `${A}A.walk(2)`, 900, true], ['home-garden', `${A}A.walk(3)`, 900, true], ['findmap', goto('findmap'), 1600],
   ['count', goto('count', `A.S.max='20'`), 1600],
   ['count-mid', `[...document.querySelectorAll('#count .cell')].slice(0,13).forEach(e=>__tap(e))`, 900, true],
   ['count-10', goto('count', `A.S.max='10'`), 1600],
@@ -45,6 +45,13 @@ export const STATES: [string, string | null, number?, boolean?][] = [
   ['family-spot', `__tap('#family .card')`, 900, true],
   ['stickers-p1', `(async()=>{${A}document.getElementById('spot').hidden=true;A.S.stickers=40;A.book.page=0;await A.go('stickers')})()`, 900],
   ['stickers-p2', `${A}A.book.page=1;A.drawStickers()`, 700, true],
+  ['abc', goto('abc'), 1600], ['abc-draw', `__tap('[data-letter]')`, 1500, true],
+  ['puzzles', goto('puzzles'), 1600], ['puzzles-play', `__tap('[data-puzzle]')`, 1700, true],
+  ['guess', goto('guess'), 2200],
+  ['music', goto('music'), 1600], ...['band', 'xylo', 'ear'].map(m => ['music-' + m, `(async()=>{${A}await A.go('music');await new Promise(r=>setTimeout(r,700));__tap('[data-music="${m}"]')})()`, 2400] as [string, string, number]),
+  ['stories', goto('stories'), 1600], ['stories-page', `__tap('[data-story]')`, 1600, true],
+  ['calm', goto('calm'), 1600], ['calm-cloud', `__tap('[data-calm]')`, 1600, true],
+  ['phrases', goto('phrases'), 1600], ...['book', 'find', 'put'].map(m => ['phrases-' + m, `(async()=>{${A}await A.go('phrases');await new Promise(r=>setTimeout(r,700));__tap('[data-talk="${m}"]')})()`, 2400] as [string, string, number]),
   ['cheer', `(async()=>{${A}await A.go('home');A.celebrate('count20')})()`, 1400],
   ['pause', goto('pause'), 900],
   ['settings', `(async()=>{${A}await A.go('home');A.openSheet()})()`, 900],
@@ -61,6 +68,7 @@ const CHECK = () => {
   const visible = (e: Element) => { const s = getComputedStyle(e); if (s.visibility === 'hidden' || s.display === 'none' || +s.opacity === 0) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
   const skip = (e: Element) => e.closest('.skyfield,.twinkle,.lift,.shard,.flyword,.train.away,.hole,.yes');
   const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.roomthing,.sign,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag')].filter(e => visible(e) && !skip(e));
+  // A jigsaw piece has a wide see-through edge for its knobs, so the boxes of two pieces may cross while the pieces don't.
   for (const e of els) {
     const r = e.getBoundingClientRect();
     if (e.closest('.panel') && sheetOpen) continue;
@@ -82,7 +90,7 @@ const CHECK = () => {
     if (!visible(e)) continue;
     if (e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).display !== 'inline') fails.push(`text-overflow ${name(e)} ${e.scrollWidth}>${e.clientWidth}`);
   }
-  const solid = els.filter(e => e.matches('button,.words>span,.t1,.hint,.lbl,.pill,.tabs,.progress img,.track,.queue,.board,.diner,.sizecard,.book,.pager,.modeswitch,.easel,.name,.face,.tray,.frame,.readout .big,.readout .say,.box,.spotcard') && !e.closest('.panel'));
+  const solid = els.filter(e => e.matches('button,.words>span,.t1,.hint,.lbl,.pill,.tabs,.progress img,.track,.queue,.board,.diner,.sizecard,.book,.pager,.modeswitch,.easel,.name,.face,.tray,.frame,.readout .big,.readout .say,.box,.spotcard') && !e.closest('.panel,.pzpiece'));
   for (let i = 0; i < solid.length; i++) for (let j = i + 1; j < solid.length; j++) {
     const a = solid[i], b = solid[j];
     if (a.contains(b) || b.contains(a)) continue;

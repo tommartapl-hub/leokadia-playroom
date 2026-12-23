@@ -1,4 +1,4 @@
-/* Home: a little house with three rooms side by side (playroom, kitchen, garden). Everything in a room is a button.
+/* Home: a little house with four rooms side by side (playroom, sitting room, kitchen, garden). Everything in a room is a button.
    Drag the room, or use the arrows, to walk to the next one. Numbers, Words and Colours open a shelf with their games.
    Things are ordinary taps; the gear is press-and-hold. */
 import { img } from '../core/art';
@@ -26,18 +26,26 @@ const THINGS: Record<string, Thing> = {
   family: { id: 'family', pic: 'home/family', key: 'tab_family', game: 'family' },
   stickers: { id: 'stickers', pic: 'home/stickers', key: 't_stickers', game: 'stickers' },
   letters: { id: 'letters', pic: 'home/letters', key: 'ab_title', game: 'abc' },
+  puzzles: { id: 'puzzles', pic: 'home/puzzles', key: 'pz_title', game: 'puzzles' },
+  encyk: { id: 'encyk', pic: 'encyk/book', key: 'ek_title', game: 'encyk' },
   leo: { id: 'leo', pic: 'leokadia/jumping', says: 'hello' },
   cook: { id: 'cook', pic: 'cook/pot', key: 'ck_title', game: 'cook' },
   babcia: { id: 'babcia', pic: 'cook/babcia-bear', says: 'yum' },
   toys: { id: 'toys', pic: 'egg/foil-flowers', key: 'eg_toys', game: 'toys' },
+  guess: { id: 'guess', pic: 'egg/foil-stars', key: 'eq_title', game: 'guess' },
+  music: { id: 'music', pic: 'home/music', key: 'mu_title', game: 'music' },
+  stories: { id: 'stories', pic: 'home/stories', key: 'st_title', game: 'stories' },
+  calm: { id: 'calm', pic: 'home/calm', key: 'cc_title', game: 'calm' },
+  phrases: { id: 'phrases', pic: 'home/phrases', key: 'ph_title', game: 'phrases' },
   football: { id: 'football', pic: 'football/tile', key: 'fb_title', game: 'football' },
   findmap: { id: 'findmap', pic: 'home/find', key: 'fl_title', game: 'findmap' },
   space: { id: 'space', pic: 'home/rocket', key: 'sp_title', game: 'space' },
   swim: { id: 'swim', pic: 'swim/duck', key: 'sw_title', game: 'swim' },
 };
 const ROOMS = [
-  { id: 'playroom', scene: 'screens/home-room', things: ['words', 'family', 'stickers', 'letters', 'numbers', 'leo', 'art'] },
-  { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys'] },
+  { id: 'playroom', scene: 'screens/home-room', things: ['encyk', 'words', 'stickers', 'letters', 'numbers', 'leo', 'art', 'puzzles'] },
+  { id: 'cosy', scene: 'home/cosy', things: ['stories', 'music', 'family', 'phrases', 'calm'] },
+  { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys', 'guess'] },
   { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'swim'] },
 ];
 /** A thing is in the room only once it works: its pictures are there and its game is ready. */

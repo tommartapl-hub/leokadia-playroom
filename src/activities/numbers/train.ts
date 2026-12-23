@@ -24,7 +24,7 @@ activity({
     a.n = n; a.k = 0; a.finished = false; a.finishing = false;
     const wagons = Math.ceil(n / 5), rider = rnd(CRITTERS)[1], vmin = Math.min(innerWidth, innerHeight) / 100;
     const W = a.play.clientWidth || innerWidth * 0.94, avail = (a.play.clientHeight || innerHeight * 0.6) - 33 * vmin;
-    const fitSeat = (k: number) => Math.min(innerHeight * 0.1, W / (k * 5.9 + 4.6));
+    const fitSeat = (k: number) => Math.min(innerHeight * 0.1, (W - k * 2 * vmin) / (k * 6 + 3.4));
     /* One long train, or two shorter trains on two tracks when that gives clearly bigger seats and the height allows it. */
     const one = Math.min(fitSeat(wagons), avail / 3.8), two = Math.min(fitSeat(Math.ceil(wagons / 2)), (avail - 4 * vmin) / 7.6);
     const split = wagons > 1 && two > one * 1.15;

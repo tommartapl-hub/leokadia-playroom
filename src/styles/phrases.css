@@ -1,0 +1,34 @@
+/* Let's talk: a big card, pictures to choose from, and animals to put in, on and under things. */
+#phrases .play{position:relative}
+.phr{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+.muscard{position:relative}
+.muscard .over{position:absolute;left:30%;top:4%;width:40%;height:52%}
+.c-ph-book{background:#ffe3ec}.c-ph-find{background:#d8f3ea}.c-ph-put{background:#ffe9b8}
+.pbook,.pfind{display:flex;align-items:center;justify-content:center}
+.pcard{width:min(74vmin,calc(100% - 36vmin));height:min(100%,72vmin);border-radius:6vmin;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:0 1.2vmin 0 rgba(59,42,37,.28);display:flex;flex-direction:column;align-items:center;padding:3vmin}
+.pcard img{flex:1;min-height:0;width:100%;object-fit:contain}
+.pcard .words{flex:none;font-size:6vmin;line-height:1.1;text-align:center;padding-top:1.4vmin}
+.pcard .w1{display:block;font-weight:700}.pcard .w2{display:block;font-size:4.4vmin;color:var(--violet)}
+.pcard.do img{animation:hop3 .7s var(--ease-pop)}.pcard.fwd{animation:pagein .35s ease-out}.pcard.bwd{animation:pageback .35s ease-out}
+.pbook .muscorner{bottom:0}
+@media (orientation:portrait){.pcard{width:88%;height:min(calc(100% - 40vmin),110vmin);margin-bottom:20vmin}.pbook .muscorner{left:50%;margin-left:-7.5vmin}}
+.pfind .earrow{max-width:100%}
+.pfind .earpick{width:36vmin;height:36vmin;max-height:46vh}
+.pfind .many .earpick{width:27vmin;height:27vmin}
+@media (orientation:landscape){.pfind .earpick{width:min(36vmin,calc((100vw - 32vmin - 32px) / 4 - 2.4vmin));height:min(36vmin,calc((100vw - 32vmin - 32px) / 4 - 2.4vmin))}.pfind .many{max-width:100vmin;padding:0}}
+@media (orientation:portrait){.pfind{padding-bottom:16vmin}}
+.pput{display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.places{flex:1;min-height:0;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:2vmin;padding-top:12vmin}
+.place{position:relative;width:min(40vmin,calc((100vw - 32px) / 4 - 2vmin));height:min(40vmin,calc((100vw - 32px) / 4 - 2vmin));flex:none}
+.place>img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.petspot{position:absolute;left:var(--sx);top:var(--sy);width:0;height:0;z-index:1}
+.rim{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2;pointer-events:none;-webkit-clip-path:inset(52% 0 0 0);clip-path:inset(52% 0 0 0)}
+.rim img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.pets{flex:none;display:flex;justify-content:center;gap:3vmin;padding:2vmin 0}
+.petslot{width:20vmin;height:20vmin;border-radius:50%;background:rgba(255,250,240,.75);border:var(--line) dashed var(--ink)}
+.pet{display:block;position:relative;width:20vmin;height:20vmin;padding:0;background:none}
+.pet img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.pet.held{z-index:9}.pet.do img{animation:hop3 .6s var(--ease-pop)}
+.petspot .pet{position:absolute;left:-10vmin;top:auto;bottom:0}
+@media (orientation:landscape){.pets{padding-left:16vmin}}
+@media (orientation:portrait){.places{flex-wrap:wrap;align-content:space-evenly;align-items:flex-end;padding-top:4vmin}.place{width:38vmin;height:38vmin;max-width:19vh;max-height:19vh;margin:4vmin 2vmin 0}.pets{gap:2vmin;padding-bottom:18vmin}}

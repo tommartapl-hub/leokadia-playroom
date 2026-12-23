@@ -13,8 +13,8 @@ if (!views.length) views.push([1920, 1080], [1080, 1920], [412, 915]);
 
 // --shard=1/3 runs every third screen, so parts can run side by side; all the shards together cover every screen.
 const shard = /^--shard=(\d+)\/(\d+)$/.exec(process.argv.find(a => a.startsWith('--shard=')) || '');
-const ALL_SCREENS = ['home:', 'home:kitchen', 'home:garden', 'home:numbers', 'home:words', 'home:art', 'findmap', 'findscene', 'count', 'find', 'howmany', 'train', 'bubbles', 'animals', 'vehicles', 'body',
-  'food', 'opposites', 'colours', 'shapes', 'paint', 'memory', 'family', 'stickers', 'football', 'cook', 'swim', 'space', 'egg', 'toys', 'pause', 'start', 'sheet'];
+const ALL_SCREENS = ['home:', 'home:cosy', 'home:kitchen', 'home:garden', 'home:numbers', 'home:words', 'home:art', 'findmap', 'findscene', 'count', 'find', 'howmany', 'train', 'bubbles', 'animals', 'vehicles', 'body',
+  'food', 'opposites', 'colours', 'shapes', 'paint', 'memory', 'family', 'stickers', 'football', 'cook', 'swim', 'space', 'egg', 'toys', 'abc', 'puzzles', 'guess', 'music', 'stories', 'calm', 'phrases', 'encyk', 'pause', 'start', 'sheet'];
 const SCREENS = shard ? ALL_SCREENS.filter((_, i) => i % +shard[2] === +shard[1] - 1) : ALL_SCREENS;
 if (!SCREENS.length) throw new Error('empty shard');
 
@@ -52,7 +52,7 @@ async function reach(p: Page, s: string) {
   await p.evaluate(async s => {
     const A = (window as any).__app;
     document.getElementById('sheet')!.hidden = true; document.getElementById('spot')!.hidden = true; document.getElementById('cheer')!.hidden = true;
-    if (s.startsWith('home:')) { const at = ['', 'kitchen', 'garden'].indexOf(s.slice(5)); A.S.tab = at < 0 ? s.slice(5) : ''; await A.go('home'); if (at >= 0) A.walk(at); }
+    if (s.startsWith('home:')) { const at = ['', 'cosy', 'kitchen', 'garden'].indexOf(s.slice(5)); A.S.tab = at < 0 ? s.slice(5) : ''; await A.go('home'); if (at >= 0) A.walk(at); }
     else if (s === 'start') document.querySelectorAll('.stage').forEach(x => x.classList.toggle('on', x.id === 'start'));
     else if (s === 'sheet') { await A.go('home'); A.openSheet(); }
     else await A.go(s);

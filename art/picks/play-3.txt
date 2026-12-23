@@ -1,0 +1,6 @@
+# Chosen from batch play-3 on 23 Dec 2026
+home/cosy 6
+new-abc/yoyo 1
+new-music/stork-trumpet 8
+new-music/tambourine 7
+new-phrase/potty 6
