@@ -170,3 +170,74 @@ au-echidna | 1 2 6
 au-pavlova | 1 2
 au-pie | 3
 au-didge | 2 1
+au-newyear | 4 2
+au-surf | 6 5
+au-school | 6 4 3
+
+# Brazil (left out: football 2 and 3 are Chicago and Finland; amazon 2 is French Guiana; berimbau and pandeiro not found yet)
+br-christ | 4 8 1
+br-iguazu | 7 1 3
+br-amazon | 8 7
+br-sugar | 8 4 5
+br-toucan | 7 4 1
+br-jaguar | 4 5
+br-capybara | 2 6 7
+br-sloth | 7 5
+br-feijoada | 3 7
+br-pao | 3 6
+br-acai | 6 7
+br-brigadeiro | 7 1 6
+br-samba | 6 4
+br-carnival | 8 7 5
+br-junina | 7 6 3
+br-capoeira | 1
+
+# Mexico
+mx-chichen | 8 2
+mx-teoti | 5 8
+mx-guana | 2 1 4
+mx-cenote | 1 2 6
+mx-axolotl | 3 8
+mx-monarch | 2 5 6
+mx-quetzal | 8 5 7
+mx-coati | 2 3 5
+mx-tacos | 4 2
+
+# Mexico, second look (left out: a dance from Colombia, a marimba from Ecuador, humitas from Argentina, churros from Guatemala and Venezuela)
+mx-guacamole | 8 1 4
+mx-tamales | 1
+mx-churros | 6
+mx-marimba | 3
+mx-muertos | 8 4 1
+mx-pinata | 4 1
+mx-dance | 6 7
+mx-children | 1 3
+
+# Space, sea, dinosaurs, weather, body (left out: other long-necked dinosaurs standing in for the right one, moa and reptile tracks, a gangster's fingers)
+sp-sun | 4
+sp-moon | 5 8 7
+sp-saturn | 8 5 1
+sp-station | 7 1 8
+sp-jupiter | 4 7
+sp-milky | 2
+oc-whale | 1 5 2
+oc-octopus | 7 1 6
+oc-shark | 3 5 1
+oc-clown | 4 2 5
+oc-seahorse | 7 6 5
+di-trex | 5 2
+di-tricer | 5 1
+di-stego | 1 4
+di-ammonite | 1 2
+di-foot | 3
+we-rainbow | 7 1
+we-lightning | 7 5 3
+we-snow | 2 6
+we-tornado | 8 4
+we-fog | 7 3 8
+we-clouds | 5 3
+bo-xray | 6 5 7
+bo-eye | 2 4 3
+bo-ear | 5 8 6
+bo-teeth | 3 5
+bo-finger | 5 4

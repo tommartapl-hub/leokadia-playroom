@@ -9,11 +9,13 @@ for i in sorted(credits):
     n = 0
     for k, c in enumerate(credits[i]):
         p = os.path.join(src, f'{i}-{k + 1}.jpg')
-        try: im = ImageOps.exif_transpose(Image.open(p)).convert('RGB')
-        except Exception as e: print(i, k + 1, 'cannot be opened:', e); continue
-        n += 1; big = im.copy(); big.thumbnail((1200, 1000), Image.LANCZOS); f = os.path.join(out, f'{i}-{n}.webp'); big.save(f, quality=76, method=6); total += os.path.getsize(f)
-        if n == 1:
-            f = os.path.join(out, f'{i}-t.webp'); ImageOps.fit(im, (440, 380), Image.LANCZOS, centering=(0.5, 0.42)).save(f, quality=76, method=6); total += os.path.getsize(f)
+        made = [os.path.join(out, f'{i}-{n + 1}.webp')] + ([os.path.join(out, f'{i}-t.webp')] if n == 0 else [])
+        if not all(os.path.exists(m) and os.path.getmtime(m) > os.path.getmtime(p) for m in made):     # only new or changed photographs are done again
+            try: im = ImageOps.exif_transpose(Image.open(p)).convert('RGB')
+            except Exception as e: print(i, k + 1, 'cannot be opened:', e); continue
+            big = im.copy(); big.thumbnail((1200, 1000), Image.LANCZOS); big.save(made[0], quality=76, method=6)
+            if len(made) > 1: ImageOps.fit(im, (440, 380), Image.LANCZOS, centering=(0.5, 0.42)).save(made[1], quality=76, method=6)
+        n += 1; total += sum(os.path.getsize(m) for m in made)
         keep.setdefault(i, []).append(c)
     if n:
         media[i] = {'n': n}

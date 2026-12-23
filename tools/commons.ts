@@ -19,14 +19,16 @@ let last = 0;
 async function get(url: string, tries = 5): Promise<Response> {
   const api = url.includes('/w/api.php'), gap = api ? 6000 : 700;
   for (let i = 1; ; i++) {
+    let busy = false;
     await pause(Math.max(0, last + gap - Date.now())); last = Date.now();
     const r = await fetch(url, { headers }).catch(() => null);
     if (r?.ok) {
       if (!api) return r;
       const text = await r.text();
       if (text.startsWith('{') && !text.startsWith('{"error"')) return new Response(text);
+      busy = text.includes('too-busy');
     }
-    if (i >= tries) throw new Error(`${r?.status ?? 'no answer'} ${url.slice(0, 120)}`);
+    if (i >= (busy ? 2 : tries)) throw new Error(`${r?.status ?? 'no answer'} ${url.slice(0, 120)}`);
     const asked = Number(r?.headers.get('retry-after')) || 0;
     console.log(`  waiting (${r?.status ?? 'no answer'}, asked for ${asked}s)`);
     await pause(Math.max(asked * 1000 + 2000, 20000 * i));
@@ -53,11 +55,15 @@ mkdirSync(out, { recursive: true });
 const wanted = readFileSync(list, 'utf8').split(/\r?\n/).filter(l => l.trim() && !l.startsWith('#')).map(l => l.split('|').map(s => s.trim()));
 const file = join(out, 'candidates.json'), found: Record<string, Found[]> = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
 const EACH = 8;
+wanted.sort((a, b) => Number(!!found[a[0]]) - Number(!!found[b[0]]));      // things never looked for come before thin ones
 for (const [id, ...searches] of wanted) {
   if ((found[id]?.length || 0) > 2) continue;
   const all: Found[] = []; let refused = false;
   const fit = () => all.filter(f => kind === 'photo' ? Math.min(f.width, f.height) >= 700 && f.width / f.height > 0.6 && f.width / f.height < 2.4 : (f.seconds || 0) >= 1);
-  for (const s of searches) { if (fit().length >= 4) break; for (const f of [...await article(s).catch(() => { refused = true; return []; }), ...await search(s, 20).catch(() => { refused = true; return []; })]) if (!all.some(a => a.title === f.title)) all.push(f); }
+  // Wikipedia articles first: that needs no search. The search machine is asked only when the articles hold too little, and left alone when it says it is too busy.
+  const add = (list: Found[]) => { for (const f of list) if (!all.some(a => a.title === f.title)) all.push(f); };
+  for (const s of searches) { if (fit().length >= 5) break; add(await article(s).catch(() => { refused = true; return []; })); }
+  for (const s of searches) { if (fit().length >= 4) break; add(await search(s, 20).catch(() => { refused = true; return []; })); }
   if (refused && fit().length < 3) { console.log(id, 'NOT SEARCHED: the site asked for a rest'); continue; }     // never written down as 'nothing found'
   found[id] = fit().slice(0, EACH);
   if (kind !== 'sound') for (const [n, f] of found[id].entries()) {

@@ -28,9 +28,13 @@ for folder in folders:
         section, _, name = f.stem.partition('--')
         if section in (f'find-{scene}', f'new-find-{scene}') or (section in ('find-any', 'new-find-any')): pics[name] = f
 images = {}
+def unblack(im):     # solid black gaps left by the cutting-out (between the spokes of a wheel, say) become real gaps; ink lines are too thin to be touched
+    big = im.convert('RGB').convert('L').point(lambda v: 255 if v < 34 else 0); core = big.filter(ImageFilter.MinFilter(7)); grown = core
+    for _ in range(6): grown = Image.composite(grown.filter(ImageFilter.MaxFilter(3)), Image.new('L', im.size), im.convert('RGB').convert('L').point(lambda v: 255 if v < 90 else 0))
+    a = np.array(im); a[..., 3][np.array(grown) > 0] = 0; return Image.fromarray(a)
 def image(name):
     if name not in images:
-        im = Image.open(pics[name]).convert('RGBA'); box = im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); images[name] = im.crop(box)
+        im = Image.open(pics[name]).convert('RGBA'); box = im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); im = im.crop(box); images[name] = unblack(im) if name in plan.get('holes', []) else im
     return images[name]
 def width(name, h): im = image(name); return h * im.width / im.height
 
@@ -67,7 +71,7 @@ SIZE = plan.get('sizes', {}); people = plan.get('person', 165)
 def height(n):
     if n in SIZE: return SIZE[n]
     return people * {'one': 1, 'two': 1.08, 'three': 1.12, 'four': 1.15}.get(n.split('-')[0], 0.8)
-crowd = [n for n in sorted(pics) if n.split('-')[0] in ('one', 'two', 'three', 'four')] + plan.get('filler', [])
+crowd = [n for n in sorted(pics) if n.split('-')[0] in ('one', 'two', 'three', 'four') and n not in plan.get('not', [])] + plan.get('filler', [])
 used = {n: 0 for n in crowd}; where = {n: [] for n in crowd}; far = plan.get('apart', 900)
 row = plan['from']; line = 0; gap = plan.get('row', 132)
 while row <= H + 30:

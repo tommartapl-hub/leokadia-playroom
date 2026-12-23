@@ -1,5 +1,5 @@
 /* Encykleokadia: the picture tabs that are not about one country. Animals, food, music and places are gathered from the
-   countries; these five have pictures of their own. Polish to be checked by Marta before the family voices are made. */
+   countries; these seven have pictures of their own. Polish to be checked by Marta before the family voices are made. */
 import type { Topic } from './types';
 
 export const TOPICS: Topic[] = [
@@ -26,6 +26,26 @@ export const TOPICS: Topic[] = [
     ['stego', 'Stegosaurus', 'Stegosaurus', 'Stegozaur', 'Stegosaurus had big plates along its back.', 'Stegozaur miał na grzbiecie duże płyty.', 'It had sharp spikes on its tail.', 'Na ogonie miał ostre kolce.'],
     ['ammonite', 'Ammonoidea', 'Ammonite', 'Amonit', 'Ammonites swam in the sea when dinosaurs lived.', 'Amonity pływały w morzu w czasach dinozaurów.', 'Now we find their shells in stone.', 'Dziś znajdujemy ich muszle w kamieniu.'],
     ['foot', 'Fossil track', 'Dinosaur footprint', 'Ślad dinozaura', 'A dinosaur stepped in mud, and the mud turned to stone.', 'Dinozaur stanął w błocie, a błoto zmieniło się w kamień.', 'Footprints show us how dinosaurs walked.', 'Ślady pokazują nam, jak chodziły dinozaury.'],
+  ] },
+  { id: 'bu', en: 'Bugs', pl: 'Robaczki', items: [
+    ['bee', 'Western honey bee', 'Honey bee', 'Pszczoła miodna', 'Honey bees make honey from the nectar of flowers.', 'Pszczoły robią miód z nektaru kwiatów.', 'They dance to show the others where the flowers are.', 'Tańczą, żeby pokazać innym, gdzie są kwiaty.'],
+    ['ladybird', 'Coccinella septempunctata', 'Ladybird', 'Biedronka', 'This ladybird has seven black spots.', 'Ta biedronka ma siedem czarnych kropek.', 'It eats tiny insects called aphids.', 'Zjada maleńkie owady, czyli mszyce.'],
+    ['ant', 'Leafcutter ant', 'Leafcutter ant', 'Mrówka grzybiarka', 'Leafcutter ants carry pieces of leaves to their nest.', 'Te mrówki noszą kawałki liści do mrowiska.', 'They use the leaves to grow their own food.', 'Na liściach hodują swoje jedzenie.'],
+    ['peacock', 'Aglais io', 'Peacock butterfly', 'Rusałka pawik', 'The spots on its wings look like big eyes.', 'Plamy na jego skrzydłach wyglądają jak wielkie oczy.', 'They can frighten hungry birds away.', 'Potrafią odstraszyć głodne ptaki.'],
+    ['dragonfly', 'Dragonfly', 'Dragonfly', 'Ważka', 'A dragonfly can stay still in the air.', 'Ważka potrafi zawisnąć w powietrzu.', 'Its babies live under the water.', 'Jej młode mieszkają pod wodą.'],
+    ['cricket', 'Cricket (insect)', 'Cricket', 'Świerszcz', 'A cricket sings by rubbing its wings together.', 'Świerszcz gra, pocierając skrzydłami.', 'Its ears are on its legs.', 'Uszy ma na nogach.'],
+    ['spider', 'Araneus diadematus', 'Garden spider', 'Pająk krzyżak', 'A spider has eight legs, so it is not an insect.', 'Pająk ma osiem nóg, więc nie jest owadem.', 'It makes a web to catch its food.', 'Robi sieć, żeby złapać jedzenie.'],
+    ['firefly', 'Firefly', 'Firefly', 'Świetlik', 'Fireflies make their own light.', 'Świetliki same wytwarzają światło.', 'They flash to find each other in the dark.', 'Błyskają, żeby odnaleźć się w ciemności.'],
+  ] },
+  { id: 'am', en: 'The Amazon', pl: 'Amazonia', items: [
+    ['river', 'Amazon River', 'The Amazon River', 'Rzeka Amazonka', 'The Amazon carries more water than any other river.', 'Amazonka niesie więcej wody niż każda inna rzeka.', 'It flows all the way to the Atlantic Ocean.', 'Płynie aż do Oceanu Atlantyckiego.'],
+    ['howler', 'Howler monkey', 'Howler monkey', 'Wyjec', 'Howler monkeys are some of the loudest animals on land.', 'Wyjce to jedne z najgłośniejszych zwierząt na lądzie.', 'You can hear them from far away in the forest.', 'W lesie słychać je z bardzo daleka.'],
+    ['macaw', 'Scarlet macaw', 'Scarlet macaw', 'Ara żółtoskrzydła', 'This big parrot is red, yellow and blue.', 'Ta duża papuga jest czerwona, żółta i niebieska.', 'Its strong beak can crack hard nuts.', 'Mocnym dziobem rozłupuje twarde orzechy.'],
+    ['dolphin', 'Amazon river dolphin', 'Pink river dolphin', 'Różowy delfin rzeczny', 'This dolphin lives in a river, not in the sea.', 'Ten delfin mieszka w rzece, a nie w morzu.', 'Some of them turn pink when they grow up.', 'Niektóre robią się różowe, gdy dorosną.'],
+    ['frog', 'Dyeing poison dart frog', 'Poison dart frog', 'Drzewołaz', 'This little frog is blue, yellow and black.', 'Ta mała żaba jest niebieska, żółta i czarna.', 'Its bright colours say: do not touch me!', 'Jaskrawe kolory mówią: nie dotykaj mnie!'],
+    ['morpho', 'Morpho menelaus', 'Blue morpho butterfly', 'Niebieski motyl morfo', 'This butterfly has shiny blue wings.', 'Ten motyl ma lśniące niebieskie skrzydła.', 'Underneath they are brown, so it can hide.', 'Od spodu są brązowe, więc umie się ukryć.'],
+    ['anaconda', 'Green anaconda', 'Green anaconda', 'Anakonda zielona', 'The anaconda is one of the biggest snakes in the world.', 'Anakonda to jeden z największych węży na świecie.', 'It swims very well.', 'Świetnie pływa.'],
+    ['lily', 'Victoria amazonica', 'Giant water lily', 'Wiktoria królewska', 'Its round leaves are wider than you are tall.', 'Jej okrągłe liście są szersze, niż ty masz wzrostu.', 'The flower opens white, and turns pink the next night.', 'Kwiat jest najpierw biały, a następnej nocy różowieje.'],
   ] },
   { id: 'we', en: 'Weather', pl: 'Pogoda', items: [
     ['rainbow', 'Rainbow', 'Rainbow', 'Tęcza', 'A rainbow appears when the sun shines through raindrops.', 'Tęcza pojawia się, gdy słońce świeci przez krople deszczu.', 'Stand with the sun behind you to see it.', 'Żeby ją zobaczyć, stań tyłem do słońca.'],
