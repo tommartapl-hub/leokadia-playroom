@@ -2330,6 +2330,1527 @@
    "take": 0,
    "checked": true,
    "tempo": 1.15
+  },
+  "fb_title": {
+   "text": "Football!",
+   "sig": "c1f3b1f291ead105",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_kick": {
+   "text": "Kick the ball!",
+   "sig": "4004d62ec37bd903",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_goal": {
+   "text": "Goal!",
+   "sig": "7febf721fe7f4774",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_almost": {
+   "text": "Nearly! Again!",
+   "sig": "77aa853012ac859a",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fb_saved": {
+   "text": "The stork has got it!",
+   "sig": "90a4f29093cf31b4",
+   "engine": "chatterbox",
+   "seconds": 1.5,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_oops": {
+   "text": "Oops! Silly ball!",
+   "sig": "62ec51f3fd4991a6",
+   "engine": "chatterbox",
+   "seconds": 1.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "fb_small": {
+   "text": "Look, a small goal!",
+   "sig": "90f748463a971110",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "fb_keeper": {
+   "text": "Here comes the goalkeeper!",
+   "sig": "f4b9c50574f67098",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_targets": {
+   "text": "Hit the target!",
+   "sig": "326b7b3341809a46",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_team": {
+   "text": "Great team!",
+   "sig": "ece763f92b403651",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_trophy": {
+   "text": "You won the trophy!",
+   "sig": "1a6f3491e0e367cb",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_fast": {
+   "text": "So fast!",
+   "sig": "9eb7815e1c6cec62",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fb_slow": {
+   "text": "Nice and slow!",
+   "sig": "1b63caafd5a08348",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fb_left": {
+   "text": "Kick it to the left!",
+   "sig": "9f731e7a9aaaafa9",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_right": {
+   "text": "Kick it to the right!",
+   "sig": "d62f568a9fbd83e5",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_high": {
+   "text": "Kick it high!",
+   "sig": "eabfe6409c6cd52a",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_low": {
+   "text": "Kick it low!",
+   "sig": "c0cefb4914f99997",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_big": {
+   "text": "Hit the big target!",
+   "sig": "b0b6ead5e22c3a72",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_little": {
+   "text": "Hit the small target!",
+   "sig": "1a2cbfa80a1f7166",
+   "engine": "chatterbox",
+   "seconds": 1.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "fb_c_red": {
+   "text": "Hit the red target!",
+   "sig": "eea6d9709b099d99",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "fb_c_blue": {
+   "text": "Hit the blue target!",
+   "sig": "7ffc99ba55c8b5f6",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_c_green": {
+   "text": "Hit the green target!",
+   "sig": "e2f4afe6ca0584a4",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_c_yellow": {
+   "text": "Hit the yellow target!",
+   "sig": "b4a3456c3ae9c750",
+   "engine": "chatterbox",
+   "seconds": 1.63,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_c_purple": {
+   "text": "Hit the purple target!",
+   "sig": "ba514c2dbb3fcd55",
+   "engine": "chatterbox",
+   "seconds": 1.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_c_orange": {
+   "text": "Hit the orange target!",
+   "sig": "c07766ca47c81d83",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_c_pink": {
+   "text": "Hit the pink target!",
+   "sig": "153f7bbc252d27ff",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_1": {
+   "text": "Hit number one!",
+   "sig": "fc43b0082d9e25fa",
+   "engine": "chatterbox",
+   "seconds": 1.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "fb_n_2": {
+   "text": "Hit number two!",
+   "sig": "ab703eeacdf97f5e",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_3": {
+   "text": "Hit number three!",
+   "sig": "91abd13e3817019b",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_4": {
+   "text": "Hit number four!",
+   "sig": "94bf251331dbdf6e",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_5": {
+   "text": "Hit number five!",
+   "sig": "deb9169c3c844db5",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_6": {
+   "text": "Hit number six!",
+   "sig": "02adf6cad8cbbac7",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_7": {
+   "text": "Hit number seven!",
+   "sig": "5ae99b074a701a2b",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_8": {
+   "text": "Hit number eight!",
+   "sig": "038da6fb9e83b47f",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_9": {
+   "text": "Hit number nine!",
+   "sig": "e2e386bab71f261f",
+   "engine": "chatterbox",
+   "seconds": 1.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_10": {
+   "text": "Hit number ten!",
+   "sig": "ba30588cad0d0ad0",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_11": {
+   "text": "Hit number eleven!",
+   "sig": "2d4d3f29004cd9bb",
+   "engine": "chatterbox",
+   "seconds": 1.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_12": {
+   "text": "Hit number twelve!",
+   "sig": "024d4c07c1503f47",
+   "engine": "chatterbox",
+   "seconds": 1.5,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_13": {
+   "text": "Hit number thirteen!",
+   "sig": "674d8161a28cd53d",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_14": {
+   "text": "Hit number fourteen!",
+   "sig": "88fee86aa6d5e9c4",
+   "engine": "chatterbox",
+   "seconds": 1.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_15": {
+   "text": "Hit number fifteen!",
+   "sig": "8e1b6b488a2a5ac4",
+   "engine": "chatterbox",
+   "seconds": 1.42,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_16": {
+   "text": "Hit number sixteen!",
+   "sig": "85aba5ba34dbf9bd",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_17": {
+   "text": "Hit number seventeen!",
+   "sig": "2aa0fa1f49aa211c",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_18": {
+   "text": "Hit number eighteen!",
+   "sig": "585ff9b76baa5ec8",
+   "engine": "chatterbox",
+   "seconds": 1.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_19": {
+   "text": "Hit number nineteen!",
+   "sig": "806c25468fc800d4",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_n_20": {
+   "text": "Hit number twenty!",
+   "sig": "e6d6398502f5b170",
+   "engine": "chatterbox",
+   "seconds": 1.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fb_goals_3": {
+   "text": "Kick three goals!",
+   "sig": "8c274282f44ebc72",
+   "engine": "chatterbox",
+   "seconds": 1.42,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_goals_4": {
+   "text": "Kick four goals!",
+   "sig": "4f848df15bab47ed",
+   "engine": "chatterbox",
+   "seconds": 1.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fb_goals_5": {
+   "text": "Kick five goals!",
+   "sig": "72d0b289f3952f54",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fb_goals_6": {
+   "text": "Kick six goals!",
+   "sig": "d72943e1e6735069",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.57
+  },
+  "fb_goals_7": {
+   "text": "Kick seven goals!",
+   "sig": "52127dd17b94a53e",
+   "engine": "chatterbox",
+   "seconds": 1.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "fb_goals_8": {
+   "text": "Kick eight goals!",
+   "sig": "58e10cea5107fbc4",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fb_goals_9": {
+   "text": "Kick nine goals!",
+   "sig": "020ef4c51c0cb0fe",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "fb_goals_10": {
+   "text": "Kick ten goals!",
+   "sig": "d26cd3635c73cbdd",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "eg_title": {
+   "text": "Surprise egg!",
+   "sig": "4e2609d81ab13328",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_peel": {
+   "text": "Peel off the paper!",
+   "sig": "04127bb75df6ee5d",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_crack": {
+   "text": "Tap the chocolate!",
+   "sig": "3dd526717997c502",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_inside": {
+   "text": "What's inside?",
+   "sig": "a452508d39224ed3",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "eg_build": {
+   "text": "Put the toy together!",
+   "sig": "92dab71759c7db2f",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_new": {
+   "text": "A new toy!",
+   "sig": "ea4c4209b7eaadd0",
+   "engine": "chatterbox",
+   "seconds": 0.96,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_all": {
+   "text": "You have all the toys!",
+   "sig": "a326af422007463e",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_toys": {
+   "text": "My toys!",
+   "sig": "fda21df86d4f52dd",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "eg_f_farm": {
+   "text": "Farm toys!",
+   "sig": "1427a958efd94198",
+   "engine": "chatterbox",
+   "seconds": 1.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_f_space": {
+   "text": "Space toys!",
+   "sig": "760a79d755e589f6",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_f_sea": {
+   "text": "Sea toys!",
+   "sig": "c02b00e927807141",
+   "engine": "chatterbox",
+   "seconds": 1.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_f_kitchen": {
+   "text": "Kitchen toys!",
+   "sig": "5c6bce21554f46ca",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_cow": {
+   "text": "A cow on wheels!",
+   "sig": "1d135eadad676763",
+   "engine": "chatterbox",
+   "seconds": 1.54,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_t_pig": {
+   "text": "A pig in the bath!",
+   "sig": "99fd87b16dab24c4",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_hen": {
+   "text": "A spinning hen!",
+   "sig": "cd93842f326528e1",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_sheep": {
+   "text": "A sheep on a scooter!",
+   "sig": "9efc98680d45c0d8",
+   "engine": "chatterbox",
+   "seconds": 1.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_tractor": {
+   "text": "A mouse in a tractor!",
+   "sig": "9eb321ce62b79437",
+   "engine": "chatterbox",
+   "seconds": 2.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_t_horse": {
+   "text": "A rocking horse!",
+   "sig": "fe117631def969bc",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "eg_t_rocket": {
+   "text": "A rocket!",
+   "sig": "02937a11614dc6a1",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "eg_t_astronaut-bear": {
+   "text": "A space bear!",
+   "sig": "452462ad28322673",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.57
+  },
+  "eg_t_alien": {
+   "text": "A green alien!",
+   "sig": "1f088cbb575d73b4",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.58
+  },
+  "eg_t_moon": {
+   "text": "A sleepy moon!",
+   "sig": "0739ba6dc09bd9c0",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "eg_t_rover": {
+   "text": "A moon buggy!",
+   "sig": "b7ccab2c77fd47f5",
+   "engine": "chatterbox",
+   "seconds": 1.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "eg_t_planet": {
+   "text": "A planet with a ring!",
+   "sig": "f821bcd1d93ca9c5",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_whale": {
+   "text": "A whale with an umbrella!",
+   "sig": "bf90ad29a65e2df3",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "eg_t_octopus": {
+   "text": "An octopus in boots!",
+   "sig": "ea3408643c43a4fc",
+   "engine": "chatterbox",
+   "seconds": 1.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_crab": {
+   "text": "A drumming crab!",
+   "sig": "1f4da6965db0c7c1",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "eg_t_submarine": {
+   "text": "A submarine!",
+   "sig": "7d63b96717766393",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "eg_t_turtle": {
+   "text": "A turtle with a sail!",
+   "sig": "351ffc227959cb67",
+   "engine": "chatterbox",
+   "seconds": 1.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "eg_t_penguin": {
+   "text": "A surfing penguin!",
+   "sig": "1bef05dbe65448eb",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "eg_t_teapot": {
+   "text": "A happy teapot!",
+   "sig": "2f85ae93cd84e118",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_t_toaster": {
+   "text": "A toaster!",
+   "sig": "c12e9bf734895237",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_t_pierog": {
+   "text": "A dumpling in a chef's hat!",
+   "sig": "caf6d16cba249c00",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "eg_t_spoon": {
+   "text": "A dancing spoon!",
+   "sig": "0591d70c01426847",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "eg_t_pan-frog": {
+   "text": "A little frog on wheels!",
+   "sig": "ccdff00cafb2a26c",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "eg_t_cupcake": {
+   "text": "A cupcake!",
+   "sig": "b651d33b41181eb4",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "ck_title": {
+   "text": "Let's cook!",
+   "sig": "e30d221048f5a521",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_choose": {
+   "text": "What shall we cook?",
+   "sig": "6dd38f69b38cdb86",
+   "engine": "chatterbox",
+   "seconds": 1.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "ck_not": {
+   "text": "That one isn't in the recipe!",
+   "sig": "3b90e530afcc1dc4",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "ck_stir": {
+   "text": "Stir, stir, stir!",
+   "sig": "011863c296fc2641",
+   "engine": "chatterbox",
+   "seconds": 1.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_roll": {
+   "text": "Roll out the dough!",
+   "sig": "158f94ad40573804",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_hot": {
+   "text": "Careful, hot! Grandma Bear will help!",
+   "sig": "e9dbe25ace89c2da",
+   "engine": "chatterbox",
+   "seconds": 2.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "ck_ready": {
+   "text": "It's ready!",
+   "sig": "67a020d911170c09",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_eat": {
+   "text": "Enjoy your meal! Let's eat!",
+   "sig": "036f9321a0ba38de",
+   "engine": "chatterbox",
+   "seconds": 2.09,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_flour_1": {
+   "text": "Add the flour!",
+   "sig": "dc27dc3389575a6e",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_egg_1": {
+   "text": "Add one egg!",
+   "sig": "ad704ac77a61f706",
+   "engine": "chatterbox",
+   "seconds": 1.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_add_egg_2": {
+   "text": "Add two eggs!",
+   "sig": "1ae259c48a3eb9ee",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "ck_add_egg_3": {
+   "text": "Add three eggs!",
+   "sig": "2878a9206d171b82",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "ck_add_milk_1": {
+   "text": "Add the milk!",
+   "sig": "c93f2cad8237842a",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "ck_add_butter_1": {
+   "text": "Add the butter!",
+   "sig": "d2ed46a95d0b0473",
+   "engine": "chatterbox",
+   "seconds": 1.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_sugar_1": {
+   "text": "Add the sugar!",
+   "sig": "51268973096bce28",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "ck_add_potato_2": {
+   "text": "Add two potatoes!",
+   "sig": "ddef44088b2c0810",
+   "engine": "chatterbox",
+   "seconds": 1.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "ck_add_potato_3": {
+   "text": "Add three potatoes!",
+   "sig": "a4132f7b1c0c9809",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "ck_add_onion_1": {
+   "text": "Add the onion!",
+   "sig": "662f5cdd5d912811",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "ck_add_twarog_1": {
+   "text": "Add the white cheese!",
+   "sig": "a40c98c1b71276ae",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_tomato_2": {
+   "text": "Add two tomatoes!",
+   "sig": "eb7d7f79e79ee285",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_grated-cheese_1": {
+   "text": "Add the cheese!",
+   "sig": "1dd63ac472061195",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_mushroom_3": {
+   "text": "Add three mushrooms!",
+   "sig": "6f69a1e3ea47a109",
+   "engine": "chatterbox",
+   "seconds": 1.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "ck_add_basil_1": {
+   "text": "Add the basil!",
+   "sig": "8ec8c8bea0b2cc9d",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "ck_add_ham_1": {
+   "text": "Add the ham!",
+   "sig": "7500cd5a1dfb01ac",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_cucumber_1": {
+   "text": "Add the cucumber!",
+   "sig": "6227bfd2d5a68b45",
+   "engine": "chatterbox",
+   "seconds": 1.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "ck_add_lettuce_1": {
+   "text": "Add the lettuce!",
+   "sig": "0715c4a2cba0afa3",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_strawberry_2": {
+   "text": "Add two strawberries!",
+   "sig": "eaadfa4c5e9b13b1",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_strawberry_3": {
+   "text": "Add three strawberries!",
+   "sig": "56ee9663ceb60051",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "ck_add_strawberry_4": {
+   "text": "Add four strawberries!",
+   "sig": "00f15256cf935819",
+   "engine": "chatterbox",
+   "seconds": 1.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "ck_add_orange_1": {
+   "text": "Add the orange!",
+   "sig": "a13a42bf9b15b183",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "ck_add_grapes_1": {
+   "text": "Add the grapes!",
+   "sig": "9f16504c289ea3d4",
+   "engine": "chatterbox",
+   "seconds": 1.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_kiwi_1": {
+   "text": "Add the kiwi!",
+   "sig": "36f1590514027b37",
+   "engine": "chatterbox",
+   "seconds": 1.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_pear_2": {
+   "text": "Add two pears!",
+   "sig": "154fd96e0e354a1b",
+   "engine": "chatterbox",
+   "seconds": 1.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_add_beetroot_2": {
+   "text": "Add two beetroots!",
+   "sig": "ed9c7a48f3acde55",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "ck_add_chocolate_1": {
+   "text": "Add the chocolate!",
+   "sig": "03642b8fa72ed3f3",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_d_sandwich": {
+   "text": "A sandwich!",
+   "sig": "006f1a0b03d07535",
+   "engine": "chatterbox",
+   "seconds": 1.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_made_sandwich": {
+   "text": "You made a sandwich!",
+   "sig": "37bb18d4ba4b8cdc",
+   "engine": "chatterbox",
+   "seconds": 2.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_d_fruit-salad": {
+   "text": "Fruit salad!",
+   "sig": "5d158c45bb13ea99",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "ck_made_fruit-salad": {
+   "text": "You made a fruit salad!",
+   "sig": "9f361d897d831c75",
+   "engine": "chatterbox",
+   "seconds": 1.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "ck_d_pancakes": {
+   "text": "Pancakes!",
+   "sig": "64ec00973b46e2ec",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "ck_made_pancakes": {
+   "text": "You made pancakes!",
+   "sig": "d0fa6626123caa5d",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "ck_d_pizza": {
+   "text": "Pizza!",
+   "sig": "1561ff20f5b9639c",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "ck_made_pizza": {
+   "text": "You made a pizza!",
+   "sig": "c7076030c0ad7aa5",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_d_soup": {
+   "text": "Beetroot soup!",
+   "sig": "0f218bce11ff2df3",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "ck_made_soup": {
+   "text": "You made beetroot soup!",
+   "sig": "71d73ab9bc537b8d",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ck_d_cake": {
+   "text": "Chocolate cake!",
+   "sig": "98aa1fcf9a2681e9",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ck_made_cake": {
+   "text": "You made a cake!",
+   "sig": "b2bdd478020aa28a",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "ck_d_pierogi": {
+   "text": "Pierogi!",
+   "sig": "a260a55c360b7686",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "ck_made_pierogi": {
+   "text": "You made pierogi!",
+   "sig": "651297121710de21",
+   "engine": "chatterbox",
+   "seconds": 1.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "sw_title": {
+   "text": "Swimming!",
+   "sig": "ceaf91a44409cfe8",
+   "engine": "chatterbox",
+   "seconds": 1.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "sw_choose": {
+   "text": "What shall we do in the pool?",
+   "sig": "6abe81a48ea2cfbe",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "sw_jump": {
+   "text": "Jump!",
+   "sig": "23e5503c7e4a2a52",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.55
+  },
+  "sw_splash": {
+   "text": "What a splash!",
+   "sig": "04ab5cbd1336fc8e",
+   "engine": "chatterbox",
+   "seconds": 1.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "sw_longer": {
+   "text": "Hold it a little longer!",
+   "sig": "6fef71ef681bef5e",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_flag": {
+   "text": "You reached the flag!",
+   "sig": "0a63dfe470d796ae",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_shh": {
+   "text": "Shh… nice and calm!",
+   "sig": "8e21aea0cef65e8b",
+   "engine": "chatterbox",
+   "seconds": 2.14,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "sw_got": {
+   "text": "You got it!",
+   "sig": "faee4fbda9a445dc",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "sw_m_5": {
+   "text": "Five metres!",
+   "sig": "913b5230f514c91b",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "sw_m_10": {
+   "text": "Ten metres!",
+   "sig": "f29a02481a3c4233",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "sw_m_25": {
+   "text": "Twenty-five metres!",
+   "sig": "7729635392b4dd15",
+   "engine": "chatterbox",
+   "seconds": 1.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "sw_n_jump": {
+   "text": "Jump in!",
+   "sig": "09315d5bf35be4fa",
+   "engine": "chatterbox",
+   "seconds": 0.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "sw_go_jump": {
+   "text": "Tap and count, then jump!",
+   "sig": "054e3b6b2da5cfe8",
+   "engine": "chatterbox",
+   "seconds": 2.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "sw_b_jump": {
+   "text": "Your splash badge!",
+   "sig": "6bbd4d69ff1be0e6",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_n_bubbles": {
+   "text": "Blow bubbles!",
+   "sig": "c5eb6ea455ec30c7",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "sw_go_bubbles": {
+   "text": "Press, hold, and let go!",
+   "sig": "82db496d8767fd66",
+   "engine": "chatterbox",
+   "seconds": 1.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "sw_b_bubbles": {
+   "text": "Your bubble badge!",
+   "sig": "c1a2029bb918938b",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "sw_n_kick": {
+   "text": "Kick to the flag!",
+   "sig": "f944eb0e8407f4e1",
+   "engine": "chatterbox",
+   "seconds": 1.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_go_kick": {
+   "text": "Tap, tap, tap! Kick your legs!",
+   "sig": "53644038022c1bd4",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "sw_b_kick": {
+   "text": "Your swimming badge!",
+   "sig": "729f2d3b5912e92f",
+   "engine": "chatterbox",
+   "seconds": 1.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "sw_n_star": {
+   "text": "Float like a starfish!",
+   "sig": "1249972869886871",
+   "engine": "chatterbox",
+   "seconds": 1.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_go_star": {
+   "text": "Shh! Hold your finger still!",
+   "sig": "b02b7a331018cd53",
+   "engine": "chatterbox",
+   "seconds": 2.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "sw_b_star": {
+   "text": "Your starfish badge!",
+   "sig": "4760afbc93fc502d",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "sw_n_ring": {
+   "text": "Dive for the ring!",
+   "sig": "68a453ff6e80ddcf",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_go_ring": {
+   "text": "Look under the water!",
+   "sig": "d1f21cd2fe7b79ce",
+   "engine": "chatterbox",
+   "seconds": 2.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "sw_b_ring": {
+   "text": "Your diving badge!",
+   "sig": "b557662a29f5c9c1",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "sw_ring_red": {
+   "text": "Get the red ring!",
+   "sig": "6301123adc81afd5",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_ring_yellow": {
+   "text": "Get the yellow ring!",
+   "sig": "9d36f5bba9ddb19f",
+   "engine": "chatterbox",
+   "seconds": 1.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sw_ring_blue": {
+   "text": "Get the blue ring!",
+   "sig": "a889a4181daa0be2",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "sw_ring_green": {
+   "text": "Get the green ring!",
+   "sig": "b498a3158983d804",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
   }
  },
  "voice": "tom-en",

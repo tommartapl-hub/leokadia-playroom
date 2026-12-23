@@ -31,7 +31,6 @@
 .fl-view{position:absolute;inset:0;overflow:hidden;touch-action:none;background:#e8d2a6;cursor:grab}
 .fl-view:active{cursor:grabbing}
 .fl-world{position:absolute;left:0;top:0;transform-origin:0 0}
-.fl-world svg{display:block}
 .fl-zoom{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);z-index:6;display:flex;flex-direction:column;gap:2.4vmin}
 .fl-zoom .round,.fl-hint{width:max(64px,11vmin);height:max(64px,11vmin)}
 .fl-zoom b{font-size:max(34px,7vmin);line-height:1;font-weight:700;color:var(--violet);margin-top:-.6vmin}
@@ -41,9 +40,10 @@
 /* the list tab and the list */
 .fl-tab{pointer-events:auto;display:flex;align-items:center;gap:1.6vmin;background:#fff;border-radius:6vmin;box-shadow:var(--lift);padding:1vmin 3vmin 1vmin 1.4vmin;min-height:max(64px,10vmin);font-size:max(24px,4.6vmin);font-weight:700}
 .fl-tab .fl-leo{position:relative;width:max(44px,7vmin);height:max(44px,7vmin);border-radius:50%;background:#fff4c2;display:grid;place-items:center;overflow:hidden}
-.fl-tab .fl-leo svg{width:80%;height:100%}
-.fl-tab .fl-leo i{position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 .5vmin #d8d6f0}
-.fl-tab.leo-got .fl-leo i{box-shadow:inset 0 0 0 .7vmin #2fb54a}
+.fl-ic{display:block;background-repeat:no-repeat;background-size:auto 100%}
+.fl-tab .fl-leo .fl-ic{width:86%;height:86%}
+.fl-tab .fl-leo i:not(.fl-ic){position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 .5vmin #d8d6f0}
+.fl-tab.leo-got .fl-leo i:not(.fl-ic){box-shadow:inset 0 0 0 .7vmin #2fb54a}
 .fl-tab.leo-got .fl-leo::after{content:"✓";position:absolute;right:-.2vmin;bottom:-.4vmin;width:45%;height:45%;border-radius:50%;background:#2fb54a;color:#fff;font-size:2.4vmin;display:grid;place-items:center}
 .fl-tab .fl-arrow{font-size:.6em;color:var(--violet);transition:transform .25s}
 .fl-tab.open .fl-arrow{transform:rotate(180deg)}
@@ -55,7 +55,7 @@
 .fl-cards{flex:1;min-width:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1.2vmin}
 @media (orientation:portrait){.fl-list{flex-direction:column}.fl-cards{width:100%;flex:none;grid-template-columns:repeat(4,minmax(0,1fr))}}
 .fl-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:.6vmin;background:#fff;border-radius:2.6vmin;box-shadow:0 .4vmin 0 #e3e0f5;padding:1.2vmin .8vmin;min-height:64px;transition:opacity .3s}
-.fl-card svg{width:100%;height:max(44px,9vmin)}
+.fl-card .fl-ic{width:max(44px,9vmin);height:max(44px,9vmin)}
 .fl-card b{display:flex;flex-direction:column;align-items:center;line-height:1.05;text-align:center}
 .fl-card b span{font-size:max(13px,min(2.6vmin,1.6vw))}.fl-card b small{font-size:max(12px,min(2.1vmin,1.4vw));color:var(--violet)}
 .fl-card.leo{background:#fff4c2}
@@ -66,27 +66,14 @@
 .fl-reset{position:relative;flex:none;display:grid;place-items:center;width:max(64px,9vmin);height:max(64px,9vmin);border-radius:50%;background:#eceafd;font-size:max(26px,4.6vmin);color:var(--violet)}
 .fl-reset .hold{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}.fl-reset .hold circle{fill:none;stroke:var(--violet);stroke-width:7;stroke-dasharray:290;stroke-dashoffset:290;stroke-linecap:round}.fl-reset.holding .hold circle{transition:stroke-dashoffset 1.2s linear;stroke-dashoffset:0}
 
-/* in-scene feedback */
-.fl-a{transform-box:fill-box;transform-origin:50% 100%}
-.fl-wiggle{animation:flWiggle .7s ease}
-.fl-hop{animation:flHop .6s var(--ease-pop)}
-.fl-spin{animation:flSpin .8s ease}
-.fl-shake{animation:flShake .5s ease}
-.fl-float{animation:flFloat 1.2s ease}
-.fl-wobble{animation:flWobble .9s ease}
-.fl-flip{animation:flFlip .7s ease}
-.fl-bounce{animation:flBounce .7s var(--ease-pop)}
-@keyframes flWiggle{20%{transform:rotate(-9deg) scale(1.15)}40%{transform:rotate(8deg) scale(1.15)}60%{transform:rotate(-6deg) scale(1.1)}80%{transform:rotate(4deg)}}
-@keyframes flHop{40%{transform:translateY(-30%)}70%{transform:translateY(0) scaleY(.9)}}
-@keyframes flSpin{to{transform:rotate(360deg)}}
-@keyframes flShake{20%,60%{transform:translateX(-6%)}40%,80%{transform:translateX(6%)}}
-@keyframes flFloat{50%{transform:translateY(-22%)}}
-@keyframes flWobble{25%{transform:rotate(-12deg)}50%{transform:rotate(10deg)}75%{transform:rotate(-6deg)}}
-@keyframes flFlip{50%{transform:scaleX(-1)}}
-@keyframes flBounce{30%{transform:scale(1.2,.8)}60%{transform:scale(.9,1.15)}}
-.fl-ring{fill:none;stroke-width:4;stroke-dasharray:300;stroke-dashoffset:300;animation:flRing .6s ease forwards;filter:drop-shadow(0 0 2px #fff)}
-@keyframes flRing{to{stroke-dashoffset:0}}
+/* in the scene: everything here is measured in the scene's own units and moves with it */
+.fl-world img,.fl-sharp{position:absolute;left:0;top:0;display:block;max-width:none;pointer-events:none}
+.fl-ring{position:absolute;pointer-events:none;border-radius:50%;border:7px solid var(--c);box-shadow:0 0 0 3px #fff,inset 0 0 0 3px #fff;animation:flRing .45s var(--ease-pop) both}
+@keyframes flRing{from{opacity:0;transform:scale(1.8)}to{opacity:1;transform:none}}
+.fl-sparkle{position:absolute;width:0;height:0;pointer-events:none}
+.fl-sparkle svg{position:absolute;left:-26px;top:-26px;width:52px;height:52px;overflow:visible}
 .fl-sparkle path{transform-box:fill-box;transform-origin:center;animation:flTwinkle .8s ease-in-out 4 both}
 @keyframes flTwinkle{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1.5) rotate(45deg)}}
-.fl-puff{animation:flPuff .8s ease forwards}
+.fl-puff{position:absolute;width:0;height:0;pointer-events:none;animation:flPuff .8s ease forwards}
+.fl-puff b{position:absolute;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--violet);font-size:28px;display:grid;place-items:center}
 @keyframes flPuff{from{opacity:1}to{opacity:0}}

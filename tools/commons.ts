@@ -15,9 +15,9 @@ const plain = (html = '') => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&'
 const pause = (ms: number) => new Promise(r => setTimeout(r, ms));
 
 /** One request at a time, never hurried. When the site asks for a pause it gets it: a refusal is never read as "nothing found". */
-let last = 0, tooBusy = 0;     // after three refusals the search is left alone for the rest of this run
+let last = 0;
 async function get(url: string, tries = 5): Promise<Response> {
-  const api = url.includes('/w/api.php'), gap = api ? 1500 : 500;
+  const api = url.includes('/w/api.php'), gap = api ? 6000 : 700;
   for (let i = 1; ; i++) {
     await pause(Math.max(0, last + gap - Date.now())); last = Date.now();
     const r = await fetch(url, { headers }).catch(() => null);
@@ -29,14 +29,14 @@ async function get(url: string, tries = 5): Promise<Response> {
     if (i >= tries) throw new Error(`${r?.status ?? 'no answer'} ${url.slice(0, 120)}`);
     const asked = Number(r?.headers.get('retry-after')) || 0;
     console.log(`  waiting (${r?.status ?? 'no answer'}, asked for ${asked}s)`);
-    await pause(Math.max(asked * 1000 + 1000, 10000 * i));
+    await pause(Math.max(asked * 1000 + 2000, 20000 * i));
   }
 }
 export interface Found { title: string; page: string; url: string; thumb: string; width: number; height: number; seconds?: number; bytes: number; licence: string; licenceUrl: string; author: string; about: string }
 const INFO = { action: 'query', format: 'json', formatversion: '2', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '330', iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|ImageDescription' };
 /** The files used in one Wikipedia article: people have already chosen these to show the thing well. */
 const article = async (title: string) => read(await (await get(`https://en.wikipedia.org/w/api.php?${new URLSearchParams({ ...INFO, titles: title, redirects: '1', generator: 'images', gimlimit: '60' })}`)).json(), title);
-const search = async (words: string, n: number) => read(await (await get(`${API}?${new URLSearchParams({ ...INFO, generator: 'search', gsrnamespace: '6', gsrlimit: String(n), gsrsearch: `${words} ${TYPE[kind]}` })}`, 2)).json(), '');
+const search = async (words: string, n: number) => read(await (await get(`${API}?${new URLSearchParams({ ...INFO, generator: 'search', gsrnamespace: '6', gsrlimit: String(n), gsrsearch: `${words} ${TYPE[kind]}` })}`)).json(), '');
 function read(j: any, near: string): Found[] {
   const words = near.toLowerCase().split(/\W+/).filter(w => w.length > 3), close = (t: string) => words.filter(w => t.toLowerCase().includes(w)).length;
   const KIND: Record<string, RegExp> = { photo: /^image\/(jpeg|webp|tiff)/, sound: /^(audio|application\/ogg)/, film: /^video/ };
@@ -55,9 +55,10 @@ const file = join(out, 'candidates.json'), found: Record<string, Found[]> = exis
 const EACH = 8;
 for (const [id, ...searches] of wanted) {
   if ((found[id]?.length || 0) > 2) continue;
-  const all: Found[] = [];
+  const all: Found[] = []; let refused = false;
   const fit = () => all.filter(f => kind === 'photo' ? Math.min(f.width, f.height) >= 700 && f.width / f.height > 0.6 && f.width / f.height < 2.4 : (f.seconds || 0) >= 1);
-  for (const s of searches) { if (fit().length >= 4) break; for (const f of [...await article(s).catch(() => []), ...(tooBusy > 2 ? [] : await search(s, 20).catch(() => { tooBusy++; return []; }))]) if (!all.some(a => a.title === f.title)) all.push(f); }
+  for (const s of searches) { if (fit().length >= 4) break; for (const f of [...await article(s).catch(() => { refused = true; return []; }), ...await search(s, 20).catch(() => { refused = true; return []; })]) if (!all.some(a => a.title === f.title)) all.push(f); }
+  if (refused && fit().length < 3) { console.log(id, 'NOT SEARCHED: the site asked for a rest'); continue; }     // never written down as 'nothing found'
   found[id] = fit().slice(0, EACH);
   if (kind !== 'sound') for (const [n, f] of found[id].entries()) {
     try { writeFileSync(join(out, `${id}--${n + 1}.jpg`), Buffer.from(await (await get(f.thumb)).arrayBuffer())); } catch (e) { console.log(id, n + 1, 'no preview', String(e).slice(0, 90)); }

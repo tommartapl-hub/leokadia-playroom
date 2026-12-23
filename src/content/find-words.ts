@@ -1,7 +1,7 @@
 /* Find Leokadia: every word it says, in English and Polish. Pure data (no drawing), so the voice pipeline
    (scripts/export-lines.ts) and the content check can read it. The scenes take their item names from here.
    Polish to be checked by Marta before the family voices are generated for these lines. */
-export interface FindWord { id: string; en: string; pl: string }
+export interface FindWord { id: string; en: string; pl: string; clip?: string }   // clip: a new voice name, when the words changed after the old clip was made
 export interface FindPageInfo { id: string; en: string; pl: string; art: string; items: FindWord[] }
 
 export const FIND_PAGES: FindPageInfo[] = [
@@ -20,7 +20,7 @@ export const FIND_PAGES: FindPageInfo[] = [
     { id: 'crown', en: 'flower crown', pl: 'wianek' },
     { id: 'carriage', en: 'horse and carriage', pl: 'dorożka' },
     { id: 'mushrooms', en: 'mushroom basket', pl: 'koszyk grzybów' },
-    { id: 'flag', en: 'white eagle flag', pl: 'flaga z orłem' },
+    { id: 'flag', en: 'Polish flag', pl: 'flaga Polski', clip: 'flag2' },
   ] },
   // The other nine are listed on the map now and built after Poland is approved.
   { id: 'london', en: 'London', pl: 'Londyn', art: 'find-london/leokadia', items: [] },
@@ -50,7 +50,7 @@ export function findClips(): Record<string, readonly [string, string]> {
   const c: Record<string, readonly [string, string]> = { ...FIND_PHRASES };
   for (const p of FIND_PAGES) {
     c[`fl_p_${p.id}`] = [p.en + '!', p.pl + '!'];
-    for (const it of p.items) c[`fl_${p.id}_${it.id}`] = [cap(it.en) + '!', cap(it.pl) + '!'];
+    for (const it of p.items) c[`fl_${p.id}_${it.clip || it.id}`] = [cap(it.en) + '!', cap(it.pl) + '!'];
   }
   return c;
 }

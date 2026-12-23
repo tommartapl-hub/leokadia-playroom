@@ -1034,5 +1034,681 @@
  "fl_p_sea": {
   "en": "Under the sea!",
   "pl": "Pod wodą!"
+ },
+ "fb_title": {
+  "en": "Football!",
+  "pl": "Piłka nożna!"
+ },
+ "fb_kick": {
+  "en": "Kick the ball!",
+  "pl": "Kopnij piłkę!"
+ },
+ "fb_goal": {
+  "en": "Goal!",
+  "pl": "Gol!"
+ },
+ "fb_almost": {
+  "en": "Nearly! Again!",
+  "pl": "Prawie! Jeszcze raz!"
+ },
+ "fb_saved": {
+  "en": "The stork has got it!",
+  "pl": "Bocian ma piłkę!"
+ },
+ "fb_oops": {
+  "en": "Oops! Silly ball!",
+  "pl": "Ojej! Niesforna piłka!"
+ },
+ "fb_small": {
+  "en": "Look, a small goal!",
+  "pl": "Popatrz, mała bramka!"
+ },
+ "fb_keeper": {
+  "en": "Here comes the goalkeeper!",
+  "pl": "Idzie bramkarz!"
+ },
+ "fb_targets": {
+  "en": "Hit the target!",
+  "pl": "Traf w tarczę!"
+ },
+ "fb_team": {
+  "en": "Great team!",
+  "pl": "Świetna drużyna!"
+ },
+ "fb_trophy": {
+  "en": "You won the trophy!",
+  "pl": "Masz puchar!"
+ },
+ "fb_fast": {
+  "en": "So fast!",
+  "pl": "Ale szybko!"
+ },
+ "fb_slow": {
+  "en": "Nice and slow!",
+  "pl": "Powolutku!"
+ },
+ "fb_left": {
+  "en": "Kick it to the left!",
+  "pl": "Kopnij w lewo!"
+ },
+ "fb_right": {
+  "en": "Kick it to the right!",
+  "pl": "Kopnij w prawo!"
+ },
+ "fb_high": {
+  "en": "Kick it high!",
+  "pl": "Kopnij wysoko!"
+ },
+ "fb_low": {
+  "en": "Kick it low!",
+  "pl": "Kopnij nisko!"
+ },
+ "fb_big": {
+  "en": "Hit the big target!",
+  "pl": "Traf w dużą tarczę!"
+ },
+ "fb_little": {
+  "en": "Hit the small target!",
+  "pl": "Traf w małą tarczę!"
+ },
+ "fb_c_red": {
+  "en": "Hit the red target!",
+  "pl": "Traf w czerwoną tarczę!"
+ },
+ "fb_c_blue": {
+  "en": "Hit the blue target!",
+  "pl": "Traf w niebieską tarczę!"
+ },
+ "fb_c_green": {
+  "en": "Hit the green target!",
+  "pl": "Traf w zieloną tarczę!"
+ },
+ "fb_c_yellow": {
+  "en": "Hit the yellow target!",
+  "pl": "Traf w żółtą tarczę!"
+ },
+ "fb_c_purple": {
+  "en": "Hit the purple target!",
+  "pl": "Traf w fioletową tarczę!"
+ },
+ "fb_c_orange": {
+  "en": "Hit the orange target!",
+  "pl": "Traf w pomarańczową tarczę!"
+ },
+ "fb_c_pink": {
+  "en": "Hit the pink target!",
+  "pl": "Traf w różową tarczę!"
+ },
+ "fb_n_1": {
+  "en": "Hit number one!",
+  "pl": "Traf w numer jeden!"
+ },
+ "fb_n_2": {
+  "en": "Hit number two!",
+  "pl": "Traf w numer dwa!"
+ },
+ "fb_n_3": {
+  "en": "Hit number three!",
+  "pl": "Traf w numer trzy!"
+ },
+ "fb_n_4": {
+  "en": "Hit number four!",
+  "pl": "Traf w numer cztery!"
+ },
+ "fb_n_5": {
+  "en": "Hit number five!",
+  "pl": "Traf w numer pięć!"
+ },
+ "fb_n_6": {
+  "en": "Hit number six!",
+  "pl": "Traf w numer sześć!"
+ },
+ "fb_n_7": {
+  "en": "Hit number seven!",
+  "pl": "Traf w numer siedem!"
+ },
+ "fb_n_8": {
+  "en": "Hit number eight!",
+  "pl": "Traf w numer osiem!"
+ },
+ "fb_n_9": {
+  "en": "Hit number nine!",
+  "pl": "Traf w numer dziewięć!"
+ },
+ "fb_n_10": {
+  "en": "Hit number ten!",
+  "pl": "Traf w numer dziesięć!"
+ },
+ "fb_n_11": {
+  "en": "Hit number eleven!",
+  "pl": "Traf w numer jedenaście!"
+ },
+ "fb_n_12": {
+  "en": "Hit number twelve!",
+  "pl": "Traf w numer dwanaście!"
+ },
+ "fb_n_13": {
+  "en": "Hit number thirteen!",
+  "pl": "Traf w numer trzynaście!"
+ },
+ "fb_n_14": {
+  "en": "Hit number fourteen!",
+  "pl": "Traf w numer czternaście!"
+ },
+ "fb_n_15": {
+  "en": "Hit number fifteen!",
+  "pl": "Traf w numer piętnaście!"
+ },
+ "fb_n_16": {
+  "en": "Hit number sixteen!",
+  "pl": "Traf w numer szesnaście!"
+ },
+ "fb_n_17": {
+  "en": "Hit number seventeen!",
+  "pl": "Traf w numer siedemnaście!"
+ },
+ "fb_n_18": {
+  "en": "Hit number eighteen!",
+  "pl": "Traf w numer osiemnaście!"
+ },
+ "fb_n_19": {
+  "en": "Hit number nineteen!",
+  "pl": "Traf w numer dziewiętnaście!"
+ },
+ "fb_n_20": {
+  "en": "Hit number twenty!",
+  "pl": "Traf w numer dwadzieścia!"
+ },
+ "fb_goals_3": {
+  "en": "Kick three goals!",
+  "pl": "Strzel trzy gole!"
+ },
+ "fb_goals_4": {
+  "en": "Kick four goals!",
+  "pl": "Strzel cztery gole!"
+ },
+ "fb_goals_5": {
+  "en": "Kick five goals!",
+  "pl": "Strzel pięć goli!"
+ },
+ "fb_goals_6": {
+  "en": "Kick six goals!",
+  "pl": "Strzel sześć goli!"
+ },
+ "fb_goals_7": {
+  "en": "Kick seven goals!",
+  "pl": "Strzel siedem goli!"
+ },
+ "fb_goals_8": {
+  "en": "Kick eight goals!",
+  "pl": "Strzel osiem goli!"
+ },
+ "fb_goals_9": {
+  "en": "Kick nine goals!",
+  "pl": "Strzel dziewięć goli!"
+ },
+ "fb_goals_10": {
+  "en": "Kick ten goals!",
+  "pl": "Strzel dziesięć goli!"
+ },
+ "eg_title": {
+  "en": "Surprise egg!",
+  "pl": "Jajko z niespodzianką!"
+ },
+ "eg_peel": {
+  "en": "Peel off the paper!",
+  "pl": "Zdejmij papierek!"
+ },
+ "eg_crack": {
+  "en": "Tap the chocolate!",
+  "pl": "Stuknij w czekoladę!"
+ },
+ "eg_inside": {
+  "en": "What's inside?",
+  "pl": "Co jest w środku?"
+ },
+ "eg_build": {
+  "en": "Put the toy together!",
+  "pl": "Złóż zabawkę!"
+ },
+ "eg_new": {
+  "en": "A new toy!",
+  "pl": "Nowa zabawka!"
+ },
+ "eg_all": {
+  "en": "You have all the toys!",
+  "pl": "Masz wszystkie zabawki!"
+ },
+ "eg_toys": {
+  "en": "My toys!",
+  "pl": "Moje zabawki!"
+ },
+ "eg_f_farm": {
+  "en": "Farm toys!",
+  "pl": "Zabawki z farmy!"
+ },
+ "eg_f_space": {
+  "en": "Space toys!",
+  "pl": "Zabawki z kosmosu!"
+ },
+ "eg_f_sea": {
+  "en": "Sea toys!",
+  "pl": "Zabawki z morza!"
+ },
+ "eg_f_kitchen": {
+  "en": "Kitchen toys!",
+  "pl": "Zabawki z kuchni!"
+ },
+ "eg_t_cow": {
+  "en": "A cow on wheels!",
+  "pl": "Krowa na kółkach!"
+ },
+ "eg_t_pig": {
+  "en": "A pig in the bath!",
+  "pl": "Świnka w wannie!"
+ },
+ "eg_t_hen": {
+  "en": "A spinning hen!",
+  "pl": "Kura na bączku!"
+ },
+ "eg_t_sheep": {
+  "en": "A sheep on a scooter!",
+  "pl": "Owca na hulajnodze!"
+ },
+ "eg_t_tractor": {
+  "en": "A mouse in a tractor!",
+  "pl": "Myszka w traktorze!"
+ },
+ "eg_t_horse": {
+  "en": "A rocking horse!",
+  "pl": "Koń na biegunach!"
+ },
+ "eg_t_rocket": {
+  "en": "A rocket!",
+  "pl": "Rakieta!"
+ },
+ "eg_t_astronaut-bear": {
+  "en": "A space bear!",
+  "pl": "Miś astronauta!"
+ },
+ "eg_t_alien": {
+  "en": "A green alien!",
+  "pl": "Zielony kosmita!"
+ },
+ "eg_t_moon": {
+  "en": "A sleepy moon!",
+  "pl": "Śpiący księżyc!"
+ },
+ "eg_t_rover": {
+  "en": "A moon buggy!",
+  "pl": "Łazik księżycowy!"
+ },
+ "eg_t_planet": {
+  "en": "A planet with a ring!",
+  "pl": "Planeta z pierścieniem!"
+ },
+ "eg_t_whale": {
+  "en": "A whale with an umbrella!",
+  "pl": "Wieloryb z parasolką!"
+ },
+ "eg_t_octopus": {
+  "en": "An octopus in boots!",
+  "pl": "Ośmiornica w kaloszach!"
+ },
+ "eg_t_crab": {
+  "en": "A drumming crab!",
+  "pl": "Krab z pałeczkami!"
+ },
+ "eg_t_submarine": {
+  "en": "A submarine!",
+  "pl": "Łódź podwodna!"
+ },
+ "eg_t_turtle": {
+  "en": "A turtle with a sail!",
+  "pl": "Żółw z żaglem!"
+ },
+ "eg_t_penguin": {
+  "en": "A surfing penguin!",
+  "pl": "Pingwin na desce!"
+ },
+ "eg_t_teapot": {
+  "en": "A happy teapot!",
+  "pl": "Wesoły czajniczek!"
+ },
+ "eg_t_toaster": {
+  "en": "A toaster!",
+  "pl": "Toster!"
+ },
+ "eg_t_pierog": {
+  "en": "A dumpling in a chef's hat!",
+  "pl": "Pieróg w czapce kucharza!"
+ },
+ "eg_t_spoon": {
+  "en": "A dancing spoon!",
+  "pl": "Tańcząca łyżka!"
+ },
+ "eg_t_pan-frog": {
+  "en": "A little frog on wheels!",
+  "pl": "Żabka na kółkach!"
+ },
+ "eg_t_cupcake": {
+  "en": "A cupcake!",
+  "pl": "Babeczka!"
+ },
+ "ck_title": {
+  "en": "Let's cook!",
+  "pl": "Gotujemy!"
+ },
+ "ck_choose": {
+  "en": "What shall we cook?",
+  "pl": "Co dziś ugotujemy?"
+ },
+ "ck_not": {
+  "en": "That one isn't in the recipe!",
+  "pl": "Tego nie ma w przepisie!"
+ },
+ "ck_stir": {
+  "en": "Stir, stir, stir!",
+  "pl": "Mieszaj, mieszaj, mieszaj!"
+ },
+ "ck_roll": {
+  "en": "Roll out the dough!",
+  "pl": "Rozwałkuj ciasto!"
+ },
+ "ck_hot": {
+  "en": "Careful, hot! Grandma Bear will help!",
+  "pl": "Uwaga, gorące! Pomoże nam babcia Misia!"
+ },
+ "ck_ready": {
+  "en": "It's ready!",
+  "pl": "Gotowe!"
+ },
+ "ck_eat": {
+  "en": "Enjoy your meal! Let's eat!",
+  "pl": "Smacznego! Jemy!"
+ },
+ "ck_add_flour_1": {
+  "en": "Add the flour!",
+  "pl": "Dodaj mąkę!"
+ },
+ "ck_add_egg_1": {
+  "en": "Add one egg!",
+  "pl": "Dodaj jedno jajko!"
+ },
+ "ck_add_egg_2": {
+  "en": "Add two eggs!",
+  "pl": "Dodaj dwa jajka!"
+ },
+ "ck_add_egg_3": {
+  "en": "Add three eggs!",
+  "pl": "Dodaj trzy jajka!"
+ },
+ "ck_add_milk_1": {
+  "en": "Add the milk!",
+  "pl": "Dodaj mleko!"
+ },
+ "ck_add_butter_1": {
+  "en": "Add the butter!",
+  "pl": "Dodaj masło!"
+ },
+ "ck_add_sugar_1": {
+  "en": "Add the sugar!",
+  "pl": "Dodaj cukier!"
+ },
+ "ck_add_potato_2": {
+  "en": "Add two potatoes!",
+  "pl": "Dodaj dwa ziemniaki!"
+ },
+ "ck_add_potato_3": {
+  "en": "Add three potatoes!",
+  "pl": "Dodaj trzy ziemniaki!"
+ },
+ "ck_add_onion_1": {
+  "en": "Add the onion!",
+  "pl": "Dodaj cebulę!"
+ },
+ "ck_add_twarog_1": {
+  "en": "Add the white cheese!",
+  "pl": "Dodaj twaróg!"
+ },
+ "ck_add_tomato_2": {
+  "en": "Add two tomatoes!",
+  "pl": "Dodaj dwa pomidory!"
+ },
+ "ck_add_grated-cheese_1": {
+  "en": "Add the cheese!",
+  "pl": "Dodaj ser!"
+ },
+ "ck_add_mushroom_3": {
+  "en": "Add three mushrooms!",
+  "pl": "Dodaj trzy pieczarki!"
+ },
+ "ck_add_basil_1": {
+  "en": "Add the basil!",
+  "pl": "Dodaj bazylię!"
+ },
+ "ck_add_ham_1": {
+  "en": "Add the ham!",
+  "pl": "Dodaj szynkę!"
+ },
+ "ck_add_cucumber_1": {
+  "en": "Add the cucumber!",
+  "pl": "Dodaj ogórek!"
+ },
+ "ck_add_lettuce_1": {
+  "en": "Add the lettuce!",
+  "pl": "Dodaj sałatę!"
+ },
+ "ck_add_strawberry_2": {
+  "en": "Add two strawberries!",
+  "pl": "Dodaj dwie truskawki!"
+ },
+ "ck_add_strawberry_3": {
+  "en": "Add three strawberries!",
+  "pl": "Dodaj trzy truskawki!"
+ },
+ "ck_add_strawberry_4": {
+  "en": "Add four strawberries!",
+  "pl": "Dodaj cztery truskawki!"
+ },
+ "ck_add_orange_1": {
+  "en": "Add the orange!",
+  "pl": "Dodaj pomarańczę!"
+ },
+ "ck_add_grapes_1": {
+  "en": "Add the grapes!",
+  "pl": "Dodaj winogrona!"
+ },
+ "ck_add_kiwi_1": {
+  "en": "Add the kiwi!",
+  "pl": "Dodaj kiwi!"
+ },
+ "ck_add_pear_2": {
+  "en": "Add two pears!",
+  "pl": "Dodaj dwie gruszki!"
+ },
+ "ck_add_beetroot_2": {
+  "en": "Add two beetroots!",
+  "pl": "Dodaj dwa buraki!"
+ },
+ "ck_add_chocolate_1": {
+  "en": "Add the chocolate!",
+  "pl": "Dodaj czekoladę!"
+ },
+ "ck_d_sandwich": {
+  "en": "A sandwich!",
+  "pl": "Kanapka!"
+ },
+ "ck_made_sandwich": {
+  "en": "You made a sandwich!",
+  "pl": "Zrobiłaś kanapkę!"
+ },
+ "ck_d_fruit-salad": {
+  "en": "Fruit salad!",
+  "pl": "Sałatka owocowa!"
+ },
+ "ck_made_fruit-salad": {
+  "en": "You made a fruit salad!",
+  "pl": "Zrobiłaś sałatkę owocową!"
+ },
+ "ck_d_pancakes": {
+  "en": "Pancakes!",
+  "pl": "Naleśniki!"
+ },
+ "ck_made_pancakes": {
+  "en": "You made pancakes!",
+  "pl": "Zrobiłaś naleśniki!"
+ },
+ "ck_d_pizza": {
+  "en": "Pizza!",
+  "pl": "Pizza!"
+ },
+ "ck_made_pizza": {
+  "en": "You made a pizza!",
+  "pl": "Zrobiłaś pizzę!"
+ },
+ "ck_d_soup": {
+  "en": "Beetroot soup!",
+  "pl": "Barszcz!"
+ },
+ "ck_made_soup": {
+  "en": "You made beetroot soup!",
+  "pl": "Zrobiłaś barszcz!"
+ },
+ "ck_d_cake": {
+  "en": "Chocolate cake!",
+  "pl": "Ciasto czekoladowe!"
+ },
+ "ck_made_cake": {
+  "en": "You made a cake!",
+  "pl": "Zrobiłaś ciasto!"
+ },
+ "ck_d_pierogi": {
+  "en": "Pierogi!",
+  "pl": "Pierogi!"
+ },
+ "ck_made_pierogi": {
+  "en": "You made pierogi!",
+  "pl": "Zrobiłaś pierogi!"
+ },
+ "sw_title": {
+  "en": "Swimming!",
+  "pl": "Pływamy!"
+ },
+ "sw_choose": {
+  "en": "What shall we do in the pool?",
+  "pl": "Co robimy na basenie?"
+ },
+ "sw_jump": {
+  "en": "Jump!",
+  "pl": "Hop!"
+ },
+ "sw_splash": {
+  "en": "What a splash!",
+  "pl": "Ale plusk!"
+ },
+ "sw_longer": {
+  "en": "Hold it a little longer!",
+  "pl": "Przytrzymaj troszkę dłużej!"
+ },
+ "sw_flag": {
+  "en": "You reached the flag!",
+  "pl": "Jesteś przy chorągiewce!"
+ },
+ "sw_shh": {
+  "en": "Shh… nice and calm!",
+  "pl": "Ciii… spokojnie!"
+ },
+ "sw_got": {
+  "en": "You got it!",
+  "pl": "Masz je!"
+ },
+ "sw_m_5": {
+  "en": "Five metres!",
+  "pl": "Pięć metrów!"
+ },
+ "sw_m_10": {
+  "en": "Ten metres!",
+  "pl": "Dziesięć metrów!"
+ },
+ "sw_m_25": {
+  "en": "Twenty-five metres!",
+  "pl": "Dwadzieścia pięć metrów!"
+ },
+ "sw_n_jump": {
+  "en": "Jump in!",
+  "pl": "Skok do wody!"
+ },
+ "sw_go_jump": {
+  "en": "Tap and count, then jump!",
+  "pl": "Dotykaj i licz, a potem hop!"
+ },
+ "sw_b_jump": {
+  "en": "Your splash badge!",
+  "pl": "Odznaka za wielki plusk!"
+ },
+ "sw_n_bubbles": {
+  "en": "Blow bubbles!",
+  "pl": "Puszczamy bąbelki!"
+ },
+ "sw_go_bubbles": {
+  "en": "Press, hold, and let go!",
+  "pl": "Naciśnij, przytrzymaj i puść!"
+ },
+ "sw_b_bubbles": {
+  "en": "Your bubble badge!",
+  "pl": "Odznaka za bąbelki!"
+ },
+ "sw_n_kick": {
+  "en": "Kick to the flag!",
+  "pl": "Płyniemy do chorągiewki!"
+ },
+ "sw_go_kick": {
+  "en": "Tap, tap, tap! Kick your legs!",
+  "pl": "Dotykaj szybko! Machaj nogami!"
+ },
+ "sw_b_kick": {
+  "en": "Your swimming badge!",
+  "pl": "Odznaka za pływanie!"
+ },
+ "sw_n_star": {
+  "en": "Float like a starfish!",
+  "pl": "Leżymy jak rozgwiazda!"
+ },
+ "sw_go_star": {
+  "en": "Shh! Hold your finger still!",
+  "pl": "Ciii! Przytrzymaj palec!"
+ },
+ "sw_b_star": {
+  "en": "Your starfish badge!",
+  "pl": "Odznaka rozgwiazdy!"
+ },
+ "sw_n_ring": {
+  "en": "Dive for the ring!",
+  "pl": "Nurkujemy po kółko!"
+ },
+ "sw_go_ring": {
+  "en": "Look under the water!",
+  "pl": "Zobacz, co jest pod wodą!"
+ },
+ "sw_b_ring": {
+  "en": "Your diving badge!",
+  "pl": "Odznaka nurka!"
+ },
+ "sw_ring_red": {
+  "en": "Get the red ring!",
+  "pl": "Złap czerwone kółko!"
+ },
+ "sw_ring_yellow": {
+  "en": "Get the yellow ring!",
+  "pl": "Złap żółte kółko!"
+ },
+ "sw_ring_blue": {
+  "en": "Get the blue ring!",
+  "pl": "Złap niebieskie kółko!"
+ },
+ "sw_ring_green": {
+  "en": "Get the green ring!",
+  "pl": "Złap zielone kółko!"
  }
 }

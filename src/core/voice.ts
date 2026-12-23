@@ -53,6 +53,15 @@ export async function preload(keys: string[], onProgress?: (p: number) => void):
   clearTimeout(t); if (shown) $('busy').hidden = true;
 }
 
+/** The rest of a screen's clips, a few at a time behind the screen that is already showing. A line she asks for goes first, whatever is waiting here. */
+let warming = 0;
+export async function warm(keys: string[], within: number): Promise<void> {
+  if (hooks.preload) return hooks.preload(keys);
+  const my = ++warming, ids = langs().flatMap(l => keys.map(k => `${l}:${k}`)); let at = 0;
+  const line = async () => { while (at < ids.length && my === warming) await decode(ids[at++]); };
+  await Promise.race([Promise.all(Array.from({ length: 6 }, line)), new Promise(r => setTimeout(r, within))]);
+}
+
 let voiceGen = 0, sources: AudioBufferSourceNode[] = [], hlTimers: number[] = [];
 let resolveCurrent: ((v: boolean) => void) | null = null;
 export const isSpeaking = () => !!resolveCurrent;

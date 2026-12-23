@@ -6,12 +6,13 @@ import { hooks } from './hooks';
 import { isQuiet, isRejected } from './input';
 
 export interface Camera { fly: (x: number, y: number, s: number, seconds?: number) => Promise<void>; zoom: (by: number) => void; at: () => { x: number; y: number; s: number }; min: () => number; stop: () => void }
-export function camera(view: HTMLElement, world: HTMLElement, W: number, H: number, onTap: (x: number, y: number) => void): Camera {
+export function camera(view: HTMLElement, world: HTMLElement, W: number, H: number, onTap: (x: number, y: number) => void, more: { max?: number; moved?: () => void } = {}): Camera {
   const cam = { s: 1, x: 0, y: 0 }; let vw = 1, vh = 1, min = 0.1, max = 3, sharp = 0, glide: gsap.core.Tween | null = null;
-  const measure = () => { const r = view.getBoundingClientRect(); vw = r.width || 1; vh = r.height || 1; min = Math.max(vw / W, vh / H); max = Math.max(2, min * 2.6); };
+  // the laid-out size, not the size on the glass: a screen is still growing into place when its game starts
+  const measure = () => { vw = view.clientWidth || 1; vh = view.clientHeight || 1; min = Math.max(vw / W, vh / H); max = Math.max(more.max || 2, min * 2.6); };
   const apply = () => {
     cam.s = Math.min(max, Math.max(min, cam.s)); cam.x = Math.min(0, Math.max(vw - W * cam.s, cam.x)); cam.y = Math.min(0, Math.max(vh - H * cam.s, cam.y));
-    world.style.transform = `translate(${cam.x}px,${cam.y}px) scale(${cam.s})`; world.style.willChange = 'transform'; clearTimeout(sharp); sharp = window.setTimeout(() => { world.style.willChange = 'auto'; }, 200);
+    world.style.transform = `translate(${cam.x}px,${cam.y}px) scale(${cam.s})`; world.style.willChange = 'transform'; clearTimeout(sharp); sharp = window.setTimeout(() => { world.style.willChange = 'auto'; }, 200); more.moved?.();
   };
   const halt = () => { glide?.kill(); glide = null; };
   const fly = (x: number, y: number, s: number, seconds = 0.9) => {

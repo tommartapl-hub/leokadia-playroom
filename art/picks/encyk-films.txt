@@ -1,0 +1,17 @@
+# Films for Encykleokadia:  id | number in the search | start second | seconds | folder (f1 unless said)
+# Looked at from end to end on 23 Dec 2026. Left out: lightning (a full white flash), whales (too far off), flamingos (small, upright).
+pl-stork | 6 | 1 | 16
+en-hedgehog | 2 | 5 | 12
+en-robin | 1 | 6 | 12
+ie-moher | 1 | 35 | 9
+de-woodpecker | 1 | 165 | 12
+it-etna | 1 | 208 | 14
+ke-elephant | 1 | 27 | 14
+ke-giraffe | 2 | 17 | 8
+in-peacock | 1 | 1 | 14
+jp-crane | 1 | 0 | 12
+jp-taiko | 1 | 6 | 11
+au-kangaroo | 1 | 0 | 12
+mx-monarch | 2 | 121 | 14
+sp-station | 1 | 114 | 6
+oc-jelly | 2 | 186 | 11

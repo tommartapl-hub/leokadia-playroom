@@ -65,18 +65,28 @@ for (const [w, h] of VIEWS) {
   if (found1 !== found0) fail(`${w}x${h}: a drag counted as a tap`);
 
   // Close-ups: fly the camera to a spot at a comfortable zoom (as a child would after pinching in).
-  for (const [wx, wy, name] of [[1350, 900, 'market'], [560, 660, 'fountain'], [400, 1560, 'band'], [2280, 990, 'leokadia'], [1810, 1420, 'carousel'], [1360, 560, 'hall']] as [number, number, string][]) {
+  for (const [wx, wy, name] of [[820, 2130, 'leokadia'], [2700, 1900, 'park'], [1500, 1450, 'middle']] as [number, number, string][]) {
     await p.evaluate(([x, y]) => (window as any).__findFly(x, y, 1.1), [wx, wy]);
-    await p.waitForTimeout(300);
+    await p.waitForTimeout(600);
+    const sharp = await p.evaluate(() => (window as any).__findSharp());
+    if (!sharp || Math.abs(sharp.x + sharp.w / 2 - wx) > sharp.w / 2 || sharp.k < 1.05) fail(`${w}x${h}: ${name} was not drawn sharp (${JSON.stringify(sharp)})`);
     await p.screenshot({ path: join(SHOTS, `find-zoom-${name}-${w}x${h}.png`) });
   }
-  await p.evaluate(() => (window as any).__findFly(1300, 900, 0.01));
+  // Somebody in the crowd does something funny when tapped, and it stops again by itself.
+  const crowd = await p.evaluate(() => { const c = (window as any).__findThings().filter((t: any) => t.k === 'crowd'); return { n: c.length, one: c[Math.floor(c.length / 2)] }; });
+  if (crowd.n < 200) fail(`${w}x${h}: only ${crowd.n} in the crowd`);
+  await p.evaluate(t => (window as any).__findFly(t.x, t.y, 1.1), crowd.one); await p.waitForTimeout(500);
+  const foundB = await p.evaluate(() => { const r = document.querySelector('.fl-view')!.getBoundingClientRect(), v = document.querySelector('.fl-view')!, o = { bubbles: true, pointerId: 5, isPrimary: true, pointerType: 'touch', clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 } as PointerEventInit; v.dispatchEvent(new PointerEvent('pointerdown', o)); v.dispatchEvent(new PointerEvent('pointerup', o)); return (window as any).__findMoving(); });
+  if (!foundB) fail(`${w}x${h}: nobody moved when tapped`);
+  await p.evaluate(() => (window as any).__findFly(1800, 1250, 0.01));
   await p.waitForTimeout(200);
   await p.screenshot({ path: join(SHOTS, `find-out-${w}x${h}.png`) });
   // Tap every item where it is drawn (zoomed out, so this also checks the minimum tap size), then Leokadia.
   const things = await p.evaluate(() => (window as any).__findThings());
   for (const t of things.filter((t: any) => t.k.startsWith('item:') || t.k === 'leokadia')) {
-    const ok = await p.evaluate((t: any) => {
+    const ok = await p.evaluate(async (t: any) => {
+      const at = () => { const m = /translate\(([-\d.e+]+)px, ?([-\d.e+]+)px\) scale\(([-\d.e+]+)\)/.exec((document.querySelector('.fl-world') as HTMLElement).style.transform)!; return +m[1] + t.x * +m[3]; };
+      if (at() < 20 || at() > innerWidth - 20) { await (window as any).__findFly(t.x, t.y, 0.01); }   // off the side of an upright screen: move there first
       const v = document.querySelector('.fl-view') as HTMLElement, r = v.getBoundingClientRect();
       const world = document.querySelector('.fl-world') as HTMLElement;
       const m = /translate\(([-\d.e+]+)px, ?([-\d.e+]+)px\) scale\(([-\d.e+]+)\)/.exec(world.style.transform)!;

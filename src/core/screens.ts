@@ -2,7 +2,8 @@
    Screens and the shared activity scaffold.
    Every activity gets the same four rows: header (home · prompt · repeat) / progress / play area / footer.
    Navigation bumps a token so anything still waiting from the old screen quietly stops.
-   A screen is shown only once its voice clips (and any data it needs) are ready.
+   A screen is shown once its picture, its own name and any data it needs are ready: the rest of its voice clips get a
+   quarter of a second's head start and then load behind it, so a big game opens as quickly as a small one.
    ====================================================================== */
 import { $, el, esc, sleep } from './dom';
 import { art, img } from './art';
@@ -12,7 +13,7 @@ import { onHold, onTap } from './input';
 import { burst, shower } from './fx';
 import { sfx } from './sfx';
 import { S, T, save, wordsHTML } from './settings';
-import { hush, preload, say, setScreenNamer } from './voice';
+import { hush, preload, say, setScreenNamer, warm } from './voice';
 import { PRAISE, STICKERS } from '../content/content';
 
 /* Activities keep their own round state on the object, so the shape is open-ended. */
@@ -122,8 +123,8 @@ export async function go(id: string): Promise<void> {
   // Get everything ready while the old screen is still showing (but no longer playable).
   document.body.classList.add('switching');
   try {
-    const keys = a ? [a.key, ...COMMON, ...(a.keys ? a.keys() : [])] : screens[id] && screens[id].keys ? screens[id].keys!() : [];
-    await Promise.all([keys.length ? preload([...new Set(keys)]) : null, a && a.prepare ? a.prepare() : null, screens[id]?.prepare?.(), prepareLook(id)]);
+    const keys = a ? [a.key, ...(a.keys ? a.keys() : []), ...COMMON] : screens[id] && screens[id].keys ? screens[id].keys!() : [];
+    await Promise.all([keys.length ? preload(keys.slice(0, 1)) : null, keys.length ? warm([...new Set(keys)], 250) : null, a && a.prepare ? a.prepare() : null, screens[id]?.prepare?.(), prepareLook(id)]);
   } finally { if (alive(tok)) document.body.classList.remove('switching'); }
   if (!alive(tok)) return;
   current = id; currentAct = a; showLook(id);
