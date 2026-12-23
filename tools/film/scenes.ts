@@ -15,15 +15,15 @@ const thing = (f: Film, k: string) => f.p.evaluate(k => (window as any).__findTh
 
 /** From the world map to Egypt, and on to the pyramids. */
 async function egypt(f: Film) {
-  await f.run(1.7); await f.until(silent, 8);
-  await f.tap('.ekland[data-land="eg"]', 0.7); f.hide(); await f.until(`__app.ACTS.encyk.test.page==='country'`, 9); await f.run(1.0); await f.until(silent, 6);
-  await f.tap('.ekcard[data-tile="places"]', 0.6); f.hide(); await f.run(0.6); await f.until(silent, 9); await f.run(0.3);
+  await f.run(1.7); await f.until(silent, 16);
+  await f.tap('.ekland[data-land="eg"]', 0.7); f.hide(); await f.until(`__app.ACTS.encyk.test.page==='country'`, 9); await f.run(1.0); await f.until(silent, 16);
+  await f.tap('.ekcard[data-tile="places"]', 0.6); f.hide(); await f.run(0.6); await f.until(silent, 16); await f.run(0.3);
 }
 
 const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> }> = {
   intro: { saved: { introDay: '' }, play: async f => {
     await f.skip(1); await f.roll(); await f.run(0.5); await f.tap('#goBtn', 0.7); f.hide();
-    await f.until(`__app.current==='home'&&!document.querySelector('.intro')&&__app.isSpeaking()`, 12); await f.until(silent, 6); await f.run(0.25);
+    await f.until(`__app.current==='home'&&!document.querySelector('.intro')&&__app.isSpeaking()`, 12); await f.until(silent, 16); await f.run(0.25);
     await f.tap('[data-game="encyk"]', 0.6); f.hide(); await f.until(`__app.current==='encyk'`, 5); await egypt(f);
   } },
   find: { play: async f => {
@@ -31,40 +31,40 @@ const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> 
     await f.tap('.fl-page', 0.6); f.hide(); await f.until(`__app.current==='findscene'&&!!window.__findSharp&&!!window.__findSharp()&&window.__findSharp().w<3300`, 10); await f.run(0.5);
     for (const [k, s] of [['item:dragon', 1.4], ['leokadia', 1.7]] as const) {
       const t = await thing(f, k); await glide(f, t.x, t.y - 20, s, k === 'leokadia' ? 1.6 : 1.15);
-      await f.tap([960, 540 + 20 * s], 0.45); f.hide(); await f.run(0.3); await f.until(silent, 6); await f.run(k === 'leokadia' ? 1.1 : 0.15);
+      await f.tap([960, 540 + 20 * s], 0.45); f.hide(); await f.run(0.3); await f.until(silent, 16); await f.run(k === 'leokadia' ? 1.1 : 0.15);
     }
   } },
   animals: { play: async f => {
     await go(f, 'encyk'); await f.until(`__app.current==='encyk'`, 20); await f.skip(2.5); await f.tap('.ekland[data-land="eg"]', 0.1); await f.until(`__app.ACTS.encyk.test.page==='country'`, 9); await f.skip(3); await f.tap('.ekcard[data-tile="animals"]', 0.1); await f.run(0.5);
-    await f.until(silent, 9); await f.tap('.eknext', 0.3); f.hide(); await f.roll();      // the camel comes first, then the fox
-    await f.run(0.8); await f.until(silent, 9); await f.run(0.3);
+    await f.until(silent, 16); await f.tap('.eknext', 0.3); f.hide(); await f.roll();      // the camel comes first, then the fox
+    await f.run(0.8); await f.until(silent, 16); await f.run(0.3);
     if (!await f.p.evaluate(`__app.ACTS.encyk.test.item==='eg-fennec'`)) throw new Error('that is not the fox');
   } },
   space: { saved: { space: { stamps: ['sun', 'mercury', 'venus'], stars: [], trips: 0 } }, play: async f => {
-    await go(f, 'space'); await f.until(`__app.current==='space'`, 20); await f.skip(0.4); await f.until(silent, 8); await f.skip(0.4); await f.roll(); await f.run(0.2);
-    for (let i = 0; i < 3; i++) { await f.tap('.sprocket.up', i ? 0.12 : 0.5); await f.run(0.42); } f.hide();
-    await f.until(`__app.ACTS.space.test.game==='map'`, 9); await f.run(0.8); await f.until(silent, 6);
+    await go(f, 'space'); await f.until(`__app.current==='space'`, 20); await f.skip(0.4); await f.until(silent, 16); await f.skip(0.4); await f.roll(); await f.run(0.2);
+    for (let i = 0; i < 3; i++) { await f.tap('.sprocket.up', i ? 0.12 : 0.5); if (i < 2) { await f.run(0.3); await f.until(silent, 16); } } f.hide();
+    await f.until(`__app.ACTS.space.test.game==='map'`, 9); await f.run(0.8); await f.until(silent, 16);
     await f.p.evaluate(() => { (window as any).__app.S.space.stamps.push('moon'); });      // no stamp this time: straight to the fun
-    await f.tap('.spball[data-stop="moon"]', 0.5); f.hide(); await f.until(`__app.ACTS.space.test.game==='stop'`, 9); await f.run(1.2); await f.until(silent, 8);
+    await f.tap('.spball[data-stop="moon"]', 0.5); f.hide(); await f.until(`__app.ACTS.space.test.game==='stop'`, 9); await f.until(`__said.includes('sp_f_moon')`, 9); await f.run(0.3); await f.until(silent, 14);
     await f.tap('.spleo', 0.45); f.hide(); await f.run(1.75); await f.tap('.spalien', 0.45); await f.run(0.75);
   } },
   football: { play: async f => {
-    await go(f, 'football'); await f.until(`__app.current==='football'`, 15); await f.until(`__app.ACTS.football.test&&__app.ACTS.football.test.phase==='ready'`, 12); await f.skip(0.6); await f.until(silent, 8); await f.roll(); await f.run(0.2);
+    await go(f, 'football'); await f.until(`__app.current==='football'`, 15); await f.until(`__app.ACTS.football.test&&__app.ACTS.football.test.phase==='ready'`, 12); await f.skip(0.6); await f.until(silent, 16); await f.roll(); await f.run(0.2);
     for (const u of [0.45, -0.5]) {
       await f.until(`__app.ACTS.football.test.phase==='ready'`, 9);
       const at = await f.p.evaluate(u => { const t = (window as any).__app.ACTS.football.test, r = document.querySelector('.pitch')!.getBoundingClientRect(), [x, y] = t.place({ u, v: 0.55 }); return [r.left + x, r.top + y] as [number, number]; }, u);
       await f.tap(at, 0.45); f.hide(); await f.run(1.9);
     }
-    await f.until(silent, 5);
+    await f.until(silent, 16);
   } },
   cook: { play: async f => {
-    await go(f, 'cook'); await f.until(`__app.current==='cook'`, 15); await f.skip(0.6); await f.p.evaluate(() => { document.querySelector<HTMLElement>('[data-dish="sandwich"]')!.id = 'pickdish'; }); await f.until(silent, 8);
+    await go(f, 'cook'); await f.until(`__app.current==='cook'`, 15); await f.skip(0.6); await f.p.evaluate(() => { document.querySelector<HTMLElement>('[data-dish="sandwich"]')!.id = 'pickdish'; }); await f.until(silent, 16);
     await f.tap('#pickdish', 0.45); await f.until(`__app.ACTS.cook.test.recipe==='sandwich'&&!!__app.ACTS.cook.test.want`, 9); await f.run(0.9);
-    for (const [n, food] of ['ham', 'grated-cheese', 'cucumber', 'lettuce'].entries()) { await f.until(`__app.ACTS.cook.test.want==='${food}'`, 6); if (n === 2) { await f.until(silent, 6); await f.roll(); await f.run(0.1); } else if (n) await f.run(0.15); await f.drag(`.kfood[data-food="${food}"]`, '.kpot', 0.5); await f.run(0.55); }
-    f.hide(); await f.until(`__app.ACTS.cook.test.step==='show'`, 9); await f.run(1.0); await f.until(silent, 6);
+    for (const [n, food] of ['ham', 'grated-cheese', 'cucumber', 'lettuce'].entries()) { await f.until(`__app.ACTS.cook.test.want==='${food}'`, 6); if (n === 2) { await f.until(silent, 16); await f.roll(); await f.run(0.1); } else if (n) await f.run(0.15); await f.drag(`.kfood[data-food="${food}"]`, '.kpot', 0.5); await f.run(0.55); }
+    f.hide(); await f.until(`__app.ACTS.cook.test.step==='show'`, 9); await f.run(1.0); await f.until(silent, 16);
   } },
   egg: { saved: { eggs: { waiting: 1, opened: 0, toys: [] } }, play: async f => {
-    await go(f, 'egg'); await f.until(`__app.current==='egg'`, 15); await f.skip(0.7); await f.until(silent, 8); await f.roll(); await f.run(0.15);
+    await go(f, 'egg'); await f.until(`__app.current==='egg'`, 15); await f.skip(0.7); await f.until(silent, 16); await f.roll(); await f.run(0.15);
     for (let i = 0; i < 4; i++) { await f.tap('.eggbtn', i ? 0.08 : 0.4); await f.run(0.16); } await f.run(0.3);
     for (let i = 0; i < 3; i++) { await f.tap('.eggbtn', 0.08); await f.run(0.3); } await f.run(0.9);
     for (let i = 0; i < 2; i++) { await f.tap('.eggbtn', 0.08); await f.run(0.35); } await f.run(0.75);
@@ -72,7 +72,7 @@ const SCENES: Record<string, { saved?: object; play: (f: Film) => Promise<void> 
       const s = await f.p.evaluate(i => { const e = document.querySelectorAll<HTMLElement>('.toypiece')[i], at = [[50, 25], [22, 75], [78, 75]][i], n = document.querySelector('.toynest')!.getBoundingClientRect(), q = new DOMPoint((at[0] / 100 - 0.5) * n.width, (at[1] / 100 - 0.5) * n.height).matrixTransform(new DOMMatrix(getComputedStyle(e).transform)); return [n.left + n.width / 2 + q.x, n.top + n.height / 2 + q.y] as [number, number]; }, i);
       await f.tap(s, 0.35); await f.run(0.3);
     }
-    f.hide(); await f.until(`__app.ACTS.egg.test.step==='done'`, 5); await f.run(1.2); await f.until(silent, 8);
+    f.hide(); await f.until(`__app.ACTS.egg.test.step==='done'`, 5); await f.run(1.2); await f.until(silent, 16);
   } },
   end: { play: async f => {
     await f.p.evaluate(() => {

@@ -9,7 +9,7 @@ import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, prompt, type Act } from '../../core/screens';
 import { S, label, save } from '../../core/settings';
 import { sfx } from '../../core/sfx';
-import { say } from '../../core/voice';
+import { isSpeaking, say } from '../../core/voice';
 import { earnEgg, eggsReady, openEgg } from '../eggs/basket';
 
 const P = (n: string) => pic('space/' + n);
@@ -124,7 +124,7 @@ async function visit(a: Act, tok: number, s: Stop) {
   a.at = s.id; const fresh = !S.space.stamps.includes(s.id), g = a.test?.goal === s.id;
   const { root } = scene(a, 'stop s-' + s.id + (s.ground ? ' solid' : ''), s.ground || 'sky', s.ground ? '' : `<button class="spground"><img alt="" src="${P(s.id)}"></button>`);
   a.test = { game: 'stop', stop: s.id, ready: false };
-  sfx.whoosh(); prompt(a, 'sp_n_' + s.id);
+  sfx.whoosh(); const named = prompt(a, 'sp_n_' + s.id);
   const ground = root.querySelector('.spground'); if (ground) onTap(ground, () => { sfx.boing(); say('sp_n_' + s.id); });
 
   const pal = el('button', 'spfunny t-' + s.trick, `<img alt="" src="${P(s.funny)}">`); pal.setAttribute('aria-label', 'Something funny');
@@ -151,7 +151,8 @@ async function visit(a: Act, tok: number, s: Stop) {
   root.appendChild(ship); a.repeat = () => say(['sp_n_' + s.id, 'sp_f_' + s.id], { hl: a.pill });
 
   a.test.ready = true; const here = root;
-  await sleep(500); if (!alive(tok) || !here.isConnected) return;
+  await Promise.all([named, sleep(500)]); while (isSpeaking()) await sleep(120);      // the name is finished before the fact begins
+  await sleep(250); if (!alive(tok) || !here.isConnected) return;
   const heard = await say(['sp_f_' + s.id], { hl: a.pill }); if (!alive(tok) || !here.isConnected) return;
   if (g) sfx.chime();
   if (fresh) {

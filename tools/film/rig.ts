@@ -7,6 +7,8 @@ import { join } from 'node:path';
 import type { CDPSession, Page } from 'playwright';
 import { ROOT, launch, serve } from '../../tests/lib.ts';
 
+/** BOTH=1 films with English first and Polish after it. */
+export const BOTH = process.env.BOTH === '1';
 export const FPS = +(process.env.FPS || 30), TICKS = 60 / FPS;
 
 /** Runs in the page before the app does. */
@@ -58,7 +60,7 @@ export async function film(name: string, out: string, ffmpeg: string, port: numb
   const W = 1920, H = 1080, { url, server } = await serve(port), b = await launch();
   const ctx = await b.newContext({ viewport: { width: W, height: H }, hasTouch: true, serviceWorkers: 'block' }), p = await ctx.newPage(), missing: string[] = [], errs: string[] = [];
   p.on('pageerror', e => errs.push(e.message)); p.on('response', r => { if (r.status() >= 400) missing.push(r.url().replace(url, '')); });
-  await p.addInitScript(s => localStorage.setItem('leokadia', JSON.stringify(s)), { mode: 'en', first: 'en', v: 2, limit: '0', introDay: new Date().toDateString(), ...opts.saved });
+  await p.addInitScript(s => localStorage.setItem('leokadia', JSON.stringify(s)), { mode: BOTH ? 'both' : 'en', first: 'en', v: 2, limit: '0', introDay: new Date().toDateString(), ...opts.saved });
   await p.route('**/film-art/**', r => r.fulfill({ path: join(ROOT, 'src/art/painted', decodeURIComponent(r.request().url().split('/film-art/')[1])) }));
   await p.addInitScript(clock); await p.goto(url); await p.evaluate(FINGER); await p.addStyleTag({ content: '#loadNote{visibility:hidden}' });
   const cdp: CDPSession = await ctx.newCDPSession(p); let enc: ChildProcess | null = null, t0 = 0, frames = 0, fx = W * 0.8, fy = H + 120, press = 0, show = 0, want = 0, real = Date.now();
@@ -80,7 +82,7 @@ export async function film(name: string, out: string, ffmpeg: string, port: numb
   try {
     for (let i = 0; i < 400 && !await p.evaluate(() => document.body.classList.contains('ready') && !!(window as any).__app); i++) await tick(3);
     await F.skip(1); await p.evaluate(() => { const w = window as any; w.__said = []; w.__app.hooks.onSay = (_: string, k: string[]) => { w.__said.push(...k); }; }); await scene(F);
-    const dumb = (await p.evaluate(() => [...new Set((window as any).__said as string[])])).filter(k => !existsSync(join(ROOT, 'dist/audio/tom-en/en', k + '.m4a')));
+    const dumb = (await p.evaluate(() => [...new Set((window as any).__said as string[])])).flatMap(k => [['tom-en/en', ''], ...(BOTH ? [['marta-pl/pl', ' (Polish)']] : [])].filter(([d]) => !existsSync(join(ROOT, 'dist/audio', d, k + '.m4a'))).map(([, n]) => k + n));
     console.log(dumb.length ? `${name}: NO VOICE FOR ${dumb.join(', ')}` : `${name}: every spoken line has a voice`);
     if (enc) {
       const t1 = await p.evaluate(() => (window as any).__now()), wav = Buffer.from(await p.evaluate(() => (window as any).__sound()), 'base64').subarray(Math.round(t0 * 48) * 4, Math.round(t1 * 48) * 4), h = Buffer.alloc(44);
