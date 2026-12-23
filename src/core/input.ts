@@ -19,11 +19,14 @@ const palmSize = () => Math.max(110, 14 * vmin());
 const slop = () => Math.max(14, 3 * vmin());
 const isPalm = (e: PointerEvent) => e.pointerType === 'touch' && Math.max(e.width || 0, e.height || 0) > palmSize();
 const MAX_PRESS_MS = 2500;
+/** When the finger really touched. While a big picture is being drawn, touches wait in a queue: judged by the clock when their turn comes,
+    an old tap would look like a new one. (A browser with an odd clock gets the time now.) */
+const when = (e: Event) => { const n = performance.now(), t = e.timeStamp; return t > 0 && t <= n && n - t < 10000 ? t : n; };
 
 function track() {
   addEventListener('pointerdown', e => {
     // Still drumming during a quiet moment? Keep it quiet until she pauses.
-    if (performance.now() < quietUntil) quietUntil = performance.now() + QUIET_MS;
+    const t = when(e); if (t < quietUntil) quietUntil = Math.max(quietUntil, t + QUIET_MS);
     active.set(e.pointerId, { palm: isPalm(e) });
     const touches = [...active.keys()].length;
     if (e.pointerType === 'touch' && touches >= 3 && !locked) { locked = true; lockGen++; }
@@ -51,7 +54,7 @@ export function quiet(ms = QUIET_MS) { const n = performance.now(); changedAt = 
     the next page of the same kind (next letter, next animal) does not, so turning pages quickly still works. */
 let lastPage = '';
 export function turned(name: string) { if (name !== lastPage) quiet(); lastPage = name; }
-export const isQuiet = (downAt: number) => { const n = performance.now(); return n < quietUntil || downAt < changedAt; };
+export const isQuiet = (downAt: number, at = performance.now()) => at < quietUntil || downAt < changedAt;
 const OVERLAYS = new Set(['spot', 'cheer', 'sheet']);
 function watchScreens() {
   new MutationObserver(list => {
@@ -70,9 +73,9 @@ export function onTap(el: Element, fn: (e: Event) => void, opts: TapOpts = {}) {
   let down: { id: number; x: number; y: number; t: number; gen: number; far: boolean } | null = null;
   let last = -1e9;
   (el as HTMLElement).dataset.tap = String(debounce);   // marks tappable controls (the touch tests use this)
-  const fire = (e: Event, downAt = performance.now()) => {
-    const now = performance.now();
-    if (isQuiet(downAt)) return;
+  const fire = (e: Event, downAt = when(e)) => {
+    const now = when(e);
+    if (isQuiet(downAt, now)) return;
     if (now - last < debounce) return;
     last = now;
     if (hooks.onTap) hooks.onTap(el);
@@ -81,7 +84,7 @@ export function onTap(el: Element, fn: (e: Event) => void, opts: TapOpts = {}) {
   el.addEventListener('pointerdown', ev => {
     const e = ev as PointerEvent;
     if (isRejected(e) || (!e.isPrimary && e.pointerType !== 'touch')) { down = null; return; }
-    down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), gen: lockGen, far: false };
+    down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: when(e), gen: lockGen, far: false };
   });
   el.addEventListener('pointermove', ev => {
     const e = ev as PointerEvent;
@@ -92,7 +95,7 @@ export function onTap(el: Element, fn: (e: Event) => void, opts: TapOpts = {}) {
     if (!d || e.pointerId !== d.id) return;
     if (d.far || d.gen !== lockGen || locked || isRejected(e)) return;
     if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > slop()) return;
-    if (performance.now() - d.t > MAX_PRESS_MS) return;
+    if (when(e) - d.t > MAX_PRESS_MS) return;
     fire(e, d.t);
   });
   el.addEventListener('pointercancel', () => { down = null; });
