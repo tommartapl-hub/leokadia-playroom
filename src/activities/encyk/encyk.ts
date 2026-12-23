@@ -154,7 +154,7 @@ function country(a: Act, tok: number, id: string, arriving = false) {
   void holdPics('ekland', ['place', 'animal', 'move'].map(k => `encyk/${id}-${k}`));
   a.pill.innerHTML = wordsHTML('ek_l_' + id); a.promptKey = 'ek_l_' + id;
   const inner = el('div', 'ekin'), hero = el('div', 'ekhero', ['place', 'animal', 'move'].filter(k => pic(`encyk/${id}-${k}`)).map(k => `<img class="h-${k}" alt="" src="${pic(`encyk/${id}-${k}`)}">`).join('')), wrap = el('div', 'ekwrap'), grid = el('div', 'ekgrid'); wrap.appendChild(grid); inner.append(hero, wrap); box.appendChild(inner);
-  onTap(hero, () => { sfx.boing(); hero.classList.remove('go'); void hero.offsetWidth; hero.classList.add('go'); say('ek_l_' + id, { hl: a.pill }); });
+  onTap(hero, () => { sfx.boing(); hero.classList.remove('wave'); void hero.offsetWidth; hero.classList.add('wave'); say('ek_l_' + id, { hl: a.pill }); });
   const card = (what: string, src: string, words: string, n: number, open: () => void, flag = false) => {
     const b = el('button', 'ekcard grow' + (S.encyk.seen.includes(`${id}:${what}`) ? ' seen' : ''), `<span class="im${flag ? ' flag' : ''}"><img alt="" src="${src}"></span><span class="nm">${words}</span>`); b.dataset.tile = what; b.style.setProperty('--g', n * 0.05 + 's'); grid.appendChild(b);
     onTap(b, () => { sfx.chime(); const [x, y] = centre(b); burst(x, y, 14); open(); });

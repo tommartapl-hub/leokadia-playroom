@@ -27,7 +27,7 @@ activity({
   launch() {
     const a = this; if (!a.field || a.locked) return;
     const col: Colour = Math.random() < 0.42 ? a.target : rnd(COLOURS);
-    const w = el('div', 'lift'); w.style.left = (3 + Math.random() * 84) + '%'; w.style.setProperty('--t', (7.5 + Math.random() * 4) + 's');
+    const w = el('div', 'floatup'); w.style.left = (3 + Math.random() * 84) + '%'; w.style.setProperty('--t', (7.5 + Math.random() * 4) + 's');
     w.dataset.colour = col.id;
     w.innerHTML = `<div style="transform:scale(${(0.8 + Math.random() * 0.45).toFixed(2)})"><div class="balloon" style="--c:${col.hex}"><i></i></div></div>`;
     // Same release rule as every other control: a touch stays attached to the balloon it started on, even as the balloon rises.

@@ -76,7 +76,7 @@
 /* ---------- Balloons ---------- */
 .swatch{width:6vmin;height:7.4vmin;border-radius:50% 50% 48% 48%/56% 56% 44% 44%;background:radial-gradient(circle at 32% 28%,#ffffffcc 0 8%,transparent 22%),var(--c);box-shadow:inset -1vmin -1.4vmin 2vmin rgba(0,0,0,.2);flex:none}
 .skyfield{position:fixed;inset:0;z-index:3;overflow:hidden}
-.lift{position:absolute;bottom:-36vmin;animation:rise var(--t) linear forwards}
+.floatup{position:absolute;bottom:-36vmin;animation:rise var(--t) linear forwards}
 @keyframes rise{to{transform:translateY(calc(-100vh - 50vmin))}}
 .balloon{position:relative;width:17vmin;height:21vmin;border-radius:50% 50% 48% 48%/56% 56% 44% 44%;background:radial-gradient(circle at 32% 26%,#ffffffd9 0 6%,#ffffff40 7% 15%,transparent 22%),var(--c);box-shadow:inset -2vmin -3vmin 4vmin rgba(0,0,0,.2);animation:sway 2.6s ease-in-out infinite alternate}
 .balloon::after{content:"";position:absolute;bottom:-1.4vmin;left:50%;transform:translateX(-50%);border:1.4vmin solid transparent;border-bottom:1.8vmin solid var(--c);border-top:0}

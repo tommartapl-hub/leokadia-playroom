@@ -49,7 +49,7 @@ function launch(a: Act, tok: number) {
     const said = n--; a.test.left = n; num.textContent = String(said); num.classList.remove('pop'); void num.offsetWidth; num.classList.add('pop');
     sfx.step(said + 4); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake');
     const ok = await say('n' + said); if (n > 0 || busy || !alive(tok) || (!ok && n > 0)) return;
-    busy = true; num.textContent = ''; b.classList.add('go'); sfx.rocket(); await Promise.all([say('sp_off'), sleep(1500)]); if (!alive(tok)) return;
+    busy = true; num.textContent = ''; b.classList.add('blast'); sfx.rocket(); await Promise.all([say('sp_off'), sleep(1500)]); if (!alive(tok)) return;
     S.space.trips++; save(); fly(a, tok);
   });
   prompt(a, 'sp_count');

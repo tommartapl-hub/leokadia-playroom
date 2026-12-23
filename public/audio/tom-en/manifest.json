@@ -391,7 +391,7 @@
    "text": "Find one!",
    "sig": "ce32d83f108c3be0",
    "engine": "chatterbox",
-   "seconds": 1.0,
+   "seconds": 1,
    "take": 0,
    "checked": true,
    "tempo": 1.46
@@ -2839,7 +2839,7 @@
    "text": "Tap the chocolate!",
    "sig": "3dd526717997c502",
    "engine": "chatterbox",
-   "seconds": 1.19,
+   "seconds": 1.54,
    "take": 0,
    "checked": true,
    "tempo": 1.15
@@ -2866,7 +2866,7 @@
    "text": "A new toy!",
    "sig": "ea4c4209b7eaadd0",
    "engine": "chatterbox",
-   "seconds": 0.96,
+   "seconds": 1.04,
    "take": 0,
    "checked": true,
    "tempo": 1.15
@@ -3851,6 +3851,150 @@
    "take": 0,
    "checked": true,
    "tempo": 1.53
+  },
+  "sp_count": {
+   "text": "Tap the rocket and count down!",
+   "sig": "c11bfeb424eb548c",
+   "engine": "chatterbox",
+   "seconds": 1.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sp_off": {
+   "text": "Blast off!",
+   "sig": "832ebcd7778831f6",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sp_n_moon": {
+   "text": "The Moon!",
+   "sig": "f2c1ab2517cfa4a6",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "sp_go_moon": {
+   "text": "Fly to the Moon!",
+   "sig": "2f0d49c314eb923f",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "sp_f_moon": {
+   "text": "On the Moon you can jump very high!",
+   "sig": "6e1e357d962f81bc",
+   "engine": "chatterbox",
+   "seconds": 2.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "ek_map": {
+   "text": "Where shall we go?",
+   "sig": "5769af2397d7fca5",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "ek_stamp": {
+   "text": "A new stamp in your passport!",
+   "sig": "c6503174732df2a0",
+   "engine": "chatterbox",
+   "seconds": 2.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "ek_l_ke": {
+   "text": "Kenya!",
+   "sig": "ca045eba37c46a60",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_ke_lion": {
+   "text": "Lion!",
+   "sig": "a39874651b66594c",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "ek_l_eg": {
+   "text": "Egypt!",
+   "sig": "6728315d695ab447",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "en_eg_fennec": {
+   "text": "Fennec fox!",
+   "sig": "530d0521998284c5",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "es_eg_fennec": {
+   "text": "The fennec is the smallest fox in the world.",
+   "sig": "fe8252bbfdcc6b06",
+   "engine": "chatterbox",
+   "seconds": 3.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_eg_ibis": {
+   "text": "Hoopoe!",
+   "sig": "d4555c077928180d",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "es_eg_ibis": {
+   "text": "The hoopoe can open its feathers like a crown.",
+   "sig": "055eeb09b0ebf848",
+   "engine": "chatterbox",
+   "seconds": 3.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_eg_pyramids": {
+   "text": "The pyramids of Giza!",
+   "sig": "ea269da5067b2c4e",
+   "engine": "chatterbox",
+   "seconds": 1.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "es_eg_pyramids": {
+   "text": "The pyramids were built for kings called pharaohs.",
+   "sig": "0752709f2dddc688",
+   "engine": "chatterbox",
+   "seconds": 3.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
   }
  },
  "voice": "tom-en",

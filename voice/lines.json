@@ -995,45 +995,585 @@
   "en": "Mushroom basket!",
   "pl": "Koszyk grzybów!"
  },
- "fl_poland_flag": {
-  "en": "White eagle flag!",
-  "pl": "Flaga z orłem!"
+ "fl_poland_flag2": {
+  "en": "Polish flag!",
+  "pl": "Flaga Polski!"
  },
  "fl_p_london": {
   "en": "London!",
   "pl": "Londyn!"
  },
+ "fl_london_bus": {
+  "en": "Red bus!",
+  "pl": "Czerwony autobus!"
+ },
+ "fl_london_phonebox": {
+  "en": "Phone box!",
+  "pl": "Budka telefoniczna!"
+ },
+ "fl_london_teapot": {
+  "en": "Teapot!",
+  "pl": "Czajniczek!"
+ },
+ "fl_london_corgi": {
+  "en": "Corgi!",
+  "pl": "Corgi!"
+ },
+ "fl_london_guard": {
+  "en": "Royal guard!",
+  "pl": "Królewski strażnik!"
+ },
+ "fl_london_umbrella": {
+  "en": "Umbrella!",
+  "pl": "Parasol!"
+ },
+ "fl_london_crown": {
+  "en": "Crown!",
+  "pl": "Korona!"
+ },
+ "fl_london_fishchips": {
+  "en": "Fish and chips!",
+  "pl": "Ryba z frytkami!"
+ },
+ "fl_london_taxi": {
+  "en": "Black taxi!",
+  "pl": "Czarna taksówka!"
+ },
+ "fl_london_postbox": {
+  "en": "Postbox!",
+  "pl": "Skrzynka na listy!"
+ },
+ "fl_london_hat": {
+  "en": "Bowler hat!",
+  "pl": "Melonik!"
+ },
+ "fl_london_scone": {
+  "en": "Scone!",
+  "pl": "Bułeczka z dżemem!"
+ },
+ "fl_london_fox": {
+  "en": "Fox!",
+  "pl": "Lis!"
+ },
+ "fl_london_football": {
+  "en": "Football!",
+  "pl": "Piłka!"
+ },
+ "fl_london_pigeon": {
+  "en": "Pigeon in a tie!",
+  "pl": "Gołąb w krawacie!"
+ },
  "fl_p_egypt": {
   "en": "Ancient Egypt!",
   "pl": "Starożytny Egipt!"
+ },
+ "fl_egypt_mummy": {
+  "en": "Mummy!",
+  "pl": "Mumia!"
+ },
+ "fl_egypt_camel": {
+  "en": "Camel in sunglasses!",
+  "pl": "Wielbłąd w okularach!"
+ },
+ "fl_egypt_sphinx": {
+  "en": "Sphinx!",
+  "pl": "Sfinks!"
+ },
+ "fl_egypt_cat": {
+  "en": "Cat statue!",
+  "pl": "Posąg kota!"
+ },
+ "fl_egypt_scarab": {
+  "en": "Scarab beetle!",
+  "pl": "Skarabeusz!"
+ },
+ "fl_egypt_mask": {
+  "en": "Golden mask!",
+  "pl": "Złota maska!"
+ },
+ "fl_egypt_crocodile": {
+  "en": "Crocodile!",
+  "pl": "Krokodyl!"
+ },
+ "fl_egypt_scroll": {
+  "en": "Papyrus scroll!",
+  "pl": "Zwój papirusu!"
+ },
+ "fl_egypt_boat": {
+  "en": "Boat!",
+  "pl": "Łódka!"
+ },
+ "fl_egypt_palm": {
+  "en": "Palm tree!",
+  "pl": "Palma!"
+ },
+ "fl_egypt_snake": {
+  "en": "Snake in a basket!",
+  "pl": "Wąż w koszyku!"
+ },
+ "fl_egypt_pharaoh": {
+  "en": "Pharaoh!",
+  "pl": "Faraon!"
+ },
+ "fl_egypt_pot": {
+  "en": "Broken pot!",
+  "pl": "Rozbity dzban!"
+ },
+ "fl_egypt_harp": {
+  "en": "Harp!",
+  "pl": "Harfa!"
+ },
+ "fl_egypt_fan": {
+  "en": "Feather fan!",
+  "pl": "Wachlarz z piór!"
  },
  "fl_p_aztecs": {
   "en": "The Aztecs!",
   "pl": "Aztekowie!"
  },
+ "fl_aztecs_headdress": {
+  "en": "Feather headdress!",
+  "pl": "Pióropusz!"
+ },
+ "fl_aztecs_jaguar": {
+  "en": "Jaguar!",
+  "pl": "Jaguar!"
+ },
+ "fl_aztecs_cocoa": {
+  "en": "Cocoa cup!",
+  "pl": "Kubek kakao!"
+ },
+ "fl_aztecs_corn": {
+  "en": "Corn!",
+  "pl": "Kukurydza!"
+ },
+ "fl_aztecs_drum": {
+  "en": "Drum!",
+  "pl": "Bęben!"
+ },
+ "fl_aztecs_parrot": {
+  "en": "Parrot!",
+  "pl": "Papuga!"
+ },
+ "fl_aztecs_sunstone": {
+  "en": "Sun stone!",
+  "pl": "Kamień słońca!"
+ },
+ "fl_aztecs_cactus": {
+  "en": "Cactus!",
+  "pl": "Kaktus!"
+ },
+ "fl_aztecs_canoe": {
+  "en": "Canoe!",
+  "pl": "Czółno!"
+ },
+ "fl_aztecs_turkey": {
+  "en": "Turkey!",
+  "pl": "Indyk!"
+ },
+ "fl_aztecs_chilli": {
+  "en": "Chilli pepper!",
+  "pl": "Papryczka chili!"
+ },
+ "fl_aztecs_whistle": {
+  "en": "Clay whistle!",
+  "pl": "Gliniany gwizdek!"
+ },
+ "fl_aztecs_ball": {
+  "en": "Rubber ball!",
+  "pl": "Gumowa piłka!"
+ },
+ "fl_aztecs_axolotl": {
+  "en": "Axolotl!",
+  "pl": "Aksolotl!"
+ },
+ "fl_aztecs_necklace": {
+  "en": "Jade necklace!",
+  "pl": "Naszyjnik z jadeitu!"
+ },
  "fl_p_moon": {
   "en": "Moon base!",
   "pl": "Baza na Księżycu!"
+ },
+ "fl_moon_rocket": {
+  "en": "Rocket!",
+  "pl": "Rakieta!"
+ },
+ "fl_moon_alien": {
+  "en": "Green alien!",
+  "pl": "Zielony kosmita!"
+ },
+ "fl_moon_buggy": {
+  "en": "Moon buggy!",
+  "pl": "Łazik księżycowy!"
+ },
+ "fl_moon_dog": {
+  "en": "Astronaut dog!",
+  "pl": "Pies astronauta!"
+ },
+ "fl_moon_saucer": {
+  "en": "Flying saucer!",
+  "pl": "Latający spodek!"
+ },
+ "fl_moon_telescope": {
+  "en": "Telescope!",
+  "pl": "Teleskop!"
+ },
+ "fl_moon_robot": {
+  "en": "Robot!",
+  "pl": "Robot!"
+ },
+ "fl_moon_planet": {
+  "en": "Ringed planet!",
+  "pl": "Planeta z pierścieniem!"
+ },
+ "fl_moon_cheese": {
+  "en": "Cheese!",
+  "pl": "Ser!"
+ },
+ "fl_moon_satellite": {
+  "en": "Satellite!",
+  "pl": "Satelita!"
+ },
+ "fl_moon_burger": {
+  "en": "Space burger!",
+  "pl": "Kosmiczny burger!"
+ },
+ "fl_moon_comet": {
+  "en": "Comet!",
+  "pl": "Kometa!"
+ },
+ "fl_moon_sock": {
+  "en": "Floating sock!",
+  "pl": "Latająca skarpetka!"
+ },
+ "fl_moon_jetpack": {
+  "en": "Jetpack!",
+  "pl": "Plecak odrzutowy!"
+ },
+ "fl_moon_flag": {
+  "en": "Moon flag!",
+  "pl": "Księżycowa flaga!"
  },
  "fl_p_safari": {
   "en": "Safari!",
   "pl": "Safari!"
  },
+ "fl_safari_lion": {
+  "en": "Lion!",
+  "pl": "Lew!"
+ },
+ "fl_safari_elephant": {
+  "en": "Elephant!",
+  "pl": "Słoń!"
+ },
+ "fl_safari_giraffe": {
+  "en": "Giraffe!",
+  "pl": "Żyrafa!"
+ },
+ "fl_safari_zebra": {
+  "en": "Zebra!",
+  "pl": "Zebra!"
+ },
+ "fl_safari_hippo": {
+  "en": "Hippo!",
+  "pl": "Hipopotam!"
+ },
+ "fl_safari_rhino": {
+  "en": "Rhino!",
+  "pl": "Nosorożec!"
+ },
+ "fl_safari_meerkat": {
+  "en": "Meerkat!",
+  "pl": "Surykatka!"
+ },
+ "fl_safari_ostrich": {
+  "en": "Ostrich!",
+  "pl": "Struś!"
+ },
+ "fl_safari_monkey": {
+  "en": "Monkey with a camera!",
+  "pl": "Małpka z aparatem!"
+ },
+ "fl_safari_jeep": {
+  "en": "Jeep!",
+  "pl": "Dżip!"
+ },
+ "fl_safari_binoculars": {
+  "en": "Binoculars!",
+  "pl": "Lornetka!"
+ },
+ "fl_safari_tent": {
+  "en": "Tent!",
+  "pl": "Namiot!"
+ },
+ "fl_safari_flamingo": {
+  "en": "Flamingo!",
+  "pl": "Flaming!"
+ },
+ "fl_safari_warthog": {
+  "en": "Warthog!",
+  "pl": "Guziec!"
+ },
+ "fl_safari_picnic": {
+  "en": "Picnic basket!",
+  "pl": "Kosz piknikowy!"
+ },
  "fl_p_japan": {
   "en": "Japan!",
   "pl": "Japonia!"
+ },
+ "fl_japan_sushi": {
+  "en": "Sushi!",
+  "pl": "Sushi!"
+ },
+ "fl_japan_train": {
+  "en": "Bullet train!",
+  "pl": "Superszybki pociąg!"
+ },
+ "fl_japan_lantern": {
+  "en": "Paper lantern!",
+  "pl": "Papierowy lampion!"
+ },
+ "fl_japan_koi": {
+  "en": "Koi fish!",
+  "pl": "Karp koi!"
+ },
+ "fl_japan_sumo": {
+  "en": "Sumo wrestler!",
+  "pl": "Zawodnik sumo!"
+ },
+ "fl_japan_kite": {
+  "en": "Kite!",
+  "pl": "Latawiec!"
+ },
+ "fl_japan_fan": {
+  "en": "Folding fan!",
+  "pl": "Wachlarz!"
+ },
+ "fl_japan_luckycat": {
+  "en": "Lucky cat!",
+  "pl": "Kotek na szczęście!"
+ },
+ "fl_japan_noodles": {
+  "en": "Bowl of noodles!",
+  "pl": "Miska makaronu!"
+ },
+ "fl_japan_crane": {
+  "en": "Origami crane!",
+  "pl": "Żuraw z papieru!"
+ },
+ "fl_japan_snowmonkey": {
+  "en": "Snow monkey!",
+  "pl": "Śnieżna małpa!"
+ },
+ "fl_japan_drum": {
+  "en": "Drum!",
+  "pl": "Bęben!"
+ },
+ "fl_japan_goldfish": {
+  "en": "Goldfish balloon!",
+  "pl": "Balonik ze złotą rybką!"
+ },
+ "fl_japan_gate": {
+  "en": "Temple gate!",
+  "pl": "Brama świątyni!"
+ },
+ "fl_japan_sandals": {
+  "en": "Wooden sandals!",
+  "pl": "Drewniane sandały!"
  },
  "fl_p_brazil": {
   "en": "Brazil!",
   "pl": "Brazylia!"
  },
+ "fl_brazil_toucan": {
+  "en": "Toucan!",
+  "pl": "Tukan!"
+ },
+ "fl_brazil_samba": {
+  "en": "Samba dancer!",
+  "pl": "Tancerka samby!"
+ },
+ "fl_brazil_football": {
+  "en": "Football!",
+  "pl": "Piłka!"
+ },
+ "fl_brazil_coconut": {
+  "en": "Coconut!",
+  "pl": "Kokos!"
+ },
+ "fl_brazil_sloth": {
+  "en": "Sloth!",
+  "pl": "Leniwiec!"
+ },
+ "fl_brazil_tambourine": {
+  "en": "Tambourine!",
+  "pl": "Tamburyn!"
+ },
+ "fl_brazil_float": {
+  "en": "Carnival float!",
+  "pl": "Wóz karnawałowy!"
+ },
+ "fl_brazil_pineapple": {
+  "en": "Pineapple!",
+  "pl": "Ananas!"
+ },
+ "fl_brazil_butterfly": {
+  "en": "Butterfly!",
+  "pl": "Motyl!"
+ },
+ "fl_brazil_hammock": {
+  "en": "Hammock!",
+  "pl": "Hamak!"
+ },
+ "fl_brazil_surfboard": {
+  "en": "Surfboard!",
+  "pl": "Deska surfingowa!"
+ },
+ "fl_brazil_kite": {
+  "en": "Kite!",
+  "pl": "Latawiec!"
+ },
+ "fl_brazil_mask": {
+  "en": "Feather mask!",
+  "pl": "Maska z piórami!"
+ },
+ "fl_brazil_whistle": {
+  "en": "Whistle!",
+  "pl": "Gwizdek!"
+ },
+ "fl_brazil_capybara": {
+  "en": "Capybara!",
+  "pl": "Kapibara!"
+ },
  "fl_p_arctic": {
   "en": "The Arctic!",
   "pl": "Arktyka!"
  },
+ "fl_arctic_polarbear": {
+  "en": "Polar bear!",
+  "pl": "Niedźwiedź polarny!"
+ },
+ "fl_arctic_igloo": {
+  "en": "Igloo!",
+  "pl": "Igloo!"
+ },
+ "fl_arctic_sled": {
+  "en": "Husky sled!",
+  "pl": "Psi zaprzęg!"
+ },
+ "fl_arctic_walrus": {
+  "en": "Walrus!",
+  "pl": "Mors!"
+ },
+ "fl_arctic_snowman": {
+  "en": "Snowman!",
+  "pl": "Bałwan!"
+ },
+ "fl_arctic_skates": {
+  "en": "Ice skates!",
+  "pl": "Łyżwy!"
+ },
+ "fl_arctic_narwhal": {
+  "en": "Narwhal!",
+  "pl": "Narwal!"
+ },
+ "fl_arctic_rod": {
+  "en": "Fishing rod!",
+  "pl": "Wędka!"
+ },
+ "fl_arctic_woollyhat": {
+  "en": "Woolly hat!",
+  "pl": "Wełniana czapka!"
+ },
+ "fl_arctic_hotchocolate": {
+  "en": "Hot chocolate!",
+  "pl": "Gorąca czekolada!"
+ },
+ "fl_arctic_seal": {
+  "en": "Seal!",
+  "pl": "Foka!"
+ },
+ "fl_arctic_reindeer": {
+  "en": "Reindeer!",
+  "pl": "Renifer!"
+ },
+ "fl_arctic_owl": {
+  "en": "Snowy owl!",
+  "pl": "Sowa śnieżna!"
+ },
+ "fl_arctic_skis": {
+  "en": "Skis!",
+  "pl": "Narty!"
+ },
+ "fl_arctic_mitten": {
+  "en": "Lost mitten!",
+  "pl": "Zgubiona rękawiczka!"
+ },
  "fl_p_sea": {
   "en": "Under the sea!",
   "pl": "Pod wodą!"
+ },
+ "fl_sea_octopus": {
+  "en": "Octopus!",
+  "pl": "Ośmiornica!"
+ },
+ "fl_sea_chest": {
+  "en": "Treasure chest!",
+  "pl": "Skrzynia ze skarbami!"
+ },
+ "fl_sea_submarine": {
+  "en": "Submarine!",
+  "pl": "Łódź podwodna!"
+ },
+ "fl_sea_seahorse": {
+  "en": "Seahorse!",
+  "pl": "Konik morski!"
+ },
+ "fl_sea_crab": {
+  "en": "Crab!",
+  "pl": "Krab!"
+ },
+ "fl_sea_mermaid": {
+  "en": "Mermaid!",
+  "pl": "Syrenka!"
+ },
+ "fl_sea_shipwreck": {
+  "en": "Shipwreck!",
+  "pl": "Wrak statku!"
+ },
+ "fl_sea_starfish": {
+  "en": "Starfish!",
+  "pl": "Rozgwiazda!"
+ },
+ "fl_sea_diver": {
+  "en": "Diver!",
+  "pl": "Nurek!"
+ },
+ "fl_sea_whale": {
+  "en": "Whale!",
+  "pl": "Wieloryb!"
+ },
+ "fl_sea_pearl": {
+  "en": "Pearl!",
+  "pl": "Perła!"
+ },
+ "fl_sea_anchor": {
+  "en": "Anchor!",
+  "pl": "Kotwica!"
+ },
+ "fl_sea_turtle": {
+  "en": "Turtle!",
+  "pl": "Żółw!"
+ },
+ "fl_sea_clownfish": {
+  "en": "Clownfish!",
+  "pl": "Błazenek!"
+ },
+ "fl_sea_bottle": {
+  "en": "Message in a bottle!",
+  "pl": "List w butelce!"
  },
  "fb_title": {
   "en": "Football!",
@@ -1282,6 +1822,22 @@
  "eg_toys": {
   "en": "My toys!",
   "pl": "Moje zabawki!"
+ },
+ "eq_title": {
+  "en": "Guess the egg!",
+  "pl": "Zgadnij, co jest w jajku!"
+ },
+ "eq_light": {
+  "en": "Shine the torch! What is hiding?",
+  "pl": "Poświeć latarką! Co się tam chowa?"
+ },
+ "eq_watch": {
+  "en": "Watch the toy!",
+  "pl": "Patrz na zabawkę!"
+ },
+ "eq_where": {
+  "en": "Which egg is it in?",
+  "pl": "W którym jest jajku?"
  },
  "eg_f_farm": {
   "en": "Farm toys!",
@@ -1710,5 +2266,4313 @@
  "sw_ring_green": {
   "en": "Get the green ring!",
   "pl": "Złap zielone kółko!"
+ },
+ "sp_title": {
+  "en": "Space!",
+  "pl": "Kosmos!"
+ },
+ "sp_count": {
+  "en": "Tap the rocket and count down!",
+  "pl": "Dotykaj rakiety i odliczaj!"
+ },
+ "sp_off": {
+  "en": "Blast off!",
+  "pl": "Start!"
+ },
+ "sp_back": {
+  "en": "Tap the rocket to fly on!",
+  "pl": "Dotknij rakiety, lecimy dalej!"
+ },
+ "sp_stamp": {
+  "en": "A stamp for your space passport!",
+  "pl": "Pieczątka do kosmicznego paszportu!"
+ },
+ "sp_all": {
+  "en": "You have been everywhere in space!",
+  "pl": "Zwiedziłaś cały kosmos!"
+ },
+ "sp_stars": {
+  "en": "Join the stars!",
+  "pl": "Połącz gwiazdy!"
+ },
+ "sp_shine": {
+  "en": "What a beautiful star picture!",
+  "pl": "Jaki piękny obrazek z gwiazd!"
+ },
+ "sp_n_sun": {
+  "en": "The Sun!",
+  "pl": "Słońce!"
+ },
+ "sp_go_sun": {
+  "en": "Fly to the Sun!",
+  "pl": "Lecimy do Słońca!"
+ },
+ "sp_f_sun": {
+  "en": "The Sun is a star, and it is very, very hot!",
+  "pl": "Słońce to gwiazda. Jest bardzo, bardzo gorące!"
+ },
+ "sp_n_mercury": {
+  "en": "Mercury!",
+  "pl": "Merkury!"
+ },
+ "sp_go_mercury": {
+  "en": "Fly to Mercury!",
+  "pl": "Lecimy na Merkurego!"
+ },
+ "sp_f_mercury": {
+  "en": "Mercury is the smallest planet!",
+  "pl": "Merkury to najmniejsza planeta!"
+ },
+ "sp_n_venus": {
+  "en": "Venus!",
+  "pl": "Wenus!"
+ },
+ "sp_go_venus": {
+  "en": "Fly to Venus!",
+  "pl": "Lecimy na Wenus!"
+ },
+ "sp_f_venus": {
+  "en": "Venus is the hottest planet!",
+  "pl": "Wenus to najgorętsza planeta!"
+ },
+ "sp_n_earth": {
+  "en": "Earth!",
+  "pl": "Ziemia!"
+ },
+ "sp_go_earth": {
+  "en": "Fly to Earth!",
+  "pl": "Lecimy na Ziemię!"
+ },
+ "sp_f_earth": {
+  "en": "Earth is our home!",
+  "pl": "Ziemia to nasz dom!"
+ },
+ "sp_n_moon": {
+  "en": "The Moon!",
+  "pl": "Księżyc!"
+ },
+ "sp_go_moon": {
+  "en": "Fly to the Moon!",
+  "pl": "Lecimy na Księżyc!"
+ },
+ "sp_f_moon": {
+  "en": "On the Moon you can jump very high!",
+  "pl": "Na Księżycu skacze się bardzo wysoko!"
+ },
+ "sp_n_mars": {
+  "en": "Mars!",
+  "pl": "Mars!"
+ },
+ "sp_go_mars": {
+  "en": "Fly to Mars!",
+  "pl": "Lecimy na Marsa!"
+ },
+ "sp_f_mars": {
+  "en": "Mars is red, and robots drive on it!",
+  "pl": "Mars jest czerwony i jeżdżą po nim roboty!"
+ },
+ "sp_n_jupiter": {
+  "en": "Jupiter!",
+  "pl": "Jowisz!"
+ },
+ "sp_go_jupiter": {
+  "en": "Fly to Jupiter!",
+  "pl": "Lecimy na Jowisza!"
+ },
+ "sp_f_jupiter": {
+  "en": "Jupiter is the biggest planet!",
+  "pl": "Jowisz to największa planeta!"
+ },
+ "sp_n_saturn": {
+  "en": "Saturn!",
+  "pl": "Saturn!"
+ },
+ "sp_go_saturn": {
+  "en": "Fly to Saturn!",
+  "pl": "Lecimy na Saturna!"
+ },
+ "sp_f_saturn": {
+  "en": "Saturn has beautiful rings!",
+  "pl": "Saturn ma piękne pierścienie!"
+ },
+ "sp_n_uranus": {
+  "en": "Uranus!",
+  "pl": "Uran!"
+ },
+ "sp_go_uranus": {
+  "en": "Fly to Uranus!",
+  "pl": "Lecimy na Urana!"
+ },
+ "sp_f_uranus": {
+  "en": "Uranus spins lying on its side!",
+  "pl": "Uran kręci się, leżąc na boku!"
+ },
+ "sp_n_neptune": {
+  "en": "Neptune!",
+  "pl": "Neptun!"
+ },
+ "sp_go_neptune": {
+  "en": "Fly to Neptune!",
+  "pl": "Lecimy na Neptuna!"
+ },
+ "sp_f_neptune": {
+  "en": "Neptune is very, very windy!",
+  "pl": "Na Neptunie bardzo, bardzo wieje!"
+ },
+ "sp_c_cassiopeia": {
+  "en": "Cassiopeia! It looks like a letter W!",
+  "pl": "Kasjopeja! Wygląda jak litera W!"
+ },
+ "sp_c_swan": {
+  "en": "The Swan!",
+  "pl": "Łabędź!"
+ },
+ "sp_c_dipper": {
+  "en": "The Big Dipper!",
+  "pl": "Wielki Wóz!"
+ },
+ "sp_c_lion": {
+  "en": "The Lion!",
+  "pl": "Lew!"
+ },
+ "ab_title": {
+  "en": "Letters!",
+  "pl": "Literki!"
+ },
+ "ab_pick": {
+  "en": "Choose a letter!",
+  "pl": "Wybierz literkę!"
+ },
+ "ab_trace": {
+  "en": "Draw the letter with your finger!",
+  "pl": "Narysuj literkę palcem!"
+ },
+ "ab_five": {
+  "en": "Five new letters!",
+  "pl": "Pięć nowych literek!"
+ },
+ "ab_all": {
+  "en": "You know the whole alphabet!",
+  "pl": "Znasz cały alfabet!"
+ },
+ "ab_pair": {
+  "en": "Find the little letter!",
+  "pl": "Znajdź małą literkę!"
+ },
+ "ab_build": {
+  "en": "Build the word!",
+  "pl": "Ułóż słowo!"
+ },
+ "ab_name": {
+  "en": "Build your name!",
+  "pl": "Ułóż swoje imię!"
+ },
+ "aw_leo": {
+  "en": "Leokadia!",
+  "pl": "Leokadia!"
+ },
+ "aw_koala": {
+  "en": "Koala!",
+  "pl": "Koala!"
+ },
+ "aw_lion": {
+  "en": "Lion!",
+  "pl": "Lew!"
+ },
+ "aw_fox": {
+  "en": "Fox!",
+  "pl": "Lis!"
+ },
+ "aw_teddy": {
+  "en": "Teddy!",
+  "pl": "Miś!"
+ },
+ "aw_fish": {
+  "en": "Fish!",
+  "pl": "Ryba!"
+ },
+ "al_en_a": {
+  "en": "A is for apple!",
+  "pl": "Jabłko!"
+ },
+ "al_en_b": {
+  "en": "B is for balloon!",
+  "pl": "Balon!"
+ },
+ "al_en_c": {
+  "en": "C is for cat!",
+  "pl": "Kot!"
+ },
+ "al_en_d": {
+  "en": "D is for dog!",
+  "pl": "Pies!"
+ },
+ "al_en_e": {
+  "en": "E is for elephant!",
+  "pl": "Słoń!"
+ },
+ "al_en_f": {
+  "en": "F is for frog!",
+  "pl": "Żaba!"
+ },
+ "al_en_g": {
+  "en": "G is for giraffe!",
+  "pl": "Żyrafa!"
+ },
+ "al_en_h": {
+  "en": "H is for horse!",
+  "pl": "Koń!"
+ },
+ "al_en_i": {
+  "en": "I is for igloo!",
+  "pl": "Igloo!"
+ },
+ "al_en_j": {
+  "en": "J is for juice!",
+  "pl": "Sok!"
+ },
+ "al_en_k": {
+  "en": "K is for koala!",
+  "pl": "Koala!"
+ },
+ "al_en_l": {
+  "en": "L is for lion!",
+  "pl": "Lew!"
+ },
+ "al_en_m": {
+  "en": "M is for monkey!",
+  "pl": "Małpa!"
+ },
+ "al_en_n": {
+  "en": "N is for nest!",
+  "pl": "Gniazdo!"
+ },
+ "al_en_o": {
+  "en": "O is for orange!",
+  "pl": "Pomarańcza!"
+ },
+ "al_en_p": {
+  "en": "P is for pig!",
+  "pl": "Świnka!"
+ },
+ "al_en_q": {
+  "en": "Q is for queen!",
+  "pl": "Królowa!"
+ },
+ "al_en_r": {
+  "en": "R is for rocket!",
+  "pl": "Rakieta!"
+ },
+ "al_en_s": {
+  "en": "S is for sun!",
+  "pl": "Słońce!"
+ },
+ "al_en_t": {
+  "en": "T is for train!",
+  "pl": "Pociąg!"
+ },
+ "al_en_u": {
+  "en": "U is for umbrella!",
+  "pl": "Parasol!"
+ },
+ "al_en_v": {
+  "en": "V is for violin!",
+  "pl": "Skrzypce!"
+ },
+ "al_en_w": {
+  "en": "W is for whale!",
+  "pl": "Wieloryb!"
+ },
+ "al_en_x": {
+  "en": "X is in fox!",
+  "pl": "Lis!"
+ },
+ "al_en_y": {
+  "en": "Y is for yo-yo!",
+  "pl": "Jojo!"
+ },
+ "al_en_z": {
+  "en": "Z is for zebra!",
+  "pl": "Zebra!"
+ },
+ "al_pl_a": {
+  "en": "Bus!",
+  "pl": "A jak autobus!"
+ },
+ "al_pl_a1": {
+  "en": "Snake!",
+  "pl": "Ą, jak w słowie wąż!"
+ },
+ "al_pl_b": {
+  "en": "Balloon!",
+  "pl": "B jak balon!"
+ },
+ "al_pl_c": {
+  "en": "Onion!",
+  "pl": "C jak cebula!"
+ },
+ "al_pl_c1": {
+  "en": "Moth!",
+  "pl": "Ć jak ćma!"
+ },
+ "al_pl_d": {
+  "en": "Dolphin!",
+  "pl": "D jak delfin!"
+ },
+ "al_pl_e": {
+  "en": "Elf!",
+  "pl": "E jak elf!"
+ },
+ "al_pl_e1": {
+  "en": "Goose!",
+  "pl": "Ę, jak w słowie gęś!"
+ },
+ "al_pl_f": {
+  "en": "Flamingo!",
+  "pl": "F jak flaming!"
+ },
+ "al_pl_g": {
+  "en": "Pear!",
+  "pl": "G jak gruszka!"
+ },
+ "al_pl_h": {
+  "en": "Helicopter!",
+  "pl": "H jak helikopter!"
+ },
+ "al_pl_i": {
+  "en": "Igloo!",
+  "pl": "I jak igloo!"
+ },
+ "al_pl_j": {
+  "en": "Apple!",
+  "pl": "J jak jabłko!"
+ },
+ "al_pl_k": {
+  "en": "Cat!",
+  "pl": "K jak kot!"
+ },
+ "al_pl_l": {
+  "en": "Lion!",
+  "pl": "L jak lew!"
+ },
+ "al_pl_l1": {
+  "en": "Boat!",
+  "pl": "Ł jak łódka!"
+ },
+ "al_pl_m": {
+  "en": "Monkey!",
+  "pl": "M jak małpa!"
+ },
+ "al_pl_n": {
+  "en": "Scissors!",
+  "pl": "N jak nożyczki!"
+ },
+ "al_pl_n1": {
+  "en": "Horse!",
+  "pl": "Ń, jak w słowie koń!"
+ },
+ "al_pl_o": {
+  "en": "Sheep!",
+  "pl": "O jak owca!"
+ },
+ "al_pl_o1": {
+  "en": "Turtle!",
+  "pl": "Ó, jak w słowie żółw!"
+ },
+ "al_pl_p": {
+  "en": "Penguin!",
+  "pl": "P jak pingwin!"
+ },
+ "al_pl_r": {
+  "en": "Fish!",
+  "pl": "R jak ryba!"
+ },
+ "al_pl_s": {
+  "en": "Owl!",
+  "pl": "S jak sowa!"
+ },
+ "al_pl_s1": {
+  "en": "Pig!",
+  "pl": "Ś jak świnka!"
+ },
+ "al_pl_t": {
+  "en": "Tiger!",
+  "pl": "T jak tygrys!"
+ },
+ "al_pl_u": {
+  "en": "Beehive!",
+  "pl": "U jak ul!"
+ },
+ "al_pl_w": {
+  "en": "Whale!",
+  "pl": "W jak wieloryb!"
+ },
+ "al_pl_y": {
+  "en": "Butterfly!",
+  "pl": "Y, jak w słowie motyl!"
+ },
+ "al_pl_z": {
+  "en": "Zebra!",
+  "pl": "Z jak zebra!"
+ },
+ "al_pl_z1": {
+  "en": "Foal!",
+  "pl": "Ź jak źrebak!"
+ },
+ "al_pl_z2": {
+  "en": "Frog!",
+  "pl": "Ż jak żaba!"
+ },
+ "pz_title": {
+  "en": "Puzzles!",
+  "pl": "Układanki!"
+ },
+ "pz_pick": {
+  "en": "Choose a puzzle!",
+  "pl": "Wybierz układankę!"
+ },
+ "pz_jigsaw": {
+  "en": "Put the picture together!",
+  "pl": "Ułóż obrazek!"
+ },
+ "pz_done": {
+  "en": "What a beautiful picture!",
+  "pl": "Jaki piękny obrazek!"
+ },
+ "pz_shadow": {
+  "en": "Whose shadow is it?",
+  "pl": "Czyj to cień?"
+ },
+ "pz_next": {
+  "en": "What comes next?",
+  "pl": "Co będzie dalej?"
+ },
+ "mu_title": {
+  "en": "Music!",
+  "pl": "Muzyka!"
+ },
+ "mu_pick": {
+  "en": "What shall we play?",
+  "pl": "Na czym zagramy?"
+ },
+ "mu_band": {
+  "en": "Tap the animals! Start the band!",
+  "pl": "Dotknij zwierzątek! Niech gra orkiestra!"
+ },
+ "mu_all": {
+  "en": "The whole band is playing!",
+  "pl": "Gra cała orkiestra!"
+ },
+ "mu_xylo": {
+  "en": "Tap the shining bars!",
+  "pl": "Stukaj w świecące klawisze!"
+ },
+ "mu_bravo": {
+  "en": "What a beautiful song!",
+  "pl": "Jaka piękna piosenka!"
+ },
+ "mu_ear": {
+  "en": "Listen! Which one is playing?",
+  "pl": "Posłuchaj! Co teraz gra?"
+ },
+ "mi_drum": {
+  "en": "Drum!",
+  "pl": "Bębenek!"
+ },
+ "mi_bell": {
+  "en": "Bell!",
+  "pl": "Dzwonek!"
+ },
+ "mi_trumpet": {
+  "en": "Trumpet!",
+  "pl": "Trąbka!"
+ },
+ "mi_guitar": {
+  "en": "Guitar!",
+  "pl": "Gitara!"
+ },
+ "mi_xylophone": {
+  "en": "Xylophone!",
+  "pl": "Cymbałki!"
+ },
+ "mi_maracas": {
+  "en": "Maracas!",
+  "pl": "Marakasy!"
+ },
+ "mi_triangle": {
+  "en": "Triangle!",
+  "pl": "Trójkąt!"
+ },
+ "mi_tambourine": {
+  "en": "Tambourine!",
+  "pl": "Tamburyn!"
+ },
+ "mb_bear": {
+  "en": "Bear plays the drum!",
+  "pl": "Miś gra na bębenku!"
+ },
+ "mb_fox": {
+  "en": "Fox plays the guitar!",
+  "pl": "Lisek gra na gitarze!"
+ },
+ "mb_stork": {
+  "en": "Stork plays the trumpet!",
+  "pl": "Bocian gra na trąbce!"
+ },
+ "mb_hedgehog": {
+  "en": "Hedgehog shakes the maracas!",
+  "pl": "Jeżyk gra na marakasach!"
+ },
+ "mt_twinkle": {
+  "en": "Twinkle, Twinkle, Little Star",
+  "pl": "Gwiazdko, gwiazdko, świeć"
+ },
+ "mt_kotek": {
+  "en": "The Kitten on the Fence",
+  "pl": "Wlazł kotek na płotek"
+ },
+ "mt_jan": {
+  "en": "Frère Jacques",
+  "pl": "Panie Janie"
+ },
+ "mt_lamb": {
+  "en": "Mary Had a Little Lamb",
+  "pl": "Mała owieczka"
+ },
+ "st_title": {
+  "en": "Stories!",
+  "pl": "Bajki!"
+ },
+ "st_pick": {
+  "en": "Choose a story!",
+  "pl": "Wybierz bajkę!"
+ },
+ "st_end": {
+  "en": "The end!",
+  "pl": "Koniec!"
+ },
+ "st_bear": {
+  "en": "The Sleepy Bear",
+  "pl": "Śpiący miś"
+ },
+ "st_bear_0": {
+  "en": "Bear is very, very sleepy. Good night, Bear!",
+  "pl": "Miś jest bardzo, bardzo śpiący. Dobranoc, misiu!"
+ },
+ "st_bear_1": {
+  "en": "But what is this? Bear is walking in his sleep!",
+  "pl": "Ale co to? Miś chodzi przez sen!"
+ },
+ "st_bear_2": {
+  "en": "He walks past the cow. Shh, says the cow.",
+  "pl": "Mija krowę. Ciii, mówi krowa."
+ },
+ "st_bear_3": {
+  "en": "Oh no, the water! Quack, quack, says the duck!",
+  "pl": "Ojej, woda! Kwa, kwa, woła kaczka!"
+ },
+ "st_bear_4": {
+  "en": "Splash! Bear wakes up. How did I get here?",
+  "pl": "Plusk! Miś się budzi. Skąd ja się tu wziąłem?"
+ },
+ "st_bear_5": {
+  "en": "The duck takes Bear home to bed. Sweet dreams!",
+  "pl": "Kaczka odprowadza misia do łóżka. Kolorowych snów!"
+ },
+ "st_fox": {
+  "en": "The Hungry Fox",
+  "pl": "Głodny lisek"
+ },
+ "st_fox_0": {
+  "en": "Fox is hungry. His tummy says: rumble!",
+  "pl": "Lisek jest głodny. Burczy mu w brzuchu!"
+ },
+ "st_fox_1": {
+  "en": "Mmm! What smells so good? Dumplings!",
+  "pl": "Mmm! Co tak pachnie? Pierogi!"
+ },
+ "st_fox_2": {
+  "en": "Granny Bear sees him. Hello, little Fox!",
+  "pl": "Babcia miś go widzi. Dzień dobry, lisku!"
+ },
+ "st_fox_3": {
+  "en": "May I have some, please? asks Fox.",
+  "pl": "Czy mogę prosić? pyta lisek."
+ },
+ "st_fox_4": {
+  "en": "Of course! Enjoy your meal! says Granny.",
+  "pl": "Oczywiście! Smacznego! mówi babcia."
+ },
+ "st_fox_5": {
+  "en": "Now Fox is full and happy. Thank you, Granny!",
+  "pl": "Lisek jest najedzony i szczęśliwy. Dziękuję, babciu!"
+ },
+ "st_moon": {
+  "en": "A Trip to the Moon",
+  "pl": "Wycieczka na Księżyc"
+ },
+ "st_moon_0": {
+  "en": "Dog has a rocket. Three, two, one, up we go!",
+  "pl": "Piesek ma rakietę. Trzy, dwa, jeden, start!"
+ },
+ "st_moon_1": {
+  "en": "Hello, little star! How brightly you shine!",
+  "pl": "Witaj, gwiazdko! Jak pięknie świecisz!"
+ },
+ "st_moon_2": {
+  "en": "Someone is hiding on the moon. Who is it?",
+  "pl": "Ktoś chowa się na Księżycu. Kto to?"
+ },
+ "st_moon_3": {
+  "en": "It is a little alien. Shall we play together?",
+  "pl": "To mały kosmita. Pobawimy się razem?"
+ },
+ "st_moon_4": {
+  "en": "They share a marshmallow. Yummy!",
+  "pl": "Dzielą się pianką. Pycha!"
+ },
+ "st_moon_5": {
+  "en": "Time to go home. Goodbye, my friend!",
+  "pl": "Czas wracać do domu. Do widzenia, przyjacielu!"
+ },
+ "st_chick": {
+  "en": "Where Is Chick?",
+  "pl": "Gdzie jest kurczaczek?"
+ },
+ "st_chick_0": {
+  "en": "Mummy Hen is looking for her chick. Where is he?",
+  "pl": "Mama kura szuka kurczaczka. Gdzie on jest?"
+ },
+ "st_chick_1": {
+  "en": "Horse, is he with you? No, he is not here!",
+  "pl": "Koniku, jest u ciebie? Nie, tu go nie ma!"
+ },
+ "st_chick_2": {
+  "en": "Pig, is he with you? No, he is not here!",
+  "pl": "Świnko, jest u ciebie? Nie, tu go nie ma!"
+ },
+ "st_chick_3": {
+  "en": "What is moving in the basket?",
+  "pl": "Co się rusza w koszyku?"
+ },
+ "st_chick_4": {
+  "en": "Peep, peep! Here I am! says the chick.",
+  "pl": "Pi, pi! Tu jestem! woła kurczaczek."
+ },
+ "st_chick_5": {
+  "en": "Mummy hugs her chick. They are together again!",
+  "pl": "Mama tuli kurczaczka. Znów są razem!"
+ },
+ "cc_title": {
+  "en": "Quiet corner",
+  "pl": "Cichy kącik"
+ },
+ "cc_pick": {
+  "en": "Let’s have a quiet moment.",
+  "pl": "Odpocznijmy chwilę."
+ },
+ "cc_cloud": {
+  "en": "Breathe with the cloud.",
+  "pl": "Oddychaj razem z chmurką."
+ },
+ "cc_in": {
+  "en": "Breathe in…",
+  "pl": "Wdech…"
+ },
+ "cc_out": {
+  "en": "And out…",
+  "pl": "I wydech…"
+ },
+ "cc_jar": {
+  "en": "Shake the jar and watch it settle.",
+  "pl": "Potrząśnij słoikiem i popatrz."
+ },
+ "cc_fly": {
+  "en": "Touch the fireflies.",
+  "pl": "Dotknij świetlików."
+ },
+ "ph_title": {
+  "en": "Let’s talk!",
+  "pl": "Porozmawiajmy!"
+ },
+ "ph_pick": {
+  "en": "What shall we say?",
+  "pl": "Co powiemy?"
+ },
+ "ph_book": {
+  "en": "Touch a picture and say it too!",
+  "pl": "Dotknij obrazka i powtórz!"
+ },
+ "ph_find": {
+  "en": "Listen, and find the picture!",
+  "pl": "Posłuchaj i znajdź obrazek!"
+ },
+ "ph_put": {
+  "en": "Put the animals wherever you like!",
+  "pl": "Posadź zwierzątka, gdzie chcesz!"
+ },
+ "ph_do": {
+  "en": "Listen, and do it!",
+  "pl": "Posłuchaj i zrób to!"
+ },
+ "ph_p_morning": {
+  "en": "Good morning!",
+  "pl": "Dzień dobry!"
+ },
+ "ph_p_hello": {
+  "en": "Hi there!",
+  "pl": "Cześć!"
+ },
+ "ph_p_thanks": {
+  "en": "Thank you!",
+  "pl": "Dziękuję!"
+ },
+ "ph_p_sorry": {
+  "en": "I’m sorry!",
+  "pl": "Przepraszam!"
+ },
+ "ph_p_love": {
+  "en": "I love you!",
+  "pl": "Kocham cię!"
+ },
+ "ph_p_water": {
+  "en": "Some water, please!",
+  "pl": "Poproszę wodę!"
+ },
+ "ph_p_hungry": {
+  "en": "I’m hungry!",
+  "pl": "Chce mi się jeść!"
+ },
+ "ph_p_cold": {
+  "en": "I’m cold!",
+  "pl": "Zimno mi!"
+ },
+ "ph_p_help": {
+  "en": "Help me, please!",
+  "pl": "Pomóż mi, proszę!"
+ },
+ "ph_p_potty": {
+  "en": "I need the potty!",
+  "pl": "Chcę na nocnik!"
+ },
+ "ph_p_enjoy": {
+  "en": "Enjoy your meal!",
+  "pl": "Smacznego!"
+ },
+ "ph_p_birthday": {
+  "en": "Happy birthday!",
+  "pl": "Wszystkiego najlepszego!"
+ },
+ "ph_p_play": {
+  "en": "Let’s play together!",
+  "pl": "Pobawmy się razem!"
+ },
+ "ph_p_night": {
+  "en": "Good night!",
+  "pl": "Dobranoc!"
+ },
+ "ph_s_cat_basket": {
+  "en": "The cat is in the basket!",
+  "pl": "Kotek jest w koszyku!"
+ },
+ "ph_s_cat_umbrella": {
+  "en": "The cat is under the umbrella!",
+  "pl": "Kotek jest pod parasolem!"
+ },
+ "ph_s_cat_drum": {
+  "en": "The cat is on the drum!",
+  "pl": "Kotek jest na bębenku!"
+ },
+ "ph_s_cat_tractor": {
+  "en": "The cat is on the tractor!",
+  "pl": "Kotek jest na traktorze!"
+ },
+ "ph_s_dog_basket": {
+  "en": "The dog is in the basket!",
+  "pl": "Piesek jest w koszyku!"
+ },
+ "ph_s_dog_umbrella": {
+  "en": "The dog is under the umbrella!",
+  "pl": "Piesek jest pod parasolem!"
+ },
+ "ph_s_dog_drum": {
+  "en": "The dog is on the drum!",
+  "pl": "Piesek jest na bębenku!"
+ },
+ "ph_s_dog_tractor": {
+  "en": "The dog is on the tractor!",
+  "pl": "Piesek jest na traktorze!"
+ },
+ "ph_s_frog_basket": {
+  "en": "The frog is in the basket!",
+  "pl": "Żabka jest w koszyku!"
+ },
+ "ph_s_frog_umbrella": {
+  "en": "The frog is under the umbrella!",
+  "pl": "Żabka jest pod parasolem!"
+ },
+ "ph_s_frog_drum": {
+  "en": "The frog is on the drum!",
+  "pl": "Żabka jest na bębenku!"
+ },
+ "ph_s_frog_tractor": {
+  "en": "The frog is on the tractor!",
+  "pl": "Żabka jest na traktorze!"
+ },
+ "ph_s_pig_basket": {
+  "en": "The pig is in the basket!",
+  "pl": "Świnka jest w koszyku!"
+ },
+ "ph_s_pig_umbrella": {
+  "en": "The pig is under the umbrella!",
+  "pl": "Świnka jest pod parasolem!"
+ },
+ "ph_s_pig_drum": {
+  "en": "The pig is on the drum!",
+  "pl": "Świnka jest na bębenku!"
+ },
+ "ph_s_pig_tractor": {
+  "en": "The pig is on the tractor!",
+  "pl": "Świnka jest na traktorze!"
+ },
+ "ek_title": {
+  "en": "Encykleokadia!",
+  "pl": "Encykleokadia!"
+ },
+ "ek_map": {
+  "en": "Where shall we go?",
+  "pl": "Dokąd jedziemy?"
+ },
+ "ek_topics": {
+  "en": "What shall we explore?",
+  "pl": "Co odkrywamy?"
+ },
+ "ek_az": {
+  "en": "Choose a letter!",
+  "pl": "Wybierz literę!"
+ },
+ "ek_pass": {
+  "en": "My passport!",
+  "pl": "Mój paszport!"
+ },
+ "ek_favs": {
+  "en": "My favourites!",
+  "pl": "Moje ulubione!"
+ },
+ "ek_nofav": {
+  "en": "Tap a heart to keep a picture here!",
+  "pl": "Dotknij serca, a obrazek tu zostanie!"
+ },
+ "ek_stamp": {
+  "en": "A new stamp in your passport!",
+  "pl": "Nowa pieczątka w paszporcie!"
+ },
+ "ek_gold": {
+  "en": "A gold stamp! You have seen it all!",
+  "pl": "Złota pieczątka! Wszystko obejrzane!"
+ },
+ "ek_quiz": {
+  "en": "Where is it? Find the picture!",
+  "pl": "Gdzie to jest? Znajdź obrazek!"
+ },
+ "ek_bravo": {
+  "en": "You know so much!",
+  "pl": "Ale dużo wiesz!"
+ },
+ "ek_hello": {
+  "en": "This is how they say hello and thank you!",
+  "pl": "Tak się tu mówi cześć i dziękuję!"
+ },
+ "ek_t_places": {
+  "en": "Places",
+  "pl": "Miejsca"
+ },
+ "ek_t_animals": {
+  "en": "Animals",
+  "pl": "Zwierzęta"
+ },
+ "ek_t_food": {
+  "en": "Food",
+  "pl": "Jedzenie"
+ },
+ "ek_t_music": {
+  "en": "Music",
+  "pl": "Muzyka"
+ },
+ "ek_t_fun": {
+  "en": "Festivals",
+  "pl": "Święta i stroje"
+ },
+ "ek_t_kids": {
+  "en": "Children",
+  "pl": "Dzieci"
+ },
+ "ek_t_watch": {
+  "en": "Watch",
+  "pl": "Filmy"
+ },
+ "ek_l_pl": {
+  "en": "Poland!",
+  "pl": "Polska!"
+ },
+ "ek_l_en": {
+  "en": "England!",
+  "pl": "Anglia!"
+ },
+ "ek_l_ie": {
+  "en": "Ireland!",
+  "pl": "Irlandia!"
+ },
+ "ek_l_de": {
+  "en": "Germany!",
+  "pl": "Niemcy!"
+ },
+ "ek_l_it": {
+  "en": "Italy!",
+  "pl": "Włochy!"
+ },
+ "ek_l_eg": {
+  "en": "Egypt!",
+  "pl": "Egipt!"
+ },
+ "ek_l_ke": {
+  "en": "Kenya!",
+  "pl": "Kenia!"
+ },
+ "ek_l_in": {
+  "en": "India!",
+  "pl": "Indie!"
+ },
+ "ek_l_jp": {
+  "en": "Japan!",
+  "pl": "Japonia!"
+ },
+ "ek_l_au": {
+  "en": "Australia!",
+  "pl": "Australia!"
+ },
+ "ek_l_br": {
+  "en": "Brazil!",
+  "pl": "Brazylia!"
+ },
+ "ek_l_mx": {
+  "en": "Mexico!",
+  "pl": "Meksyk!"
+ },
+ "ek_o_sp": {
+  "en": "Space!",
+  "pl": "Kosmos!"
+ },
+ "ek_o_oc": {
+  "en": "Oceans!",
+  "pl": "Oceany!"
+ },
+ "ek_o_di": {
+  "en": "Dinosaurs!",
+  "pl": "Dinozaury!"
+ },
+ "ek_o_bu": {
+  "en": "Bugs!",
+  "pl": "Robaczki!"
+ },
+ "ek_o_am": {
+  "en": "The Amazon!",
+  "pl": "Amazonia!"
+ },
+ "ek_o_we": {
+  "en": "Weather!",
+  "pl": "Pogoda!"
+ },
+ "ek_o_bo": {
+  "en": "My body!",
+  "pl": "Moje ciało!"
+ },
+ "en_pl_wawel": {
+  "en": "Wawel Castle!",
+  "pl": "Zamek na Wawelu!"
+ },
+ "es_pl_wawel": {
+  "en": "Polish kings and queens lived in this castle.",
+  "pl": "W tym zamku mieszkali polscy królowie i królowe."
+ },
+ "em_pl_wawel": {
+  "en": "A story says that a dragon lived in a cave under the hill.",
+  "pl": "Legenda mówi, że w jaskini pod wzgórzem mieszkał smok."
+ },
+ "en_pl_tatry": {
+  "en": "Morskie Oko lake!",
+  "pl": "Morskie Oko!"
+ },
+ "es_pl_tatry": {
+  "en": "This big green lake lies high in the Tatra Mountains.",
+  "pl": "To duże zielone jezioro leży wysoko w Tatrach."
+ },
+ "em_pl_tatry": {
+  "en": "Its name means the eye of the sea.",
+  "pl": "Dawniej wierzono, że jezioro łączy się z morzem."
+ },
+ "en_pl_warsaw": {
+  "en": "Warsaw Old Town!",
+  "pl": "Stare Miasto w Warszawie!"
+ },
+ "es_pl_warsaw": {
+  "en": "Warsaw is the capital city of Poland.",
+  "pl": "Warszawa to stolica Polski."
+ },
+ "em_pl_warsaw": {
+  "en": "The Old Town was destroyed in a war, and people built it again.",
+  "pl": "Stare Miasto zniszczyła wojna, a ludzie odbudowali je na nowo."
+ },
+ "en_pl_gdansk": {
+  "en": "Gdańsk!",
+  "pl": "Gdańsk!"
+ },
+ "es_pl_gdansk": {
+  "en": "Gdańsk is a city by the Baltic Sea.",
+  "pl": "Gdańsk to miasto nad Bałtykiem."
+ },
+ "em_pl_gdansk": {
+  "en": "Ships have sailed here for a thousand years.",
+  "pl": "Statki przypływają tu od tysiąca lat."
+ },
+ "en_pl_bison": {
+  "en": "European bison!",
+  "pl": "Żubr!"
+ },
+ "es_pl_bison": {
+  "en": "The bison is the heaviest wild land animal in Europe.",
+  "pl": "Żubr to najcięższe dzikie zwierzę lądowe w Europie."
+ },
+ "em_pl_bison": {
+  "en": "Many bison live in the Białowieża Forest.",
+  "pl": "Wiele żubrów mieszka w Puszczy Białowieskiej."
+ },
+ "en_pl_stork": {
+  "en": "White stork!",
+  "pl": "Bocian biały!"
+ },
+ "es_pl_stork": {
+  "en": "Storks build big nests on roofs and poles.",
+  "pl": "Bociany budują duże gniazda na dachach i słupach."
+ },
+ "em_pl_stork": {
+  "en": "In autumn they fly all the way to Africa.",
+  "pl": "Jesienią odlatują aż do Afryki."
+ },
+ "en_pl_squirrel": {
+  "en": "Red squirrel!",
+  "pl": "Wiewiórka!"
+ },
+ "es_pl_squirrel": {
+  "en": "The red squirrel hides nuts for the winter.",
+  "pl": "Wiewiórka chowa orzechy na zimę."
+ },
+ "em_pl_squirrel": {
+  "en": "Its bushy tail helps it to balance.",
+  "pl": "Puszysty ogon pomaga jej utrzymać równowagę."
+ },
+ "en_pl_wolf": {
+  "en": "Wolf!",
+  "pl": "Wilk!"
+ },
+ "es_pl_wolf": {
+  "en": "Wolves live together in a family called a pack.",
+  "pl": "Wilki żyją razem w rodzinie, która nazywa się wataha."
+ },
+ "em_pl_wolf": {
+  "en": "They howl to call one another.",
+  "pl": "Wyją, żeby się nawoływać."
+ },
+ "en_pl_pierogi": {
+  "en": "Pierogi!",
+  "pl": "Pierogi!"
+ },
+ "es_pl_pierogi": {
+  "en": "Pierogi are little filled dumplings.",
+  "pl": "Pierogi to małe kluski z nadzieniem."
+ },
+ "em_pl_pierogi": {
+  "en": "They can hide potato and cheese, cabbage, meat or fruit.",
+  "pl": "W środku mogą być ziemniaki z serem, kapusta, mięso albo owoce."
+ },
+ "en_pl_barszcz": {
+  "en": "Barszcz!",
+  "pl": "Barszcz czerwony!"
+ },
+ "es_pl_barszcz": {
+  "en": "This red soup is made from beetroot.",
+  "pl": "Ta czerwona zupa jest z buraków."
+ },
+ "em_pl_barszcz": {
+  "en": "Many families eat it on Christmas Eve.",
+  "pl": "Wiele rodzin je ją w Wigilię."
+ },
+ "en_pl_obwarzanek": {
+  "en": "Obwarzanek!",
+  "pl": "Obwarzanek krakowski!"
+ },
+ "es_pl_obwarzanek": {
+  "en": "This twisted bread ring comes from Kraków.",
+  "pl": "Ten pleciony precel pochodzi z Krakowa."
+ },
+ "em_pl_obwarzanek": {
+  "en": "It is boiled first, and then it is baked.",
+  "pl": "Najpierw się go obgotowuje, a potem piecze."
+ },
+ "en_pl_paczki": {
+  "en": "Pączki!",
+  "pl": "Pączki!"
+ },
+ "es_pl_paczki": {
+  "en": "Pączki are round doughnuts filled with jam.",
+  "pl": "Pączki są okrągłe i mają w środku dżem."
+ },
+ "em_pl_paczki": {
+  "en": "On Fat Thursday people in Poland eat millions of them.",
+  "pl": "W tłusty czwartek zjadamy ich miliony."
+ },
+ "en_pl_accordion": {
+  "en": "Accordion!",
+  "pl": "Akordeon!"
+ },
+ "es_pl_accordion": {
+  "en": "You squeeze an accordion and press its keys.",
+  "pl": "Akordeon się ściska i naciska klawisze."
+ },
+ "em_pl_accordion": {
+  "en": "The air you push makes little metal strips sing.",
+  "pl": "Powietrze porusza w środku małe metalowe blaszki."
+ },
+ "en_pl_fiddle": {
+  "en": "Violin!",
+  "pl": "Skrzypce!"
+ },
+ "es_pl_fiddle": {
+  "en": "A violin has four strings and a bow.",
+  "pl": "Skrzypce mają cztery struny i smyczek."
+ },
+ "em_pl_fiddle": {
+  "en": "Folk bands in the Polish mountains love to play the violin.",
+  "pl": "Górale bardzo lubią grać na skrzypcach."
+ },
+ "en_pl_suka": {
+  "en": "Biłgoraj suka!",
+  "pl": "Suka biłgorajska!"
+ },
+ "es_pl_suka": {
+  "en": "This is a very old Polish instrument with a bow.",
+  "pl": "To bardzo stary polski instrument ze smyczkiem."
+ },
+ "em_pl_suka": {
+  "en": "The player touches the strings with fingernails.",
+  "pl": "Muzyk dotyka strun paznokciami."
+ },
+ "en_pl_krakow": {
+  "en": "Kraków costume!",
+  "pl": "Strój krakowski!"
+ },
+ "es_pl_krakow": {
+  "en": "This is a folk costume from around Kraków.",
+  "pl": "To strój ludowy z okolic Krakowa."
+ },
+ "em_pl_krakow": {
+  "en": "The krakowiak dance has steps like a galloping horse.",
+  "pl": "W krakowiaku tańczy się tak, jakby galopował konik."
+ },
+ "en_pl_lajkonik": {
+  "en": "Lajkonik!",
+  "pl": "Lajkonik!"
+ },
+ "es_pl_lajkonik": {
+  "en": "Every June the Lajkonik dances through Kraków on his little horse.",
+  "pl": "Co roku w czerwcu Lajkonik tańczy na swoim koniku po Krakowie."
+ },
+ "em_pl_lajkonik": {
+  "en": "If he taps you with his golden stick, you will have good luck.",
+  "pl": "Kogo dotknie złotą buławą, temu przyniesie szczęście."
+ },
+ "en_pl_pisanki": {
+  "en": "Pisanki!",
+  "pl": "Pisanki!"
+ },
+ "es_pl_pisanki": {
+  "en": "At Easter people decorate eggs with beautiful patterns.",
+  "pl": "Na Wielkanoc ozdabiamy jajka pięknymi wzorami."
+ },
+ "em_pl_pisanki": {
+  "en": "Some patterns are drawn with hot wax.",
+  "pl": "Niektóre wzory rysuje się gorącym woskiem."
+ },
+ "en_pl_school": {
+  "en": "At the playground!",
+  "pl": "Na placu zabaw!"
+ },
+ "es_pl_school": {
+  "en": "Children in Poland love the playground.",
+  "pl": "Dzieci w Polsce uwielbiają plac zabaw."
+ },
+ "em_pl_school": {
+  "en": "What do you like best: the swings or the slide?",
+  "pl": "Co lubisz najbardziej: huśtawki czy zjeżdżalnię?"
+ },
+ "en_en_bigben": {
+  "en": "Big Ben!",
+  "pl": "Big Ben!"
+ },
+ "es_en_bigben": {
+  "en": "Big Ben is the great bell inside this clock tower in London.",
+  "pl": "Big Ben to wielki dzwon w tej wieży zegarowej w Londynie."
+ },
+ "em_en_bigben": {
+  "en": "The bell weighs more than two elephants.",
+  "pl": "Dzwon waży więcej niż dwa słonie."
+ },
+ "en_en_stonehenge": {
+  "en": "Stonehenge!",
+  "pl": "Stonehenge!"
+ },
+ "es_en_stonehenge": {
+  "en": "People put up these huge stones thousands of years ago.",
+  "pl": "Ludzie ustawili te ogromne kamienie tysiące lat temu."
+ },
+ "em_en_stonehenge": {
+  "en": "On the longest day of the year, the sun rises in line with the stones.",
+  "pl": "W najdłuższy dzień roku słońce wschodzi dokładnie na wprost kamieni."
+ },
+ "en_en_towerbridge": {
+  "en": "Tower Bridge!",
+  "pl": "Tower Bridge!"
+ },
+ "es_en_towerbridge": {
+  "en": "This bridge can open in the middle.",
+  "pl": "Ten most otwiera się pośrodku."
+ },
+ "em_en_towerbridge": {
+  "en": "It lifts its road so that tall ships can sail through.",
+  "pl": "Podnosi jezdnię, żeby mogły przepłynąć wysokie statki."
+ },
+ "en_en_lakes": {
+  "en": "The Lake District!",
+  "pl": "Kraina Jezior!"
+ },
+ "es_en_lakes": {
+  "en": "The Lake District is full of lakes and mountains.",
+  "pl": "Kraina Jezior jest pełna jezior i gór."
+ },
+ "em_en_lakes": {
+  "en": "The highest mountain in England is here.",
+  "pl": "Jest tu najwyższa góra Anglii."
+ },
+ "en_en_hedgehog": {
+  "en": "Hedgehog!",
+  "pl": "Jeż!"
+ },
+ "es_en_hedgehog": {
+  "en": "A hedgehog has thousands of prickly spines.",
+  "pl": "Jeż ma tysiące kolców."
+ },
+ "em_en_hedgehog": {
+  "en": "When it is scared, it rolls into a ball.",
+  "pl": "Kiedy się boi, zwija się w kulkę."
+ },
+ "en_en_robin": {
+  "en": "Robin!",
+  "pl": "Rudzik!"
+ },
+ "es_en_robin": {
+  "en": "The robin has a bright orange chest.",
+  "pl": "Rudzik ma jasnopomarańczową pierś."
+ },
+ "em_en_robin": {
+  "en": "Robins sing even in winter.",
+  "pl": "Rudziki śpiewają nawet zimą."
+ },
+ "en_en_badger": {
+  "en": "Badger!",
+  "pl": "Borsuk!"
+ },
+ "es_en_badger": {
+  "en": "Badgers dig long tunnels under the ground.",
+  "pl": "Borsuki kopią długie tunele pod ziemią."
+ },
+ "em_en_badger": {
+  "en": "They sleep in the day and come out at night.",
+  "pl": "W dzień śpią, a w nocy wychodzą."
+ },
+ "en_en_fox": {
+  "en": "Red fox!",
+  "pl": "Lis!"
+ },
+ "es_en_fox": {
+  "en": "Foxes live in the country and in cities too.",
+  "pl": "Lisy żyją na wsi, ale też w miastach."
+ },
+ "em_en_fox": {
+  "en": "A fox can hear a mouse under the snow.",
+  "pl": "Lis słyszy myszkę nawet pod śniegiem."
+ },
+ "en_en_fishchips": {
+  "en": "Fish and chips!",
+  "pl": "Ryba z frytkami!"
+ },
+ "es_en_fishchips": {
+  "en": "Crispy fried fish with thick chips.",
+  "pl": "Chrupiąca smażona ryba z grubymi frytkami."
+ },
+ "em_en_fishchips": {
+  "en": "People love to eat it by the sea.",
+  "pl": "Najlepiej smakuje nad morzem."
+ },
+ "en_en_roast": {
+  "en": "Sunday roast!",
+  "pl": "Niedzielna pieczeń!"
+ },
+ "es_en_roast": {
+  "en": "On Sundays many families eat a roast dinner.",
+  "pl": "W niedzielę wiele rodzin je pieczeń."
+ },
+ "em_en_roast": {
+  "en": "It comes with potatoes, vegetables and gravy.",
+  "pl": "Podaje się ją z ziemniakami, warzywami i sosem."
+ },
+ "en_en_scones": {
+  "en": "Scones!",
+  "pl": "Bułeczki scones!"
+ },
+ "es_en_scones": {
+  "en": "Scones are eaten with cream and jam.",
+  "pl": "Bułeczki scones je się ze śmietaną i dżemem."
+ },
+ "em_en_scones": {
+  "en": "People still argue: jam first, or cream first?",
+  "pl": "Ludzie wciąż się spierają: najpierw dżem czy śmietana?"
+ },
+ "en_en_toast": {
+  "en": "Beans on toast!",
+  "pl": "Tost z fasolką!"
+ },
+ "es_en_toast": {
+  "en": "Warm beans on crunchy toast.",
+  "pl": "Ciepła fasolka na chrupiącym toście."
+ },
+ "em_en_toast": {
+  "en": "It is quick and easy to make.",
+  "pl": "Robi się go szybko i łatwo."
+ },
+ "en_en_bells": {
+  "en": "Church bells!",
+  "pl": "Dzwony kościelne!"
+ },
+ "es_en_bells": {
+  "en": "Each person pulls a rope to ring one bell.",
+  "pl": "Każdy ciągnie za linę i dzwoni jednym dzwonem."
+ },
+ "em_en_bells": {
+  "en": "They ring one after another, in a pattern.",
+  "pl": "Dzwony biją jeden po drugim, według wzoru."
+ },
+ "en_en_brass": {
+  "en": "Brass band!",
+  "pl": "Orkiestra dęta!"
+ },
+ "es_en_brass": {
+  "en": "A brass band is full of big shiny instruments.",
+  "pl": "Orkiestra dęta ma pełno wielkich, błyszczących instrumentów."
+ },
+ "em_en_brass": {
+  "en": "Many bands were started by people who worked together.",
+  "pl": "Wiele orkiestr założyli ludzie, którzy razem pracowali."
+ },
+ "en_en_recorder": {
+  "en": "Recorder!",
+  "pl": "Flet prosty!"
+ },
+ "es_en_recorder": {
+  "en": "You blow into a recorder and cover its holes.",
+  "pl": "We flet prosty się dmucha i zakrywa dziurki."
+ },
+ "em_en_recorder": {
+  "en": "Many children learn to play it at school.",
+  "pl": "Wiele dzieci uczy się na nim grać w szkole."
+ },
+ "en_en_guards": {
+  "en": "The King’s Guard!",
+  "pl": "Gwardia królewska!"
+ },
+ "es_en_guards": {
+  "en": "These soldiers guard the King’s palace.",
+  "pl": "Ci żołnierze pilnują pałacu króla."
+ },
+ "em_en_guards": {
+  "en": "Their tall black hats are called bearskins.",
+  "pl": "Noszą wysokie, czarne, futrzane czapy."
+ },
+ "en_en_morris": {
+  "en": "Morris dancing!",
+  "pl": "Taniec morris!"
+ },
+ "es_en_morris": {
+  "en": "Morris dancers wear little bells on their legs.",
+  "pl": "Tancerze mają na nogach małe dzwoneczki."
+ },
+ "em_en_morris": {
+  "en": "They wave hankies or tap sticks together.",
+  "pl": "Machają chustkami albo stukają kijkami."
+ },
+ "en_en_bonfire": {
+  "en": "Bonfire Night!",
+  "pl": "Noc ognisk!"
+ },
+ "es_en_bonfire": {
+  "en": "On the fifth of November the sky is full of fireworks.",
+  "pl": "Piątego listopada niebo jest pełne fajerwerków."
+ },
+ "em_en_bonfire": {
+  "en": "People stand around a big bonfire to keep warm.",
+  "pl": "Ludzie grzeją się przy wielkim ognisku."
+ },
+ "en_en_cricket": {
+  "en": "Cricket!",
+  "pl": "Krykiet!"
+ },
+ "es_en_cricket": {
+  "en": "In cricket you hit a ball with a flat bat.",
+  "pl": "W krykiecie odbija się piłkę płaskim kijem."
+ },
+ "em_en_cricket": {
+  "en": "One match can last five whole days.",
+  "pl": "Jeden mecz może trwać aż pięć dni."
+ },
+ "en_ie_moher": {
+  "en": "Cliffs of Moher!",
+  "pl": "Klify Moheru!"
+ },
+ "es_ie_moher": {
+  "en": "These cliffs stand high above the ocean.",
+  "pl": "Te klify wznoszą się wysoko nad oceanem."
+ },
+ "em_ie_moher": {
+  "en": "Thousands of sea birds nest here.",
+  "pl": "Gniazdują tu tysiące morskich ptaków."
+ },
+ "en_ie_causeway": {
+  "en": "Rock of Cashel!",
+  "pl": "Skała Cashel!"
+ },
+ "es_ie_causeway": {
+  "en": "Irish kings lived on this rocky hill.",
+  "pl": "Na tym skalistym wzgórzu mieszkali irlandzcy królowie."
+ },
+ "em_ie_causeway": {
+  "en": "It is many hundreds of years old.",
+  "pl": "Ma wiele setek lat."
+ },
+ "en_ie_dublin": {
+  "en": "Dublin!",
+  "pl": "Dublin!"
+ },
+ "es_ie_dublin": {
+  "en": "Dublin is the capital city of Ireland.",
+  "pl": "Dublin to stolica Irlandii."
+ },
+ "em_ie_dublin": {
+  "en": "Long ago people paid half a penny to cross this bridge.",
+  "pl": "Dawno temu za przejście tym mostem płaciło się pół pensa."
+ },
+ "en_ie_skellig": {
+  "en": "Skellig Michael!",
+  "pl": "Skellig Michael!"
+ },
+ "es_ie_skellig": {
+  "en": "Skellig Michael is a pointed island in the ocean.",
+  "pl": "Skellig Michael to spiczasta wyspa na oceanie."
+ },
+ "em_ie_skellig": {
+  "en": "Monks once lived here in little stone huts.",
+  "pl": "Kiedyś mieszkali tu mnisi w małych kamiennych chatkach."
+ },
+ "en_ie_puffin": {
+  "en": "Puffin!",
+  "pl": "Maskonur!"
+ },
+ "es_ie_puffin": {
+  "en": "A puffin can carry many little fish in its beak.",
+  "pl": "Maskonur mieści w dziobie dużo małych rybek."
+ },
+ "em_ie_puffin": {
+  "en": "It nests in a burrow under the ground.",
+  "pl": "Gniazdo ma w norce pod ziemią."
+ },
+ "en_ie_deer": {
+  "en": "Red deer!",
+  "pl": "Jeleń!"
+ },
+ "es_ie_deer": {
+  "en": "The red deer is the biggest land animal in Ireland.",
+  "pl": "Jeleń to największe zwierzę lądowe w Irlandii."
+ },
+ "em_ie_deer": {
+  "en": "The male grows new antlers every year.",
+  "pl": "Samcowi co roku wyrastają nowe poroża."
+ },
+ "en_ie_seal": {
+  "en": "Grey seal!",
+  "pl": "Foka szara!"
+ },
+ "es_ie_seal": {
+  "en": "Grey seals rest on rocks and beaches.",
+  "pl": "Foki szare odpoczywają na skałach i plażach."
+ },
+ "em_ie_seal": {
+  "en": "A baby seal has soft white fur.",
+  "pl": "Mała foczka ma miękkie białe futerko."
+ },
+ "en_ie_pony": {
+  "en": "Connemara pony!",
+  "pl": "Kucyk Connemara!"
+ },
+ "es_ie_pony": {
+  "en": "This strong and gentle pony comes from the west of Ireland.",
+  "pl": "Ten silny i łagodny kucyk pochodzi z zachodniej Irlandii."
+ },
+ "em_ie_pony": {
+  "en": "It is very good at jumping.",
+  "pl": "Świetnie skacze."
+ },
+ "en_ie_stew": {
+  "en": "Irish stew!",
+  "pl": "Gulasz irlandzki!"
+ },
+ "es_ie_stew": {
+  "en": "Irish stew has lamb, potatoes and onions.",
+  "pl": "W tym gulaszu jest jagnięcina, ziemniaki i cebula."
+ },
+ "em_ie_stew": {
+  "en": "It cooks slowly in one big pot.",
+  "pl": "Gotuje się powoli w jednym dużym garnku."
+ },
+ "en_ie_soda": {
+  "en": "Soda bread!",
+  "pl": "Chleb na sodzie!"
+ },
+ "es_ie_soda": {
+  "en": "This bread is made without yeast.",
+  "pl": "Ten chleb piecze się bez drożdży."
+ },
+ "em_ie_soda": {
+  "en": "People cut a cross on top before baking.",
+  "pl": "Przed pieczeniem nacina się na nim krzyżyk."
+ },
+ "en_ie_colcannon": {
+  "en": "Colcannon!",
+  "pl": "Colcannon!"
+ },
+ "es_ie_colcannon": {
+  "en": "Colcannon is mashed potato with cabbage.",
+  "pl": "Colcannon to purée z ziemniaków z kapustą."
+ },
+ "em_ie_colcannon": {
+  "en": "Families eat it at Halloween.",
+  "pl": "Rodziny jedzą je w Halloween."
+ },
+ "en_ie_chowder": {
+  "en": "Seafood chowder!",
+  "pl": "Zupa z owoców morza!"
+ },
+ "es_ie_chowder": {
+  "en": "This creamy soup is full of fish and shellfish.",
+  "pl": "Ta kremowa zupa jest pełna ryb i owoców morza."
+ },
+ "em_ie_chowder": {
+  "en": "It warms you up on a windy day.",
+  "pl": "Rozgrzewa w wietrzny dzień."
+ },
+ "en_ie_harp": {
+  "en": "Harp!",
+  "pl": "Harfa!"
+ },
+ "es_ie_harp": {
+  "en": "The harp is a symbol of Ireland.",
+  "pl": "Harfa to symbol Irlandii."
+ },
+ "em_ie_harp": {
+  "en": "You can find it on Irish coins.",
+  "pl": "Jest nawet na irlandzkich monetach."
+ },
+ "en_ie_whistle": {
+  "en": "Tin whistle!",
+  "pl": "Flażolet!"
+ },
+ "es_ie_whistle": {
+  "en": "This small metal whistle has six holes.",
+  "pl": "Ten mały metalowy flecik ma sześć dziurek."
+ },
+ "em_ie_whistle": {
+  "en": "It plays fast and happy tunes.",
+  "pl": "Gra szybkie i wesołe melodie."
+ },
+ "en_ie_bodhran": {
+  "en": "Bodhrán!",
+  "pl": "Bodhrán!"
+ },
+ "es_ie_bodhran": {
+  "en": "This Irish drum is played with a little stick.",
+  "pl": "Na tym irlandzkim bębnie gra się małą pałeczką."
+ },
+ "em_ie_bodhran": {
+  "en": "The other hand presses the skin from behind.",
+  "pl": "Druga ręka naciska membranę od tyłu."
+ },
+ "en_ie_patrick": {
+  "en": "Saint Patrick’s Day!",
+  "pl": "Dzień Świętego Patryka!"
+ },
+ "es_ie_patrick": {
+  "en": "On the seventeenth of March people wear green.",
+  "pl": "Siedemnastego marca ludzie ubierają się na zielono."
+ },
+ "em_ie_patrick": {
+  "en": "There are big parades with music.",
+  "pl": "Są wielkie parady z muzyką."
+ },
+ "en_ie_dance": {
+  "en": "Irish dancing!",
+  "pl": "Taniec irlandzki!"
+ },
+ "es_ie_dance": {
+  "en": "Irish dancers move their feet very fast.",
+  "pl": "Irlandzcy tancerze bardzo szybko poruszają nogami."
+ },
+ "em_ie_dance": {
+  "en": "They often keep their arms still.",
+  "pl": "Ręce często trzymają nieruchomo."
+ },
+ "en_ie_aran": {
+  "en": "Aran jumper!",
+  "pl": "Sweter z wysp Aran!"
+ },
+ "es_ie_aran": {
+  "en": "These warm jumpers come from islands in the ocean.",
+  "pl": "Te ciepłe swetry pochodzą z wysp na oceanie."
+ },
+ "em_ie_aran": {
+  "en": "Their patterns look like ropes and honeycomb.",
+  "pl": "Ich wzory wyglądają jak liny i plastry miodu."
+ },
+ "en_ie_hurling": {
+  "en": "Hurling!",
+  "pl": "Hurling!"
+ },
+ "es_ie_hurling": {
+  "en": "Hurling is a very fast game with sticks and a ball.",
+  "pl": "Hurling to bardzo szybka gra z kijami i piłką."
+ },
+ "em_ie_hurling": {
+  "en": "People in Ireland have played it for more than a thousand years.",
+  "pl": "Irlandczycy grają w nią od ponad tysiąca lat."
+ },
+ "en_de_castle": {
+  "en": "Neuschwanstein Castle!",
+  "pl": "Zamek Neuschwanstein!"
+ },
+ "es_de_castle": {
+  "en": "This castle looks like one from a fairy tale.",
+  "pl": "Ten zamek wygląda jak z bajki."
+ },
+ "em_de_castle": {
+  "en": "A king had it built high on a hill.",
+  "pl": "Kazał go zbudować król, wysoko na wzgórzu."
+ },
+ "en_de_gate": {
+  "en": "Brandenburg Gate!",
+  "pl": "Brama Brandenburska!"
+ },
+ "es_de_gate": {
+  "en": "This big gate stands in Berlin, the capital city.",
+  "pl": "Ta wielka brama stoi w Berlinie, stolicy Niemiec."
+ },
+ "em_de_gate": {
+  "en": "On top there is a chariot with four horses.",
+  "pl": "Na górze jest rydwan z czterema końmi."
+ },
+ "en_de_forest": {
+  "en": "The Black Forest!",
+  "pl": "Schwarzwald!"
+ },
+ "es_de_forest": {
+  "en": "The Black Forest is full of tall dark trees.",
+  "pl": "Schwarzwald to las pełen wysokich, ciemnych drzew."
+ },
+ "em_de_forest": {
+  "en": "It is famous for its cuckoo clocks.",
+  "pl": "Słynie z zegarów z kukułką."
+ },
+ "en_de_hamburg": {
+  "en": "Hamburg warehouses!",
+  "pl": "Magazyny w Hamburgu!"
+ },
+ "es_de_hamburg": {
+  "en": "These old brick warehouses stand in the water.",
+  "pl": "Te stare ceglane magazyny stoją w wodzie."
+ },
+ "em_de_hamburg": {
+  "en": "They were built to store coffee, tea and spices.",
+  "pl": "Trzymano w nich kawę, herbatę i przyprawy."
+ },
+ "en_de_boar": {
+  "en": "Wild boar!",
+  "pl": "Dzik!"
+ },
+ "es_de_boar": {
+  "en": "Wild boars dig in the ground with their snouts.",
+  "pl": "Dziki ryją w ziemi ryjem."
+ },
+ "em_de_boar": {
+  "en": "Their babies have stripes.",
+  "pl": "Małe dziki mają paski."
+ },
+ "en_de_dachshund": {
+  "en": "Dachshund!",
+  "pl": "Jamnik!"
+ },
+ "es_de_dachshund": {
+  "en": "This long dog with short legs comes from Germany.",
+  "pl": "Ten długi pies na krótkich łapkach pochodzi z Niemiec."
+ },
+ "em_de_dachshund": {
+  "en": "It was bred to go down badger holes.",
+  "pl": "Wyhodowano go, żeby wchodził do nor borsuków."
+ },
+ "en_de_woodpecker": {
+  "en": "Woodpecker!",
+  "pl": "Dzięcioł!"
+ },
+ "es_de_woodpecker": {
+  "en": "The woodpecker drums on trees with its beak.",
+  "pl": "Dzięcioł stuka dziobem w drzewa."
+ },
+ "em_de_woodpecker": {
+  "en": "It drums to say: this is my tree!",
+  "pl": "Stuka, żeby powiedzieć: to moje drzewo!"
+ },
+ "en_de_marmot": {
+  "en": "Marmot!",
+  "pl": "Świstak!"
+ },
+ "es_de_marmot": {
+  "en": "Marmots live high up in the Alps.",
+  "pl": "Świstaki mieszkają wysoko w Alpach."
+ },
+ "em_de_marmot": {
+  "en": "They whistle to warn their family.",
+  "pl": "Gwiżdżą, żeby ostrzec rodzinę."
+ },
+ "en_de_pretzel": {
+  "en": "Pretzel!",
+  "pl": "Precel!"
+ },
+ "es_de_pretzel": {
+  "en": "A pretzel is bread tied in a knot.",
+  "pl": "Precel to chlebek zawiązany w supełek."
+ },
+ "em_de_pretzel": {
+  "en": "It often has big grains of salt on top.",
+  "pl": "Często jest posypany grubą solą."
+ },
+ "en_de_sausage": {
+  "en": "Bratwurst!",
+  "pl": "Kiełbaska bratwurst!"
+ },
+ "es_de_sausage": {
+  "en": "Germany has many kinds of sausage.",
+  "pl": "W Niemczech jest wiele rodzajów kiełbasek."
+ },
+ "em_de_sausage": {
+  "en": "People eat them in a roll with mustard.",
+  "pl": "Je się je w bułce z musztardą."
+ },
+ "en_de_cake": {
+  "en": "Black Forest cake!",
+  "pl": "Tort szwarcwaldzki!"
+ },
+ "es_de_cake": {
+  "en": "Chocolate cake with cherries and cream.",
+  "pl": "Czekoladowy tort z wiśniami i bitą śmietaną."
+ },
+ "em_de_cake": {
+  "en": "It is covered in chocolate curls.",
+  "pl": "Posypany jest wiórkami czekolady."
+ },
+ "en_de_gingerbread": {
+  "en": "Gingerbread!",
+  "pl": "Pierniki!"
+ },
+ "es_de_gingerbread": {
+  "en": "Gingerbread smells of honey and spices.",
+  "pl": "Pierniki pachną miodem i przyprawami."
+ },
+ "em_de_gingerbread": {
+  "en": "Some are shaped like hearts.",
+  "pl": "Niektóre mają kształt serca."
+ },
+ "en_de_alphorn": {
+  "en": "Alphorn!",
+  "pl": "Róg alpejski!"
+ },
+ "es_de_alphorn": {
+  "en": "An alphorn is longer than a grown-up is tall.",
+  "pl": "Róg alpejski jest dłuższy niż dorosły człowiek."
+ },
+ "em_de_alphorn": {
+  "en": "You can hear it from far away in the mountains.",
+  "pl": "W górach słychać go z bardzo daleka."
+ },
+ "en_de_zither": {
+  "en": "Zither!",
+  "pl": "Cytra!"
+ },
+ "es_de_zither": {
+  "en": "A zither lies flat and has many strings.",
+  "pl": "Cytra leży płasko i ma wiele strun."
+ },
+ "em_de_zither": {
+  "en": "The player plucks the strings with both hands.",
+  "pl": "Muzyk szarpie struny obiema rękami."
+ },
+ "en_de_organ": {
+  "en": "Pipe organ!",
+  "pl": "Organy!"
+ },
+ "es_de_organ": {
+  "en": "An organ has hundreds of pipes.",
+  "pl": "Organy mają setki piszczałek."
+ },
+ "em_de_organ": {
+  "en": "The player uses hands and feet.",
+  "pl": "Organista gra rękami i nogami."
+ },
+ "en_de_market": {
+  "en": "Christmas market!",
+  "pl": "Jarmark bożonarodzeniowy!"
+ },
+ "es_de_market": {
+  "en": "Before Christmas the squares fill with little stalls and lights.",
+  "pl": "Przed świętami na placach stają małe stragany i lśnią światełka."
+ },
+ "em_de_market": {
+  "en": "You can buy toys, decorations and sweets.",
+  "pl": "Można tam kupić zabawki, ozdoby i słodycze."
+ },
+ "en_de_lantern": {
+  "en": "Lantern parade!",
+  "pl": "Pochód z lampionami!"
+ },
+ "es_de_lantern": {
+  "en": "In November children walk through the dark with lanterns.",
+  "pl": "W listopadzie dzieci idą po ciemku z lampionami."
+ },
+ "em_de_lantern": {
+  "en": "They sing songs as they walk.",
+  "pl": "Po drodze śpiewają piosenki."
+ },
+ "en_de_dress": {
+  "en": "Dirndl!",
+  "pl": "Dirndl!"
+ },
+ "es_de_dress": {
+  "en": "This dress with an apron is worn at festivals in the south.",
+  "pl": "Tę sukienkę z fartuszkiem nosi się na festynach na południu."
+ },
+ "em_de_dress": {
+  "en": "Men often wear leather shorts.",
+  "pl": "Mężczyźni często noszą skórzane spodenki."
+ },
+ "en_de_school": {
+  "en": "School cone!",
+  "pl": "Tyta!"
+ },
+ "es_de_school": {
+  "en": "On the first day of school children get a big paper cone.",
+  "pl": "Pierwszego dnia szkoły dzieci dostają wielki papierowy rożek."
+ },
+ "em_de_school": {
+  "en": "It is full of sweets and little presents.",
+  "pl": "Jest pełen słodyczy i drobnych prezentów."
+ },
+ "en_it_colosseum": {
+  "en": "Colosseum!",
+  "pl": "Koloseum!"
+ },
+ "es_it_colosseum": {
+  "en": "The Colosseum in Rome is almost two thousand years old.",
+  "pl": "Koloseum w Rzymie ma prawie dwa tysiące lat."
+ },
+ "em_it_colosseum": {
+  "en": "It had seats for about fifty thousand people.",
+  "pl": "Mieściło około pięćdziesięciu tysięcy ludzi."
+ },
+ "en_it_venice": {
+  "en": "Venice!",
+  "pl": "Wenecja!"
+ },
+ "es_it_venice": {
+  "en": "In Venice the streets are made of water.",
+  "pl": "W Wenecji zamiast ulic są kanały."
+ },
+ "em_it_venice": {
+  "en": "People travel by boat instead of by car.",
+  "pl": "Ludzie pływają łodziami, a nie jeżdżą autami."
+ },
+ "en_it_pisa": {
+  "en": "Leaning Tower of Pisa!",
+  "pl": "Krzywa Wieża w Pizie!"
+ },
+ "es_it_pisa": {
+  "en": "This tower leans to one side.",
+  "pl": "Ta wieża przechyla się na bok."
+ },
+ "em_it_pisa": {
+  "en": "It leans because the ground under it is soft.",
+  "pl": "Przechyla się, bo stoi na miękkiej ziemi."
+ },
+ "en_it_etna": {
+  "en": "Mount Etna!",
+  "pl": "Etna!"
+ },
+ "es_it_etna": {
+  "en": "Etna is a volcano, and it still erupts.",
+  "pl": "Etna to wulkan, który wciąż wybucha."
+ },
+ "em_it_etna": {
+  "en": "It is on the island of Sicily.",
+  "pl": "Leży na wyspie Sycylii."
+ },
+ "en_it_ibex": {
+  "en": "Ibex!",
+  "pl": "Koziorożec!"
+ },
+ "es_it_ibex": {
+  "en": "The ibex climbs very steep rocks.",
+  "pl": "Koziorożec wspina się po bardzo stromych skałach."
+ },
+ "em_it_ibex": {
+  "en": "The male has long curved horns.",
+  "pl": "Samiec ma długie, zakrzywione rogi."
+ },
+ "en_it_dolphin": {
+  "en": "Dolphin!",
+  "pl": "Delfin!"
+ },
+ "es_it_dolphin": {
+  "en": "Dolphins swim in the warm sea around Italy.",
+  "pl": "Delfiny pływają w ciepłym morzu wokół Włoch."
+ },
+ "em_it_dolphin": {
+  "en": "They talk with clicks and whistles.",
+  "pl": "Porozumiewają się klikaniem i gwizdami."
+ },
+ "en_it_porcupine": {
+  "en": "Porcupine!",
+  "pl": "Jeżozwierz!"
+ },
+ "es_it_porcupine": {
+  "en": "A porcupine has long black and white quills.",
+  "pl": "Jeżozwierz ma długie czarno-białe kolce."
+ },
+ "em_it_porcupine": {
+  "en": "It rattles them to scare others away.",
+  "pl": "Grzechocze nimi, żeby odstraszyć innych."
+ },
+ "en_it_gecko": {
+  "en": "Wall lizard!",
+  "pl": "Jaszczurka murowa!"
+ },
+ "es_it_gecko": {
+  "en": "This little lizard loves warm sunny walls.",
+  "pl": "Ta mała jaszczurka uwielbia ciepłe, słoneczne murki."
+ },
+ "em_it_gecko": {
+  "en": "If its tail comes off, it grows a new one.",
+  "pl": "Gdy straci ogonek, odrośnie jej nowy."
+ },
+ "en_it_pizza": {
+  "en": "Pizza!",
+  "pl": "Pizza!"
+ },
+ "es_it_pizza": {
+  "en": "This pizza has tomato, cheese and basil.",
+  "pl": "Na tej pizzy są pomidory, ser i bazylia."
+ },
+ "em_it_pizza": {
+  "en": "It is red, white and green, like the Italian flag.",
+  "pl": "Jest czerwona, biała i zielona, jak flaga Włoch."
+ },
+ "en_it_spaghetti": {
+  "en": "Spaghetti!",
+  "pl": "Spaghetti!"
+ },
+ "es_it_spaghetti": {
+  "en": "Spaghetti is long thin pasta.",
+  "pl": "Spaghetti to długi, cienki makaron."
+ },
+ "em_it_spaghetti": {
+  "en": "Twirl it round your fork!",
+  "pl": "Zakręć nim na widelcu!"
+ },
+ "en_it_gelato": {
+  "en": "Gelato!",
+  "pl": "Gelato!"
+ },
+ "es_it_gelato": {
+  "en": "Gelato is soft Italian ice cream.",
+  "pl": "Gelato to miękkie włoskie lody."
+ },
+ "em_it_gelato": {
+  "en": "What flavour would you choose?",
+  "pl": "Jaki smak wybierasz?"
+ },
+ "en_it_lasagne": {
+  "en": "Lasagne!",
+  "pl": "Lazania!"
+ },
+ "es_it_lasagne": {
+  "en": "Lasagne is made in layers, like a cake.",
+  "pl": "Lazania ma warstwy, jak tort."
+ },
+ "em_it_lasagne": {
+  "en": "It has flat pasta, sauce and cheese.",
+  "pl": "Jest w niej płaski makaron, sos i ser."
+ },
+ "en_it_mandolin": {
+  "en": "Mandolin!",
+  "pl": "Mandolina!"
+ },
+ "es_it_mandolin": {
+  "en": "The mandolin has pairs of strings.",
+  "pl": "Mandolina ma podwójne struny."
+ },
+ "em_it_mandolin": {
+  "en": "You pluck them quickly with a little plectrum.",
+  "pl": "Szarpie się je szybko małą kostką."
+ },
+ "en_it_tambourine": {
+  "en": "Tambourine!",
+  "pl": "Tamburyn!"
+ },
+ "es_it_tambourine": {
+  "en": "People play the tambourine for a fast dance called the tarantella.",
+  "pl": "Na tamburynie gra się do szybkiego tańca, tarantelli."
+ },
+ "em_it_tambourine": {
+  "en": "You hit it, shake it and spin!",
+  "pl": "Uderzasz, potrząsasz i wirujesz!"
+ },
+ "en_it_violin": {
+  "en": "Violin!",
+  "pl": "Skrzypce!"
+ },
+ "es_it_violin": {
+  "en": "You play the violin with a long bow.",
+  "pl": "Na skrzypcach gra się długim smyczkiem."
+ },
+ "em_it_violin": {
+  "en": "Antonio Stradivari made the most famous violins in Italy, three hundred years ago.",
+  "pl": "Najsłynniejsze skrzypce zrobił we Włoszech Antonio Stradivari, trzysta lat temu."
+ },
+ "en_it_carnival": {
+  "en": "Carnival of Venice!",
+  "pl": "Karnawał w Wenecji!"
+ },
+ "es_it_carnival": {
+  "en": "At the carnival people wear beautiful masks.",
+  "pl": "W karnawale ludzie noszą piękne maski."
+ },
+ "em_it_carnival": {
+  "en": "With a mask on, nobody knows who you are.",
+  "pl": "Za maską nikt cię nie pozna."
+ },
+ "en_it_palio": {
+  "en": "Palio di Siena!",
+  "pl": "Palio w Sienie!"
+ },
+ "es_it_palio": {
+  "en": "In Siena horses race round the town square.",
+  "pl": "W Sienie konie ścigają się wokół rynku."
+ },
+ "em_it_palio": {
+  "en": "Each part of the town has its own flag and colours.",
+  "pl": "Każda dzielnica ma swoją flagę i swoje barwy."
+ },
+ "en_it_flags": {
+  "en": "Flag throwers!",
+  "pl": "Rzucanie flagami!"
+ },
+ "es_it_flags": {
+  "en": "Flag throwers toss flags high into the air.",
+  "pl": "Chorążowie wyrzucają flagi wysoko w powietrze."
+ },
+ "em_it_flags": {
+  "en": "Then they catch them again.",
+  "pl": "A potem znów je łapią."
+ },
+ "en_it_football": {
+  "en": "Football!",
+  "pl": "Piłka nożna!"
+ },
+ "es_it_football": {
+  "en": "Children play football in squares and streets.",
+  "pl": "Dzieci grają w piłkę na placach i ulicach."
+ },
+ "em_it_football": {
+  "en": "The Italian team wears blue.",
+  "pl": "Włoska drużyna gra na niebiesko."
+ },
+ "en_eg_pyramids": {
+  "en": "The pyramids of Giza!",
+  "pl": "Piramidy w Gizie!"
+ },
+ "es_eg_pyramids": {
+  "en": "The pyramids were built for kings called pharaohs.",
+  "pl": "Piramidy zbudowano dla królów, czyli faraonów."
+ },
+ "em_eg_pyramids": {
+  "en": "They are more than four thousand years old.",
+  "pl": "Mają ponad cztery tysiące lat."
+ },
+ "en_eg_sphinx": {
+  "en": "The Great Sphinx!",
+  "pl": "Wielki Sfinks!"
+ },
+ "es_eg_sphinx": {
+  "en": "The Sphinx has a lion’s body and a human head.",
+  "pl": "Sfinks ma ciało lwa i głowę człowieka."
+ },
+ "em_eg_sphinx": {
+  "en": "It was carved from one huge rock.",
+  "pl": "Wykuto go z jednej ogromnej skały."
+ },
+ "en_eg_nile": {
+  "en": "The River Nile!",
+  "pl": "Rzeka Nil!"
+ },
+ "es_eg_nile": {
+  "en": "The Nile is one of the longest rivers in the world.",
+  "pl": "Nil to jedna z najdłuższych rzek na świecie."
+ },
+ "em_eg_nile": {
+  "en": "These sailing boats are called feluccas.",
+  "pl": "Te żaglówki nazywają się feluki."
+ },
+ "en_eg_abusimbel": {
+  "en": "Abu Simbel!",
+  "pl": "Abu Simbel!"
+ },
+ "es_eg_abusimbel": {
+  "en": "Giant stone statues sit in front of this temple.",
+  "pl": "Przed tą świątynią siedzą olbrzymie kamienne posągi."
+ },
+ "em_eg_abusimbel": {
+  "en": "The whole temple was moved to keep it safe from the water.",
+  "pl": "Całą świątynię przeniesiono, żeby nie zalała jej woda."
+ },
+ "en_eg_camel": {
+  "en": "Camel!",
+  "pl": "Wielbłąd!"
+ },
+ "es_eg_camel": {
+  "en": "This camel has one hump, full of fat.",
+  "pl": "Ten wielbłąd ma jeden garb pełen tłuszczu."
+ },
+ "em_eg_camel": {
+  "en": "It can go for many days without water.",
+  "pl": "Potrafi nie pić przez wiele dni."
+ },
+ "en_eg_fennec": {
+  "en": "Fennec fox!",
+  "pl": "Fenek!"
+ },
+ "es_eg_fennec": {
+  "en": "The fennec is the smallest fox in the world.",
+  "pl": "Fenek to najmniejszy lis na świecie."
+ },
+ "em_eg_fennec": {
+  "en": "Its huge ears help it to stay cool.",
+  "pl": "Wielkie uszy pomagają mu się ochłodzić."
+ },
+ "en_eg_ibis": {
+  "en": "Hoopoe!",
+  "pl": "Dudek!"
+ },
+ "es_eg_ibis": {
+  "en": "The hoopoe can open its feathers like a crown.",
+  "pl": "Dudek rozkłada pióra jak koronę."
+ },
+ "em_eg_ibis": {
+  "en": "Its call sounds like: hoop hoop hoop!",
+  "pl": "Woła: hup, hup, hup!"
+ },
+ "en_eg_turtle": {
+  "en": "Green sea turtle!",
+  "pl": "Żółw zielony!"
+ },
+ "es_eg_turtle": {
+  "en": "Green turtles swim in the Red Sea.",
+  "pl": "Żółwie zielone pływają w Morzu Czerwonym."
+ },
+ "em_eg_turtle": {
+  "en": "Grown-up turtles eat mostly sea grass.",
+  "pl": "Dorosłe żółwie jedzą głównie trawę morską."
+ },
+ "en_eg_koshari": {
+  "en": "Koshary!",
+  "pl": "Koszari!"
+ },
+ "es_eg_koshari": {
+  "en": "Koshary has rice, pasta and lentils all together.",
+  "pl": "W koszari jest razem ryż, makaron i soczewica."
+ },
+ "em_eg_koshari": {
+  "en": "It has tomato sauce and crunchy onions on top.",
+  "pl": "Na wierzchu jest sos pomidorowy i chrupiąca cebulka."
+ },
+ "en_eg_falafel": {
+  "en": "Falafel!",
+  "pl": "Falafel!"
+ },
+ "es_eg_falafel": {
+  "en": "Falafel are crunchy little fried balls.",
+  "pl": "Falafel to małe chrupiące smażone kulki."
+ },
+ "em_eg_falafel": {
+  "en": "In Egypt they are made from beans.",
+  "pl": "W Egipcie robi się je z bobu."
+ },
+ "en_eg_bread": {
+  "en": "Flat bread!",
+  "pl": "Płaski chlebek!"
+ },
+ "es_eg_bread": {
+  "en": "Egyptians eat flat bread with almost every meal.",
+  "pl": "Egipcjanie jedzą płaski chleb prawie do każdego posiłku."
+ },
+ "em_eg_bread": {
+  "en": "You can use it to scoop up your food.",
+  "pl": "Można nim nabierać jedzenie."
+ },
+ "en_eg_dates": {
+  "en": "Dates!",
+  "pl": "Daktyle!"
+ },
+ "es_eg_dates": {
+  "en": "Dates are sweet fruits that grow on palm trees.",
+  "pl": "Daktyle to słodkie owoce, które rosną na palmach."
+ },
+ "em_eg_dates": {
+  "en": "They grow in big heavy bunches.",
+  "pl": "Rosną w wielkich, ciężkich kiściach."
+ },
+ "en_eg_oud": {
+  "en": "Oud!",
+  "pl": "Oud!"
+ },
+ "es_eg_oud": {
+  "en": "The oud has a round back like half a pear.",
+  "pl": "Oud ma z tyłu okrągły brzuszek, jak połówka gruszki."
+ },
+ "em_eg_oud": {
+  "en": "It is a cousin of the guitar.",
+  "pl": "To kuzyn gitary."
+ },
+ "en_eg_tabla": {
+  "en": "Goblet drum!",
+  "pl": "Darbuka!"
+ },
+ "es_eg_tabla": {
+  "en": "This drum is shaped like a big cup.",
+  "pl": "Ten bębenek ma kształt wielkiego kielicha."
+ },
+ "em_eg_tabla": {
+  "en": "You play it with your fingers and hands.",
+  "pl": "Gra się na nim palcami i dłońmi."
+ },
+ "en_eg_ney": {
+  "en": "Ney!",
+  "pl": "Ney!"
+ },
+ "es_eg_ney": {
+  "en": "The ney is a flute made from a reed.",
+  "pl": "Ney to flet zrobiony z trzciny."
+ },
+ "em_eg_ney": {
+  "en": "People have played flutes like this for thousands of years.",
+  "pl": "Na takich fletach gra się od tysięcy lat."
+ },
+ "en_eg_tanoura": {
+  "en": "Tanoura dance!",
+  "pl": "Taniec tanoura!"
+ },
+ "es_eg_tanoura": {
+  "en": "The dancer spins round and round in a colourful skirt.",
+  "pl": "Tancerz wiruje w kolorowej spódnicy."
+ },
+ "em_eg_tanoura": {
+  "en": "The skirt flies up like a spinning top.",
+  "pl": "Spódnica unosi się i kręci jak bąk."
+ },
+ "en_eg_lantern": {
+  "en": "Ramadan lantern!",
+  "pl": "Lampion na Ramadan!"
+ },
+ "es_eg_lantern": {
+  "en": "During Ramadan streets and homes shine with lanterns.",
+  "pl": "W Ramadanie ulice i domy rozświetlają lampiony."
+ },
+ "em_eg_lantern": {
+  "en": "Children play and sing with them.",
+  "pl": "Dzieci bawią się nimi i śpiewają."
+ },
+ "en_eg_market": {
+  "en": "Khan el-Khalili market!",
+  "pl": "Targ Chan al-Chalili!"
+ },
+ "es_eg_market": {
+  "en": "This old market in Cairo is full of little shops.",
+  "pl": "Ten stary targ w Kairze jest pełen małych sklepików."
+ },
+ "em_eg_market": {
+  "en": "You can find lamps, spices and jewellery.",
+  "pl": "Można tu znaleźć lampy, przyprawy i biżuterię."
+ },
+ "en_eg_children": {
+  "en": "At school!",
+  "pl": "W szkole!"
+ },
+ "es_eg_children": {
+  "en": "Children in Egypt learn to read and write in Arabic.",
+  "pl": "Dzieci w Egipcie uczą się czytać i pisać po arabsku."
+ },
+ "em_eg_children": {
+  "en": "Arabic is written from right to left.",
+  "pl": "Po arabsku pisze się od prawej do lewej."
+ },
+ "en_ke_mount": {
+  "en": "Mount Kenya!",
+  "pl": "Góra Kenia!"
+ },
+ "es_ke_mount": {
+  "en": "Mount Kenya is the highest mountain in Kenya.",
+  "pl": "Góra Kenia to najwyższa góra w Kenii."
+ },
+ "em_ke_mount": {
+  "en": "It is near the equator, but there is ice at the top.",
+  "pl": "Leży blisko równika, a na szczycie jest lód."
+ },
+ "en_ke_mara": {
+  "en": "Maasai Mara!",
+  "pl": "Masai Mara!"
+ },
+ "es_ke_mara": {
+  "en": "This wide grassland is home to many wild animals.",
+  "pl": "Na tej rozległej sawannie żyje mnóstwo dzikich zwierząt."
+ },
+ "em_ke_mara": {
+  "en": "Huge herds of wildebeest come here every year.",
+  "pl": "Co roku przychodzą tu ogromne stada antylop gnu."
+ },
+ "en_ke_nairobi": {
+  "en": "Nairobi!",
+  "pl": "Nairobi!"
+ },
+ "es_ke_nairobi": {
+  "en": "Nairobi is the capital city of Kenya.",
+  "pl": "Nairobi to stolica Kenii."
+ },
+ "em_ke_nairobi": {
+  "en": "It has tall buildings, and a park with lions next to the city.",
+  "pl": "Są tu wieżowce, a tuż obok miasta park z lwami."
+ },
+ "en_ke_beach": {
+  "en": "Diani Beach!",
+  "pl": "Plaża Diani!"
+ },
+ "es_ke_beach": {
+  "en": "Kenya has beaches with soft white sand.",
+  "pl": "W Kenii są plaże z miękkim, białym piaskiem."
+ },
+ "em_ke_beach": {
+  "en": "The warm water is part of the Indian Ocean.",
+  "pl": "Ta ciepła woda to Ocean Indyjski."
+ },
+ "en_ke_lion": {
+  "en": "Lion!",
+  "pl": "Lew!"
+ },
+ "es_ke_lion": {
+  "en": "Lions live in families called prides.",
+  "pl": "Lwy żyją w rodzinach, czyli w stadach."
+ },
+ "em_ke_lion": {
+  "en": "You can hear a lion roar from far, far away.",
+  "pl": "Ryk lwa słychać z bardzo, bardzo daleka."
+ },
+ "en_ke_elephant": {
+  "en": "African elephant!",
+  "pl": "Słoń afrykański!"
+ },
+ "es_ke_elephant": {
+  "en": "The African elephant is the biggest land animal in the world.",
+  "pl": "Słoń afrykański to największe zwierzę lądowe na świecie."
+ },
+ "em_ke_elephant": {
+  "en": "It drinks and showers with its trunk.",
+  "pl": "Trąbą nabiera wodę i polewa się nią."
+ },
+ "en_ke_giraffe": {
+  "en": "Giraffe!",
+  "pl": "Żyrafa!"
+ },
+ "es_ke_giraffe": {
+  "en": "The giraffe is the tallest animal in the world.",
+  "pl": "Żyrafa to najwyższe zwierzę na świecie."
+ },
+ "em_ke_giraffe": {
+  "en": "Its tongue is long and dark.",
+  "pl": "Ma długi, ciemny język."
+ },
+ "en_ke_flamingo": {
+  "en": "Flamingo!",
+  "pl": "Flaming!"
+ },
+ "es_ke_flamingo": {
+  "en": "Flamingos are pink because of the food they eat.",
+  "pl": "Flamingi są różowe od tego, co jedzą."
+ },
+ "em_ke_flamingo": {
+  "en": "They often stand on one leg.",
+  "pl": "Często stoją na jednej nodze."
+ },
+ "en_ke_ugali": {
+  "en": "Ugali!",
+  "pl": "Ugali!"
+ },
+ "es_ke_ugali": {
+  "en": "Ugali is made from maize flour and water.",
+  "pl": "Ugali robi się z mąki kukurydzianej i wody."
+ },
+ "em_ke_ugali": {
+  "en": "You roll it into a ball with your fingers.",
+  "pl": "Palcami robi się z niego kulkę."
+ },
+ "en_ke_chapati": {
+  "en": "Chapati!",
+  "pl": "Czapati!"
+ },
+ "es_ke_chapati": {
+  "en": "Chapati is a soft round flat bread.",
+  "pl": "Czapati to miękki, okrągły, płaski chlebek."
+ },
+ "em_ke_chapati": {
+  "en": "It is cooked on a hot pan.",
+  "pl": "Smaży się je na gorącej patelni."
+ },
+ "en_ke_samosa": {
+  "en": "Samosa!",
+  "pl": "Samosa!"
+ },
+ "es_ke_samosa": {
+  "en": "A samosa is a crunchy triangle with a filling.",
+  "pl": "Samosa to chrupiący trójkąt z nadzieniem."
+ },
+ "em_ke_samosa": {
+  "en": "Inside there is meat, or vegetables.",
+  "pl": "W środku jest mięso albo warzywa."
+ },
+ "en_ke_mandazi": {
+  "en": "Mandazi!",
+  "pl": "Mandazi!"
+ },
+ "es_ke_mandazi": {
+  "en": "Mandazi are fried buns, a little like doughnuts.",
+  "pl": "Mandazi to smażone bułeczki, trochę jak pączki."
+ },
+ "em_ke_mandazi": {
+  "en": "People eat them for breakfast with tea.",
+  "pl": "Je się je na śniadanie z herbatą."
+ },
+ "en_ke_drum": {
+  "en": "Ngoma drum!",
+  "pl": "Bęben ngoma!"
+ },
+ "es_ke_drum": {
+  "en": "Ngoma drums are carved from wood.",
+  "pl": "Bębny ngoma są wyrzeźbione z drewna."
+ },
+ "em_ke_drum": {
+  "en": "People drum and dance together.",
+  "pl": "Ludzie razem bębnią i tańczą."
+ },
+ "en_ke_kalimba": {
+  "en": "Thumb piano!",
+  "pl": "Kalimba!"
+ },
+ "es_ke_kalimba": {
+  "en": "You play these metal strips with your thumbs.",
+  "pl": "Na tych metalowych blaszkach gra się kciukami."
+ },
+ "em_ke_kalimba": {
+  "en": "It sounds like soft little bells.",
+  "pl": "Brzmi jak ciche dzwoneczki."
+ },
+ "en_ke_nyatiti": {
+  "en": "Nyatiti!",
+  "pl": "Nyatiti!"
+ },
+ "es_ke_nyatiti": {
+  "en": "The nyatiti has eight strings.",
+  "pl": "Nyatiti ma osiem strun."
+ },
+ "em_ke_nyatiti": {
+  "en": "It comes from the Luo people of Kenya.",
+  "pl": "Pochodzi od ludu Luo z Kenii."
+ },
+ "en_ke_maasai": {
+  "en": "Maasai jumping dance!",
+  "pl": "Taniec Masajów!"
+ },
+ "es_ke_maasai": {
+  "en": "Maasai men jump very high when they dance.",
+  "pl": "Masajowie w tańcu skaczą bardzo wysoko."
+ },
+ "em_ke_maasai": {
+  "en": "Many Maasai wear bright red cloth.",
+  "pl": "Wielu Masajów nosi jaskrawoczerwone tkaniny."
+ },
+ "en_ke_beads": {
+  "en": "Maasai beads!",
+  "pl": "Koraliki Masajów!"
+ },
+ "es_ke_beads": {
+  "en": "Maasai women make jewellery from tiny beads.",
+  "pl": "Masajki robią biżuterię z maleńkich koralików."
+ },
+ "em_ke_beads": {
+  "en": "They wear beads in their ears, too.",
+  "pl": "Koraliki noszą też w uszach."
+ },
+ "en_ke_kanga": {
+  "en": "Kanga!",
+  "pl": "Kanga!"
+ },
+ "es_ke_kanga": {
+  "en": "A kanga is a colourful piece of cotton cloth.",
+  "pl": "Kanga to kolorowa bawełniana chusta."
+ },
+ "em_ke_kanga": {
+  "en": "It often has a wise saying written on it.",
+  "pl": "Często jest na niej zapisane mądre powiedzenie."
+ },
+ "en_ke_running": {
+  "en": "At school!",
+  "pl": "W szkole!"
+ },
+ "es_ke_running": {
+  "en": "Children in Kenya learn Swahili and English at school.",
+  "pl": "Dzieci w Kenii uczą się w szkole suahili i angielskiego."
+ },
+ "em_ke_running": {
+  "en": "Many of them wear a school uniform.",
+  "pl": "Wiele z nich nosi szkolne mundurki."
+ },
+ "en_in_taj": {
+  "en": "Taj Mahal!",
+  "pl": "Tadż Mahal!"
+ },
+ "es_in_taj": {
+  "en": "The Taj Mahal is made of shining white marble.",
+  "pl": "Tadż Mahal jest z lśniącego białego marmuru."
+ },
+ "em_in_taj": {
+  "en": "An emperor built it for the wife he loved.",
+  "pl": "Cesarz zbudował go dla ukochanej żony."
+ },
+ "en_in_himalaya": {
+  "en": "The Himalayas!",
+  "pl": "Himalaje!"
+ },
+ "es_in_himalaya": {
+  "en": "The Himalayas are the highest mountains in the world.",
+  "pl": "Himalaje to najwyższe góry na świecie."
+ },
+ "em_in_himalaya": {
+  "en": "Their name means home of snow.",
+  "pl": "Ich nazwa znaczy: dom śniegu."
+ },
+ "en_in_jaipur": {
+  "en": "Hawa Mahal!",
+  "pl": "Hawa Mahal!"
+ },
+ "es_in_jaipur": {
+  "en": "This pink palace has almost a thousand little windows.",
+  "pl": "Ten różowy pałac ma prawie tysiąc małych okienek."
+ },
+ "em_in_jaipur": {
+  "en": "It is called the Palace of Winds.",
+  "pl": "Nazywa się go Pałacem Wiatrów."
+ },
+ "en_in_kerala": {
+  "en": "Kerala backwaters!",
+  "pl": "Rozlewiska Kerali!"
+ },
+ "es_in_kerala": {
+  "en": "Boats glide between palm trees here.",
+  "pl": "Łodzie płyną tu między palmami."
+ },
+ "em_in_kerala": {
+  "en": "You can even sleep on a houseboat.",
+  "pl": "Można nawet spać na łodzi."
+ },
+ "en_in_tiger": {
+  "en": "Bengal tiger!",
+  "pl": "Tygrys bengalski!"
+ },
+ "es_in_tiger": {
+  "en": "Every tiger has its own pattern of stripes.",
+  "pl": "Każdy tygrys ma swój własny wzór pasków."
+ },
+ "em_in_tiger": {
+  "en": "Tigers love to swim.",
+  "pl": "Tygrysy lubią pływać."
+ },
+ "en_in_peacock": {
+  "en": "Peacock!",
+  "pl": "Paw!"
+ },
+ "es_in_peacock": {
+  "en": "The peacock opens his long tail like a fan.",
+  "pl": "Paw rozkłada długi ogon jak wachlarz."
+ },
+ "em_in_peacock": {
+  "en": "It is the national bird of India.",
+  "pl": "To narodowy ptak Indii."
+ },
+ "en_in_elephant": {
+  "en": "Asian elephant!",
+  "pl": "Słoń indyjski!"
+ },
+ "es_in_elephant": {
+  "en": "The Asian elephant has smaller ears than the African one.",
+  "pl": "Słoń indyjski ma mniejsze uszy niż afrykański."
+ },
+ "em_in_elephant": {
+  "en": "Mothers and babies stay close together.",
+  "pl": "Mamy i maluchy trzymają się blisko siebie."
+ },
+ "en_in_monkey": {
+  "en": "Langur monkey!",
+  "pl": "Langur!"
+ },
+ "es_in_monkey": {
+  "en": "Langurs have black faces and very long tails.",
+  "pl": "Langury mają czarne buzie i bardzo długie ogony."
+ },
+ "em_in_monkey": {
+  "en": "They eat leaves and fruit.",
+  "pl": "Jedzą liście i owoce."
+ },
+ "en_in_thali": {
+  "en": "Thali!",
+  "pl": "Thali!"
+ },
+ "es_in_thali": {
+  "en": "A thali is one big plate with many little dishes.",
+  "pl": "Thali to duży talerz z wieloma małymi daniami."
+ },
+ "em_in_thali": {
+  "en": "You can try something sweet, sour and spicy all at once.",
+  "pl": "Można naraz spróbować czegoś słodkiego, kwaśnego i ostrego."
+ },
+ "en_in_dosa": {
+  "en": "Dosa!",
+  "pl": "Dosa!"
+ },
+ "es_in_dosa": {
+  "en": "Dosa is a thin crispy pancake.",
+  "pl": "Dosa to cienki, chrupiący naleśnik."
+ },
+ "em_in_dosa": {
+  "en": "It is made from rice and lentils.",
+  "pl": "Robi się go z ryżu i soczewicy."
+ },
+ "en_in_mango": {
+  "en": "Mango!",
+  "pl": "Mango!"
+ },
+ "es_in_mango": {
+  "en": "The mango is the national fruit of India.",
+  "pl": "Mango to narodowy owoc Indii."
+ },
+ "em_in_mango": {
+  "en": "It is sweet, juicy and orange inside.",
+  "pl": "W środku jest pomarańczowe, słodkie i soczyste."
+ },
+ "en_in_jalebi": {
+  "en": "Jalebi!",
+  "pl": "Dżalebi!"
+ },
+ "es_in_jalebi": {
+  "en": "Jalebi are sticky orange swirls.",
+  "pl": "Dżalebi to lepkie pomarańczowe zawijasy."
+ },
+ "em_in_jalebi": {
+  "en": "They are fried and dipped in sugar syrup.",
+  "pl": "Smaży się je i macza w cukrowym syropie."
+ },
+ "en_in_sitar": {
+  "en": "Sitar!",
+  "pl": "Sitar!"
+ },
+ "es_in_sitar": {
+  "en": "The sitar has a long neck and many strings.",
+  "pl": "Sitar ma długą szyjkę i wiele strun."
+ },
+ "em_in_sitar": {
+  "en": "Some strings hum all by themselves.",
+  "pl": "Niektóre struny brzęczą same z siebie."
+ },
+ "en_in_tabla": {
+  "en": "Tabla!",
+  "pl": "Tabla!"
+ },
+ "es_in_tabla": {
+  "en": "The tabla is a pair of drums.",
+  "pl": "Tabla to dwa bębenki."
+ },
+ "em_in_tabla": {
+  "en": "One is small and high, one is big and deep.",
+  "pl": "Mniejszy gra wysoko, a większy nisko."
+ },
+ "en_in_bansuri": {
+  "en": "Bansuri!",
+  "pl": "Bansuri!"
+ },
+ "es_in_bansuri": {
+  "en": "The bansuri is a flute made from bamboo.",
+  "pl": "Bansuri to flet z bambusa."
+ },
+ "em_in_bansuri": {
+  "en": "It has six or seven finger holes.",
+  "pl": "Ma sześć albo siedem dziurek."
+ },
+ "en_in_holi": {
+  "en": "Holi!",
+  "pl": "Holi!"
+ },
+ "es_in_holi": {
+  "en": "At Holi people throw colourful powder at one another.",
+  "pl": "W święto Holi ludzie obsypują się kolorowym proszkiem."
+ },
+ "em_in_holi": {
+  "en": "It celebrates the coming of spring.",
+  "pl": "Tak wita się wiosnę."
+ },
+ "en_in_diwali": {
+  "en": "Diwali!",
+  "pl": "Diwali!"
+ },
+ "es_in_diwali": {
+  "en": "Diwali is the festival of lights.",
+  "pl": "Diwali to święto świateł."
+ },
+ "em_in_diwali": {
+  "en": "People light rows of little oil lamps.",
+  "pl": "Ludzie zapalają rzędy małych lampek."
+ },
+ "en_in_sari": {
+  "en": "Bharatanatyam dance!",
+  "pl": "Taniec bharatanatjam!"
+ },
+ "es_in_sari": {
+  "en": "This dance tells a story with hands and eyes.",
+  "pl": "Ten taniec opowiada historię dłońmi i oczami."
+ },
+ "em_in_sari": {
+  "en": "The dancer wears little bells on her ankles.",
+  "pl": "Tancerka ma na kostkach dzwoneczki."
+ },
+ "en_in_kites": {
+  "en": "Flying kites!",
+  "pl": "Puszczanie latawców!"
+ },
+ "es_in_kites": {
+  "en": "In January the sky fills with kites.",
+  "pl": "W styczniu niebo jest pełne latawców."
+ },
+ "em_in_kites": {
+  "en": "People fly them from the roofs of their houses.",
+  "pl": "Ludzie puszczają je z dachów domów."
+ },
+ "en_jp_fuji": {
+  "en": "Mount Fuji!",
+  "pl": "Góra Fudżi!"
+ },
+ "es_jp_fuji": {
+  "en": "Mount Fuji is the highest mountain in Japan.",
+  "pl": "Fudżi to najwyższa góra w Japonii."
+ },
+ "em_jp_fuji": {
+  "en": "It is a volcano with snow on top.",
+  "pl": "To wulkan ze śniegiem na szczycie."
+ },
+ "en_jp_tokyo": {
+  "en": "Shibuya Crossing!",
+  "pl": "Skrzyżowanie Shibuya!"
+ },
+ "es_jp_tokyo": {
+  "en": "Thousands of people cross this road in Tokyo together.",
+  "pl": "Tysiące ludzi naraz przechodzi przez tę ulicę w Tokio."
+ },
+ "em_jp_tokyo": {
+  "en": "When the light is green, they walk in every direction.",
+  "pl": "Na zielonym świetle idą we wszystkie strony."
+ },
+ "en_jp_torii": {
+  "en": "Itsukushima gate!",
+  "pl": "Brama Itsukushima!"
+ },
+ "es_jp_torii": {
+  "en": "When the sea is high, this red gate seems to float.",
+  "pl": "Podczas przypływu ta czerwona brama jakby unosi się na wodzie."
+ },
+ "em_jp_torii": {
+  "en": "When the water goes out, you can walk to it.",
+  "pl": "Gdy woda opadnie, można do niej podejść."
+ },
+ "en_jp_himeji": {
+  "en": "Himeji Castle!",
+  "pl": "Zamek Himeji!"
+ },
+ "es_jp_himeji": {
+  "en": "People call it the White Heron Castle.",
+  "pl": "Nazywa się go Zamkiem Białej Czapli."
+ },
+ "em_jp_himeji": {
+  "en": "Its paths twist like a maze to confuse enemies.",
+  "pl": "Jego ścieżki wiją się jak labirynt, żeby zmylić wrogów."
+ },
+ "en_jp_macaque": {
+  "en": "Snow monkey!",
+  "pl": "Makak japoński!"
+ },
+ "es_jp_macaque": {
+  "en": "These monkeys sit in hot pools to keep warm.",
+  "pl": "Te małpy siedzą w gorących źródłach, żeby się ogrzać."
+ },
+ "em_jp_macaque": {
+  "en": "They play with snowballs too.",
+  "pl": "Bawią się też śnieżkami."
+ },
+ "en_jp_crane": {
+  "en": "Red-crowned crane!",
+  "pl": "Żuraw mandżurski!"
+ },
+ "es_jp_crane": {
+  "en": "These cranes dance together in the snow.",
+  "pl": "Te żurawie tańczą razem na śniegu."
+ },
+ "em_jp_crane": {
+  "en": "In Japan the crane means good luck and a long life.",
+  "pl": "W Japonii żuraw oznacza szczęście i długie życie."
+ },
+ "en_jp_deer": {
+  "en": "Sika deer!",
+  "pl": "Jeleń sika!"
+ },
+ "es_jp_deer": {
+  "en": "In the city of Nara deer walk freely in the park.",
+  "pl": "W mieście Nara jelenie chodzą swobodnie po parku."
+ },
+ "em_jp_deer": {
+  "en": "Some of them have learned to bow for a biscuit.",
+  "pl": "Niektóre nauczyły się kłaniać za ciasteczko."
+ },
+ "en_jp_tanuki": {
+  "en": "Tanuki!",
+  "pl": "Tanuki!"
+ },
+ "es_jp_tanuki": {
+  "en": "The tanuki looks like a raccoon, but it is related to dogs.",
+  "pl": "Tanuki wygląda jak szop, ale jest krewnym psa."
+ },
+ "em_jp_tanuki": {
+  "en": "In stories it plays tricks on people.",
+  "pl": "W bajkach płata ludziom figle."
+ },
+ "en_jp_sushi": {
+  "en": "Sushi!",
+  "pl": "Sushi!"
+ },
+ "es_jp_sushi": {
+  "en": "Sushi is made with rice, and often with fish.",
+  "pl": "Sushi robi się z ryżu i często z ryby."
+ },
+ "em_jp_sushi": {
+  "en": "You eat it with chopsticks or your fingers.",
+  "pl": "Je się je pałeczkami albo palcami."
+ },
+ "en_jp_ramen": {
+  "en": "Ramen!",
+  "pl": "Ramen!"
+ },
+ "es_jp_ramen": {
+  "en": "Ramen is hot soup with long noodles.",
+  "pl": "Ramen to gorąca zupa z długim makaronem."
+ },
+ "em_jp_ramen": {
+  "en": "In Japan it is fine to slurp!",
+  "pl": "W Japonii wolno przy tym siorbać!"
+ },
+ "en_jp_onigiri": {
+  "en": "Onigiri!",
+  "pl": "Onigiri!"
+ },
+ "es_jp_onigiri": {
+  "en": "Onigiri is a rice ball wrapped in seaweed.",
+  "pl": "Onigiri to ryżowa kulka owinięta wodorostem."
+ },
+ "em_jp_onigiri": {
+  "en": "It is perfect for a picnic.",
+  "pl": "Świetnie nadaje się na piknik."
+ },
+ "en_jp_mochi": {
+  "en": "Dango!",
+  "pl": "Dango!"
+ },
+ "es_jp_mochi": {
+  "en": "Dango are little rice balls on a stick.",
+  "pl": "Dango to małe ryżowe kuleczki na patyku."
+ },
+ "em_jp_mochi": {
+  "en": "Some of them are pink, white and green.",
+  "pl": "Niektóre są różowe, białe i zielone."
+ },
+ "en_jp_taiko": {
+  "en": "Taiko drum!",
+  "pl": "Bęben taiko!"
+ },
+ "es_jp_taiko": {
+  "en": "Taiko drums can be bigger than a person.",
+  "pl": "Bębny taiko bywają większe od człowieka."
+ },
+ "em_jp_taiko": {
+  "en": "The players use their whole body.",
+  "pl": "Bębniarze grają całym ciałem."
+ },
+ "en_jp_koto": {
+  "en": "Koto!",
+  "pl": "Koto!"
+ },
+ "es_jp_koto": {
+  "en": "The koto is long and has thirteen strings.",
+  "pl": "Koto jest długie i ma trzynaście strun."
+ },
+ "em_jp_koto": {
+  "en": "The player wears little picks on three fingers.",
+  "pl": "Muzyk ma na trzech palcach małe kostki."
+ },
+ "en_jp_shaku": {
+  "en": "Shamisen!",
+  "pl": "Shamisen!"
+ },
+ "es_jp_shaku": {
+  "en": "The shamisen has only three strings.",
+  "pl": "Shamisen ma tylko trzy struny."
+ },
+ "em_jp_shaku": {
+  "en": "It is played with a big flat pick.",
+  "pl": "Gra się na nim dużą, płaską kostką."
+ },
+ "en_jp_hanami": {
+  "en": "Hanami!",
+  "pl": "Hanami!"
+ },
+ "es_jp_hanami": {
+  "en": "In spring people have picnics under the cherry blossom.",
+  "pl": "Wiosną ludzie robią pikniki pod kwitnącymi wiśniami."
+ },
+ "em_jp_hanami": {
+  "en": "The flowers last only about a week.",
+  "pl": "Kwiaty utrzymują się tylko około tygodnia."
+ },
+ "en_jp_koinobori": {
+  "en": "Koinobori!",
+  "pl": "Koinobori!"
+ },
+ "es_jp_koinobori": {
+  "en": "These carp streamers swim in the wind.",
+  "pl": "Te karpie z materiału pływają na wietrze."
+ },
+ "em_jp_koinobori": {
+  "en": "They fly for Children’s Day, on the fifth of May.",
+  "pl": "Wiesza się je na Dzień Dziecka, piątego maja."
+ },
+ "en_jp_kimono": {
+  "en": "Kimono!",
+  "pl": "Kimono!"
+ },
+ "es_jp_kimono": {
+  "en": "A kimono is a long robe with wide sleeves.",
+  "pl": "Kimono to długa szata z szerokimi rękawami."
+ },
+ "em_jp_kimono": {
+  "en": "A wide belt called an obi holds it closed.",
+  "pl": "Wiąże się je szerokim pasem, który nazywa się obi."
+ },
+ "en_jp_school": {
+  "en": "Kendama!",
+  "pl": "Kendama!"
+ },
+ "es_jp_school": {
+  "en": "Kendama is a wooden toy with a ball on a string.",
+  "pl": "Kendama to drewniana zabawka z kulką na sznurku."
+ },
+ "em_jp_school": {
+  "en": "You swing the ball and catch it in a cup.",
+  "pl": "Trzeba rozhuśtać kulkę i złapać ją do miseczki."
+ },
+ "en_au_uluru": {
+  "en": "Uluru!",
+  "pl": "Uluru!"
+ },
+ "es_au_uluru": {
+  "en": "Uluru is a giant red rock in the desert.",
+  "pl": "Uluru to olbrzymia czerwona skała na pustyni."
+ },
+ "em_au_uluru": {
+  "en": "It is a very special place for the Anangu people.",
+  "pl": "To bardzo ważne miejsce dla ludu Anangu."
+ },
+ "en_au_opera": {
+  "en": "Sydney Opera House!",
+  "pl": "Opera w Sydney!"
+ },
+ "es_au_opera": {
+  "en": "The roof of this building looks like white sails.",
+  "pl": "Dach tego budynku wygląda jak białe żagle."
+ },
+ "em_au_opera": {
+  "en": "It is covered with more than a million tiles.",
+  "pl": "Pokrywa go ponad milion płytek."
+ },
+ "en_au_reef": {
+  "en": "Great Barrier Reef!",
+  "pl": "Wielka Rafa Koralowa!"
+ },
+ "es_au_reef": {
+  "en": "This is the biggest coral reef in the world.",
+  "pl": "To największa rafa koralowa na świecie."
+ },
+ "em_au_reef": {
+  "en": "Tiny animals built it.",
+  "pl": "Zbudowały ją maleńkie zwierzęta."
+ },
+ "en_au_apostles": {
+  "en": "The Twelve Apostles!",
+  "pl": "Dwunastu Apostołów!"
+ },
+ "es_au_apostles": {
+  "en": "These tall rocks stand in the sea.",
+  "pl": "Te wysokie skały stoją w morzu."
+ },
+ "em_au_apostles": {
+  "en": "Wind and waves carved them.",
+  "pl": "Wyrzeźbiły je wiatr i fale."
+ },
+ "en_au_kangaroo": {
+  "en": "Kangaroo!",
+  "pl": "Kangur!"
+ },
+ "es_au_kangaroo": {
+  "en": "Kangaroos hop on strong back legs.",
+  "pl": "Kangury skaczą na silnych tylnych nogach."
+ },
+ "em_au_kangaroo": {
+  "en": "The baby grows in its mother’s pouch.",
+  "pl": "Maluch rośnie w torbie mamy."
+ },
+ "en_au_koala": {
+  "en": "Koala!",
+  "pl": "Koala!"
+ },
+ "es_au_koala": {
+  "en": "Koalas sleep for most of the day.",
+  "pl": "Koale przesypiają większą część doby."
+ },
+ "em_au_koala": {
+  "en": "They eat eucalyptus leaves.",
+  "pl": "Jedzą liście eukaliptusa."
+ },
+ "en_au_kookaburra": {
+  "en": "Kookaburra!",
+  "pl": "Kukabura!"
+ },
+ "es_au_kookaburra": {
+  "en": "The kookaburra sounds as if it is laughing.",
+  "pl": "Kukabura brzmi tak, jakby się śmiała."
+ },
+ "em_au_kookaburra": {
+  "en": "It is the biggest kind of kingfisher.",
+  "pl": "To największy z zimorodków."
+ },
+ "en_au_echidna": {
+  "en": "Echidna!",
+  "pl": "Kolczatka!"
+ },
+ "es_au_echidna": {
+  "en": "The echidna has spines and a long nose.",
+  "pl": "Kolczatka ma kolce i długi ryjek."
+ },
+ "em_au_echidna": {
+  "en": "It lays an egg, and then feeds its baby milk.",
+  "pl": "Składa jajko, a potem karmi malucha mlekiem."
+ },
+ "en_au_pavlova": {
+  "en": "Pavlova!",
+  "pl": "Pavlova!"
+ },
+ "es_au_pavlova": {
+  "en": "Pavlova is a crunchy meringue with cream and fruit.",
+  "pl": "Pavlova to chrupiąca beza z kremem i owocami."
+ },
+ "em_au_pavlova": {
+  "en": "It is named after a dancer.",
+  "pl": "Nazwano ją na cześć tancerki."
+ },
+ "en_au_lamington": {
+  "en": "Lamington!",
+  "pl": "Lamington!"
+ },
+ "es_au_lamington": {
+  "en": "A lamington is a little sponge cake square.",
+  "pl": "Lamington to mała kostka z biszkoptu."
+ },
+ "em_au_lamington": {
+  "en": "It is dipped in chocolate and coconut.",
+  "pl": "Macza się ją w czekoladzie i kokosie."
+ },
+ "en_au_barbecue": {
+  "en": "Barbecue!",
+  "pl": "Grill!"
+ },
+ "es_au_barbecue": {
+  "en": "Families cook outside on a barbecue.",
+  "pl": "Rodziny gotują na dworze, na grillu."
+ },
+ "em_au_barbecue": {
+  "en": "Many parks and beaches have one to share.",
+  "pl": "W wielu parkach i na plażach są wspólne grille."
+ },
+ "en_au_pie": {
+  "en": "Meat pie!",
+  "pl": "Pasztecik z mięsem!"
+ },
+ "es_au_pie": {
+  "en": "You can hold this little pie in your hand.",
+  "pl": "Ten mały pasztecik mieści się w dłoni."
+ },
+ "em_au_pie": {
+  "en": "People eat them at football matches.",
+  "pl": "Ludzie jedzą je na meczach."
+ },
+ "en_au_didge": {
+  "en": "Didgeridoo!",
+  "pl": "Didgeridoo!"
+ },
+ "es_au_didge": {
+  "en": "The didgeridoo is a long wooden tube that hums.",
+  "pl": "Didgeridoo to długa drewniana rura, która buczy."
+ },
+ "em_au_didge": {
+  "en": "Termites often make the hole inside.",
+  "pl": "Dziurę w środku często robią termity."
+ },
+ "en_au_clap": {
+  "en": "Clapsticks!",
+  "pl": "Drewniane pałeczki!"
+ },
+ "es_au_clap": {
+  "en": "You tap two sticks together to keep the beat.",
+  "pl": "Stukasz pałeczką o pałeczkę i wybijasz rytm."
+ },
+ "em_au_clap": {
+  "en": "Aboriginal people have used them for a very long time.",
+  "pl": "Aborygeni używają ich od bardzo dawna."
+ },
+ "en_au_lager": {
+  "en": "Lagerphone!",
+  "pl": "Kapslofon!"
+ },
+ "es_au_lager": {
+  "en": "This stick is covered in bottle tops.",
+  "pl": "Ten kij jest obwieszony kapslami."
+ },
+ "em_au_lager": {
+  "en": "It jingles when you bang it on the floor.",
+  "pl": "Brzęczy, gdy stuka się nim o podłogę."
+ },
+ "en_au_dance": {
+  "en": "Aboriginal dance!",
+  "pl": "Taniec Aborygenów!"
+ },
+ "es_au_dance": {
+  "en": "Aboriginal dancers paint their bodies and tell old stories.",
+  "pl": "Aborygeńscy tancerze malują ciała i opowiadają dawne historie."
+ },
+ "em_au_dance": {
+  "en": "Their culture is one of the oldest in the world.",
+  "pl": "Ich kultura jest jedną z najstarszych na świecie."
+ },
+ "en_au_newyear": {
+  "en": "New Year in Sydney!",
+  "pl": "Nowy Rok w Sydney!"
+ },
+ "es_au_newyear": {
+  "en": "At New Year fireworks light up the harbour bridge.",
+  "pl": "W Nowy Rok fajerwerki rozświetlają most w porcie."
+ },
+ "em_au_newyear": {
+  "en": "In Australia New Year comes in the summer.",
+  "pl": "W Australii Nowy Rok przypada latem."
+ },
+ "en_au_surf": {
+  "en": "Surf lifesavers!",
+  "pl": "Ratownicy na plaży!"
+ },
+ "es_au_surf": {
+  "en": "These lifesavers keep swimmers safe.",
+  "pl": "Ci ratownicy dbają o bezpieczeństwo pływaków."
+ },
+ "em_au_surf": {
+  "en": "Always swim between the red and yellow flags.",
+  "pl": "Pływaj tylko między czerwono-żółtymi flagami."
+ },
+ "en_au_school": {
+  "en": "Australian football!",
+  "pl": "Futbol australijski!"
+ },
+ "es_au_school": {
+  "en": "In this game players kick, catch and jump very high.",
+  "pl": "W tej grze zawodnicy kopią, łapią i skaczą bardzo wysoko."
+ },
+ "em_au_school": {
+  "en": "The ball is shaped like an egg.",
+  "pl": "Piłka ma kształt jajka."
+ },
+ "en_br_christ": {
+  "en": "Christ the Redeemer!",
+  "pl": "Chrystus Odkupiciel!"
+ },
+ "es_br_christ": {
+  "en": "This giant statue looks over Rio de Janeiro.",
+  "pl": "Ten olbrzymi pomnik patrzy na Rio de Janeiro."
+ },
+ "em_br_christ": {
+  "en": "Its arms are open wide.",
+  "pl": "Ma szeroko rozłożone ramiona."
+ },
+ "en_br_iguazu": {
+  "en": "Iguazu Falls!",
+  "pl": "Wodospady Iguazú!"
+ },
+ "es_br_iguazu": {
+  "en": "There are more than two hundred waterfalls here.",
+  "pl": "Jest tu ponad dwieście wodospadów."
+ },
+ "em_br_iguazu": {
+  "en": "The biggest one is called the Devil’s Throat.",
+  "pl": "Największy nazywa się Diabelska Gardziel."
+ },
+ "en_br_amazon": {
+  "en": "Amazon rainforest!",
+  "pl": "Las amazoński!"
+ },
+ "es_br_amazon": {
+  "en": "This is the biggest rainforest in the world.",
+  "pl": "To największy las deszczowy na świecie."
+ },
+ "em_br_amazon": {
+  "en": "Millions of kinds of insects live here.",
+  "pl": "Żyją tu miliony gatunków owadów."
+ },
+ "en_br_sugar": {
+  "en": "Sugarloaf Mountain!",
+  "pl": "Głowa Cukru!"
+ },
+ "es_br_sugar": {
+  "en": "A cable car takes you to the top of this mountain.",
+  "pl": "Na szczyt tej góry wjeżdża się kolejką linową."
+ },
+ "em_br_sugar": {
+  "en": "From there you can see the city and the sea.",
+  "pl": "Widać stamtąd miasto i morze."
+ },
+ "en_br_toucan": {
+  "en": "Toucan!",
+  "pl": "Tukan!"
+ },
+ "es_br_toucan": {
+  "en": "The toucan has a huge orange beak.",
+  "pl": "Tukan ma ogromny pomarańczowy dziób."
+ },
+ "em_br_toucan": {
+  "en": "The beak is big, but it is very light.",
+  "pl": "Dziób jest wielki, ale bardzo lekki."
+ },
+ "en_br_jaguar": {
+  "en": "Jaguar!",
+  "pl": "Jaguar!"
+ },
+ "es_br_jaguar": {
+  "en": "The jaguar is the biggest cat in the Americas.",
+  "pl": "Jaguar to największy kot w Ameryce."
+ },
+ "em_br_jaguar": {
+  "en": "It loves water and swims very well.",
+  "pl": "Lubi wodę i świetnie pływa."
+ },
+ "en_br_capybara": {
+  "en": "Capybara!",
+  "pl": "Kapibara!"
+ },
+ "es_br_capybara": {
+  "en": "The capybara is the biggest rodent in the world.",
+  "pl": "Kapibara to największy gryzoń na świecie."
+ },
+ "em_br_capybara": {
+  "en": "It spends a lot of time in the water.",
+  "pl": "Dużo czasu spędza w wodzie."
+ },
+ "en_br_sloth": {
+  "en": "Sloth!",
+  "pl": "Leniwiec!"
+ },
+ "es_br_sloth": {
+  "en": "The sloth moves very, very slowly.",
+  "pl": "Leniwiec rusza się bardzo, bardzo powoli."
+ },
+ "em_br_sloth": {
+  "en": "It hangs upside down from the branches.",
+  "pl": "Wisi na gałęziach do góry nogami."
+ },
+ "en_br_feijoada": {
+  "en": "Feijoada!",
+  "pl": "Feijoada!"
+ },
+ "es_br_feijoada": {
+  "en": "Feijoada is a stew of beans and meat.",
+  "pl": "Feijoada to gulasz z fasoli i mięsa."
+ },
+ "em_br_feijoada": {
+  "en": "It is eaten with rice and slices of orange.",
+  "pl": "Je się ją z ryżem i plasterkami pomarańczy."
+ },
+ "en_br_pao": {
+  "en": "Cheese bread!",
+  "pl": "Serowe bułeczki!"
+ },
+ "es_br_pao": {
+  "en": "These little cheese breads are chewy inside.",
+  "pl": "Te serowe bułeczki ciągną się w środku."
+ },
+ "em_br_pao": {
+  "en": "People eat them for breakfast.",
+  "pl": "Je się je na śniadanie."
+ },
+ "en_br_acai": {
+  "en": "Açaí bowl!",
+  "pl": "Miseczka açaí!"
+ },
+ "es_br_acai": {
+  "en": "Açaí is a dark purple berry from a palm tree.",
+  "pl": "Açaí to ciemnofioletowa jagoda z palmy."
+ },
+ "em_br_acai": {
+  "en": "It is eaten ice cold, with fruit on top.",
+  "pl": "Je się ją lodowatą, z owocami na wierzchu."
+ },
+ "en_br_brigadeiro": {
+  "en": "Brigadeiro!",
+  "pl": "Brigadeiro!"
+ },
+ "es_br_brigadeiro": {
+  "en": "Brigadeiros are little chocolate balls.",
+  "pl": "Brigadeiro to małe czekoladowe kulki."
+ },
+ "em_br_brigadeiro": {
+  "en": "No birthday party in Brazil is complete without them.",
+  "pl": "W Brazylii nie ma bez nich urodzin."
+ },
+ "en_br_samba": {
+  "en": "Surdo drum!",
+  "pl": "Bęben surdo!"
+ },
+ "es_br_samba": {
+  "en": "The big surdo drum is the heartbeat of samba.",
+  "pl": "Wielki bęben surdo to serce samby."
+ },
+ "em_br_samba": {
+  "en": "Hundreds of drummers play together at the carnival.",
+  "pl": "W karnawale gra razem kilkuset bębniarzy."
+ },
+ "en_br_berimbau": {
+  "en": "Berimbau!",
+  "pl": "Berimbau!"
+ },
+ "es_br_berimbau": {
+  "en": "The berimbau looks like a bow with one string.",
+  "pl": "Berimbau wygląda jak łuk z jedną struną."
+ },
+ "em_br_berimbau": {
+  "en": "A hollow gourd makes the sound louder.",
+  "pl": "Wydrążona tykwa wzmacnia dźwięk."
+ },
+ "en_br_pandeiro": {
+  "en": "Pandeiro!",
+  "pl": "Pandeiro!"
+ },
+ "es_br_pandeiro": {
+  "en": "The pandeiro is a Brazilian tambourine.",
+  "pl": "Pandeiro to brazylijski tamburyn."
+ },
+ "em_br_pandeiro": {
+  "en": "Its little metal plates jingle.",
+  "pl": "Dzwonią w nim małe metalowe blaszki."
+ },
+ "en_br_carnival": {
+  "en": "Rio Carnival!",
+  "pl": "Karnawał w Rio!"
+ },
+ "es_br_carnival": {
+  "en": "People dance in costumes covered with feathers.",
+  "pl": "Ludzie tańczą w strojach pełnych piór."
+ },
+ "em_br_carnival": {
+  "en": "Giant decorated floats roll through the street.",
+  "pl": "Ulicą jadą wielkie ozdobione platformy."
+ },
+ "en_br_junina": {
+  "en": "Festa Junina!",
+  "pl": "Festa Junina!"
+ },
+ "es_br_junina": {
+  "en": "In June people dance in check shirts and straw hats.",
+  "pl": "W czerwcu ludzie tańczą w kraciastych koszulach i słomkowych kapeluszach."
+ },
+ "em_br_junina": {
+  "en": "Little colourful flags hang everywhere.",
+  "pl": "Wszędzie wiszą kolorowe chorągiewki."
+ },
+ "en_br_capoeira": {
+  "en": "Capoeira!",
+  "pl": "Capoeira!"
+ },
+ "es_br_capoeira": {
+  "en": "Capoeira is a dance and a fight at the same time.",
+  "pl": "Capoeira to taniec i walka jednocześnie."
+ },
+ "em_br_capoeira": {
+  "en": "Players kick, spin and do cartwheels.",
+  "pl": "Zawodnicy kopią, wirują i robią gwiazdy."
+ },
+ "en_br_football": {
+  "en": "Beach football!",
+  "pl": "Piłka na plaży!"
+ },
+ "es_br_football": {
+  "en": "Children in Brazil love to play football on the beach.",
+  "pl": "Dzieci w Brazylii uwielbiają grać w piłkę na plaży."
+ },
+ "em_br_football": {
+  "en": "Brazil has won the World Cup more often than any other country.",
+  "pl": "Brazylia najczęściej ze wszystkich zdobywała Puchar Świata."
+ },
+ "en_mx_chichen": {
+  "en": "Chichen Itza!",
+  "pl": "Chichén Itzá!"
+ },
+ "es_mx_chichen": {
+  "en": "The Maya people built this pyramid.",
+  "pl": "Tę piramidę zbudowali Majowie."
+ },
+ "em_mx_chichen": {
+  "en": "In spring and autumn the sun draws a snake on its stairs.",
+  "pl": "Wiosną i jesienią słońce rysuje na schodach węża."
+ },
+ "en_mx_teoti": {
+  "en": "Teotihuacan!",
+  "pl": "Teotihuacán!"
+ },
+ "es_mx_teoti": {
+  "en": "This ancient city has a Pyramid of the Sun and a Pyramid of the Moon.",
+  "pl": "W tym starożytnym mieście są Piramida Słońca i Piramida Księżyca."
+ },
+ "em_mx_teoti": {
+  "en": "It was one of the biggest cities in the world.",
+  "pl": "Było to jedno z największych miast na świecie."
+ },
+ "en_mx_guana": {
+  "en": "Guanajuato!",
+  "pl": "Guanajuato!"
+ },
+ "es_mx_guana": {
+  "en": "The houses in this city are all the colours of the rainbow.",
+  "pl": "Domy w tym mieście mają wszystkie kolory tęczy."
+ },
+ "em_mx_guana": {
+  "en": "Many of its streets run under the ground.",
+  "pl": "Wiele ulic biegnie tu pod ziemią."
+ },
+ "en_mx_cenote": {
+  "en": "Cenote!",
+  "pl": "Cenota!"
+ },
+ "es_mx_cenote": {
+  "en": "A cenote is a deep natural pool.",
+  "pl": "Cenota to głęboka naturalna studnia z wodą."
+ },
+ "em_mx_cenote": {
+  "en": "It appears when the roof of a cave falls in.",
+  "pl": "Powstaje, gdy zapadnie się strop jaskini."
+ },
+ "en_mx_axolotl": {
+  "en": "Axolotl!",
+  "pl": "Aksolotl!"
+ },
+ "es_mx_axolotl": {
+  "en": "The axolotl can grow back a lost leg.",
+  "pl": "Aksolotlowi może odrosnąć utracona noga."
+ },
+ "em_mx_axolotl": {
+  "en": "Wild axolotls live only in water near Mexico City.",
+  "pl": "Dzikie aksolotle żyją tylko w wodach koło miasta Meksyk."
+ },
+ "en_mx_monarch": {
+  "en": "Monarch butterfly!",
+  "pl": "Motyl monarcha!"
+ },
+ "es_mx_monarch": {
+  "en": "Millions of these butterflies fly to Mexico for the winter.",
+  "pl": "Miliony tych motyli lecą na zimę do Meksyku."
+ },
+ "em_mx_monarch": {
+  "en": "They cover the trees like orange leaves.",
+  "pl": "Pokrywają drzewa jak pomarańczowe liście."
+ },
+ "en_mx_quetzal": {
+  "en": "Quetzal!",
+  "pl": "Kwezal!"
+ },
+ "es_mx_quetzal": {
+  "en": "The quetzal has shining green feathers.",
+  "pl": "Kwezal ma lśniące zielone pióra."
+ },
+ "em_mx_quetzal": {
+  "en": "The male’s tail is longer than his body.",
+  "pl": "Ogon samca jest dłuższy niż jego ciało."
+ },
+ "en_mx_coati": {
+  "en": "Coati!",
+  "pl": "Ostronos!"
+ },
+ "es_mx_coati": {
+  "en": "The coati sniffs for food with its long bendy nose.",
+  "pl": "Ostronos szuka jedzenia długim, giętkim noskiem."
+ },
+ "em_mx_coati": {
+  "en": "It walks with its tail up in the air.",
+  "pl": "Chodzi z ogonem uniesionym w górę."
+ },
+ "en_mx_tacos": {
+  "en": "Tacos!",
+  "pl": "Tacos!"
+ },
+ "es_mx_tacos": {
+  "en": "A taco is a small tortilla folded round a filling.",
+  "pl": "Taco to mała tortilla złożona wokół nadzienia."
+ },
+ "em_mx_tacos": {
+  "en": "Tortillas are made from maize or wheat.",
+  "pl": "Tortille robi się z kukurydzy albo pszenicy."
+ },
+ "en_mx_guacamole": {
+  "en": "Guacamole!",
+  "pl": "Guacamole!"
+ },
+ "es_mx_guacamole": {
+  "en": "Guacamole is made from mashed avocado.",
+  "pl": "Guacamole robi się z rozgniecionego awokado."
+ },
+ "em_mx_guacamole": {
+  "en": "The Aztecs made it long ago.",
+  "pl": "Robili je już dawno temu Aztekowie."
+ },
+ "en_mx_tamales": {
+  "en": "Tamales!",
+  "pl": "Tamales!"
+ },
+ "es_mx_tamales": {
+  "en": "Tamales are steamed inside maize leaves.",
+  "pl": "Tamales gotuje się na parze w liściach kukurydzy."
+ },
+ "em_mx_tamales": {
+  "en": "You unwrap them like a present.",
+  "pl": "Odwija się je jak prezent."
+ },
+ "en_mx_churros": {
+  "en": "Churros!",
+  "pl": "Churros!"
+ },
+ "es_mx_churros": {
+  "en": "Churros are long crunchy sticks with sugar.",
+  "pl": "Churros to długie, chrupiące paluszki z cukrem."
+ },
+ "em_mx_churros": {
+  "en": "You can dip them in chocolate.",
+  "pl": "Można je maczać w czekoladzie."
+ },
+ "en_mx_guitarron": {
+  "en": "Mariachi!",
+  "pl": "Mariachi!"
+ },
+ "es_mx_guitarron": {
+  "en": "A mariachi band plays violins, guitars and trumpets.",
+  "pl": "Zespół mariachi gra na skrzypcach, gitarach i trąbkach."
+ },
+ "em_mx_guitarron": {
+  "en": "The musicians wear wide hats called sombreros.",
+  "pl": "Muzycy noszą szerokie kapelusze, sombrera."
+ },
+ "en_mx_marimba": {
+  "en": "Marimba!",
+  "pl": "Marimba!"
+ },
+ "es_mx_marimba": {
+  "en": "The marimba has wooden bars, and you hit them with soft sticks.",
+  "pl": "Marimba ma drewniane klawisze, w które uderza się miękkimi pałeczkami."
+ },
+ "em_mx_marimba": {
+  "en": "Several people can play it together.",
+  "pl": "Może na niej grać kilka osób naraz."
+ },
+ "en_mx_maracas": {
+  "en": "Maracas!",
+  "pl": "Marakasy!"
+ },
+ "es_mx_maracas": {
+  "en": "You shake a maraca in each hand.",
+  "pl": "W każdej ręce potrząsa się jedną marakasą."
+ },
+ "em_mx_maracas": {
+  "en": "There are seeds or beads inside.",
+  "pl": "W środku są nasiona albo koraliki."
+ },
+ "en_mx_muertos": {
+  "en": "Day of the Dead!",
+  "pl": "Dzień Zmarłych!"
+ },
+ "es_mx_muertos": {
+  "en": "Families remember the people they love with flowers and candles.",
+  "pl": "Rodziny wspominają swoich bliskich kwiatami i świecami."
+ },
+ "em_mx_muertos": {
+  "en": "The orange flowers are marigolds.",
+  "pl": "Te pomarańczowe kwiaty to aksamitki."
+ },
+ "en_mx_pinata": {
+  "en": "Piñata!",
+  "pl": "Piniata!"
+ },
+ "es_mx_pinata": {
+  "en": "A piñata is full of sweets.",
+  "pl": "Piniata jest pełna słodyczy."
+ },
+ "em_mx_pinata": {
+  "en": "You hit it with a stick until it breaks.",
+  "pl": "Uderza się w nią kijem, aż pęknie."
+ },
+ "en_mx_dance": {
+  "en": "Folk dance!",
+  "pl": "Taniec ludowy!"
+ },
+ "es_mx_dance": {
+  "en": "The dancers swirl their wide colourful skirts.",
+  "pl": "Tancerki wirują w szerokich, kolorowych spódnicach."
+ },
+ "em_mx_dance": {
+  "en": "Every part of Mexico has its own dances.",
+  "pl": "Każda część Meksyku ma swoje tańce."
+ },
+ "en_mx_children": {
+  "en": "Lotería!",
+  "pl": "Lotería!"
+ },
+ "es_mx_children": {
+  "en": "Lotería is a game like bingo, but with pictures.",
+  "pl": "Lotería to gra jak bingo, tylko z obrazkami."
+ },
+ "em_mx_children": {
+  "en": "Players cover the pictures with beans.",
+  "pl": "Gracze zakrywają obrazki fasolkami."
+ },
+ "en_sp_sun": {
+  "en": "The Sun!",
+  "pl": "Słońce!"
+ },
+ "es_sp_sun": {
+  "en": "The Sun is a star, a giant ball of hot glowing gas.",
+  "pl": "Słońce to gwiazda, olbrzymia kula gorącego, świecącego gazu."
+ },
+ "em_sp_sun": {
+  "en": "Never look straight at it, not even with sunglasses.",
+  "pl": "Nigdy nie patrz prosto na nie, nawet w okularach."
+ },
+ "en_sp_moon": {
+  "en": "The Moon!",
+  "pl": "Księżyc!"
+ },
+ "es_sp_moon": {
+  "en": "The Moon travels round the Earth.",
+  "pl": "Księżyc krąży wokół Ziemi."
+ },
+ "em_sp_moon": {
+  "en": "Twelve people have walked on it.",
+  "pl": "Chodziło po nim dwunastu ludzi."
+ },
+ "en_sp_saturn": {
+  "en": "Saturn!",
+  "pl": "Saturn!"
+ },
+ "es_sp_saturn": {
+  "en": "Saturn has wide bright rings.",
+  "pl": "Saturn ma szerokie, jasne pierścienie."
+ },
+ "em_sp_saturn": {
+  "en": "The rings are made of ice and rock.",
+  "pl": "Pierścienie są z lodu i skał."
+ },
+ "en_sp_jupiter": {
+  "en": "Jupiter!",
+  "pl": "Jowisz!"
+ },
+ "es_sp_jupiter": {
+  "en": "Jupiter is the biggest planet.",
+  "pl": "Jowisz to największa planeta."
+ },
+ "em_sp_jupiter": {
+  "en": "Its red spot is a storm bigger than the Earth.",
+  "pl": "Jego czerwona plama to burza większa od Ziemi."
+ },
+ "en_sp_station": {
+  "en": "Space station!",
+  "pl": "Stacja kosmiczna!"
+ },
+ "es_sp_station": {
+  "en": "Astronauts live and work here, high above the Earth.",
+  "pl": "Tu, wysoko nad Ziemią, mieszkają i pracują astronauci."
+ },
+ "em_sp_station": {
+  "en": "It goes round the Earth about sixteen times a day.",
+  "pl": "Okrąża Ziemię około szesnastu razy na dobę."
+ },
+ "en_sp_milky": {
+  "en": "The Milky Way!",
+  "pl": "Droga Mleczna!"
+ },
+ "es_sp_milky": {
+  "en": "The Milky Way is our galaxy, with billions of stars.",
+  "pl": "Droga Mleczna to nasza galaktyka. Ma miliardy gwiazd."
+ },
+ "em_sp_milky": {
+  "en": "On a dark night it looks like a pale path in the sky.",
+  "pl": "W ciemną noc wygląda jak jasna ścieżka na niebie."
+ },
+ "en_oc_whale": {
+  "en": "Humpback whale!",
+  "pl": "Humbak!"
+ },
+ "es_oc_whale": {
+  "en": "This giant whale can jump out of the water.",
+  "pl": "Ten olbrzymi wieloryb potrafi wyskoczyć z wody."
+ },
+ "em_oc_whale": {
+  "en": "Humpback whales sing long songs.",
+  "pl": "Humbaki śpiewają długie pieśni."
+ },
+ "en_oc_octopus": {
+  "en": "Octopus!",
+  "pl": "Ośmiornica!"
+ },
+ "es_oc_octopus": {
+  "en": "An octopus has eight arms and three hearts.",
+  "pl": "Ośmiornica ma osiem ramion i trzy serca."
+ },
+ "em_oc_octopus": {
+  "en": "It changes colour to hide.",
+  "pl": "Zmienia kolor, żeby się ukryć."
+ },
+ "en_oc_shark": {
+  "en": "Whale shark!",
+  "pl": "Rekin wielorybi!"
+ },
+ "es_oc_shark": {
+  "en": "The whale shark is the biggest fish in the world.",
+  "pl": "Rekin wielorybi to największa ryba na świecie."
+ },
+ "em_oc_shark": {
+  "en": "It eats some of the tiniest things in the sea.",
+  "pl": "Je jedne z najmniejszych stworzeń w morzu."
+ },
+ "en_oc_clown": {
+  "en": "Clownfish!",
+  "pl": "Błazenek!"
+ },
+ "es_oc_clown": {
+  "en": "The clownfish lives in a stinging sea anemone.",
+  "pl": "Błazenek mieszka w parzącym ukwiale."
+ },
+ "em_oc_clown": {
+  "en": "The anemone keeps it safe.",
+  "pl": "Ukwiał go chroni."
+ },
+ "en_oc_seahorse": {
+  "en": "Seahorse!",
+  "pl": "Konik morski!"
+ },
+ "es_oc_seahorse": {
+  "en": "The seahorse is a fish that swims standing up.",
+  "pl": "Konik morski to ryba, która pływa pionowo."
+ },
+ "em_oc_seahorse": {
+  "en": "The daddy carries the babies in his pouch.",
+  "pl": "To tata nosi maluchy w torbie."
+ },
+ "en_oc_jelly": {
+  "en": "Jellyfish!",
+  "pl": "Meduza!"
+ },
+ "es_oc_jelly": {
+  "en": "A jellyfish has no bones and no brain.",
+  "pl": "Meduza nie ma kości ani mózgu."
+ },
+ "em_oc_jelly": {
+  "en": "It is made mostly of water.",
+  "pl": "Składa się głównie z wody."
+ },
+ "en_di_trex": {
+  "en": "Tyrannosaurus!",
+  "pl": "Tyranozaur!"
+ },
+ "es_di_trex": {
+  "en": "Tyrannosaurus had huge teeth and tiny arms.",
+  "pl": "Tyranozaur miał ogromne zęby i malutkie ręce."
+ },
+ "em_di_trex": {
+  "en": "One tooth was as long as a banana.",
+  "pl": "Jeden ząb był długi jak banan."
+ },
+ "en_di_tricer": {
+  "en": "Triceratops!",
+  "pl": "Triceratops!"
+ },
+ "es_di_tricer": {
+  "en": "Triceratops had three horns on its head.",
+  "pl": "Triceratops miał na głowie trzy rogi."
+ },
+ "em_di_tricer": {
+  "en": "It ate plants.",
+  "pl": "Jadł rośliny."
+ },
+ "en_di_brachi": {
+  "en": "Giraffatitan!",
+  "pl": "Żyrafatytan!"
+ },
+ "es_di_brachi": {
+  "en": "This dinosaur had a neck like a giraffe.",
+  "pl": "Ten dinozaur miał szyję jak żyrafa."
+ },
+ "em_di_brachi": {
+  "en": "It was taller than a house.",
+  "pl": "Był wyższy niż dom."
+ },
+ "en_di_stego": {
+  "en": "Stegosaurus!",
+  "pl": "Stegozaur!"
+ },
+ "es_di_stego": {
+  "en": "Stegosaurus had big plates along its back.",
+  "pl": "Stegozaur miał na grzbiecie duże płyty."
+ },
+ "em_di_stego": {
+  "en": "It had sharp spikes on its tail.",
+  "pl": "Na ogonie miał ostre kolce."
+ },
+ "en_di_ammonite": {
+  "en": "Ammonite!",
+  "pl": "Amonit!"
+ },
+ "es_di_ammonite": {
+  "en": "Ammonites swam in the sea when dinosaurs lived.",
+  "pl": "Amonity pływały w morzu w czasach dinozaurów."
+ },
+ "em_di_ammonite": {
+  "en": "Now we find their shells in stone.",
+  "pl": "Dziś znajdujemy ich muszle w kamieniu."
+ },
+ "en_di_foot": {
+  "en": "Dinosaur footprint!",
+  "pl": "Ślad dinozaura!"
+ },
+ "es_di_foot": {
+  "en": "A dinosaur stepped in mud, and the mud turned to stone.",
+  "pl": "Dinozaur stanął w błocie, a błoto zmieniło się w kamień."
+ },
+ "em_di_foot": {
+  "en": "Footprints show us how dinosaurs walked.",
+  "pl": "Ślady pokazują nam, jak chodziły dinozaury."
+ },
+ "en_bu_bee": {
+  "en": "Honey bee!",
+  "pl": "Pszczoła miodna!"
+ },
+ "es_bu_bee": {
+  "en": "Honey bees make honey from the nectar of flowers.",
+  "pl": "Pszczoły robią miód z nektaru kwiatów."
+ },
+ "em_bu_bee": {
+  "en": "They dance to show the others where the flowers are.",
+  "pl": "Tańczą, żeby pokazać innym, gdzie są kwiaty."
+ },
+ "en_bu_ladybird": {
+  "en": "Ladybird!",
+  "pl": "Biedronka!"
+ },
+ "es_bu_ladybird": {
+  "en": "This ladybird has seven black spots.",
+  "pl": "Ta biedronka ma siedem czarnych kropek."
+ },
+ "em_bu_ladybird": {
+  "en": "It eats tiny insects called aphids.",
+  "pl": "Zjada maleńkie owady, czyli mszyce."
+ },
+ "en_bu_ant": {
+  "en": "Leafcutter ant!",
+  "pl": "Mrówka grzybiarka!"
+ },
+ "es_bu_ant": {
+  "en": "Leafcutter ants carry pieces of leaves to their nest.",
+  "pl": "Te mrówki noszą kawałki liści do mrowiska."
+ },
+ "em_bu_ant": {
+  "en": "They use the leaves to grow their own food.",
+  "pl": "Na liściach hodują swoje jedzenie."
+ },
+ "en_bu_peacock": {
+  "en": "Peacock butterfly!",
+  "pl": "Rusałka pawik!"
+ },
+ "es_bu_peacock": {
+  "en": "The spots on its wings look like big eyes.",
+  "pl": "Plamy na jego skrzydłach wyglądają jak wielkie oczy."
+ },
+ "em_bu_peacock": {
+  "en": "They can frighten hungry birds away.",
+  "pl": "Potrafią odstraszyć głodne ptaki."
+ },
+ "en_bu_dragonfly": {
+  "en": "Dragonfly!",
+  "pl": "Ważka!"
+ },
+ "es_bu_dragonfly": {
+  "en": "A dragonfly can stay still in the air.",
+  "pl": "Ważka potrafi zawisnąć w powietrzu."
+ },
+ "em_bu_dragonfly": {
+  "en": "Its babies live under the water.",
+  "pl": "Jej młode mieszkają pod wodą."
+ },
+ "en_bu_cricket": {
+  "en": "Cricket!",
+  "pl": "Świerszcz!"
+ },
+ "es_bu_cricket": {
+  "en": "A cricket sings by rubbing its wings together.",
+  "pl": "Świerszcz gra, pocierając skrzydłami."
+ },
+ "em_bu_cricket": {
+  "en": "Its ears are on its legs.",
+  "pl": "Uszy ma na nogach."
+ },
+ "en_bu_spider": {
+  "en": "Garden spider!",
+  "pl": "Pająk krzyżak!"
+ },
+ "es_bu_spider": {
+  "en": "A spider has eight legs, so it is not an insect.",
+  "pl": "Pająk ma osiem nóg, więc nie jest owadem."
+ },
+ "em_bu_spider": {
+  "en": "It makes a web to catch its food.",
+  "pl": "Robi sieć, żeby złapać jedzenie."
+ },
+ "en_bu_firefly": {
+  "en": "Firefly!",
+  "pl": "Świetlik!"
+ },
+ "es_bu_firefly": {
+  "en": "Fireflies make their own light.",
+  "pl": "Świetliki same wytwarzają światło."
+ },
+ "em_bu_firefly": {
+  "en": "They flash to find each other in the dark.",
+  "pl": "Błyskają, żeby odnaleźć się w ciemności."
+ },
+ "en_am_river": {
+  "en": "The Amazon River!",
+  "pl": "Rzeka Amazonka!"
+ },
+ "es_am_river": {
+  "en": "The Amazon carries more water than any other river.",
+  "pl": "Amazonka niesie więcej wody niż każda inna rzeka."
+ },
+ "em_am_river": {
+  "en": "It flows all the way to the Atlantic Ocean.",
+  "pl": "Płynie aż do Oceanu Atlantyckiego."
+ },
+ "en_am_howler": {
+  "en": "Howler monkey!",
+  "pl": "Wyjec!"
+ },
+ "es_am_howler": {
+  "en": "Howler monkeys are some of the loudest animals on land.",
+  "pl": "Wyjce to jedne z najgłośniejszych zwierząt na lądzie."
+ },
+ "em_am_howler": {
+  "en": "You can hear them from far away in the forest.",
+  "pl": "W lesie słychać je z bardzo daleka."
+ },
+ "en_am_macaw": {
+  "en": "Scarlet macaw!",
+  "pl": "Ara żółtoskrzydła!"
+ },
+ "es_am_macaw": {
+  "en": "This big parrot is red, yellow and blue.",
+  "pl": "Ta duża papuga jest czerwona, żółta i niebieska."
+ },
+ "em_am_macaw": {
+  "en": "Its strong beak can crack hard nuts.",
+  "pl": "Mocnym dziobem rozłupuje twarde orzechy."
+ },
+ "en_am_dolphin": {
+  "en": "Pink river dolphin!",
+  "pl": "Różowy delfin rzeczny!"
+ },
+ "es_am_dolphin": {
+  "en": "This dolphin lives in a river, not in the sea.",
+  "pl": "Ten delfin mieszka w rzece, a nie w morzu."
+ },
+ "em_am_dolphin": {
+  "en": "Some of them turn pink when they grow up.",
+  "pl": "Niektóre robią się różowe, gdy dorosną."
+ },
+ "en_am_frog": {
+  "en": "Poison dart frog!",
+  "pl": "Drzewołaz!"
+ },
+ "es_am_frog": {
+  "en": "This little frog is blue, yellow and black.",
+  "pl": "Ta mała żaba jest niebieska, żółta i czarna."
+ },
+ "em_am_frog": {
+  "en": "Its bright colours say: do not touch me!",
+  "pl": "Jaskrawe kolory mówią: nie dotykaj mnie!"
+ },
+ "en_am_morpho": {
+  "en": "Blue morpho butterfly!",
+  "pl": "Niebieski motyl morfo!"
+ },
+ "es_am_morpho": {
+  "en": "This butterfly has shiny blue wings.",
+  "pl": "Ten motyl ma lśniące niebieskie skrzydła."
+ },
+ "em_am_morpho": {
+  "en": "Underneath they are brown, so it can hide.",
+  "pl": "Od spodu są brązowe, więc umie się ukryć."
+ },
+ "en_am_anaconda": {
+  "en": "Green anaconda!",
+  "pl": "Anakonda zielona!"
+ },
+ "es_am_anaconda": {
+  "en": "The anaconda is one of the biggest snakes in the world.",
+  "pl": "Anakonda to jeden z największych węży na świecie."
+ },
+ "em_am_anaconda": {
+  "en": "It swims very well.",
+  "pl": "Świetnie pływa."
+ },
+ "en_am_lily": {
+  "en": "Giant water lily!",
+  "pl": "Wiktoria królewska!"
+ },
+ "es_am_lily": {
+  "en": "Its round leaves are wider than you are tall.",
+  "pl": "Jej okrągłe liście są szersze, niż ty masz wzrostu."
+ },
+ "em_am_lily": {
+  "en": "The flower opens white, and turns pink the next night.",
+  "pl": "Kwiat jest najpierw biały, a następnej nocy różowieje."
+ },
+ "en_we_rainbow": {
+  "en": "Rainbow!",
+  "pl": "Tęcza!"
+ },
+ "es_we_rainbow": {
+  "en": "A rainbow appears when the sun shines through raindrops.",
+  "pl": "Tęcza pojawia się, gdy słońce świeci przez krople deszczu."
+ },
+ "em_we_rainbow": {
+  "en": "Stand with the sun behind you to see it.",
+  "pl": "Żeby ją zobaczyć, stań tyłem do słońca."
+ },
+ "en_we_lightning": {
+  "en": "Lightning!",
+  "pl": "Błyskawica!"
+ },
+ "es_we_lightning": {
+  "en": "Lightning is a giant spark in the sky.",
+  "pl": "Błyskawica to olbrzymia iskra na niebie."
+ },
+ "em_we_lightning": {
+  "en": "Thunder is the sound that it makes.",
+  "pl": "Grzmot to dźwięk, który przy tym powstaje."
+ },
+ "en_we_snow": {
+  "en": "Snowflake!",
+  "pl": "Płatek śniegu!"
+ },
+ "es_we_snow": {
+  "en": "Snowflakes often have six arms.",
+  "pl": "Płatki śniegu często mają sześć ramion."
+ },
+ "em_we_snow": {
+  "en": "They are made of tiny ice crystals.",
+  "pl": "Są zrobione z maleńkich kryształków lodu."
+ },
+ "en_we_clouds": {
+  "en": "Clouds!",
+  "pl": "Chmury!"
+ },
+ "es_we_clouds": {
+  "en": "Clouds are made of tiny drops of water.",
+  "pl": "Chmury składają się z maleńkich kropelek wody."
+ },
+ "em_we_clouds": {
+  "en": "These fluffy ones are called cumulus.",
+  "pl": "Te puszyste nazywają się cumulusy."
+ },
+ "en_we_fog": {
+  "en": "Fog!",
+  "pl": "Mgła!"
+ },
+ "es_we_fog": {
+  "en": "Fog is a cloud that touches the ground.",
+  "pl": "Mgła to chmura, która dotyka ziemi."
+ },
+ "em_we_fog": {
+  "en": "It is hard to see far in fog.",
+  "pl": "We mgle niewiele widać."
+ },
+ "en_we_tornado": {
+  "en": "Tornado!",
+  "pl": "Tornado!"
+ },
+ "es_we_tornado": {
+  "en": "A tornado is a spinning column of wind.",
+  "pl": "Tornado to wirujący słup wiatru."
+ },
+ "em_we_tornado": {
+  "en": "Scientists watch the sky to warn people in time.",
+  "pl": "Naukowcy obserwują niebo, żeby w porę ostrzec ludzi."
+ },
+ "en_bo_skeleton": {
+  "en": "Skeleton!",
+  "pl": "Szkielet!"
+ },
+ "es_bo_skeleton": {
+  "en": "Bones hold up your body.",
+  "pl": "Kości podtrzymują twoje ciało."
+ },
+ "em_bo_skeleton": {
+  "en": "A grown-up has two hundred and six bones.",
+  "pl": "Dorosły człowiek ma dwieście sześć kości."
+ },
+ "en_bo_xray": {
+  "en": "X-ray!",
+  "pl": "Zdjęcie rentgenowskie!"
+ },
+ "es_bo_xray": {
+  "en": "An X-ray shows the bones inside your hand.",
+  "pl": "Rentgen pokazuje kości w środku dłoni."
+ },
+ "em_bo_xray": {
+  "en": "It helps doctors to see if a bone is broken.",
+  "pl": "Pomaga lekarzom sprawdzić, czy kość jest złamana."
+ },
+ "en_bo_eye": {
+  "en": "Eye!",
+  "pl": "Oko!"
+ },
+ "es_bo_eye": {
+  "en": "The black dot in your eye lets the light in.",
+  "pl": "Czarna kropka w oku wpuszcza światło."
+ },
+ "em_bo_eye": {
+  "en": "In the dark it gets bigger.",
+  "pl": "W ciemności robi się większa."
+ },
+ "en_bo_ear": {
+  "en": "Ear!",
+  "pl": "Ucho!"
+ },
+ "es_bo_ear": {
+  "en": "Your ears catch sounds.",
+  "pl": "Uszy łapią dźwięki."
+ },
+ "em_bo_ear": {
+  "en": "They also help you to keep your balance.",
+  "pl": "Pomagają też utrzymać równowagę."
+ },
+ "en_bo_teeth": {
+  "en": "Milk teeth!",
+  "pl": "Mleczne zęby!"
+ },
+ "es_bo_teeth": {
+  "en": "Children have twenty milk teeth.",
+  "pl": "Dzieci mają dwadzieścia mlecznych zębów."
+ },
+ "em_bo_teeth": {
+  "en": "Later they fall out, and big teeth grow.",
+  "pl": "Potem wypadają i wyrastają stałe."
+ },
+ "en_bo_finger": {
+  "en": "Fingerprint!",
+  "pl": "Odcisk palca!"
+ },
+ "es_bo_finger": {
+  "en": "Nobody else has the same fingerprints as you.",
+  "pl": "Nikt inny nie ma takich odcisków palców jak ty."
+ },
+ "em_bo_finger": {
+  "en": "Look at your fingertip: can you see the little lines?",
+  "pl": "Spójrz na opuszek palca. Widzisz małe linie?"
  }
 }

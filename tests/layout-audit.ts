@@ -66,7 +66,7 @@ const CHECK = () => {
   const root = sheetOpen ? $('sheet') : spotOpen ? $('spot') : cheerOpen ? $('cheer') : document.querySelector('.stage.on');
   if (!root) return ['no active stage'];
   const visible = (e: Element) => { const s = getComputedStyle(e); if (s.visibility === 'hidden' || s.display === 'none' || +s.opacity === 0) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
-  const skip = (e: Element) => e.closest('.skyfield,.twinkle,.lift,.shard,.flyword,.train.away,.hole,.yes,.mirror .head');      // (the mirror shows only part of the painting, on purpose; the mirror itself is checked)
+  const skip = (e: Element) => e.closest('.skyfield,.twinkle,.floatup,.shard,.flyword,.train.away,.hole,.yes,.mirror .head');      // (the mirror shows only part of the painting, on purpose; the mirror itself is checked)
   const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.roomthing,.sign,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag')].filter(e => visible(e) && !skip(e));
   // A jigsaw piece has a wide see-through edge for its knobs, so the boxes of two pieces may cross while the pieces don't.
   for (const e of els) {

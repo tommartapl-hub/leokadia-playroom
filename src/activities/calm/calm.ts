@@ -64,7 +64,7 @@ function flies(a: Act, tok: number) {
   const root = scene(a, 'pond'), scale = [-12, -10, -8, -5, -3, 0, 2, 4]; a.test = { game: 'firefly', lit: 0 };
   const lamp = el('img', 'lantern'); lamp.alt = ''; lamp.src = pic('calm/lantern'); root.appendChild(lamp);
   scale.forEach((s, i) => {
-    const b = el('button', 'fly', `<i></i><img alt="" src="${pic('calm/firefly')}">`); b.setAttribute('aria-label', 'Firefly ' + (i + 1)); b.style.cssText = `left:${10 + (i % 4) * 23 + (i > 3 ? 8 : 0)}%;top:${i > 3 ? 52 : 12 + (i % 2) * 12}%;--d:${-i * 1.7}s;--t:${9 + i * 1.3}s`; root.appendChild(b);
+    const b = el('button', 'glowfly', `<i></i><img alt="" src="${pic('calm/firefly')}">`); b.setAttribute('aria-label', 'Firefly ' + (i + 1)); b.style.cssText = `left:${10 + (i % 4) * 23 + (i > 3 ? 8 : 0)}%;top:${i > 3 ? 52 : 12 + (i % 2) * 12}%;--d:${-i * 1.7}s;--t:${9 + i * 1.3}s`; root.appendChild(b);
     onTap(b, () => { note('bell', s, 0, 0.4); note('triangle', s, 0.12, 0.05); b.classList.remove('shine'); void b.offsetWidth; b.classList.add('shine'); a.test.lit++; }, { debounce: 120 });
   });
   back(a, tok, root); prompt(a, 'cc_fly');

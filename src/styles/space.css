@@ -14,8 +14,8 @@
 .sprocket .spflame{left:36%;top:94%;width:28%;height:46%;border-radius:40% 40% 60% 60%;transform-origin:50% 0}
 .sprocket.shake .spin1{animation:spshake .45s}
 @keyframes spshake{20%,60%{transform:translateX(-1.4vmin) rotate(-2deg)}40%,80%{transform:translateX(1.4vmin) rotate(2deg)}}
-.sprocket.go .spflame{opacity:1}
-.sprocket.go .spin1{animation:spgo 1.5s cubic-bezier(.6,0,.9,.6) forwards}
+.sprocket.blast .spflame{opacity:1}
+.sprocket.blast .spin1{animation:spgo 1.5s cubic-bezier(.6,0,.9,.6) forwards}
 @keyframes spgo{0%{transform:none}14%{transform:translateY(1.6vmin) scale(1.04,.95)}100%{transform:translateY(-130vh)}}
 .spnum{position:absolute;right:8%;top:24%;min-width:24vmin;height:24vmin;display:grid;place-items:center;font-size:20vmin;font-weight:700;line-height:1;color:var(--sun);-webkit-text-stroke:.8vmin #3b2a25;paint-order:stroke fill;font-variant-numeric:tabular-nums}
 .spnum.pop{animation:popin .4s var(--ease-pop)}

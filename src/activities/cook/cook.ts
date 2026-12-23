@@ -177,9 +177,9 @@ async function cook(a: Act, tok: number, r: Recipe) {
     const [bx, by] = centre(babcia), [px, py] = centre(pot);
     await pot.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${bx - px}px,${by - py}px) scale(.35)`, opacity: 0 }], { duration: 520, easing: 'ease-in', fill: 'forwards' }).finished.catch(() => {});
     if (!alive(tok)) return;
-    const face = babcia.querySelector('img')!; face.src = P('babcia-tray') || face.src; babcia.classList.add('busy');
+    const face = babcia.querySelector('img')!; face.src = P('babcia-tray') || face.src; babcia.classList.add('baking');
     for (const n of [3, 2, 1]) { sfx.sizzle(); const ok = await say('n' + n); if (!alive(tok)) return; if (!ok) await sleep(500); }
-    sfx.ding(); babcia.classList.remove('busy'); face.src = P('babcia-bear');
+    sfx.ding(); babcia.classList.remove('baking'); face.src = P('babcia-bear');
     pot.getAnimations().forEach(x => x.cancel());
     const last = r.steps[r.steps.length - 1].do === 'hot';
     if (r.steps.some(s => s.do === 'add' && s.into === 'plate') && !last) dish('plate');
