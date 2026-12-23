@@ -1,6 +1,7 @@
 // Builds tools/make-art.ipynb from tools/make_art.py and art/manifest.json.
 // Both are copied inside, so there is only one file to upload to Kaggle.
-// Run: node tools/build-notebook.ts [batch]
+// Run: node tools/build-notebook.ts [batch[+picks of another batch]]   e.g. find-4+extra-1 also redraws the pictures
+// listed in art/picks/extra-1.txt (same seeds, so the same pictures).
 import { readFileSync, writeFileSync } from 'node:fs';
 import { readLists } from './picture-lists.ts';
 
@@ -12,10 +13,12 @@ const manifest = JSON.parse(read('art/manifest.json'));
 type Picture = { id: string; batch: string; width: number; height: number; tries?: number; cutout: boolean; references: string[] };
 // The early batches are written out in the manifest; the big ones live in art/lists.
 const all: Picture[] = [...manifest.pictures, ...readLists()];
-if (process.argv[2]) manifest.batch = process.argv[2];
+const [wanted, again] = (process.argv[2] || '').split('+');
+if (wanted) manifest.batch = wanted;
+const redo = new Set(again ? read(`art/picks/${again}.txt`).split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => l.trim().split(/\s+/)[0].replace('/', '--')) : []);
 if (new Set(all.map((p) => p.id)).size !== all.length) throw new Error('Two pictures share an id');
 // Only the current batch goes into the notebook.
-manifest.pictures = all.filter((p) => p.batch === manifest.batch);
+manifest.pictures = all.filter((p) => p.batch === manifest.batch || (p.batch === again && redo.has(p.id)));
 const total = (manifest.pictures as Picture[]).reduce((sum, p) => sum + (p.tries ?? 1), 0);
 // A big batch keeps its originals on Kaggle: only the choosing sheets are downloaded.
 const bulk = total > 200;

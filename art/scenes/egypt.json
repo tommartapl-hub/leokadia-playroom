@@ -1,0 +1,30 @@
+{
+  "size": [3600, 2500], "seed": 21, "person": 168, "from": 760, "row": 134, "apart": 950,
+  "ground": { "from": "ground", "crop": [0.3, 0.33, 0.82, 0.8], "tile": 620, "wash": "#ffe9bd", "pale": 0.38 },
+  "sky": [450, "#a9dcf0", "#ffeec9"],
+  "patches": [
+    { "from": "ground-river", "crop": [0.3, 0.3, 0.7, 0.7], "tile": 520, "wash": "#7cc9d6", "pale": 0.45, "edge": "#7d9a4a",
+      "shape": [[-100, 1850], [360, 1810], [820, 1960], [1240, 2010], [1500, 2240], [1560, 2600], [-100, 2600]] }
+  ],
+  "clear": [[0, 2070, 1330, 2600], [0, 1960, 700, 2100]],
+  "fixed": [
+    ["pyramid-done", 420, 640, 560], ["pyramid-big", 1750, 760, 700], ["pyramid-done", 3180, 640, 540, 1], ["house-two", 900, 620, 400], ["palm", 1190, 640, 440], ["temple", 2560, 700, 460], ["house-mud", 3560, 700, 320], ["palm", 90, 700, 430, 1],
+    ["obelisk", 2130, 1130, 500], ["statue-head", 1130, 1220, 300], ["statue-feet", 2980, 1200, 250], ["crane", 1500, 1240, 380], ["awning", 3350, 1450, 260],
+    ["stall-fruit", 330, 1130, 260], ["stall-pots", 780, 1500, 260], ["stall-cloth", 2560, 1420, 260], ["stall-bread", 3280, 2020, 260],
+    ["house-mud", 1850, 1760, 330], ["well", 2420, 1950, 230], ["fig", 3480, 2420, 380], ["tent", 2100, 2450, 260], ["blocks", 1330, 1640, 170], ["bath", 2860, 1700, 180], ["bed", 2700, 2330, 170],
+    ["sandcastle", 2990, 2440, 190], ["melon-cart", 1700, 2130, 190], ["drums", 160, 1500, 170], ["washing", 3060, 860, 210], ["chariot", 640, 900, 180],
+    ["reeds", 60, 2060, 220], ["reeds", 1330, 2230, 210, 1], ["lotus", 380, 2130, 110], ["lotus", 1130, 2470, 110], ["three-row", 830, 2480, 190], ["one-hippo", 1080, 2250, 140], ["two-splash", 290, 2470, 160], ["ducks", 620, 2130, 110], ["two-hippo-bath", 1420, 2480, 170]
+  ],
+  "items": {
+    "mummy": [2290, 900, 175], "camel": [1430, 960, 190], "sphinx": [3440, 1120, 190], "cat": [1010, 1720, 130], "scarab": [2700, 1010, 92],
+    "mask": [540, 1720, 115], "crocodile": [560, 2330, 125], "scroll": [3080, 1540, 105], "boat": [950, 2130, 180], "palm": [2250, 1640, 210],
+    "snake": [1620, 1480, 125], "pharaoh": [3420, 1700, 180], "pot": [2480, 2210, 105], "harp": [180, 880, 145], "fan": [1960, 2010, 145]
+  },
+  "leokadia": [2810, 2050, 178],
+  "looks": [["look-green", 560, 1300, 172], ["look-brown", 2360, 1300, 172], ["look-boy", 3100, 1870, 172], ["look-blue", 1560, 1900, 172]],
+  "filler": ["sledge", "oven", "basket-fish", "paint", "chest", "game", "ladder", "ropes", "coffin", "hole", "mirror"],
+  "sizes": { "sledge": 120, "oven": 130, "basket-fish": 95, "paint": 90, "chest": 100, "game": 80, "ladder": 180, "ropes": 85, "coffin": 160, "hole": 90, "mirror": 110,
+    "one-camel-spit": 185, "one-camel-sit": 145, "one-hippo": 135, "one-monkey": 100, "one-ibis": 105, "one-donkey": 145, "one-goose": 105, "one-croc": 120, "one-goat": 125, "one-lizard": 78, "two-camel-ride": 230, "two-camel-push": 190, "three-pyramid": 260, "three-goats": 135, "three-duck-line": 110, "four-parade": 175,
+    "one-pigeon": 78, "one-squirrel": 92, "one-hedgehog": 92, "one-hen": 98, "one-cat": 92, "one-dog": 125, "one-pig": 115 },
+  "also": {}
+}

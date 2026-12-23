@@ -1,4 +1,4 @@
-"""python tools/encyk_films.py <films folder> sheet|make
+"""python tools/encyk_films.py <films folder> sheet|make [ids: only cut these again]
 sheet: <films>/<name>.jpg, 24 frames spread over the whole film with their times, so it can be looked at from end to end.
 make:  public/encyk/<id>.mp4, the chosen seconds, silent, no wider than 960, plus public/encyk/film-credits.json."""
 import sys, os, json, glob, subprocess, re
@@ -30,7 +30,7 @@ else:
         part = [s.strip() for s in line.split('|')]
         if line.startswith('#') or len(part) < 4 or not part[2]: continue
         i, n, start, long = part[:4]; to = os.path.join(out, i + '.mp4'); p = os.path.join(src, f'{i}--{n}.webm')
-        subprocess.run([FF, '-hide_banner', '-loglevel', 'error', '-y', '-ss', start, '-i', p, '-t', long, '-an', '-vf', "scale='min(960,iw)':-2,fps=30", '-c:v', 'libx264', '-preset', 'slow', '-crf', '27',
+        if len(sys.argv) < 4 or i in sys.argv[3:]: subprocess.run([FF, '-hide_banner', '-loglevel', 'error', '-y', '-ss', start, '-i', p, '-t', long, '-an', '-vf', "scale='min(960,iw)':-2,fps=30", '-c:v', 'libx264', '-preset', 'slow', '-crf', '27',
                         '-profile:v', 'high', '-level', '3.1', '-pix_fmt', 'yuv420p', '-g', '60', '-movflags', '+faststart', to], check=True)
         keep[i] = everyone[f'{i}--{n}']; size = os.path.getsize(to); total += size; print(i, long, 's', round(size / 1e6, 2), 'MB')
     json.dump(keep, open(os.path.join(out, 'film-credits.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
