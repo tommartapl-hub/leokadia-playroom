@@ -49,8 +49,8 @@ export const WORLD: Land[] = [
     ],
     food: [
       ['ugali', 'Ugali', 'Ugali', 'Ugali', 'Ugali is made from maize flour and water.', 'Ugali robi się z mąki kukurydzianej i wody.', 'You roll it into a ball with your fingers.', 'Palcami robi się z niego kulkę.'],
-      ['chapati', 'Chapati', 'Chapati', 'Czapati', 'Chapati is a soft round flat bread.', 'Czapati to miękki, okrągły, płaski chlebek.', 'It is baked on a hot pan.', 'Piecze się je na gorącej patelni.'],
-      ['samosa', 'Samosa', 'Samosa', 'Samosa', 'A samosa is a crunchy triangle with a filling.', 'Samosa to chrupiący trójkąt z nadzieniem.', 'In Kenya it is called sambusa.', 'W Kenii mówi się na nią sambusa.'],
+      ['chapati', 'Chapati', 'Chapati', 'Czapati', 'Chapati is a soft round flat bread.', 'Czapati to miękki, okrągły, płaski chlebek.', 'It is cooked on a hot pan.', 'Smaży się je na gorącej patelni.'],
+      ['samosa', 'Samosa', 'Samosa', 'Samosa', 'A samosa is a crunchy triangle with a filling.', 'Samosa to chrupiący trójkąt z nadzieniem.', 'Inside there is meat, or vegetables.', 'W środku jest mięso albo warzywa.'],
       ['mandazi', 'Mandazi', 'Mandazi', 'Mandazi', 'Mandazi are fried buns, a little like doughnuts.', 'Mandazi to smażone bułeczki, trochę jak pączki.', 'People eat them for breakfast with tea.', 'Je się je na śniadanie z herbatą.'],
     ],
     music: [
@@ -60,7 +60,7 @@ export const WORLD: Land[] = [
     ],
     fun: [
       ['maasai', 'Maasai people', 'Maasai jumping dance', 'Taniec Masajów', 'Maasai men jump very high when they dance.', 'Masajowie w tańcu skaczą bardzo wysoko.', 'Many Maasai wear bright red cloth.', 'Wielu Masajów nosi jaskrawoczerwone tkaniny.'],
-      ['beads', 'Maasai people', 'Maasai beads', 'Koraliki Masajów', 'Maasai women make jewellery from tiny beads.', 'Masajki robią biżuterię z maleńkich koralików.', 'Every colour has a meaning.', 'Każdy kolor coś znaczy.'],
+      ['beads', 'Maasai people', 'Maasai beads', 'Koraliki Masajów', 'Maasai women make jewellery from tiny beads.', 'Masajki robią biżuterię z maleńkich koralików.', 'They wear beads in their ears, too.', 'Koraliki noszą też w uszach.'],
       ['kanga', 'Kanga (garment)', 'Kanga', 'Kanga', 'A kanga is a colourful piece of cotton cloth.', 'Kanga to kolorowa bawełniana chusta.', 'It often has a wise saying written on it.', 'Często jest na niej zapisane mądre powiedzenie.'],
     ],
     kids: [['running', 'Education in Kenya', 'At school', 'W szkole', 'Children in Kenya learn Swahili and English at school.', 'Dzieci w Kenii uczą się w szkole suahili i angielskiego.', 'Many of them wear a school uniform.', 'Wiele z nich nosi szkolne mundurki.']],

@@ -241,3 +241,18 @@ bo-eye | 2 4 3
 bo-ear | 5 8 6
 bo-teeth | 3 5
 bo-finger | 5 4
+
+# Second search (left out: Hungarian eggs, a brass band from Nebraska, a lamington from New Zealand, a koto trio in St Petersburg, children in a refugee camp)
+pl-wolf | 2 8 | p2
+pl-pisanki | 2 6 | p2
+pl-school | 3 4 7 | p2
+en-brass | 3 | p2
+ie-pony | 4 2 3 | p2
+ie-aran | 2 7 1 | p2
+eg-ney | 1 | p3
+ke-running | 4 | p3
+in-peacock | 8 7 2 | p3
+au-barbecue | 3 1 | p3
+au-lamington | 6 5 | p3
+au-clap | 1 | p3
+br-pandeiro | 3 5 | p3

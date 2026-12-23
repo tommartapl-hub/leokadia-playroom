@@ -226,7 +226,7 @@ interface Group { id: string; key: string; list: Item[] }
 const groups = (): Group[] => [...(['animals', 'food', 'music', 'places', 'fun'] as Tile[]).map(t => ({ id: t, key: 'ek_t_' + t, list: shown.filter(i => i.tile === t) })), ...TOPICS.map(t => ({ id: t.id, key: 'ek_o_' + t.id, list: shown.filter(i => i.topic === t.id) })), { id: 'watch', key: 'ek_t_watch', list: filmed() }].filter(g => g.list.length > 2);
 function topics(a: Act, tok: number) {
   const box = frame(a, 'topics', mapBack(a, tok)), wrap = el('div', 'ekwrap'), grid = el('div', 'ekgrid'); wrap.appendChild(grid); box.appendChild(wrap);
-  groups().forEach((g, n) => { const [x, y] = langs(), p = wordsOf(g.key), b = el('button', 'ekcard grow', `<span class="im"><img alt="" src="${thumb(rnd(g.list).id)}"></span><span class="nm"><b>${esc(pick2(p[0], p[1], x))}</b>${y ? `<small>${esc(pick2(p[0], p[1], y))}</small>` : ''}</span>`); b.dataset.topic = g.id; b.style.setProperty('--g', n * 0.05 + 's'); grid.appendChild(b); onTap(b, () => { sfx.chime(); page(a, tok, () => topic(a, tok, g, 0)); }); });
+  groups().forEach((g, n) => { const [x, y] = langs(), p = wordsOf(g.key), b = el('button', 'ekcard grow', `<span class="im"><img alt="" src="${thumb(rnd(g.list).id)}"></span><span class="nm"><b>${esc(pick2(p[0], p[1], x))}</b>${y ? `<small>${esc(pick2(p[0], p[1], y))}</small>` : ''}</span>`); b.dataset.topic = g.id; b.style.setProperty('--g', Math.min(0.3, n * 0.025) + 's'); grid.appendChild(b); onTap(b, () => { sfx.chime(); page(a, tok, () => topic(a, tok, g, 0)); }); });
   fitGrid(grid, [{ aspect: 0.86, max: 40 }]); void prompt(a, 'ek_topics');
 }
 const wordsOf = (key: string): readonly [string, string] => ENCYK_PHRASES[key] || (() => { const t = TOPICS.find(x => 'ek_o_' + x.id === key)!; return [t.en, t.pl] as const; })();
@@ -244,7 +244,7 @@ function letter(a: Act, tok: number, ch: string, from: number) {
 
 function passport(a: Act, tok: number) {
   const box = frame(a, 'passport', mapBack(a, tok)), wrap = el('div', 'ekwrap'), grid = el('div', 'ekgrid ekpass'); wrap.appendChild(grid); box.appendChild(wrap);
-  openLands().forEach((l, n) => { const got = S.encyk.stamps.includes(l.id), b = el('button', 'ekvisa grow' + (got ? ' got' : ''), stampHTML(l.id, S.encyk.gold.includes(l.id))); b.dataset.land = l.id; b.style.setProperty('--g', n * 0.05 + 's'); b.style.setProperty('--tilt', [-6, 4, -3, 7][n % 4] + 'deg'); grid.appendChild(b); onTap(b, () => { sfx.chime(); page(a, tok, () => country(a, tok, l.id)); }); });
+  openLands().forEach((l, n) => { const got = S.encyk.stamps.includes(l.id), b = el('button', 'ekvisa grow' + (got ? ' got' : ''), stampHTML(l.id, S.encyk.gold.includes(l.id))); b.dataset.land = l.id; b.style.setProperty('--g', n * 0.012 + 's'); b.style.setProperty('--tilt', [-6, 4, -3, 7][n % 4] + 'deg'); grid.appendChild(b); onTap(b, () => { sfx.chime(); page(a, tok, () => country(a, tok, l.id)); }); });
   fitGrid(grid, [{ aspect: 1, max: 34 }]); void prompt(a, 'ek_pass');
 }
 function favourites(a: Act, tok: number, from = 0) {

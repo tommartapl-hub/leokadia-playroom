@@ -458,6 +458,8 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Mexico! | Meksyk! | |
 | Oceans! | Oceany! | |
 | Dinosaurs! | Dinozaury! | |
+| Bugs! | Robaczki! | |
+| The Amazon! | Amazonia! | |
 | Weather! | Pogoda! | |
 | My body! | Moje ciało! | |
 
@@ -684,6 +686,22 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Stegosaurus! | Stegozaur! | |
 | Ammonite! | Amonit! | |
 | Dinosaur footprint! | Ślad dinozaura! | |
+| Honey bee! | Pszczoła miodna! | |
+| Ladybird! | Biedronka! | |
+| Leafcutter ant! | Mrówka grzybiarka! | |
+| Peacock butterfly! | Rusałka pawik! | |
+| Dragonfly! | Ważka! | |
+| Cricket! | Świerszcz! | |
+| Garden spider! | Pająk krzyżak! | |
+| Firefly! | Świetlik! | |
+| The Amazon River! | Rzeka Amazonka! | |
+| Howler monkey! | Wyjec! | |
+| Scarlet macaw! | Ara żółtoskrzydła! | |
+| Pink river dolphin! | Różowy delfin rzeczny! | |
+| Poison dart frog! | Drzewołaz! | |
+| Blue morpho butterfly! | Niebieski motyl morfo! | |
+| Green anaconda! | Anakonda zielona! | |
+| Giant water lily! | Wiktoria królewska! | |
 | Rainbow! | Tęcza! | |
 | Lightning! | Błyskawica! | |
 | Snowflake! | Płatek śniegu! | |
@@ -947,6 +965,22 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Stegosaurus had big plates along its back. | Stegozaur miał na grzbiecie duże płyty. | |
 | Ammonites swam in the sea when dinosaurs lived. | Amonity pływały w morzu w czasach dinozaurów. | |
 | A dinosaur stepped in mud, and the mud turned to stone. | Dinozaur stanął w błocie, a błoto zmieniło się w kamień. | |
+| Honey bees make honey from the nectar of flowers. | Pszczoły robią miód z nektaru kwiatów. | |
+| This ladybird has seven black spots. | Ta biedronka ma siedem czarnych kropek. | |
+| Leafcutter ants carry pieces of leaves to their nest. | Te mrówki noszą kawałki liści do mrowiska. | |
+| The spots on its wings look like big eyes. | Plamy na jego skrzydłach wyglądają jak wielkie oczy. | |
+| A dragonfly can stay still in the air. | Ważka potrafi zawisnąć w powietrzu. | |
+| A cricket sings by rubbing its wings together. | Świerszcz gra, pocierając skrzydłami. | |
+| A spider has eight legs, so it is not an insect. | Pająk ma osiem nóg, więc nie jest owadem. | |
+| Fireflies make their own light. | Świetliki same wytwarzają światło. | |
+| The Amazon carries more water than any other river. | Amazonka niesie więcej wody niż każda inna rzeka. | |
+| Howler monkeys are some of the loudest animals on land. | Wyjce to jedne z najgłośniejszych zwierząt na lądzie. | |
+| This big parrot is red, yellow and blue. | Ta duża papuga jest czerwona, żółta i niebieska. | |
+| This dolphin lives in a river, not in the sea. | Ten delfin mieszka w rzece, a nie w morzu. | |
+| This little frog is blue, yellow and black. | Ta mała żaba jest niebieska, żółta i czarna. | |
+| This butterfly has shiny blue wings. | Ten motyl ma lśniące niebieskie skrzydła. | |
+| The anaconda is one of the biggest snakes in the world. | Anakonda to jeden z największych węży na świecie. | |
+| Its round leaves are wider than you are tall. | Jej okrągłe liście są szersze, niż ty masz wzrostu. | |
 | A rainbow appears when the sun shines through raindrops. | Tęcza pojawia się, gdy słońce świeci przez krople deszczu. | |
 | Lightning is a giant spark in the sky. | Błyskawica to olbrzymia iskra na niebie. | |
 | Snowflakes often have six arms. | Płatki śniegu często mają sześć ramion. | |
@@ -1087,14 +1121,14 @@ Write a better version in the last column, or leave it empty if the line is fine
 | Its tongue is long and dark. | Ma długi, ciemny język. | |
 | They often stand on one leg. | Często stoją na jednej nodze. | |
 | You roll it into a ball with your fingers. | Palcami robi się z niego kulkę. | |
-| It is baked on a hot pan. | Piecze się je na gorącej patelni. | |
-| In Kenya it is called sambusa. | W Kenii mówi się na nią sambusa. | |
+| It is cooked on a hot pan. | Smaży się je na gorącej patelni. | |
+| Inside there is meat, or vegetables. | W środku jest mięso albo warzywa. | |
 | People eat them for breakfast with tea. | Je się je na śniadanie z herbatą. | |
 | People drum and dance together. | Ludzie razem bębnią i tańczą. | |
 | It sounds like soft little bells. | Brzmi jak ciche dzwoneczki. | |
 | It comes from the Luo people of Kenya. | Pochodzi od ludu Luo z Kenii. | |
 | Many Maasai wear bright red cloth. | Wielu Masajów nosi jaskrawoczerwone tkaniny. | |
-| Every colour has a meaning. | Każdy kolor coś znaczy. | |
+| They wear beads in their ears, too. | Koraliki noszą też w uszach. | |
 | It often has a wise saying written on it. | Często jest na niej zapisane mądre powiedzenie. | |
 | Many of them wear a school uniform. | Wiele z nich nosi szkolne mundurki. | |
 | An emperor built it for the wife he loved. | Cesarz zbudował go dla ukochanej żony. | |
@@ -1210,6 +1244,22 @@ Write a better version in the last column, or leave it empty if the line is fine
 | It had sharp spikes on its tail. | Na ogonie miał ostre kolce. | |
 | Now we find their shells in stone. | Dziś znajdujemy ich muszle w kamieniu. | |
 | Footprints show us how dinosaurs walked. | Ślady pokazują nam, jak chodziły dinozaury. | |
+| They dance to show the others where the flowers are. | Tańczą, żeby pokazać innym, gdzie są kwiaty. | |
+| It eats tiny insects called aphids. | Zjada maleńkie owady, czyli mszyce. | |
+| They use the leaves to grow their own food. | Na liściach hodują swoje jedzenie. | |
+| They can frighten hungry birds away. | Potrafią odstraszyć głodne ptaki. | |
+| Its babies live under the water. | Jej młode mieszkają pod wodą. | |
+| Its ears are on its legs. | Uszy ma na nogach. | |
+| It makes a web to catch its food. | Robi sieć, żeby złapać jedzenie. | |
+| They flash to find each other in the dark. | Błyskają, żeby odnaleźć się w ciemności. | |
+| It flows all the way to the Atlantic Ocean. | Płynie aż do Oceanu Atlantyckiego. | |
+| You can hear them from far away in the forest. | W lesie słychać je z bardzo daleka. | |
+| Its strong beak can crack hard nuts. | Mocnym dziobem rozłupuje twarde orzechy. | |
+| Some of them turn pink when they grow up. | Niektóre robią się różowe, gdy dorosną. | |
+| Its bright colours say: do not touch me! | Jaskrawe kolory mówią: nie dotykaj mnie! | |
+| Underneath they are brown, so it can hide. | Od spodu są brązowe, więc umie się ukryć. | |
+| It swims very well. | Świetnie pływa. | |
+| The flower opens white, and turns pink the next night. | Kwiat jest najpierw biały, a następnej nocy różowieje. | |
 | Stand with the sun behind you to see it. | Żeby ją zobaczyć, stań tyłem do słońca. | |
 | Thunder is the sound that it makes. | Grzmot to dźwięk, który przy tym powstaje. | |
 | They are made of tiny ice crystals. | Są zrobione z maleńkich kryształków lodu. | |

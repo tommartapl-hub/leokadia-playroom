@@ -22,6 +22,31 @@
 "page": "https://commons.wikimedia.org/wiki/File:Apostles_3_GOR.JPG"
 }
 ],
+"au-barbecue": [
+{
+"title": "Bunnings Sausage sizzle, Oxley, 2026, 01",
+"author": "Chris Olszewski",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bunnings_Sausage_sizzle,_Oxley,_2026,_01.jpg"
+},
+{
+"title": "Bunnings Sausage sizzle, Oxley, 2026, 03",
+"author": "Chris Olszewski",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bunnings_Sausage_sizzle,_Oxley,_2026,_03.jpg"
+}
+],
+"au-clap": [
+{
+"title": "Clapsticks",
+"author": "Andrewa",
+"licence": "CC BY-SA 3.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Clapsticks.JPG"
+}
+],
 "au-didge": [
 {
 "title": "Didgeridoo (Imagicity 1070)",
@@ -128,6 +153,22 @@
 "licence": "CC BY-SA 3.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_Juvenile.jpg"
+}
+],
+"au-lamington": [
+{
+"title": "Lamingtons-2",
+"author": "jules",
+"licence": "CC BY 2.0",
+"licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lamingtons-2.jpg"
+},
+{
+"title": "Lamingtons",
+"author": "jules",
+"licence": "CC BY 2.0",
+"licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lamingtons.jpg"
 }
 ],
 "au-newyear": [
@@ -575,6 +616,22 @@
 "licence": "CC BY-SA 4.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Festa_de_S%C3%A3o_Jo%C3%A3o_em_Bar%C3%A3o_Geraldo_2.jpg"
+}
+],
+"br-pandeiro": [
+{
+"title": "Pandeiro",
+"author": "Alno",
+"licence": "CC BY-SA 3.0",
+"licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pandeiro.JPG"
+},
+{
+"title": "Pandeiro3",
+"author": "Alno",
+"licence": "CC BY-SA 3.0",
+"licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pandeiro3.JPG"
 }
 ],
 "br-pao": [
@@ -1222,6 +1279,15 @@
 "page": "https://commons.wikimedia.org/wiki/File:Khan_el-Khalili,_Old_Cairo,_al-Q%C4%81hirah,_CG,_EGY_(47911515411).jpg"
 }
 ],
+"eg-ney": [
+{
+"title": "Music, Egyptian Instruments-- Al-Ney",
+"author": "Nessma Elaassar",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Music,_Egyptian_Instruments--_Al-Ney.jpg"
+}
+],
 "eg-nile": [
 {
 "title": "Felucca R02",
@@ -1417,6 +1483,15 @@
 "licence": "CC BY 2.0",
 "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Wakefield_Fireworks_2014.jpg"
+}
+],
+"en-brass": [
+{
+"title": "Denton brass",
+"author": "Gareth Owen at English Wikipedia",
+"licence": "Public domain",
+"licenceUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Denton_brass.jpg"
 }
 ],
 "en-cricket": [
@@ -1671,6 +1746,29 @@
 "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg"
 }
 ],
+"ie-aran": [
+{
+"title": "Honeycomb stitch on Aran Sweater",
+"author": "User:Ww2censor",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Honeycomb_stitch_on_Aran_Sweater.jpg"
+},
+{
+"title": "Green Aran Sweater",
+"author": "User:Smee",
+"licence": "Public domain",
+"licenceUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Green_Aran_Sweater.JPG"
+},
+{
+"title": "Aran cardigan",
+"author": "Lisa Dusseault from USA",
+"licence": "CC BY 2.0",
+"licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg"
+}
+],
 "ie-bodhran": [
 {
 "title": "177-bodhran-playing-hinnerk-ruemenapf-0067",
@@ -1845,6 +1943,29 @@
 "licence": "CC BY-SA 3.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Saint_Patricks_Day_in_Motomachi_Yokohama.jpg"
+}
+],
+"ie-pony": [
+{
+"title": "Connemara Ponies (209943565)",
+"author": "Tanya Hart",
+"licence": "CC BY-SA 3.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Connemara_Ponies_(209943565).jpeg"
+},
+{
+"title": "Connemara Pony 2016-09-03 08 1337",
+"author": "Chris Light",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Connemara_Pony_2016-09-03_08_1337.jpg"
+},
+{
+"title": "Inishmicatreer Connemara Pony 2010 09 14",
+"author": "Andreas F. Borchert",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Inishmicatreer_Connemara_Pony_2010_09_14.jpg"
 }
 ],
 "ie-puffin": [
@@ -2166,6 +2287,29 @@
 "licence": "CC BY-SA 3.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:GrayLangurWithNewBorn1.JPG"
+}
+],
+"in-peacock": [
+{
+"title": "Peacock (11179482454)",
+"author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"licence": "CC0",
+"licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Peacock_(11179482454).jpg"
+},
+{
+"title": "Peacock In Full Display (174382481)",
+"author": "Marlon Bunday",
+"licence": "CC BY 3.0",
+"licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Peacock_In_Full_Display_(174382481).jpeg"
+},
+{
+"title": "Indian peafowl, commonly known as a peacock, with its vibrant tail feathers fully displayed",
+"author": "Godwin Borg",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Indian_peafowl,_commonly_known_as_a_peacock,_with_its_vibrant_tail_feathers_fully_displayed.jpg"
 }
 ],
 "in-sari": [
@@ -3314,6 +3458,15 @@
 "page": "https://commons.wikimedia.org/wiki/File:Nyatiti.jpg"
 }
 ],
+"ke-running": [
+{
+"title": "Doho primary school kenya",
+"author": "Marcelinus agola",
+"licence": "CC0",
+"licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Doho_primary_school_kenya.jpg"
+}
+],
 "ke-samosa": [
 {
 "title": "Indonesian-style samosa",
@@ -3928,6 +4081,45 @@
 "page": "https://commons.wikimedia.org/wiki/File:Singer_Caf%C3%A9_-_Pierogi_IMG_3425.JPG"
 }
 ],
+"pl-pisanki": [
+{
+"title": "Red and blue Easter eggs",
+"author": "Unknown",
+"licence": "CC BY 2.0",
+"licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Red_and_blue_Easter_eggs.jpg"
+},
+{
+"title": "Easter egg sculpture in Gogolin 2014 P01",
+"author": "Pnapora",
+"licence": "CC BY-SA 3.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Easter_egg_sculpture_in_Gogolin_2014_P01.JPG"
+}
+],
+"pl-school": [
+{
+"title": "2023 Warszawa Echa Leśne-Truskawkowa, plac zabaw, 1",
+"author": "Cybularny",
+"licence": "CC0",
+"licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:2023_Warszawa_Echa_Le%C5%9Bne-Truskawkowa,_plac_zabaw,_1.jpg"
+},
+{
+"title": "Plac zabaw Mozarta 6 i Bacha 10a Warszawa",
+"author": "Radosław Botev",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Plac_zabaw_Mozarta_6_i_Bacha_10a_Warszawa.jpg"
+},
+{
+"title": "Ul. Noskowskiego plac zabaw - panoramio",
+"author": "Zdzisław Adam Niedźw…",
+"licence": "CC BY 3.0",
+"licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ul._Noskowskiego_plac_zabaw_-_panoramio.jpg"
+}
+],
 "pl-squirrel": [
 {
 "title": "Squirrel posing",
@@ -4034,6 +4226,22 @@
 "licence": "CC BY-SA 4.0",
 "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:20200826_Widok_na_Wawel_znad_Wis%C5%82y_w_Krakowie_1749_1331.jpg"
+}
+],
+"pl-wolf": [
+{
+"title": "Eurasian wolf 2",
+"author": "User:Mas3cf",
+"licence": "CC BY-SA 4.0",
+"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+},
+{
+"title": "Front view of a resting Canis lupus ssp",
+"author": "Gary Kramer",
+"licence": "Public domain",
+"licenceUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg"
 }
 ],
 "sp-jupiter": [

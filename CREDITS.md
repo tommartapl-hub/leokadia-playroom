@@ -19,13 +19,16 @@ Everything in Leokadia's Playroom that somebody else made, with its licence. Mad
 
 Changes made to all of them: cut to fit the screen, made smaller and saved again as WebP (photographs) or MP4 (films). Films were also shortened and their sound was taken off. Pictures under a ShareAlike licence stay under that licence in the changed form used here.
 
-How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 2.0: 40; Public domain: 36; CC0: 28; CC BY 4.0: 26; CC BY 3.0: 18; CC BY 2.5: 6; CC BY-SA 2.5: 5; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 2.0 de: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
+How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 2.0: 40; Public domain: 39; CC0: 31; CC BY 4.0: 26; CC BY 3.0: 20; CC BY 2.5: 6; CC BY-SA 2.5: 5; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 2.0 de: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
 
 | Where | Title and source | Maker | Licence |
 |---|---|---|---|
 | au-apostles | [Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 1017](https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_1017.jpg) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | au-apostles | [Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 1043](https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_1043.jpg) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | au-apostles | [Apostles 3 GOR](https://commons.wikimedia.org/wiki/File:Apostles_3_GOR.JPG) | Cookaa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| au-barbecue | [Bunnings Sausage sizzle, Oxley, 2026, 01](https://commons.wikimedia.org/wiki/File:Bunnings_Sausage_sizzle,_Oxley,_2026,_01.jpg) | Chris Olszewski | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| au-barbecue | [Bunnings Sausage sizzle, Oxley, 2026, 03](https://commons.wikimedia.org/wiki/File:Bunnings_Sausage_sizzle,_Oxley,_2026,_03.jpg) | Chris Olszewski | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| au-clap | [Clapsticks](https://commons.wikimedia.org/wiki/File:Clapsticks.JPG) | Andrewa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | au-didge | [Didgeridoo (Imagicity 1070)](https://commons.wikimedia.org/wiki/File:Didgeridoo_(Imagicity_1070).jpg) | Graham Crumb | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | au-didge | [Didgeridoo street player-2](https://commons.wikimedia.org/wiki/File:Didgeridoo_street_player-2.jpg) | Didgeridoo_street_player.jpg : Noel Feans derivative work: Tomer T | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | au-echidna | [Tachyglossus aculeatus – Short-beaked echidna – Kolczatka australijska](https://commons.wikimedia.org/wiki/File:Tachyglossus_aculeatus_%E2%80%93_Short-beaked_echidna_%E2%80%93_Kolczatka_australijska.jpg) | Krigore | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -41,6 +44,8 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | au-kookaburra | [Laughing Kookaburra 1](https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg) | Photo by: Paulweberphoto - paulweberphoto.com | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | au-kookaburra | [Laughing kookaburra444](https://commons.wikimedia.org/wiki/File:Laughing_kookaburra444.jpg) | Benjamint444 | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | au-kookaburra | [Laughing Kookaburra Juvenile](https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_Juvenile.jpg) | Toby Hudson | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| au-lamington | [Lamingtons-2](https://commons.wikimedia.org/wiki/File:Lamingtons-2.jpg) | jules | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| au-lamington | [Lamingtons](https://commons.wikimedia.org/wiki/File:Lamingtons.jpg) | jules | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | au-newyear | [New Year's Eve on Sydney Harbour](https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_on_Sydney_Harbour.jpg) | Rob Chandler | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | au-newyear | [Sydney habour bridge & opera house fireworks new year eve 2008](https://commons.wikimedia.org/wiki/File:Sydney_habour_bridge_%26_opera_house_fireworks_new_year_eve_2008.jpg) | Linh_rOm | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | au-opera | [Sydney Opera House mid-morning b](https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_mid-morning_b.jpg) | File:Sydney Opera House mid-morning.jpg : Cabrils derivative work: Georgfotoart | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -98,6 +103,8 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | br-junina | [Praça Rui Barbosa Festa Junina 2023](https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Rui_Barbosa_Festa_Junina_2023.jpg) | Barão de Itararé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-junina | [Festa junina 2023 Araçatuba Rui Barbosa](https://commons.wikimedia.org/wiki/File:Festa_junina_2023_Ara%C3%A7atuba_Rui_Barbosa.jpg) | Barão de Itararé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-junina | [Festa de São João em Barão Geraldo 2](https://commons.wikimedia.org/wiki/File:Festa_de_S%C3%A3o_Jo%C3%A3o_em_Bar%C3%A3o_Geraldo_2.jpg) | MPMrocha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| br-pandeiro | [Pandeiro](https://commons.wikimedia.org/wiki/File:Pandeiro.JPG) | Alno | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| br-pandeiro | [Pandeiro3](https://commons.wikimedia.org/wiki/File:Pandeiro3.JPG) | Alno | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | br-pao | [Cheesebread](https://commons.wikimedia.org/wiki/File:Cheesebread.jpg) | Murilo manzini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-pao | [Pão de Queijo (Brazilian Cheese Bread)](https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_Queijo_(Brazilian_Cheese_Bread).jpg) | Joy | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | br-samba | [Surdo](https://commons.wikimedia.org/wiki/File:Surdo.JPG) | Alno | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
@@ -180,6 +187,7 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | eg-market | [خان الخليلي 1](https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg) | Heba otefy | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | eg-market | [حوانيت الحسين](https://commons.wikimedia.org/wiki/File:%D8%AD%D9%88%D8%A7%D9%86%D9%8A%D8%AA_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86.JPG) | Sara elsharkawy | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | eg-market | [Khan el-Khalili, Old Cairo, al-Qāhirah, CG, EGY (47911515411)](https://commons.wikimedia.org/wiki/File:Khan_el-Khalili,_Old_Cairo,_al-Q%C4%81hirah,_CG,_EGY_(47911515411).jpg) | Warren LeMay from Cincinnati, OH, United States | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| eg-ney | [Music, Egyptian Instruments-- Al-Ney](https://commons.wikimedia.org/wiki/File:Music,_Egyptian_Instruments--_Al-Ney.jpg) | Nessma Elaassar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | eg-nile | [Felucca R02](https://commons.wikimedia.org/wiki/File:Felucca_R02.jpg) | Marc Ryckaert ( MJJR ) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | eg-oud | [Exposition Al Musiqa (Philharmonie de Paris) (44003144841)](https://commons.wikimedia.org/wiki/File:Exposition_Al_Musiqa_(Philharmonie_de_Paris)_(44003144841).jpg) | Jean-Pierre Dalbéra from Paris, France | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | eg-oud | [Ūd MET DP340079](https://commons.wikimedia.org/wiki/File:%C5%AAd_MET_DP340079.jpg) | Creator:Manol (Emmanuel Venios) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
@@ -205,6 +213,7 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | en-bigben | [Palace of Westminster seen from the north bank of the Thames, London](https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames,_London.jpg) | Christian David | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | en-bigben | [Cleaning the Clock Face, "Big Ben", Elizabeth Tower, Palace of Westminster - geograph.org.uk - 4128239](https://commons.wikimedia.org/wiki/File:Cleaning_the_Clock_Face,_%22Big_Ben%22,_Elizabeth_Tower,_Palace_of_Westminster_-_geograph.org.uk_-_4128239.jpg) | Christine Matthews | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | en-bonfire | [Wakefield Fireworks 2014](https://commons.wikimedia.org/wiki/File:Wakefield_Fireworks_2014.jpg) | Stephen Bowler | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| en-brass | [Denton brass](https://commons.wikimedia.org/wiki/File:Denton_brass.jpg) | Gareth Owen at English Wikipedia | Public domain |
 | en-cricket | [Cricketer bowled](https://commons.wikimedia.org/wiki/File:Cricketer_bowled.jpg) | Lemonlolly | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | en-cricket | [Southgate CC v Stanmore CC at Walker Cricket Ground, Southgate, London 11](https://commons.wikimedia.org/wiki/File:Southgate_CC_v_Stanmore_CC_at_Walker_Cricket_Ground,_Southgate,_London_11.jpg) | Acabashi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | en-fishchips | [Fish and chips](https://commons.wikimedia.org/wiki/File:Fish_and_chips.jpg) | Andrew Dunn | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
@@ -239,6 +248,9 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | en-towerbridge | [Tower Bridge London uk](https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_uk.jpg) | Touarise | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | en-towerbridge | [Tower Bridge (aerial view)](https://commons.wikimedia.org/wiki/File:Tower_Bridge_(aerial_view).jpg) | Bob Collowan | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | en-towerbridge | [Tower Bridge at Dawn](https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg) | Fuzzypiggy | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| ie-aran | [Honeycomb stitch on Aran Sweater](https://commons.wikimedia.org/wiki/File:Honeycomb_stitch_on_Aran_Sweater.jpg) | User:Ww2censor | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| ie-aran | [Green Aran Sweater](https://commons.wikimedia.org/wiki/File:Green_Aran_Sweater.JPG) | User:Smee | Public domain |
+| ie-aran | [Aran cardigan](https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg) | Lisa Dusseault from USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | ie-bodhran | [177-bodhran-playing-hinnerk-ruemenapf-0067](https://commons.wikimedia.org/wiki/File:177-bodhran-playing-hinnerk-ruemenapf-0067.jpg) | Hinnerk R , Hinnerk Rümenapf | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | ie-bodhran | [177-Bodhran-Hinnerk-Ruemenapf-0037-p70](https://commons.wikimedia.org/wiki/File:177-Bodhran-Hinnerk-Ruemenapf-0037-p70.jpg) | Hinnerk R , Hinnerk Ruemenapf | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | ie-bodhran | [Seamus O Kane Band Tensioner System Bodhran](https://commons.wikimedia.org/wiki/File:Seamus_O_Kane_Band_Tensioner_System_Bodhran.JPG) | MurroughOKane Murrough O'Kane | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -262,6 +274,9 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | ie-moher | [Branaunmore-Moher-2012](https://commons.wikimedia.org/wiki/File:Branaunmore-Moher-2012.JPG) | Bjørn Christian Tørrissen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | ie-moher (film) | [Cliffs of Moher drone-video](https://commons.wikimedia.org/wiki/File:Cliffs_of_Moher_drone-video.webm) | Wiebe de Jager | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ie-patrick | [Saint Patricks Day in Motomachi Yokohama](https://commons.wikimedia.org/wiki/File:Saint_Patricks_Day_in_Motomachi_Yokohama.jpg) | Kounosu | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| ie-pony | [Connemara Ponies (209943565)](https://commons.wikimedia.org/wiki/File:Connemara_Ponies_(209943565).jpeg) | Tanya Hart | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| ie-pony | [Connemara Pony 2016-09-03 08 1337](https://commons.wikimedia.org/wiki/File:Connemara_Pony_2016-09-03_08_1337.jpg) | Chris Light | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| ie-pony | [Inishmicatreer Connemara Pony 2010 09 14](https://commons.wikimedia.org/wiki/File:Inishmicatreer_Connemara_Pony_2010_09_14.jpg) | Andreas F. Borchert | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ie-puffin | [Atlantic Puffins, Scotland](https://commons.wikimedia.org/wiki/File:Atlantic_Puffins,_Scotland.jpg) | Steve Deger | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | ie-puffin | [Atlantic puffin with ticks](https://commons.wikimedia.org/wiki/File:Atlantic_puffin_with_ticks.jpg) | Toucan1803 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ie-puffin | [Atlantic puffin (Fratercula arctica arctica) in flight Flatey](https://commons.wikimedia.org/wiki/File:Atlantic_puffin_(Fratercula_arctica_arctica)_in_flight_Flatey.jpg) | Charles J. Sharp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -303,6 +318,9 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | in-monkey | [Hanuman Langur or Gray Langur](https://commons.wikimedia.org/wiki/File:Hanuman_Langur_or_Gray_Langur.jpg) | Subhrajyoti07 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-monkey | [Gray Langur - Young](https://commons.wikimedia.org/wiki/File:Gray_Langur_-_Young.jpg) | Hkms | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-monkey | [GrayLangurWithNewBorn1](https://commons.wikimedia.org/wiki/File:GrayLangurWithNewBorn1.JPG) | Nkansara | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| in-peacock | [Peacock (11179482454)](https://commons.wikimedia.org/wiki/File:Peacock_(11179482454).jpg) | Bernard Spragg. NZ from Christchurch, New Zealand | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| in-peacock | [Peacock In Full Display (174382481)](https://commons.wikimedia.org/wiki/File:Peacock_In_Full_Display_(174382481).jpeg) | Marlon Bunday | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| in-peacock | [Indian peafowl, commonly known as a peacock, with its vibrant tail feathers fully displayed](https://commons.wikimedia.org/wiki/File:Indian_peafowl,_commonly_known_as_a_peacock,_with_its_vibrant_tail_feathers_fully_displayed.jpg) | Godwin Borg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-peacock (film) | [Peacock Courtship and Mating Ritual in the Wild](https://commons.wikimedia.org/wiki/File:Peacock_Courtship_and_Mating_Ritual_in_the_Wild.webm) | Rohit Sharma | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-sari | [Rajasree warrier IMG 7539](https://commons.wikimedia.org/wiki/File:Rajasree_warrier_IMG_7539.JPG) | User:Sivavkm | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | in-sari | [Bharatanatyam danseuse](https://commons.wikimedia.org/wiki/File:Bharatanatyam_danseuse.jpg) | https://www.flickr.com/photos/dalbera/ | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
@@ -457,6 +475,7 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | ke-nairobi | [Nairobi Kenya Joecalih](https://commons.wikimedia.org/wiki/File:Nairobi_Kenya_Joecalih.jpg) | Seoclive | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ke-nairobi | [Nairobi Public Transport](https://commons.wikimedia.org/wiki/File:Nairobi_Public_Transport.jpg) | Xiaojun Deng | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | ke-nyatiti | [Nyatiti](https://commons.wikimedia.org/wiki/File:Nyatiti.jpg) | Pslarson2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| ke-running | [Doho primary school kenya](https://commons.wikimedia.org/wiki/File:Doho_primary_school_kenya.jpg) | Marcelinus agola | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | ke-samosa | [Indonesian-style samosa](https://commons.wikimedia.org/wiki/File:Indonesian-style_samosa.jpg) | Ibra Bintang | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ke-samosa | [Samosas, snack food at Wikipedia's 16th Birthday celebration in Chittagong (01)](https://commons.wikimedia.org/wiki/File:Samosas,_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_(01).jpg) | Moheen Reeyad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ke-samosa | [Samosa with sauce available at Indian Coffee Houses in Kerala](https://commons.wikimedia.org/wiki/File:Samosa_with_sauce_available_at_Indian_Coffee_Houses_in_Kerala_.jpg) | Shagil Kannur | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -537,6 +556,11 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | pl-pierogi | [Pierogi z masłem - 2023.03.31](https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg) | Aw58 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pl-pierogi | [Pierogi preparation 09](https://commons.wikimedia.org/wiki/File:Pierogi_preparation_09.JPG) | Kpalion | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | pl-pierogi | [Singer Café - Pierogi IMG 3425](https://commons.wikimedia.org/wiki/File:Singer_Caf%C3%A9_-_Pierogi_IMG_3425.JPG) | Deror_avi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| pl-pisanki | [Red and blue Easter eggs](https://commons.wikimedia.org/wiki/File:Red_and_blue_Easter_eggs.jpg) | Unknown | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| pl-pisanki | [Easter egg sculpture in Gogolin 2014 P01](https://commons.wikimedia.org/wiki/File:Easter_egg_sculpture_in_Gogolin_2014_P01.JPG) | Pnapora | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| pl-school | [2023 Warszawa Echa Leśne-Truskawkowa, plac zabaw, 1](https://commons.wikimedia.org/wiki/File:2023_Warszawa_Echa_Le%C5%9Bne-Truskawkowa,_plac_zabaw,_1.jpg) | Cybularny | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| pl-school | [Plac zabaw Mozarta 6 i Bacha 10a Warszawa](https://commons.wikimedia.org/wiki/File:Plac_zabaw_Mozarta_6_i_Bacha_10a_Warszawa.jpg) | Radosław Botev | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| pl-school | [Ul. Noskowskiego plac zabaw - panoramio](https://commons.wikimedia.org/wiki/File:Ul._Noskowskiego_plac_zabaw_-_panoramio.jpg) | Zdzisław Adam Niedźw… | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | pl-squirrel | [Squirrel posing](https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg) | Peter Trimming | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | pl-squirrel | [Red squirrel (21808)](https://commons.wikimedia.org/wiki/File:Red_squirrel_(21808).jpg) | Rhododendrites | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pl-squirrel | [Young-red-squirrel](https://commons.wikimedia.org/wiki/File:Young-red-squirrel.jpg) | See the ticket in the Permission field below. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -552,6 +576,8 @@ How many of each: CC BY-SA 4.0: 188; CC BY-SA 3.0: 133; CC BY 2.0: 68; CC BY-SA 
 | pl-warsaw | [Royal Castle in Warsaw, Poland, 2022, 03](https://commons.wikimedia.org/wiki/File:Royal_Castle_in_Warsaw,_Poland,_2022,_03.jpg) | Chris Olszewski | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pl-wawel | [20200826 Wawel i Wisła w Krakowie 1752 1334](https://commons.wikimedia.org/wiki/File:20200826_Wawel_i_Wis%C5%82a_w_Krakowie_1752_1334.jpg) | Jakub Hałun | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pl-wawel | [20200826 Widok na Wawel znad Wisły w Krakowie 1749 1331](https://commons.wikimedia.org/wiki/File:20200826_Widok_na_Wawel_znad_Wis%C5%82y_w_Krakowie_1749_1331.jpg) | Jakub Hałun | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| pl-wolf | [Eurasian wolf 2](https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg) | User:Mas3cf | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| pl-wolf | [Front view of a resting Canis lupus ssp](https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg) | Gary Kramer | Public domain |
 | sp-jupiter | [Portrait of Jupiter from Cassini](https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg) | NASA/JPL/Space Science Institute | Public domain |
 | sp-jupiter | [PIA21775](https://commons.wikimedia.org/wiki/File:PIA21775.jpg) | NASA/JPL-Caltech/SwRI/MSSS/Bjorn Jonsson | Public domain |
 | sp-milky | [Milky Way Night Sky Black Rock Desert Nevada](https://commons.wikimedia.org/wiki/File:Milky_Way_Night_Sky_Black_Rock_Desert_Nevada.jpg) | Steve Jurvetson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
