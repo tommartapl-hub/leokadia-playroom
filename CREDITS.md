@@ -19,10 +19,32 @@ Everything in Leokadia's Playroom that somebody else made, with its licence. Mad
 
 Changes made to all of them: cut to fit the screen, made smaller and saved again as WebP (photographs) or MP4 (films). Films were also shortened and their sound was taken off. Pictures under a ShareAlike licence stay under that licence in the changed form used here.
 
-How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 2.0: 40; Public domain: 39; CC0: 31; CC BY 4.0: 26; CC BY 3.0: 20; CC BY 2.5: 6; CC BY-SA 2.5: 5; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 2.0 de: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
+How many of each: CC BY-SA 4.0: 215; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 2.0: 46; Public domain: 40; CC0: 34; CC BY 4.0: 27; CC BY 3.0: 24; CC BY-SA 2.5: 7; CC BY 2.5: 7; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC BY-SA 3.0 de: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-3.0: 1; CC BY-SA 3.0 nl: 1.
 
 | Where | Title and source | Maker | Licence |
 |---|---|---|---|
+| am-anaconda | [Sucuri verde](https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg) | MKAMPIS | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-anaconda | [Green-anaconda](https://commons.wikimedia.org/wiki/File:Green-anaconda.jpg) | No machine-readable author provided. Stevenj assumed (based on copyright claims). | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| am-dolphin | [Amazonas-Flussdelfin Orinoko3](https://commons.wikimedia.org/wiki/File:Amazonas-Flussdelfin_Orinoko3.jpg) | Oceancetaceen | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) |
+| am-dolphin | [Amazon dolphin eating fish](https://commons.wikimedia.org/wiki/File:Amazon_dolphin_eating_fish.jpg) | frank wouters | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| am-dolphin | [Inia geoffrensis 179341177](https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_179341177.jpg) | Diogo Luiz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-frog | [Dyeing Poison Frog (Dendrobates tinctorius) (27596994639)](https://commons.wikimedia.org/wiki/File:Dyeing_Poison_Frog_(Dendrobates_tinctorius)_(27596994639).jpg) | Bernard DUPONT from FRANCE | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| am-frog | [Dendrobates tinctorius - Karlsruhe Zoo 05](https://commons.wikimedia.org/wiki/File:Dendrobates_tinctorius_-_Karlsruhe_Zoo_05.jpg) | H. Zell | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| am-howler | [Mantled howler monkey and baby (81337)2](https://commons.wikimedia.org/wiki/File:Mantled_howler_monkey_and_baby_(81337)2.jpg) | Rhododendrites | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-howler | [Brown Howler Monkey 6](https://commons.wikimedia.org/wiki/File:Brown_Howler_Monkey_6.jpg) | Peter Schoen | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| am-howler | [Panamanian Male Adult Howler Monkey](https://commons.wikimedia.org/wiki/File:Panamanian_Male_Adult_Howler_Monkey.jpg) | Dr. Ariel Rodriguez-Vargas | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| am-lily | [Victoria amazonica in Botanical garden Brno glasshouse in Brno, Brno-City District](https://commons.wikimedia.org/wiki/File:Victoria_amazonica_in_Botanical_garden_Brno_glasshouse_in_Brno,_Brno-City_District.jpg) | Frettie | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| am-lily | [Victoria amazonica full view](https://commons.wikimedia.org/wiki/File:Victoria_amazonica_full_view.jpg) | frank wouters | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| am-lily | [Victoria amazonica edit 1](https://commons.wikimedia.org/wiki/File:Victoria_amazonica_edit_1.jpg) | Bilby | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| am-macaw | [Scarlet macaw (Ara macao cyanopterus) Copan](https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg) | Charles J. Sharp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-macaw | [Scarlet macaw (Ara macao macao) in flight Yasuni](https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_macao)_in_flight_Yasuni.jpg) | Charles J. Sharp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-macaw | [Scarlet macaws (Ara macao macao) pair Yasuni](https://commons.wikimedia.org/wiki/File:Scarlet_macaws_(Ara_macao_macao)_pair_Yasuni.jpg) | Charles J. Sharp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-morpho | [Morpho menelaus huebneri MHNT Male Dos](https://commons.wikimedia.org/wiki/File:Morpho_menelaus_huebneri_MHNT_Male_Dos.jpg) | Didier Descouens | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-morpho | [Morpho menelaus with closed wings](https://commons.wikimedia.org/wiki/File:Morpho_menelaus_with_closed_wings.jpg) | p.gibellini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-morpho | [Morpho menelaus - Parque Estadual da Serra do Mar - iNaturalist 72700268 (3)](https://commons.wikimedia.org/wiki/File:Morpho_menelaus_-_Parque_Estadual_da_Serra_do_Mar_-_iNaturalist_72700268_(3).jpeg) | Gilmar R. Ferreira | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| am-river | [Aerial view of the Amazon Rainforest](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg) | lubasi | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| am-river | [Amazon CIAT (2)](https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(2).jpg) | Neil Palmer/CIAT | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| am-river | [Amazon River Taxi](https://commons.wikimedia.org/wiki/File:Amazon_River_Taxi.jpg) | https://www.flickr.com/people/anoldent/ | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | au-apostles | [Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 1017](https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_1017.jpg) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | au-apostles | [Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 1043](https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_1043.jpg) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | au-apostles | [Apostles 3 GOR](https://commons.wikimedia.org/wiki/File:Apostles_3_GOR.JPG) | Cookaa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -80,6 +102,8 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | br-acai | [Açaí na tigela 2](https://commons.wikimedia.org/wiki/File:A%C3%A7a%C3%AD_na_tigela_2.jpg) | Melsj | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-amazon | [Amazon CIAT (4)](https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(4).jpg) | Neil Palmer/ CIAT | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | br-amazon | [Amazon CIAT (5)](https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(5).jpg) | Neil Palmer/ CIAT | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| br-berimbau | [Berimbau 2010 - 4331674127](https://commons.wikimedia.org/wiki/File:Berimbau_2010_-_4331674127_.jpg) | Jean Marconi from Brasil | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| br-berimbau | [Berimbau being sold on the street in Salvador, state of Bahia, Brazil](https://commons.wikimedia.org/wiki/File:Berimbau_being_sold_on_the_street_in_Salvador,_state_of_Bahia,_Brazil.jpg) | Wmpearl | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | br-brigadeiro | [Brigadeiro](https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg) | User Mayra (Maych) on Flickr | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | br-brigadeiro | [Brigadeiros in paper cases, Quebec City](https://commons.wikimedia.org/wiki/File:Brigadeiros_in_paper_cases,_Quebec_City.jpg) | Wilfredo Rodríguez (Wilfredor) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | br-brigadeiro | [BrigadeiroBrazil](https://commons.wikimedia.org/wiki/File:BrigadeiroBrazil.jpg) | VitorTo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -117,6 +141,25 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | br-toucan | [006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent (cropped)](https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg) | Giles Laurent | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | br-toucan | [Toco Toucan (Ramphastos toco) eating Papaya (Carica papaya) (28378476504)](https://commons.wikimedia.org/wiki/File:Toco_Toucan_(Ramphastos_toco)_eating_Papaya_(Carica_papaya)_(28378476504).jpg) | Bernard DUPONT from FRANCE | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | br-toucan | [Toco toucan or Tucanuçu (Ramphastos toco) (20142718649)](https://commons.wikimedia.org/wiki/File:Toco_toucan_or_Tucanu%C3%A7u_(Ramphastos_toco)_(20142718649).jpg) | Under the same moon... | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| bu-ant | [Atta cephalotes-pjt](https://commons.wikimedia.org/wiki/File:Atta_cephalotes-pjt.jpg) | Pjt56 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| bu-ant | [Leaf cutter ants arp](https://commons.wikimedia.org/wiki/File:Leaf_cutter_ants_arp.jpg) | Adrian Pingstone ( Arpingstone ) | Public domain |
+| bu-bee | [Apis mellifera Western honey bee](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg) | Andreas Trepte | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
+| bu-bee | [Western honey bee on a honeycomb](https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg) | Matthew T Rader | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| bu-bee | [Western Honey Bees and Honeycomb Closeup](https://commons.wikimedia.org/wiki/File:Western_Honey_Bees_and_Honeycomb_Closeup.JPG) | Healthnutlady | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| bu-cricket | [Gryllus campestris 3](https://commons.wikimedia.org/wiki/File:Gryllus_campestris_3.jpg) | Roberto Zanon | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| bu-cricket | [Gryllus campestris 01](https://commons.wikimedia.org/wiki/File:Gryllus_campestris_01.jpg) | Lilly M | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
+| bu-dragonfly | [Red dragonfly - Caldas de Monchique - The Algarve, Portugal (1388550112)](https://commons.wikimedia.org/wiki/File:Red_dragonfly_-_Caldas_de_Monchique_-_The_Algarve,_Portugal_(1388550112).jpg) | Glen Bowman from Newcastle, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| bu-dragonfly | [Dragonfly in flight 5 (1351481586)](https://commons.wikimedia.org/wiki/File:Dragonfly_in_flight_5_(1351481586).jpg) | Tony Hisgett from Birmingham, UK | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| bu-firefly | [Photuris lucicrescens (cropped)](https://commons.wikimedia.org/wiki/File:Photuris_lucicrescens_(cropped).jpg) | Bruce Marlin | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
+| bu-firefly | [Leuchtkäfer - Firefly](https://commons.wikimedia.org/wiki/File:Leuchtk%C3%A4fer_-_Firefly.JPG) | NEUROtiker | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| bu-ladybird | [7-Spotted-Ladybug-Coccinella-septempunctata-sq1](https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg) | Photographer: Dominik Stodulski Graphic Processing: User:MathKnight | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| bu-ladybird | [Seven-spotted ladybug](https://commons.wikimedia.org/wiki/File:Seven-spotted_ladybug.jpg) | Mkrc85 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| bu-ladybird | [Coccinella septempunctata - Borkhausenia intermedia - Keila](https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_-_Borkhausenia_intermedia_-_Keila.jpg) | Ivar Leidus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| bu-peacock | [Peacock butterfly (Aglais io) 2](https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg) | Charles J. Sharp | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| bu-peacock | [Aglais io - 001](https://commons.wikimedia.org/wiki/File:Aglais_io_-_001.jpg) | H. Zell | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| bu-spider | [Araneus diadematus MHNT Femelle Fronton](https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg) | Didier Descouens | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| bu-spider | [Araneus diadematus. Male - Flickr - gailhampshire (1)](https://commons.wikimedia.org/wiki/File:Araneus_diadematus._Male_-_Flickr_-_gailhampshire_(1).jpg) | gailhampshire from Cradley, Malvern, U.K | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| bu-spider | [Araneus diadematus - Keila](https://commons.wikimedia.org/wiki/File:Araneus_diadematus_-_Keila.jpg) | Ivar Leidus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | de-alphorn | [Alphorns Grindelwald](https://commons.wikimedia.org/wiki/File:Alphorns_Grindelwald.jpg) | Cristo Vlahos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | de-alphorn | [Seealpsee Juni2018 Alphorn](https://commons.wikimedia.org/wiki/File:Seealpsee_Juni2018_Alphorn.jpg) | albinfo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | de-boar | [TAUZoo eman110](https://commons.wikimedia.org/wiki/File:TAUZoo_eman110.JPG) | eman | Public domain |
@@ -248,9 +291,9 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | en-towerbridge | [Tower Bridge London uk](https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_uk.jpg) | Touarise | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | en-towerbridge | [Tower Bridge (aerial view)](https://commons.wikimedia.org/wiki/File:Tower_Bridge_(aerial_view).jpg) | Bob Collowan | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | en-towerbridge | [Tower Bridge at Dawn](https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg) | Fuzzypiggy | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| ie-aran | [Aran cardigan](https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg) | Lisa Dusseault from USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | ie-aran | [Honeycomb stitch on Aran Sweater](https://commons.wikimedia.org/wiki/File:Honeycomb_stitch_on_Aran_Sweater.jpg) | User:Ww2censor | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ie-aran | [Green Aran Sweater](https://commons.wikimedia.org/wiki/File:Green_Aran_Sweater.JPG) | User:Smee | Public domain |
-| ie-aran | [Aran cardigan](https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg) | Lisa Dusseault from USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | ie-bodhran | [177-bodhran-playing-hinnerk-ruemenapf-0067](https://commons.wikimedia.org/wiki/File:177-bodhran-playing-hinnerk-ruemenapf-0067.jpg) | Hinnerk R , Hinnerk Rümenapf | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | ie-bodhran | [177-Bodhran-Hinnerk-Ruemenapf-0037-p70](https://commons.wikimedia.org/wiki/File:177-Bodhran-Hinnerk-Ruemenapf-0037-p70.jpg) | Hinnerk R , Hinnerk Ruemenapf | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | ie-bodhran | [Seamus O Kane Band Tensioner System Bodhran](https://commons.wikimedia.org/wiki/File:Seamus_O_Kane_Band_Tensioner_System_Bodhran.JPG) | MurroughOKane Murrough O'Kane | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -293,6 +336,7 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | ie-whistle | [20260414 Clarke Tin Whistle A7302190](https://commons.wikimedia.org/wiki/File:20260414_Clarke_Tin_Whistle_A7302190.jpg) | Zinnmann | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-bansuri | [A bansuri player Sachdev, transverse flute, an ancient classical Indian music instrument](https://commons.wikimedia.org/wiki/File:A_bansuri_player_Sachdev,_transverse_flute,_an_ancient_classical_Indian_music_instrument.jpg) | Pablo BD from Buenos Aires, Argentina | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | in-bansuri | [All scales of Bansuris in a set](https://commons.wikimedia.org/wiki/File:All_scales_of_Bansuris_in_a_set.jpg) | Vamsivadrevu | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| in-diwali | [Diya set in a rangoli](https://commons.wikimedia.org/wiki/File:Diya_set_in_a_rangoli.jpg) | siddarth varanasi | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | in-dosa | [Paper Masala Dosa](https://commons.wikimedia.org/wiki/File:Paper_Masala_Dosa.jpg) | SteveR- | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | in-dosa | [Table Dosa](https://commons.wikimedia.org/wiki/File:Table_Dosa.jpg) | Pavan santhosh.s | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | in-elephant | [Sri Lankan elephant (Elephas maximus maximus) female and young 1](https://commons.wikimedia.org/wiki/File:Sri_Lankan_elephant_(Elephas_maximus_maximus)_female_and_young_1.jpg) | Charles J. Sharp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -325,6 +369,7 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | in-sari | [Rajasree warrier IMG 7539](https://commons.wikimedia.org/wiki/File:Rajasree_warrier_IMG_7539.JPG) | User:Sivavkm | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | in-sari | [Bharatanatyam danseuse](https://commons.wikimedia.org/wiki/File:Bharatanatyam_danseuse.jpg) | https://www.flickr.com/photos/dalbera/ | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | in-sari | [Thanjavur, Brihadishwara Temple, dance (6851706080)](https://commons.wikimedia.org/wiki/File:Thanjavur,_Brihadishwara_Temple,_dance_(6851706080).jpg) | Arian Zwegers | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| in-sitar | [Sitar, late 19th Century](https://commons.wikimedia.org/wiki/File:Sitar,_late_19th_Century.jpg) | unknown, MET museum | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | in-tabla | [Tabla set Music Instrument](https://commons.wikimedia.org/wiki/File:Tabla_set_Music_Instrument.jpg) | Adbh266 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-tabla | [A Tabla (pair)](https://commons.wikimedia.org/wiki/File:A_Tabla_(pair).jpg) | ShubhanTelang | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | in-tabla | [Instrument perkusyjny TABLA firmy Meinl](https://commons.wikimedia.org/wiki/File:Instrument_perkusyjny_TABLA_firmy_Meinl.jpg) | http://muzyczny.pl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -393,6 +438,8 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | jp-deer | [Juni 2012 Alte Fasanerie Sikahirsch-Kuh](https://commons.wikimedia.org/wiki/File:Juni_2012_Alte_Fasanerie_Sikahirsch-Kuh.JPG) | 4028mdk09 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | jp-deer | [Hokkaido Sika Deer](https://commons.wikimedia.org/wiki/File:Hokkaido_Sika_Deer.jpg) | NotAnonymous | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | jp-deer | [Sika deer in Nara 05](https://commons.wikimedia.org/wiki/File:Sika_deer_in_Nara_05.jpg) | Dariusz Jemielniak ("Pundit") | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| jp-fuji | [Mt.Fuji Shizuoka Airport](https://commons.wikimedia.org/wiki/File:Mt.Fuji_Shizuoka_Airport.jpg) | Asrsgk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| jp-fuji | [Mount Ashiwada and Mount Fuji](https://commons.wikimedia.org/wiki/File:Mount_Ashiwada_and_Mount_Fuji.jpg) | Alpsdake | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | jp-hanami | [Kamogawa hanami](https://commons.wikimedia.org/wiki/File:Kamogawa_hanami.jpg) | Unknown | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | jp-hanami | [Hanami au Parc de Sceaux (47501613222)](https://commons.wikimedia.org/wiki/File:Hanami_au_Parc_de_Sceaux_(47501613222).jpg) | Jean-Pierre Dalbéra from Paris, France | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | jp-hanami | [Hanami in Ueno Park](https://commons.wikimedia.org/wiki/File:Hanami_in_Ueno_Park.jpg) | Arisdp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -436,6 +483,8 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | jp-torii | [Torii and Itsukushima Shrine](https://commons.wikimedia.org/wiki/File:Torii_and_Itsukushima_Shrine.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | ke-beach | [Diani beach,kwale county kenya](https://commons.wikimedia.org/wiki/File:Diani_beach,kwale_county_kenya.jpg) | Nicholas maina | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ke-beach | [Diani Beach 2013 - panoramio (12)](https://commons.wikimedia.org/wiki/File:Diani_Beach_2013_-_panoramio_(12).jpg) | Roma Neus | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| ke-beads | [Traditional Maasai beadwork and cultural identity in Kajiado County](https://commons.wikimedia.org/wiki/File:Traditional_Maasai_beadwork_and_cultural_identity_in_Kajiado_County.jpg) | Mark Myles Mugambi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| ke-beads | [Maasai works](https://commons.wikimedia.org/wiki/File:Maasai_works.JPG) | Eid John | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ke-chapati | [2 Chapati warm and ready to be eaten](https://commons.wikimedia.org/wiki/File:2_Chapati_warm_and_ready_to_be_eaten.jpg) | KittyKaht from Hong Kong, Hong Kong | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | ke-chapati | [Roti - Perfect Gujarati Fulka Roti](https://commons.wikimedia.org/wiki/File:Roti_-_Perfect_Gujarati_Fulka_Roti.JPG) | Zeel Patel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ke-drum | [Ngoma asili yetu](https://commons.wikimedia.org/wiki/File:Ngoma_asili_yetu.jpg) | Rasheedhrasheed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -502,6 +551,9 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | mx-guana | [Vista aérea de Guanajuato](https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_Guanajuato.jpg) | Carlos ZGZ | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | mx-guana | [과나후아토 시내에 있는 성당 Guanajuato Mexico - panoramio](https://commons.wikimedia.org/wiki/File:%EA%B3%BC%EB%82%98%ED%9B%84%EC%95%84%ED%86%A0_%EC%8B%9C%EB%82%B4%EC%97%90_%EC%9E%88%EB%8A%94_%EC%84%B1%EB%8B%B9_Guanajuato_Mexico_-_panoramio.jpg) | Chanilim714 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | mx-guana | [Tunel en Guanajuato](https://commons.wikimedia.org/wiki/File:Tunel_en_Guanajuato.jpg) | Gussisaurio | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| mx-guitarron | [MAdP Festival Ambasad 2025 A](https://commons.wikimedia.org/wiki/File:MAdP_Festival_Ambasad_2025_A.jpg) | Mojmir Churavy | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| mx-guitarron | [Guitarron](https://commons.wikimedia.org/wiki/File:Guitarron.jpg) | Cow Bite | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| mx-maracas | [Colorful Maracas](https://commons.wikimedia.org/wiki/File:Colorful_Maracas.JPG) | Taman Renyah | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | mx-marimba | [Marimba tlaquepaque](https://commons.wikimedia.org/wiki/File:Marimba_tlaquepaque.jpg) | Kapela | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | mx-monarch | [Monarch butterfly male (52341)](https://commons.wikimedia.org/wiki/File:Monarch_butterfly_male_(52341).jpg) | Rhododendrites | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | mx-monarch | [Monarch Butterfly Flower](https://en.wikipedia.org/wiki/File:Monarch_Butterfly_Flower.jpg) | Lynn M Kimmerle, Stonington, CT | [CC-BY-3.0](https://creativecommons.org/licenses/by/3.0/) |
@@ -523,6 +575,9 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | oc-clown | [Clown fish in the Andaman Coral Reef](https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg) | Ritiks | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | oc-clown | [Ocellaris clownfish](https://commons.wikimedia.org/wiki/File:Ocellaris_clownfish.JPG) | Metatron | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | oc-clown | [Anemone purple anemonefish](https://commons.wikimedia.org/wiki/File:Anemone_purple_anemonefish.jpg) | Nhobgood - Nick Hobgood | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| oc-jelly | [Aurelia aurita (Cnidaria) Luc Viatour](https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg) | Luc Viatour | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| oc-jelly | [Moon jellys](https://commons.wikimedia.org/wiki/File:Moon_jellys.jpg) | Renate Hano | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| oc-jelly | [21 Underwater world - jellyfish in Valencia Aquarium, Spain - moon jellyfish (Aurelia aurita)](https://commons.wikimedia.org/wiki/File:21_Underwater_world_-_jellyfish_in_Valencia_Aquarium,_Spain_-_moon_jellyfish_(Aurelia_aurita).jpg) | Marek Ślusarczyk ( Tupungato ) Photo portfolio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | oc-jelly (film) | [Drifters of the deep 52](https://commons.wikimedia.org/wiki/File:Drifters_of_the_deep_52.webm) | Eugenia Loli | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | oc-octopus | [Octopus vulgaris 2](https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_2.jpg) | Albert Kok at Dutch Wikipedia ( Original text: Albert Kok ) | Public domain |
 | oc-octopus | [Common octopus](https://commons.wikimedia.org/wiki/File:Common_octopus.jpg) | Martijn Klijnstra | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -591,7 +646,7 @@ How many of each: CC BY-SA 4.0: 197; CC BY-SA 3.0: 138; CC BY 2.0: 72; CC BY-SA 
 | sp-station | [Earth horizon and International Space Station solar panel array (Expedition 17 crew, August 2008)](https://commons.wikimedia.org/wiki/File:Earth_horizon_and_International_Space_Station_solar_panel_array_(Expedition_17_crew,_August_2008).jpg) | NASA | Public domain |
 | sp-station | [ISS-36 HTV-4 berthing 2](https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_berthing_2.jpg) | NASA | Public domain |
 | sp-station (film) | [ISS Assembly](https://commons.wikimedia.org/wiki/File:ISS_Assembly.webm) | NASA Johnson | Public domain |
-| sp-sun | [The Sun in white light](https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg) | Matúš Motlo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| sp-sun | [SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02)](https://commons.wikimedia.org/wiki/File:SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_(304_Angstrom_Full_Disc_02).jpg) | NASA/SDO, AIA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | we-clouds | [GoldenMedows](https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg) | PiccoloNamek | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | we-clouds | [Cumulusmediocrissweden](https://commons.wikimedia.org/wiki/File:Cumulusmediocrissweden.jpg) | Kr-val | Public domain |
 | we-fog | [Helmstetter's Curve, across from cemetery, MP 171, 9-22 a.m](https://commons.wikimedia.org/wiki/File:Helmstetter%27s_Curve,_across_from_cemetery,_MP_171,_9-22_a.m.jpg) | Rich Roberts | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |

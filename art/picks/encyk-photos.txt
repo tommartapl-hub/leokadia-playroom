@@ -214,7 +214,7 @@ mx-dance | 6 7
 mx-children | 1 3
 
 # Space, sea, dinosaurs, weather, body (left out: other long-necked dinosaurs standing in for the right one, moa and reptile tracks, a gangster's fingers)
-sp-sun | 4
+sp-sun | 6 | p4
 sp-moon | 5 8 7
 sp-saturn | 8 5 1
 sp-station | 7 1 8
@@ -256,3 +256,27 @@ au-barbecue | 3 1 | p3
 au-lamington | 6 5 | p3
 au-clap | 1 | p3
 br-pandeiro | 3 5 | p3
+bu-bee | 3 1 2 | p4
+bu-ladybird | 4 5 2 | p4
+bu-ant | 4 1 | p4
+bu-peacock | 3 2 | p4
+bu-dragonfly | 2 5 | p4
+bu-cricket | 1 2 | p4
+bu-spider | 4 8 6 | p4
+bu-firefly | 4 1 | p4
+am-river | 8 7 1 | p4
+am-howler | 7 5 3 | p4
+am-macaw | 7 2 1 | p4
+am-dolphin | 3 2 7 | p4
+am-frog | 2 7 | p4
+am-morpho | 2 1 5 | p4
+am-anaconda | 5 1 | p4
+am-lily | 1 2 3 | p4
+oc-jelly | 1 8 3 | p4
+mx-maracas | 6 | p4
+mx-guitarron | 6 2 | p4
+br-berimbau | 5 6 | p4
+jp-fuji | 5 1 | p4
+in-diwali | 2 | p4
+in-sitar | 5 | p4
+ke-beads | 3 7 | p4
