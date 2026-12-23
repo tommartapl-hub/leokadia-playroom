@@ -1,0 +1,27 @@
+{
+  "size": [3600, 2500], "seed": 71, "person": 170, "from": 740, "row": 134, "apart": 950,
+  "ground": { "from": "ground", "crop": [0.25, 0.3, 0.8, 0.8], "tile": 760, "wash": "#fff0cf", "pale": 0.36 },
+  "sky": [460, "#7fcbea", "#fdf0c8"],
+  "patches": [
+    { "from": "ground-beach", "crop": [0.25, 0.3, 0.8, 0.8], "tile": 640, "wash": "#fbe3ae", "pale": 0.5, "edge": "#e2bf7a",
+      "shape": [[-60, 1830], [700, 1790], [1500, 1850], [2300, 1790], [3000, 1840], [3700, 1780], [3700, 2330], [-60, 2330]] },
+    { "from": "ground-sea", "crop": [0.3, 0.3, 0.7, 0.7], "tile": 560, "wash": "#6cc6d2", "pale": 0.5, "edge": "#f7fbf7",
+      "shape": [[-60, 2300], [500, 2250], [1100, 2320], [1800, 2260], [2500, 2320], [3100, 2250], [3700, 2300], [3700, 2600], [-60, 2600]] }
+  ],
+  "clear": [[-60, 2390, 3700, 2600]],
+  "fixed": [
+    ["jungle", 200, 700, 480], ["house-stack", 640, 690, 520], ["house-pink", 1010, 690, 380], ["house-yellow", 1330, 690, 390], ["church", 1690, 690, 510], ["hill", 2180, 620, 480], ["house-blue", 2640, 690, 390], ["palm", 2950, 700, 500], ["house-stack", 3260, 690, 500, 1], ["jungle", 3540, 700, 440, 1],
+    ["stage", 1800, 1160, 340], ["float-fish", 760, 1160, 330], ["tram", 3250, 1130, 260], ["tree-flowers", 100, 1300, 380], ["fountain", 1240, 1500, 260], ["stall-juice", 390, 1540, 290], ["stall-snack", 2140, 1590, 290], ["stall-hats", 3090, 1600, 290], ["tree-flowers", 3560, 1540, 360, 1], ["pond-lily", 1690, 1640, 140], ["drums", 2330, 1000, 150],
+    ["palm", 90, 1960, 430], ["parasol-beach", 640, 2010, 220], ["parasol-beach", 2840, 2060, 220, 1], ["sandcastle", 1260, 2130, 170], ["goal", 1930, 2010, 220], ["palm", 3540, 2080, 430, 1], ["bunting", 1270, 960, 120], ["confetti", 960, 1330, 100], ["fruit", 2790, 1500, 130], ["boat", 560, 2450, 170], ["boat", 3080, 2460, 170, 1]
+  ],
+  "items": {
+    "toucan": [340, 960, 125], "samba": [1240, 1180, 178], "football": [2040, 2150, 82], "coconut": [320, 2180, 92], "sloth": [3400, 1380, 130], "tambourine": [2220, 1260, 92], "pineapple": [780, 1500, 115], "butterfly": [2940, 960, 98], "hammock": [3180, 1980, 180],
+    "surfboard": [980, 1960, 185], "kite": [2350, 1890, 150], "mask": [1560, 1400, 105], "whistle": [2480, 1570, 76], "float": [2620, 1200, 330], "capybara": [1580, 2160, 120]
+  },
+  "leokadia": [2520, 2210, 180],
+  "looks": [["look-green", 560, 1330, 172], ["look-brown", 2900, 1330, 172], ["look-boy", 1880, 1820, 172], ["look-blue", 200, 1720, 172]],
+  "filler": ["fruit", "drums"],
+  "sizes": { "fruit": 100, "drums": 120, "one-peacock": 175, "one-stilts": 270, "one-parrot-red": 92, "one-monkey-drum": 115, "one-anteater": 125, "one-armadillo": 85, "one-sloth-race": 110, "one-crab": 78, "one-jaguar": 130, "one-frog": 78, "one-dog": 105, "one-flamingo": 150, "one-baby": 115, "two-horse": 220, "two-capybara": 125, "two-toucan-lunch": 125, "two-bury": 110, "three-tower": 300, "three-sloths": 130, "three-monkeys": 125, "three-parrots": 105, "three-crabs": 90, "three-queens": 200, "four-conga": 180,
+    "one-pigeon": 78, "one-squirrel": 92, "one-hedgehog": 92, "one-hen": 98, "one-goose": 118, "one-cat": 92, "one-goat": 125, "one-pig": 115, "one-donkey": 140 },
+  "also": {}
+}

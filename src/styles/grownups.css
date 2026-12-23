@@ -38,6 +38,14 @@
 .btn.quiet{background:var(--lilac);color:#4b4a78}
 .note{font-size:calc(13px * var(--pz,1));color:var(--muted);margin:calc(4px * var(--pz,1)) 0 0;line-height:1.45}
 .note.warn{color:var(--berry-deep);font-weight:700}
+.pkrow{display:flex;align-items:center;gap:calc(14px * var(--pz,1));background:#fff;border-radius:calc(14px * var(--pz,1));padding:calc(12px * var(--pz,1)) calc(14px * var(--pz,1));margin-top:calc(8px * var(--pz,1))}
+.pkrow>div{flex:1;min-width:0;display:grid;gap:calc(5px * var(--pz,1));font-size:calc(15px * var(--pz,1))}
+.pkrow small{color:var(--muted);font-size:calc(13px * var(--pz,1))}
+.pkbar{display:block;height:calc(8px * var(--pz,1));border-radius:99px;background:var(--lilac);overflow:hidden}
+.pkfill{display:block;width:0;height:100%;border-radius:99px;background:var(--leaf)}
+.pkrow .btn{flex:none;min-width:calc(104px * var(--pz,1))}
+.credits summary{cursor:pointer;font-weight:800;padding:calc(6px * var(--pz,1)) 0}
+#photoCreditList{padding-left:1.2em;overflow-wrap:anywhere}
 .credits{margin:calc(18px * var(--pz,1)) 0 0;font-size:calc(12px * var(--pz,1));color:var(--muted);line-height:1.5}
 #pause{overflow:hidden;grid-template-rows:1fr auto auto auto 1fr;gap:3vmin;background:linear-gradient(180deg,#22205a,#4b3a9a 60%,#8a5ec2);z-index:65}
 #pause>.hint{grid-row:3}

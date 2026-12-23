@@ -1,9 +1,11 @@
-/* Feeding time: give each animal the food it asks for; the food flies to its mouth. (Drag-to-feed comes with GSAP Draggable later.) */
+/* Feeding time: give each animal the food it asks for; the food flies to its mouth. Each guest is happy in its own funny way
+   (hop, somersault, puffed cheeks, tummy dance, wagging), and shakes its head at the wrong food. */
 import { FEED } from '../../content/content';
 import { img } from '../../core/art';
 import { centre, el, rnd, shuffle, sleep } from '../../core/dom';
 import { onTap } from '../../core/input';
 import { activity, alive, miss, praise, prompt, screenToken, win } from '../../core/screens';
+import { burst } from '../../core/fx';
 import { sfx } from '../../core/sfx';
 
 activity({
@@ -23,9 +25,10 @@ activity({
           const d = a.play.querySelector('.diner')!, [dx, dy] = centre(d), [bx, by] = centre(b);
           b.style.animation = 'none'; b.style.zIndex = '20'; b.style.transform = `translate(${dx - bx}px,${dy - by}px) scale(.55)`;
           await sleep(620); if (!alive(tok)) return;
-          b.style.opacity = '0'; d.classList.add('munch'); sfx.pop();
+          b.style.opacity = '0'; d.classList.remove('noway'); d.classList.add('munch'); sfx.pop(); burst(dx, dy, 16, 0.6);
+          setTimeout(() => { if (alive(tok) && d.isConnected) { d.classList.remove('munch'); d.classList.add('glad-' + t.id); sfx.boing(); } }, 800);
           win(a, ['yum', praise()], [dx, dy]);
-        } else miss(a, b, ['f_' + f.food, 'feed_' + t.id]);
+        } else { const d = a.play.querySelector<HTMLElement>('.diner')!; d.classList.remove('noway'); void d.offsetWidth; d.classList.add('noway'); miss(a, b, ['f_' + f.food, 'feed_' + t.id]); }
       });
       a.foot.appendChild(b);
     });

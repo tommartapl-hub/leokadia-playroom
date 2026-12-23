@@ -9,7 +9,7 @@ const fails: string[] = [];
 const ok = (cond: unknown, what: string) => { if (!cond) fails.push(what); else console.log('  ok', what); };
 
 // 1. Manifest
-const dist = join(ROOT, 'dist');
+const dist = process.env.DIST || join(ROOT, 'dist');
 const m = JSON.parse(readFileSync(join(dist, 'manifest.webmanifest'), 'utf8'));
 ok(m.name === "Leokadia's Playroom", 'manifest name');
 ok(m.display === 'fullscreen' && m.orientation === 'any', 'manifest display fullscreen, any orientation');
@@ -76,6 +76,31 @@ await p.evaluate(() => { (window as any).__app.openSheet(); });
 await p.waitForTimeout(500);
 ok(/Ready to play offline/.test(await p.textContent('#appState') || ''), 'grown-ups’ corner says it is ready offline');
 ok(await p.evaluate(() => document.getElementById('updateBanner')!.hidden), 'no update banner when there is no update');
+// 3b. The big sections: not saved with the app, no broken pictures without internet; a grown-up saves one and then it opens offline.
+ok(!/"url":"(find|encyk)\/[^"]+\.(webp|mp4|svg|m4a)"/.test(sw), 'the big sections are not fetched with the app');
+const kept = () => p.evaluate(async () => (await (await caches.open('leokadia-packs')).keys()).length);
+await p.evaluate(() => { document.getElementById('sheet')!.hidden = true; (window as any).__app.go('findscene'); }); await p.waitForTimeout(1500);
+ok(await p.evaluate(() => (window as any).__app.current === 'findmap'), 'a scene that is not saved goes back to the scenes');
+for (let i = errs.length - 1; i >= 0; i--) if (/net::ERR_FAILED/.test(errs[i])) errs.splice(i, 1);      // the unsaved scene just asked for above, with the network off
+await ctx.setOffline(false); await p.waitForTimeout(4500); await p.evaluate(() => (window as any).__app.openSheet());
+const row = p.locator('#packList [data-pack=find]'); await row.waitFor({ timeout: 8000 });
+ok(/not saved|of .* saved/.test(await row.locator('small').innerText()), 'the scenes say they are not saved yet: ' + await row.locator('small').innerText());
+await row.locator('button').click(); await p.waitForFunction(() => /Saved on this device/.test(document.querySelector('[data-pack=find] small')!.textContent!), null, { timeout: 60000 });
+const list = JSON.parse(readFileSync(join(dist, 'packs.json'), 'utf8')); ok(await kept() >= list.find.length, `all ${list.find.length} scene files are kept`);
+await row.scrollIntoViewIfNeeded(); await p.screenshot({ path: join(SHOTS, 'packs.png') });
+// A new version changed one file and dropped another: both are thrown away at the next start, and the changed one is fetched again.
+await p.evaluate(async path => { const m = JSON.parse(localStorage.getItem('leokadia-packs-v1')!); m.prints[path] = 'older'; m.prints['find/gone.webp'] = 'x'; localStorage.setItem('leokadia-packs-v1', JSON.stringify(m)); const c = await caches.open('leokadia-packs'); await c.put(new URL(path, location.href).href, new Response('old')); await c.put(new URL('find/gone.webp', location.href).href, new Response('old')); }, list.find[0][0]);
+await p.reload(); await p.waitForFunction(() => document.body.classList.contains('ready')); await p.waitForTimeout(7000);
+ok(await p.evaluate(async ([path, bytes]) => { const c = await caches.open('leokadia-packs'), r = await c.match(new URL(path as string, location.href).href); return !!r && (await r.arrayBuffer()).byteLength === bytes && !await c.match(new URL('find/gone.webp', location.href).href); }, list.find[0] as [string, number]), 'after an update the changed file is fetched again and the dropped one is gone');
+await ctx.setOffline(true); await p.reload(); await p.waitForFunction(() => document.body.classList.contains('ready') && (window as any).__app, null, { timeout: 30000 });
+await p.evaluate(() => { (window as any).__app.hooks.skipIntro = true; }); await p.evaluate(TAP_JS); await p.evaluate(() => (window as any).__tap('#goBtn')); await p.waitForFunction(() => (window as any).__app.current === 'home', null, { timeout: 20000 });
+await p.evaluate(() => (window as any).__app.go('findscene')); await p.waitForTimeout(2500);
+ok(await p.evaluate(() => (window as any).__app.current === 'findscene' && !!document.querySelector('#findscene .fl-world img')), 'the saved scene opens with the network off');
+await ctx.setOffline(false); await p.evaluate(() => (window as any).__app.openSheet()); await p.locator('#photoCredits summary').click(); await p.waitForTimeout(800);
+const files = readdirSync(join(dist, 'encyk')).filter(f => /-\d+\.webp$|\.mp4$/.test(f)).length, credited = await p.locator('#photoCreditList li').count();
+ok(credited === files, `every photograph and film is credited: ${credited} of ${files}`);
+await row.waitFor({ timeout: 9000 }).catch(() => fails.push('the list of sections is missing after a restart'));
+await row.locator('button').click(); await row.locator('button').click(); await p.waitForFunction(() => /not saved/.test(document.querySelector('[data-pack=find] small')!.textContent!), null, { timeout: 8000 }).then(() => ok(true, 'a section can be removed again'), () => ok(false, 'a section can be removed again'));
 await ctx.setOffline(false);
 
 // 4. Update flow: a waiting worker must not take over by itself.

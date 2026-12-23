@@ -150,12 +150,12 @@ export const EUROPE: Land[] = [
     music: [
       ['mandolin', 'Mandolin', 'Mandolin', 'Mandolina', 'The mandolin has pairs of strings.', 'Mandolina ma podwójne struny.', 'You pluck them quickly with a little plectrum.', 'Szarpie się je szybko małą kostką.'],
       ['tambourine', 'Tarantella', 'Tambourine', 'Tamburyn', 'People play the tambourine for a fast dance called the tarantella.', 'Na tamburynie gra się do szybkiego tańca, tarantelli.', 'You hit it, shake it and spin!', 'Uderzasz, potrząsasz i wirujesz!'],
-      ['violin', 'Stradivarius', 'Stradivarius violin', 'Skrzypce Stradivariusa', 'Antonio Stradivari made these violins more than three hundred years ago.', 'Te skrzypce zrobił ponad trzysta lat temu Antonio Stradivari.', 'Great musicians still play them today.', 'Wielcy muzycy grają na nich do dziś.'],
+      ['violin', 'Stradivarius', 'Violin', 'Skrzypce', 'You play the violin with a long bow.', 'Na skrzypcach gra się długim smyczkiem.', 'Antonio Stradivari made the most famous violins in Italy, three hundred years ago.', 'Najsłynniejsze skrzypce zrobił we Włoszech Antonio Stradivari, trzysta lat temu.'],
     ],
     fun: [
       ['carnival', 'Carnival of Venice', 'Carnival of Venice', 'Karnawał w Wenecji', 'At the carnival people wear beautiful masks.', 'W karnawale ludzie noszą piękne maski.', 'With a mask on, nobody knows who you are.', 'Za maską nikt cię nie pozna.'],
-      ['palio', 'Palio di Siena', 'Palio di Siena', 'Palio w Sienie', 'In Siena horses race round the town square.', 'W Sienie konie ścigają się wokół rynku.', 'Each part of the town has its own horse and colours.', 'Każda dzielnica ma swojego konia i swoje barwy.'],
-      ['flags', 'Palio di Siena', 'Flag throwers', 'Rzucanie flagami', 'Flag throwers toss flags high into the air.', 'Chorążowie wyrzucają flagi wysoko w powietrze.', 'Then they catch them again.', 'A potem znów je łapią.'],
+      ['palio', 'Palio di Siena', 'Palio di Siena', 'Palio w Sienie', 'In Siena horses race round the town square.', 'W Sienie konie ścigają się wokół rynku.', 'Each part of the town has its own flag and colours.', 'Każda dzielnica ma swoją flagę i swoje barwy.'],
+      ['flags', 'Flag throwing', 'Flag throwers', 'Rzucanie flagami', 'Flag throwers toss flags high into the air.', 'Chorążowie wyrzucają flagi wysoko w powietrze.', 'Then they catch them again.', 'A potem znów je łapią.'],
     ],
     kids: [['football', 'Street football', 'Football', 'Piłka nożna', 'Children play football in squares and streets.', 'Dzieci grają w piłkę na placach i ulicach.', 'The Italian team wears blue.', 'Włoska drużyna gra na niebiesko.']],
   },

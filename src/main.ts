@@ -74,6 +74,7 @@ import { preload, say } from './core/voice';
 import { initSpot } from './activities/words/deck';
 import { initGrownups } from './ui/grownups';
 import { TABS, initHome } from './ui/home';
+import { initPacks } from './ui/packs';
 import { initPWA } from './ui/pwa';
 import { playIntro } from './ui/intro';
 import { loadRecordings } from './ui/recorder';
@@ -86,7 +87,7 @@ initFx();
 document.querySelectorAll<HTMLImageElement>('img[data-art]').forEach(i => { i.src = art(i.dataset.art!); });
 Object.values(ACTS).forEach(scaffold);
 initHome(); initStickers(); initSession(); initSpot(); initGrownups();
-initPWA();
+initPWA(); setTimeout(() => void initPacks(), 4000);      // after the first screen has settled
 keepStorage();
 exposeForTests();
 

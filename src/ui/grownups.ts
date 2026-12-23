@@ -9,6 +9,7 @@ import { forgetClip, hush, say } from '../core/voice';
 import { famLabel, shrinkImage } from '../activities/family/family';
 import { exportBackup, importBackup } from './backup';
 import { drawHome } from './home';
+import { paintPacks } from './packs';
 import { pwa } from './pwa';
 import { initRecorder, paintRecorder } from './recorder';
 
@@ -49,12 +50,20 @@ export function initGrownups() {
     n.textContent = 'Reading the backup…';
     try { n.textContent = await importBackup(f); paintFamily(); paintRecorder(); } catch (e) { n.textContent = (e as Error).message; }
   });
+  $('photoCredits').addEventListener('toggle', async () => {      // every photograph and film, its maker and its licence: read only when asked for
+    const box = $('photoCreditList'); if (box.childElementCount || !($('photoCredits') as HTMLDetailsElement).open) return;
+    try {
+      type Credit = { title: string; author: string; licence: string; page: string };
+      const lists = await Promise.all(['credits', 'film-credits'].map(async f => Object.values(await (await fetch(`${import.meta.env.BASE_URL}encyk/${f}.json`)).json() as Record<string, Credit | Credit[]>).flat() as Credit[]));
+      for (const c of lists.flat()) { const li = el('li'); li.textContent = `“${c.title}”, ${c.author || 'maker not named'}. ${c.licence}. ${c.page}`; box.appendChild(li); }
+    } catch { box.innerHTML = '<li>The list could not be opened just now.</li>'; }
+  });
   $('updateNow').addEventListener('click', () => { $('updateNow').textContent = 'Updating…'; pwa.apply(); });
   pwa.listeners.push(paintApp);
 }
 
 export function openSheet() {
-  paintSettings(); paintFamily(); paintRecorder(); paintApp();
+  paintSettings(); paintFamily(); paintRecorder(); paintApp(); void paintPacks();
   $('sheet').hidden = false;
 }
 export function paintSettings() {
@@ -79,7 +88,7 @@ async function paintApp() {
   $('updateBanner').hidden = !pwa.needRefresh;
   const st = await storageState();
   const off = !('serviceWorker' in navigator) ? 'This browser can’t keep the app for offline use.'
-    : pwa.offlineReady ? 'Ready to play offline: the app, pictures and voices are saved on this device.'
-    : 'Saving the app, pictures and voices for offline use…';
+    : pwa.offlineReady ? 'Ready to play offline: the app, its games and voices are saved on this device.'
+    : 'Saving the app, its games and voices for offline use…';
   $('appState').textContent = `${off} ${st.persisted ? 'Storage is protected from automatic clean-up.' : 'The browser may clear saved photos and recordings if space runs low; keep a backup.'} Version ${__APP_VERSION__}.`;
 }

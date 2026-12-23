@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Playroom">
 <meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 </head>
 <body>
@@ -122,6 +122,8 @@
 
     <h3>This app</h3>
     <p class="note" id="appState"></p>
+    <p class="note">The two biggest sections are kept piece by piece as they are used. To play all of them without internet, save them here:</p>
+    <div id="packList"></div>
 
     <div class="actions">
       <button class="btn quiet" id="resetStk">Clear sticker book</button>
@@ -133,6 +135,10 @@
       <li>Computer voices (backup) — English voice: “Jenny (Dioco)”, a Piper neural voice trained on the Jenny dataset by Dioco (attribution licence).</li>
       <li>Polish voice: “Gosia”, a Piper neural voice (CC0). Both made with Piper (MIT) via sherpa-onnx (Apache-2.0).</li>
       <li>Pictures: Fluent Emoji 3D by Microsoft, MIT licence.</li>
+      <li>Paintings: made for Leokadia with FLUX.2 [klein] 4B by Black Forest Labs (Apache-2.0).</li>
+      <li>Flag drawings: OpenMoji, CC BY-SA 4.0. Map shapes: Natural Earth, public domain.</li>
+      <li>Photographs and films: Wikimedia Commons and NASA, cut to fit the screen; films shortened and without their sound.
+        <details id="photoCredits"><summary>Every photograph and film, with its maker and licence</summary><ul id="photoCreditList"></ul></details></li>
       <li>Motion: GSAP by GreenSock (Webflow), standard no-charge licence.</li>
       <li>Fonts: Fredoka and Nunito, SIL Open Font License 1.1, via Fontsource.</li>
       <li>Offline support: Workbox (Google), MIT licence, via vite-plugin-pwa (MIT).</li>

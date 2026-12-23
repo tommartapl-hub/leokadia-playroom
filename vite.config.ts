@@ -1,9 +1,17 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 const version = `${pkg.version}+${new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '')}`;
+
+/** packs.json: the big sections that are saved on request, not with the app (see src/ui/packs.ts): path, size and fingerprint of every file. */
+function packs() {
+  const list = (folder: string, pick: (f: string) => boolean) => readdirSync(new URL('./public/' + folder, import.meta.url)).filter(f => pick(f) && !f.endsWith('.json')).sort()
+    .map(f => { const data = readFileSync(new URL(`./public/${folder}/${f}`, import.meta.url)); return [`${folder}/${f}`, data.length, createHash('md5').update(data).digest('hex').slice(0, 10)]; });
+  return JSON.stringify({ encyk: list('encyk', f => !f.endsWith('.mp4')), films: list('encyk', f => f.endsWith('.mp4')), find: list('find', () => true) });
+}
 
 export default defineConfig({
   // Relative paths: works at https://<user>.github.io/<repo>/ and from any folder.
@@ -17,6 +25,7 @@ export default defineConfig({
     reportCompressedSize: false,
   },
   plugins: [
+    { name: 'packs', apply: 'build', generateBundle() { this.emitFile({ type: 'asset', fileName: 'packs.json', source: packs() }); } },
     VitePWA({
       registerType: 'prompt',          // a new version waits until a grown-up taps "Update now"
       injectRegister: false,
@@ -44,9 +53,9 @@ export default defineConfig({
       workbox: {
         cacheId: 'leokadia-playroom',
         globPatterns: ['**/*.{html,js,css,woff2,svg,png,webp,avif,mp3,m4a,opus,ogg,json,webmanifest}'],
-        globIgnores: ['**/node_modules/**', 'encyk/**'],
-        // Encykleokadia's photographs, sounds and films are far too many to fetch at once: each is kept on the device once it has been seen.
-        runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.includes('/encyk/'), handler: 'CacheFirst', options: { cacheName: 'leokadia-encyk', expiration: { maxEntries: 900 }, cacheableResponse: { statuses: [200] }, rangeRequests: true } }],
+        globIgnores: ['**/node_modules/**', 'encyk/*.{webp,svg,mp4,m4a}', 'find/**'],
+        // Encykleokadia and the Find scenes are far too big to fetch at once: each file is kept once it has been seen, or a grown-up saves the section.
+        runtimeCaching: [{ urlPattern: ({ url }) => /\/(encyk|find)\/[^/]+\.(webp|svg|mp4|m4a)$/.test(url.pathname), handler: 'CacheFirst', options: { cacheName: 'leokadia-packs', cacheableResponse: { statuses: [200] }, rangeRequests: true } }],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',

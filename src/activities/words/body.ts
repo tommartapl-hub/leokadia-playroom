@@ -1,29 +1,52 @@
-/* My face: an SVG face whose parts can be tapped. Each part carries a generous invisible hit area.
-   After two misses the right part gently glows. */
+/* My face: the painted Leokadia looks into a mirror, and every part of her face can be tapped. Whatever is tapped answers in its own
+   funny way: eyes squeeze shut, the nose sneezes, the mouth laughs, ears wiggle, hair bounces. After two misses the right part gently glows.
+   The faces are separate paintings; NOSE says where the nose is in each, so they lie exactly over one another. */
 import { BODY } from '../../content/content';
-import { centre, rnd } from '../../core/dom';
+import { art } from '../../core/art';
+import { centre, rnd, sleep } from '../../core/dom';
 import { onTap } from '../../core/input';
-import { activity, miss, praise, prompt, win } from '../../core/screens';
+import { dropPics, holdPics } from '../../core/pictures';
+import { activity, alive, miss, praise, prompt, screenToken, win, type Act } from '../../core/screens';
+import { sfx } from '../../core/sfx';
 
-const FACE = `<svg class="face" viewBox="0 0 200 200" role="img" aria-label="Face">
-  <g class="part" data-part="ears"><ellipse cx="34" cy="108" rx="16" ry="22" fill="url(#skin)"/><ellipse cx="166" cy="108" rx="16" ry="22" fill="url(#skin)"/><ellipse cx="36" cy="108" rx="7" ry="11" fill="#eaa98a"/><ellipse cx="164" cy="108" rx="7" ry="11" fill="#eaa98a"/><rect x="14" y="80" width="26" height="56" fill="#fff" fill-opacity="0"/><rect x="160" y="80" width="26" height="56" fill="#fff" fill-opacity="0"/></g>
-  <circle cx="100" cy="108" r="68" fill="url(#skin)"/>
-  <ellipse cx="56" cy="132" rx="12" ry="7" fill="#ff8fb0" opacity=".5"/><ellipse cx="144" cy="132" rx="12" ry="7" fill="#ff8fb0" opacity=".5"/>
-  <g class="part" data-part="hair"><path d="M34 96 C30 40 70 22 100 24 C140 22 172 44 166 96 C150 70 132 58 112 60 C118 50 116 44 110 40 C104 54 88 62 66 64 C52 70 42 80 34 96 Z" fill="#f2c94f"/><path d="M100 24 C110 12 126 12 128 22" stroke="#f2c94f" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M148 50 l-15 -10 v20 z M148 50 l15 -10 v20 z" fill="#7d2340" stroke="#3b2a25" stroke-width="2.500" stroke-linejoin="round"/><circle cx="148" cy="50" r="4.500" fill="#7d2340" stroke="#3b2a25" stroke-width="2"/></g>
-  <g class="part" data-part="eyes"><rect x="56" y="84" width="88" height="34" rx="14" fill="#fff" fill-opacity="0"/><ellipse cx="74" cy="102" rx="11" ry="13" fill="#27264a"/><ellipse cx="126" cy="102" rx="11" ry="13" fill="#27264a"/><circle cx="78" cy="97" r="4" fill="#fff"/><circle cx="130" cy="97" r="4" fill="#fff"/></g>
-  <g class="part" data-part="nose"><rect x="86" y="112" width="28" height="26" rx="10" fill="#fff" fill-opacity="0"/><path d="M100 112 C92 126 92 133 100 134 C108 133 108 126 100 112 Z" fill="#eaa98a"/></g>
-  <g class="part" data-part="mouth"><rect x="72" y="140" width="56" height="28" rx="12" fill="#fff" fill-opacity="0"/><path d="M78 146 Q100 168 122 146 Q100 156 78 146 Z" fill="#d94a6e"/><path d="M90 154 Q100 162 110 154" stroke="#ff9fb5" stroke-width="4" fill="none" stroke-linecap="round"/></g>
-</svg>`;
+type Look = 'happy' | 'laughing' | 'proud' | 'sleepy' | 'surprised';
+/** The nose in each painting: across and down, as a share of the picture; and the picture's width for a height of 1. */
+const NOSE: Record<Look, [number, number, number]> = { happy: [0.520, 0.422, 0.720], laughing: [0.521, 0.434, 0.777], proud: [0.509, 0.372, 0.694], sleepy: [0.530, 0.422, 0.752], surprised: [0.514, 0.441, 0.808] };
+const TALL = 145, AT = [50, 68];      // in percent of the mirror: how tall a painting is drawn, and where the nose goes
+/** Where a finger may land, in percent of the mirror: left, top, width, height. */
+const ZONES: Record<string, [number, number, number, number][]> = {
+  hair: [[4, 3, 92, 49]], ears: [[8, 60, 18, 21], [74, 60, 18, 21]], eyes: [[26, 53, 17, 15], [57, 53, 17, 15]], nose: [[43, 60, 14, 13]], mouth: [[33, 73, 34, 14]],
+};
+const LOOKS = Object.keys(NOSE) as Look[], pics = LOOKS.map(l => 'leokadia/face-' + l);
+let turn = 0;
+const show = (a: Act, look: Look) => { a.play.querySelectorAll<HTMLElement>('.mirror img').forEach(i => i.classList.toggle('on', i.dataset.look === look)); };
+const move = (a: Act, how: string) => { const h = a.play.querySelector<HTMLElement>('.mirror .head'); if (!h) return; h.className = 'head'; void h.offsetWidth; h.classList.add(how); };
+
+async function react(a: Act, part: string) {
+  const mine = ++turn, tok = screenToken, on = () => mine === turn && alive(tok);
+  const step = async (look: Look, how: string, ms: number) => { if (!on()) return; show(a, look); if (how) move(a, how); await sleep(ms); };
+  if (part === 'nose') { await step('surprised', 'breathe', 520); if (on()) sfx.whoosh(); await step('sleepy', 'sneeze', 700); await step('laughing', '', 500); }
+  else if (part === 'eyes') { for (let i = 0; i < 3; i++) { await step('proud', i ? '' : 'nod', 210); await step('happy', '', 150); } }
+  else if (part === 'mouth') await step('laughing', 'laugh', 1300);
+  else if (part === 'ears') await step('surprised', 'wiggle', 1100);
+  else await step('proud', 'bounce', 1200);
+  if (on()) show(a, 'happy');
+}
 
 activity({
   id: 'body', key: 't_body', art: 'leokadia/face-happy', a: '#ffd6c2', b: '#ff9a76', s: '#d86a45',
   keys: () => BODY.flatMap(b => ['b_' + b.id, 'where_b_' + b.id]),
+  prepare: () => holdPics('body', pics),
+  leave() { turn++; dropPics('body'); },
   start() {
-    const a = this; a.play.innerHTML = FACE;
-    a.play.querySelectorAll<SVGGElement>('.part').forEach(p => onTap(p, () => {
+    const a = this;
+    const faces = LOOKS.map(l => { const [x, y, w] = NOSE[l]; return `<img alt="" draggable="false" data-look="${l}" class="${l === 'happy' ? 'on' : ''}" src="${art('leokadia/face-' + l)}" style="height:${TALL}%;width:${(TALL * w).toFixed(1)}%;left:${(AT[0] - x * w * TALL).toFixed(1)}%;top:${(AT[1] - y * TALL).toFixed(1)}%">`; }).join('');
+    const parts = Object.entries(ZONES).map(([id, z]) => `<div class="part" data-part="${id}">${z.map(([l, t, w, h]) => `<i style="left:${l}%;top:${t}%;width:${w}%;height:${h}%"></i>`).join('')}</div>`).join('');
+    a.play.innerHTML = `<div class="face mirror" role="img" aria-label="Face"><div class="head">${faces}</div>${parts}</div>`;
+    a.play.querySelectorAll<HTMLElement>('.part').forEach(p => onTap(p, () => {
       if (a.locked) return;
-      const id = p.dataset.part!, at = centre(p);
-      p.classList.remove('lit'); void p.getBBox(); p.classList.add('lit');
+      const id = p.dataset.part!, at = centre(p.firstElementChild!);
+      p.classList.remove('lit'); void p.offsetWidth; p.classList.add('lit'); void react(a, id);
       if (id === a.target.id) { a.play.querySelectorAll('.hint').forEach(h => h.classList.remove('hint')); win(a, ['b_' + id, praise()], at); }
       else { a.misses++; miss(a, null, ['b_' + id, 'where_b_' + a.target.id]); if (a.misses >= 2) a.play.querySelector(`[data-part="${a.target.id}"]`)!.classList.add('hint'); }
     }));

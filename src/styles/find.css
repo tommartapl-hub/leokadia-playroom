@@ -3,11 +3,11 @@
 .fl-pages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2.4vmin;width:min(100%,150vmin);padding:0 1vmin 2vmin;align-content:center}
 .fl-page{position:relative;background:#fff;border-radius:4vmin;box-shadow:var(--lift);padding:1.6vmin 1vmin 1.2vmin;display:flex;flex-direction:column;align-items:center;gap:.6vmin;min-height:64px;
   animation:flIn .5s var(--ease-pop) both;animation-delay:var(--d)}
-.fl-page .pic{position:relative;width:min(15vmin,13vw);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff8d6,#ffd166)}
+.fl-page .pic{position:relative;width:min(15vmin,13vw);height:min(15vmin,13vw);display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff8d6,#ffd166)}
 .fl-page .pic>img{width:78%}
 .fl-page.soon .pic{background:#eceafd}.fl-page.soon .pic>img{filter:grayscale(.6) opacity(.55)}
 .fl-page .lock{position:absolute;right:-3%;bottom:-3%;width:40%}
-.fl-page .stamp{position:absolute;right:-6%;top:-6%;width:42%;aspect-ratio:1;border-radius:50%;background:#2fb54a;color:#fff;font-weight:700;font-size:4vmin;display:grid;place-items:center;transform:rotate(-12deg);box-shadow:0 0 0 .5vmin #fff}
+.fl-page .stamp{position:absolute;right:-6%;top:-6%;width:42%;height:42%;border-radius:50%;background:#2fb54a;color:#fff;font-weight:700;font-size:4vmin;display:grid;place-items:center;transform:rotate(-12deg);box-shadow:0 0 0 .5vmin #fff}
 .fl-page .nm{display:flex;flex-direction:column;align-items:center;line-height:1.05;text-align:center}
 .fl-page .nm span{font-size:max(14px,3vmin);font-weight:700}.fl-page .nm small{font-size:max(12px,2.3vmin);font-weight:600;color:var(--violet)}
 .fl-page .st{display:flex;gap:.4vmin;font-size:3.2vmin;color:#d8d6f0}.fl-page .st .on{color:#ffb800}

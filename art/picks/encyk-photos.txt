@@ -122,3 +122,51 @@ ke-kalimba | 1 3 5
 ke-nyatiti | 1
 ke-maasai | 8 3 6
 ke-kanga | 5 2 1
+
+# India and Japan (23 Dec 2026)
+in-taj | 7 2 1
+in-himalaya | 2 7
+in-jaipur | 8 5 4
+in-kerala | 4 8 2
+in-tiger | 1 2 8
+in-elephant | 4 2 8
+in-monkey | 2 4 5
+in-thali | 1 3 8
+in-dosa | 5 2
+in-mango | 5 1 8
+in-jalebi | 8 5 3
+in-tabla | 4 8 3
+in-bansuri | 3 1
+in-holi | 3 5
+in-sari | 5 1 3
+in-kites | 1
+jp-tokyo | 4 2 3
+jp-torii | 5 1
+jp-himeji | 6 7 1
+jp-macaque | 5 3 1
+jp-crane | 3 4 2
+jp-deer | 5 3 2
+jp-tanuki | 2 6 3
+jp-sushi | 4 7 3
+jp-ramen | 4 1 5
+jp-onigiri | 4 2
+jp-mochi | 4 3
+jp-taiko | 4 3 8
+jp-koto | 5 4
+jp-hanami | 4 6 5
+jp-koinobori | 3 1
+jp-kimono | 5 2 1
+jp-school | 4 3 5
+
+# Australia (barbecue 1 is British: left out, searched again)
+au-uluru | 6
+au-opera | 4 2 6
+au-reef | 4 8 7
+au-apostles | 7 8 3
+au-kangaroo | 7 3 5
+au-koala | 6 7 5
+au-kookaburra | 6 3 4
+au-echidna | 1 2 6
+au-pavlova | 1 2
+au-pie | 3
+au-didge | 2 1

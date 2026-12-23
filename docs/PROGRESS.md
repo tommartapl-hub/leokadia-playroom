@@ -2,18 +2,31 @@
 
 Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next unfinished step.
 
-## Where we are
+## Where we are (23 December 2026)
+
+Everything is on the local branch `visual-rebuild`. Nothing has been pushed; the live website is unchanged until Tom says yes.
+Tom asked for no more stops for approval of pictures: build straight through, Tom changes things afterwards.
 
 | Step | Work | Status |
 |---|---|---|
-| 1 | Save the brief, branch, PC check, screen list, picture estimate | Approved by Tom, 22 December 2026 |
-| 2 | Notebook, Kaggle steps, 10 test pictures | Approved by Tom, 22 December 2026, including the picture style |
-| 3 | Four style samples, then four Leokadia versions | Done. Tom chose version C; try 9 is the reference (`art/references/leokadia.jpg`) |
-| 4 | Character sheets | Batch `cast-1` (372 tries) sent to Kaggle 22 December 2026 |
-| 6 | Football | Game, five levels and tests written; waiting for pictures, so not on Home yet |
-| 5, 7-8 | Pictures for the screens, games and Find Leokadia Poland | Batch `main-1` (260 pictures, 1,200 tries) sent to Kaggle 22 December 2026 |
-| 9-12 | See section 16 of the brief | Not started |
+| 1-4 | Brief, notebook, style, Leokadia and the cast | Done. Maroon bows, maroon snow boots with a pink stripe |
+| 5, 7 | Home, Let's count, the other 14 games, all screens | Painted and tested. The face game uses her painted face; the picnic guests each react in their own way |
+| 6 | Football, five levels | Done; the medal, crowd cat and tile still need the last picture batch |
+| 8 | Find Leokadia: Poland | Done, full crowd |
+| 9 | The other nine scenes | Words and plans written for all nine. Pictures: London, Egypt, Aztecs being cut out; Moon, Safari being drawn; Japan, Brazil, Arctic, Sea ready to draw |
+| 10-11 | Encykleokadia: 12 countries, 5 topics, A-Z | Working, with photographs for 10 countries (Australia partly) and 15 films. Missing: photographs for the rest of Australia, Brazil, Mexico and the topics, and all real sounds |
+| 12 | Full test, credits, iPad checklist | Credits made by `scripts/credits.ts`; checklist in `docs/IPAD_CHECKLIST.md`; full test at the end |
 
+Added by Tom on 22 December: space game, alphabet, swimming, cooking, foods, phrases, music, stories, puzzles, calm corner, surprise eggs and Guess the egg. All are built and tested. Eggs and toys still use stand-in pictures.
+
+Waiting for somebody:
+- Marta: new Polish lines (`docs/POLISH_FOR_MARTA.md`). Approved lines are recorded there; new voices are made only after approval.
+- Tom: yes to publishing; yes to a WebKit test browser (a download); a safe way to preview on the iPad.
+
+Things to know:
+- Sounds: nobody in the building of this app can hear them. Real sounds need a person to listen before they go in.
+- The app saves itself for offline play; the two big sections are saved from the grown-ups' corner (`src/ui/packs.ts`, `packs.json`).
+- Pictures that are only stand-ins live in `src/art/preview` and never go into the repository; `node scripts/check-content.ts` counts them.
 ## This PC (22 December 2026)
 
 - Graphics: Intel built-in graphics only, no NVIDIA card. It cannot run FLUX.2 klein 4B at a useful speed, so pictures are made on Kaggle.

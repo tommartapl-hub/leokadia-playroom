@@ -1,0 +1,27 @@
+{
+  "size": [3600, 2500], "seed": 51, "person": 168, "from": 740, "row": 134, "apart": 950,
+  "ground": { "from": "ground", "crop": [0.3, 0.33, 0.82, 0.8], "tile": 640, "wash": "#ffe9b8", "pale": 0.36 },
+  "sky": [450, "#ffcf8f", "#fff1d2"],
+  "patches": [
+    { "from": "ground-water", "crop": [0.3, 0.3, 0.7, 0.7], "tile": 520, "wash": "#7fc4d4", "pale": 0.55, "edge": "#8a9a48",
+      "shape": [[1250, 1620], [1550, 1480], [2050, 1460], [2450, 1580], [2560, 1800], [2380, 2030], [1950, 2130], [1480, 2080], [1220, 1880]] }
+  ],
+  "clear": [[1380, 1690, 2440, 2120]],
+  "fixed": [
+    ["acacia", 260, 660, 520], ["hut-round", 700, 640, 370], ["baobab", 1120, 700, 520], ["hut-round", 1530, 640, 350, 1], ["acacia", 2040, 680, 560, 1], ["tower", 2520, 680, 560], ["balloon", 2860, 560, 470], ["hut-shop", 3130, 680, 380], ["acacia", 3500, 670, 500],
+    ["plane", 500, 1170, 290], ["rock", 1620, 1100, 270], ["truck", 2700, 1170, 300], ["rock-cave", 3400, 1320, 300], ["termites", 1090, 1230, 290],
+    ["bush", 90, 1500, 200], ["bush-eyes", 760, 1580, 200], ["bush", 2980, 1560, 200, 1], ["mud", 330, 1870, 180], ["campfire", 3170, 1880, 190], ["bridge", 700, 2180, 260], ["hammock-tree", 2790, 2360, 270], ["shower", 160, 2330, 290], ["nest", 3450, 2060, 190], ["luggage", 1160, 2370, 190], ["melons", 1870, 2420, 150], ["drums", 3010, 1310, 150], ["easel", 2240, 1330, 180], ["signpost", 1880, 1290, 260], ["pots", 3480, 1660, 150],
+    ["grass", 420, 2440, 180], ["grass", 3550, 2470, 200, 1], ["grass", 2320, 2440, 180], ["flowers", 900, 1860, 110], ["flowers", 2640, 1930, 110, 1],
+    ["reeds", 1290, 1720, 190], ["reeds", 2490, 1740, 190, 1], ["reeds", 1560, 2110, 180], ["log", 2160, 1960, 130], ["boat", 1700, 1740, 130], ["two-splash", 1980, 1780, 170]
+  ],
+  "items": {
+    "lion": [900, 960, 165], "elephant": [2620, 1640, 230], "giraffe": [1420, 960, 300], "zebra": [2300, 960, 170], "hippo": [1620, 1950, 170], "rhino": [320, 1480, 180], "meerkat": [560, 1720, 110], "ostrich": [3260, 1000, 185], "monkey": [1500, 1360, 110],
+    "jeep": [1390, 2380, 190], "binoculars": [2070, 2300, 88], "tent": [3180, 2210, 230], "flamingo": [2310, 1800, 165], "warthog": [860, 2400, 125], "picnic": [2520, 2240, 105]
+  },
+  "leokadia": [610, 1390, 178],
+  "looks": [["look-green", 1880, 960, 172], ["look-brown", 2900, 2060, 172], ["look-boy", 1020, 2060, 172], ["look-blue", 3280, 1500, 172]],
+  "filler": ["melons", "drums", "pots", "log"],
+  "sizes": { "melons": 100, "drums": 125, "pots": 110, "log": 95, "one-hyena": 115, "one-cheetah": 130, "one-leopard": 130, "one-lioncub": 95, "one-babyelephant": 135, "one-crocodile": 120, "one-snake": 95, "one-porcupine": 95, "one-aardvark": 115, "one-vulture": 120, "one-chameleon": 88, "one-tortoise": 95, "one-gorilla": 175, "one-baboon": 140, "one-bushbaby": 88, "one-dungbeetle": 95, "one-antelope": 175, "one-ostrich-hide": 160, "one-parrot": 88, "one-egret": 130, "two-hat": 260, "two-doctor": 270, "two-lift": 240, "two-tug": 200, "three-meerkats": 120, "three-monkeys": 125,
+    "one-pigeon": 78, "one-squirrel": 92, "one-hedgehog": 92, "one-hen": 98, "one-goose": 118, "one-cat": 92, "one-dog": 125, "one-goat": 125, "one-pig": 115, "one-donkey": 140 },
+  "also": {}
+}

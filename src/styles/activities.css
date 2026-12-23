@@ -89,7 +89,7 @@
 @keyframes flyword{0%{transform:translate(-50%,-50%) scale(.3)}25%{transform:translate(-50%,-85%) scale(1.15)}100%{transform:translate(-50%,-230%);opacity:0}}
 
 /* ---------- Shapes ---------- */
-.board{position:relative;width:min(66vmin,90%);aspect-ratio:1.5;border-radius:5vmin;background:linear-gradient(160deg,#ffcf7a,#f29a3a);box-shadow:inset 0 -1.6vmin 0 #d7792a,var(--lift);display:grid;place-items:center}
+.board{position:relative;width:min(66vmin,90vw);height:min(44vmin,60vw);border-radius:5vmin;background:linear-gradient(160deg,#ffcf7a,#f29a3a);box-shadow:inset 0 -1.6vmin 0 #d7792a,var(--lift);display:grid;place-items:center}
 .board::before{content:"";position:absolute;inset:2.4vmin;border-radius:3.6vmin;border:.5vmin dashed #ffffff80}
 .hole{width:30vmin;height:30vmin;position:relative;animation:holeglow 1.6s ease-in-out infinite}
 .hole svg{width:100%;height:100%}
@@ -121,21 +121,51 @@
 .queue span{font-size:3.6vmin;font-weight:700;color:var(--muted)}
 
 /* ---------- Face ---------- */
-.face{width:min(66vmin,92vw);height:min(66vmin,92vw)}
-.face .part{cursor:pointer;transform-box:fill-box;transform-origin:center}
-.face .part.lit{animation:partlit .9s var(--ease-pop) 2}
-@keyframes partlit{50%{transform:scale(1.18)}}
-.face .part.hint{animation:hintglow 1.2s ease-in-out infinite}
-
-/* ---------- Feeding & opposites ---------- */
-.diner{position:relative;width:min(42vmin,70vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 70%,#fff,#ffe1ef);box-shadow:var(--lift);display:grid;place-items:center}
+.face{position:relative;width:min(72vmin,92vw);height:min(72vmin,92vw)}
+.mirror{overflow:hidden}
+.mirror .head{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:50% 95%}
+.mirror img{position:absolute;max-width:none;visibility:hidden;pointer-events:none}
+.mirror img.on{visibility:visible}
+.mirror .part{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.mirror .part i{position:absolute;border-radius:50%;pointer-events:auto;cursor:pointer}
+.mirror .part[data-part=hair] i{border-radius:40% 40% 12% 12%}
+.mirror .part.lit i{animation:facelit .7s ease-out}
+.mirror .part.hint i{animation:faceglow 1.2s ease-in-out infinite}
+@keyframes facelit{0%{box-shadow:0 0 0 0 #fff,0 0 0 0 #ffd43b;transform:scale(.8)}40%{box-shadow:0 0 0 .9vmin #fff,0 0 0 1.7vmin #ffd43b;transform:scale(1.06)}100%{box-shadow:0 0 0 .9vmin #fff0,0 0 0 1.7vmin #ffd43b00;transform:scale(1.12)}}
+@keyframes faceglow{50%{box-shadow:0 0 0 .8vmin #fff,0 0 4vmin 1.8vmin #ffd43b}}
+.mirror .breathe{animation:fbreathe .52s ease-in forwards}
+.mirror .sneeze{animation:fsneeze .7s ease-out}
+.mirror .laugh{animation:flaugh .26s ease-in-out 5}
+.mirror .wiggle{animation:fwiggle .22s ease-in-out 5}
+.mirror .bounce{animation:fbounce .4s ease-in-out 3}
+.mirror .nod{animation:fnod .5s ease-in-out 2}
+@keyframes fbreathe{to{transform:rotate(-7deg) scale(1.05,1.07)}}
+@keyframes fsneeze{0%{transform:rotate(-7deg) scale(1.05,1.07)}22%{transform:translateY(7%) rotate(9deg) scale(1.1,.9)}45%{transform:translateY(-2%) rotate(-3deg)}100%{transform:none}}
+@keyframes flaugh{50%{transform:translateY(2.4%) scale(1.03,.97)}}
+@keyframes fwiggle{25%{transform:rotate(5deg)}75%{transform:rotate(-5deg)}}
+@keyframes fbounce{50%{transform:translateY(-4%) scale(.98,1.04)}}
+@keyframes fnod{50%{transform:translateY(1.6%)}}
+.diner{position:relative;width:min(46vmin,70vw);height:min(46vmin,70vw);border-radius:50%;background:radial-gradient(circle at 50% 70%,#fff,#ffe1ef);box-shadow:var(--lift);display:grid;place-items:center}
 .diner img{width:78%;animation:bob 3s ease-in-out infinite}
 .diner.munch img{animation:munch .25s ease-in-out 5}
 @keyframes munch{50%{transform:scale(1.08,.92)}}
+/* After the last bite every guest is happy in its own way. */
+.diner.glad-bunny img{animation:gbunny .36s ease-in-out 5}
+.diner.glad-monkey img{transform-origin:50% 50%;animation:gmonkey 1.1s ease-in-out}
+.diner.glad-mouse img{animation:gmouse 1.7s ease-in-out}
+.diner.glad-bear img{animation:gbear .5s ease-in-out 4}
+.diner.glad-puppy img{animation:gpuppy .16s ease-in-out 11}
+.diner.noway img{animation:noway .42s ease-in-out 2}
+@keyframes gbunny{50%{transform:translateY(-17%) scale(.95,1.07)}}
+@keyframes gmonkey{0%{transform:none}50%{transform:translateY(-20%) rotate(180deg)}100%{transform:rotate(360deg)}}
+@keyframes gmouse{25%,70%{transform:scale(1.24,1.12)}80%{transform:scale(.9,1.05)}90%{transform:scale(1.06,.96)}}
+@keyframes gbear{25%{transform:rotate(-7deg) scale(1.05,.97)}75%{transform:rotate(7deg) scale(1.05,.97)}}
+@keyframes gpuppy{25%{transform:translateX(-2.5%) rotate(-4deg)}75%{transform:translateX(2.5%) rotate(4deg)}}
+@keyframes noway{25%{transform:translateX(-5%) rotate(-3deg)}75%{transform:translateX(5%) rotate(3deg)}}
 .food{width:20vmin;height:20vmin;border-radius:50%;background:var(--paper);box-shadow:0 1vmin 0 #d8d6f0,var(--lift);display:grid;place-items:center;transition:transform .65s cubic-bezier(.4,1.3,.5,1),opacity .3s;position:relative}
 .food img{width:70%}
 .pair{display:flex;align-items:center;gap:8vmin}
-.sizecard{border-radius:5vmin;background:var(--paper);box-shadow:0 1.1vmin 0 #d8d6f0,var(--lift);display:grid;place-items:center;width:min(42vmin,40vw);aspect-ratio:1}
+.sizecard{border-radius:5vmin;background:var(--paper);box-shadow:0 1.1vmin 0 #d8d6f0,var(--lift);display:grid;place-items:center;width:min(42vmin,40vw);height:min(42vmin,40vw)}
 .sizecard img{width:var(--sz)}
 
 /* ---------- Paint ---------- */

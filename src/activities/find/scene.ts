@@ -15,7 +15,7 @@ import { camera } from '../../core/camera';
 import { el, esc, reducedMotion } from '../../core/dom';
 import { burst, shower } from '../../core/fx';
 import { onHold, onTap } from '../../core/input';
-import { activity, celebrate, prompt, type Act } from '../../core/screens';
+import { activity, celebrate, go, prompt, type Act } from '../../core/screens';
 import { langs, pick2, wordsHTML } from '../../core/settings';
 import { sfx } from '../../core/sfx';
 import { say } from '../../core/voice';
@@ -69,7 +69,10 @@ activity({
   id: 'findscene', key: 'fl_title', art: 'home/find', a: '#ffd166', b: '#ff9f1c', s: '#d37a00', noStars: true,
   keys() { const p = page(); return ['fl_title', 'fl_leo', 'fl_notleo', 'fl_keep', 'fl_done', 'fl_look', ...p.items.map(i => itemKey(i.id))]; },
   async prepare() { flat = await picture(file(sceneState.page, 'all')).catch(() => null); },
-  start() { startScene(this as Act); },
+  start() {
+    if (!flat && !navigator.onLine) { sfx.boing(); void go('findmap'); return; }      // no internet and this scene is not saved: back to the scenes
+    startScene(this as Act);
+  },
   leave() { const a = this as Act; if (a.cleanup) a.cleanup(); a.cleanup = undefined; },
   repeat() { prompt(this as Act, 'fl_title'); },
 });

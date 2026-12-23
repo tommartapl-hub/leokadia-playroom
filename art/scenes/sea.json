@@ -1,0 +1,23 @@
+{
+  "size": [3600, 2500], "seed": 91, "person": 170, "from": 740, "row": 134, "apart": 950,
+  "ground": { "from": "ground", "crop": [0.25, 0.3, 0.8, 0.8], "tile": 760, "wash": "#e6efd8", "pale": 0.38 },
+  "sky": [470, "#2c7fa6", "#8fd3d6"],
+  "patches": [
+    { "from": "ground-deep", "crop": [0.3, 0.3, 0.7, 0.7], "tile": 560, "wash": "#6fb3c4", "pale": 0.45, "edge": "#cfe3c6",
+      "shape": [[1300, 1560], [1700, 1430], [2250, 1450], [2560, 1620], [2500, 1880], [2100, 2020], [1600, 2000], [1280, 1820]] }
+  ],
+  "fixed": [
+    ["kelp", 80, 700, 500], ["tower-shell", 420, 690, 520], ["house-teapot", 820, 690, 350], ["kelp", 1100, 700, 450, 1], ["palace", 1620, 690, 590], ["house-coral", 2120, 690, 380], ["tower-shell", 2480, 690, 500, 1], ["house-shell", 2830, 690, 350], ["kelp", 3130, 700, 470], ["house-boot", 3430, 690, 400],
+    ["coral-red", 60, 1240, 300], ["stage-shell", 1800, 1150, 310], ["stall-bubbles", 440, 1130, 290], ["stall-shells", 2680, 1130, 290], ["columns", 3220, 1180, 290], ["coral-fan", 1000, 1260, 280], ["stall-hair", 640, 1590, 290], ["statue", 1230, 1420, 270], ["playground", 2920, 1660, 280], ["coral-red", 3540, 1560, 310, 1],
+    ["carriage", 420, 2040, 220], ["bathtub", 1040, 2060, 150], ["anemone", 1880, 1760, 150], ["vent", 2300, 1720, 200], ["cannon", 3240, 2040, 140], ["piano", 2640, 2080, 190], ["car", 1560, 2420, 160], ["coral-brain", 860, 2430, 150], ["coral-fan", 80, 2440, 270, 1], ["coral-red", 3510, 2470, 280], ["garden", 2320, 2440, 160], ["lamp", 1420, 1250, 260], ["lamp", 2420, 1330, 260, 1]
+  ],
+  "items": {
+    "octopus": [2200, 1010, 165], "chest": [260, 1500, 130], "submarine": [820, 960, 195], "seahorse": [1360, 960, 145], "crab": [1700, 1590, 88], "mermaid": [2960, 1010, 185], "shipwreck": [3120, 2360, 280], "starfish": [160, 1800, 82], "diver": [1420, 1830, 180],
+    "whale": [2580, 1420, 200], "pearl": [3420, 1840, 88], "anchor": [720, 2230, 165], "turtle": [2160, 1930, 120], "clownfish": [1960, 2360, 78], "bottle": [1240, 2270, 98]
+  },
+  "leokadia": [2760, 2400, 180],
+  "looks": [["look-green", 1060, 1700, 172], ["look-brown", 3300, 1450, 172], ["look-boy", 1760, 2130, 172], ["look-blue", 260, 1010, 172]],
+  "filler": ["coral-brain", "anemone"],
+  "sizes": { "coral-brain": 105, "anemone": 110, "one-octopus-drum": 145, "one-octopus-juggle": 150, "one-octopus-tie": 140, "one-shark-dentist": 170, "one-shark-tutu": 175, "one-puffer": 88, "one-swordfish": 115, "one-lobster": 100, "one-jelly": 120, "one-turtle-old": 110, "one-dolphin": 135, "one-seahorse-dad": 135, "one-angler": 92, "one-eel": 105, "one-hermit": 82, "one-ray": 105, "one-snail": 75, "one-mermaid-baby": 110, "two-dentist": 185, "two-octo-hug": 160, "three-tower": 280, "three-crabs": 92, "three-sardines": 90, "three-dolphins": 150 },
+  "also": {}
+}

@@ -86,10 +86,10 @@ async function jigsaw(a: Act, tok: number) {
       },
     });
   });
-  // As big as the tray allows: try every number of columns and keep the best.
+  // As big as the tray allows: try every number of columns and keep the best (rim: the outer pieces' see-through edge).
   const lay = () => {
-    const f = frame.clientWidth / W, tw = tray.clientWidth, th = tray.clientHeight, sw2 = (cw + pad * 1.3) * f, sh2 = (ch + pad * 1.3) * f; if (!f || !tw) return; let best = 0, nc = 1;
-    for (let q = 1; q <= n; q++) { const k = Math.min(0.85, tw / (q * sw2), th / (Math.ceil(n / q) * sh2)); if (k > best + 0.001) { best = k; nc = q; } }
+    const f = frame.clientWidth / W, tw = tray.clientWidth, th = tray.clientHeight, sw2 = (cw + pad * 1.3) * f, sh2 = (ch + pad * 1.3) * f, rim = pad * 0.7 * f; if (!f || !tw) return; let best = 0, nc = 1;
+    for (let q = 1; q <= n; q++) { const k = Math.min(0.85, tw / (q * sw2 + rim), th / (Math.ceil(n / q) * sh2 + rim)); if (k > best + 0.001) { best = k; nc = q; } }
     tray.style.setProperty('--k', best.toFixed(3)); tray.style.gridTemplateColumns = `repeat(${nc}, ${(sw2 * best).toFixed(1)}px)`; tray.style.gridAutoRows = (sh2 * best).toFixed(1) + 'px';
   };
   lay(); addEventListener('resize', lay); a.stop = () => removeEventListener('resize', lay);

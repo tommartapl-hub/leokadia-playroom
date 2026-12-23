@@ -60,9 +60,14 @@ activity({
   ready: () => hasPics(['encyk/book']) && openLands().length > 0,
   prepare: () => holdPics('encyk', ['encyk/book', 'encyk/sea', 'encyk/page', ...LANDS.map(l => `encyk/${l.id}-place`), ...DECOR.map(d => d[0])]),
   leave() { clean(); setMuted(false); dropPics('encyk'); setTimeout(() => { if (currentAct !== this) { this.play.innerHTML = ''; this.foot.innerHTML = ''; } }, 1500); },
-  start(tok: number) { page(this, tok, () => map(this, tok, true)); },
+  start(tok: number) {
+    this.play.addEventListener('error', gone, true);
+    page(this, tok, () => map(this, tok, true));
+  },
 });
 
+/** A photograph that cannot arrive (no internet and not saved) shows our closed book instead of a broken picture. */
+const gone = (e: Event) => { const i = e.target as HTMLElement; if (i instanceof HTMLImageElement && !i.dataset.gone && pic('encyk/book')) { i.dataset.gone = '1'; i.classList.add('ekgone'); i.src = pic('encyk/book')!; } };
 /** Every page goes through here, so nothing from the last one is left behind. */
 function page(a: Act, tok: number, draw: () => void) {
   if (!alive(tok)) return;

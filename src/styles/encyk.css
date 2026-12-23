@@ -107,3 +107,5 @@
   .ekcap{max-width:calc(100% - 28vmin)}
   .ekprev,.eknext{top:auto;bottom:0;transform:none}
 }
+
+.ekgone{object-fit:contain!important;padding:14%;opacity:.75;box-sizing:border-box}
