@@ -24,7 +24,7 @@ activity({
   id: 'abc', key: 'ab_title', art: 'home/letters', a: '#ffe3b0', b: '#f08a2c', s: '#8a4a12', noStars: true,
   keys: () => ['ab_pick', 'ab_trace', 'ab_five', 'ab_all', 'ab_pair', 'ab_build', 'ab_name', ...ABC[lang()].map(l => letterKey(lang(), l.id)), ...BUILDS.map(b => b.key)],
   ready: () => hasPics([...PICS, 'abc/desk']),
-  prepare: () => holdPics('abc', PICS),
+  prepare: () => holdPics('abc', PICS, ['home/letters']),
   leave() { this.stop?.(); this.stop = undefined; dropPics('abc'); setTimeout(() => { if (currentAct !== this) this.play.innerHTML = ''; }, 1500); },
   start(tok: number) { wall(this, tok); prompt(this, 'ab_pick'); },
 });

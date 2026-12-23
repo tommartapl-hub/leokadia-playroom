@@ -23,12 +23,14 @@
 .ekworld svg{position:absolute;left:0;top:0;display:block}
 .eksea{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .ekworld svg path{stroke:#fff8ea;stroke-width:.9;stroke-linejoin:round}
-.ekworld .shade path{fill:#3b6f8c;stroke:#3b6f8c;stroke-width:1.500;opacity:.3}
 .ekworld svg .ekcountry{stroke:#3b2a25;stroke-width:1.500;cursor:pointer}
 .ekworld svg .ekcountry.lift{stroke-width:3.500}
 .ekworld svg .ekline{stroke:#3b2a25;stroke-width:2.200;stroke-dasharray:5 5;fill:none}
 .ekpin{fill:#ffc83d;stroke:#3b2a25;stroke-width:1.800}
 .ekland,.ekdecor{position:absolute;display:block;font-style:normal;cursor:pointer}
+.ekdecor{animation:ekbob 2.6s ease-in-out infinite}
+@keyframes ekbob{from{transform:translateY(-9px) rotate(-3deg)}to{transform:translateY(9px) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.ekdecor{animation:none}}
 .ekdecor img{width:100%;height:100%;object-fit:contain}
 .ekland{width:130px;height:140px;transition:transform .5s var(--ease-pop);transform-origin:50% 90%}
 .ekland img{width:112px;height:104px;margin:0 auto;object-fit:contain;filter:drop-shadow(0 4px 0 rgba(59,42,37,.25))}
@@ -36,6 +38,9 @@
 .ekland.been b{background:#ffe08a}
 .ekland.lift{transform:translateY(-16px) scale(1.25);z-index:3}
 .ektools{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:2vmin;z-index:3}
+/* On a wide screen they sit in the bottom corner, so they never cover a country */
+@media (orientation:portrait){.ektools{top:auto;bottom:18vmin;transform:none}}
+@media (orientation:landscape){.ektools{top:auto;bottom:2.4vmin;transform:none;flex-direction:row-reverse}.ektools .ekbtn{width:max(48px,11vmin);height:max(48px,11vmin)}}
 .ekripple{position:absolute;width:8vmin;height:8vmin;margin:-4vmin;border-radius:50%;border:.6vmin solid #fff;pointer-events:none;animation:ekripple .85s ease-out both}
 @keyframes ekripple{from{transform:scale(.1);opacity:1}to{transform:scale(1.3);opacity:0}}
 .ekopen{position:absolute;left:0;right:0;top:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:center;background:#fbeed5;pointer-events:none;overflow:hidden}

@@ -51,8 +51,8 @@ const I = {
 const btn = (cls: string, inner: string, label: string, fn: (b: HTMLButtonElement) => void) => { const b = el('button', 'round ekbtn ' + cls, inner); b.setAttribute('aria-label', label); onTap(b, () => fn(b)); return b; };
 
 /* ---------- The activity ---------- */
-let cam: Camera | null = null, decor: gsap.core.Tween[] = [], where: () => void = () => {};
-const clean = () => { cam?.stop(); cam = null; decor.forEach(t => t.kill()); decor = []; dropPics('ekland'); };
+let cam: Camera | null = null, where: () => void = () => {};
+const clean = () => { cam?.stop(); cam = null; dropPics('ekland'); };
 
 activity({
   id: 'encyk', key: 'ek_title', art: 'encyk/book', a: '#cfe8f5', b: '#3f9bd1', s: '#25658c', noStars: true,
@@ -86,22 +86,25 @@ function frame(a: Act, id: string, back?: () => void): HTMLElement {
 /* ---------- The map ---------- */
 const TOP = 215, WW = 2000, WH = 1145;     // room for the header above the Arctic; the empty bottom of Antarctica is left off
 /** Where each country's picture stands. The European ones step out into the sea, with a line back to their country. */
-const STAND: Record<string, [number, number]> = { ie: [850, 205], en: [925, 85], de: [1062, 62], pl: [1200, 105], it: [1000, 325], eg: [1195, 365], ke: [1295, 525], in: [1445, 385], jp: [1790, 270], au: [1713, 700], br: [690, 625], mx: [430, 375] };
+const STAND: Record<string, [number, number]> = { ie: [850, 205], en: [925, 85], de: [1062, 62], pl: [1200, 105], it: [1000, 325], eg: [1195, 365], ke: [1295, 525], in: [1445, 385], jp: [1790, 270], au: [1713, 672], br: [690, 625], mx: [430, 375] };
 const DECOR: [string, number, number, number][] = [['encyk/map-ship', 640, 420, 110], ['encyk/map-whale', 260, 640, 130], ['encyk/map-balloon', 1580, 170, 105], ['encyk/map-plane', 700, 190, 105], ['encyk/map-iceberg', 1010, 780, 110], ['encyk/map-polar', 1400, 55, 95], ['encyk/map-turtle', 1480, 720, 90], ['encyk/map-octopus', 1880, 520, 105]];
 const COLOUR: Record<string, string> = { Africa: '#f3cf87', Europe: '#cdbce6', Asia: '#f7c39b', 'North America': '#b3dba9', 'South America': '#9bd3ab', Oceania: '#f4b3a8', Antarctica: '#f6f8fa' };
 const BRIGHT: Record<string, string> = { pl: '#e8707a', en: '#d9608f', ie: '#6bbf59', de: '#f2a65a', it: '#7b9fe0', eg: '#e8a13c', ke: '#d9713f', in: '#ef8f4c', jp: '#e0607e', au: '#e2725b', br: '#4fb06d', mx: '#59ad5b' };
 let last: { x: number; y: number; s: number } | null = null;
+/** The land and its shadow never change, so they are one ready picture; only the twelve countries are shapes she can touch. */
+let landPic = '';
+const landPicture = () => landPic ||= 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 ${-TOP} ${WW} ${WH}" width="${WW}" height="${WH}"><path transform="translate(3 6)" fill="#3b6f8c" stroke="#3b6f8c" stroke-width="1.5" stroke-linejoin="round" opacity=".3" d="${Object.values(LAND_SHAPES).flat().concat(Object.values(COUNTRY_SHAPES).map(c => c.d)).join('')}"/>`
+  + Object.entries(LAND_SHAPES).map(([c, list]) => `<path fill="${COLOUR[c] || '#e9d9b8'}" stroke="#fff8ea" stroke-width=".9" stroke-linejoin="round" d="${list.join('')}"/>`).join('') + '</svg>');
 
 function map(a: Act, tok: number, opening = false) {
   const box = frame(a, 'map'), view = el('div', 'fl-view ekmap'), world = el('div', 'ekworld'); view.appendChild(world); box.appendChild(view);
   const lands = openLands(), sea = pic('encyk/sea');
   world.style.width = WW + 'px'; world.style.height = WH + 'px';
   world.innerHTML = (sea ? `<img class="eksea" alt="" src="${sea}">` : '')
-    + `<svg viewBox="0 ${-TOP} ${WW} ${WH}" width="${WW}" height="${WH}" aria-hidden="true"><g class="shade" transform="translate(3 6)">${Object.values(LAND_SHAPES).flat().concat(Object.values(COUNTRY_SHAPES).map(c => c.d)).map(d => `<path d="${d}"/>`).join('')}</g>`
-    + Object.entries(LAND_SHAPES).map(([c, list]) => `<g fill="${COLOUR[c] || '#e9d9b8'}">${list.map(d => `<path d="${d}"/>`).join('')}</g>`).join('')
+    + `<img class="eksea" alt="" src="${landPicture()}"><svg viewBox="0 ${-TOP} ${WW} ${WH}" width="${WW}" height="${WH}" aria-hidden="true">`
     + LANDS.map(l => `<path class="ekcountry" data-land="${l.id}" d="${COUNTRY_SHAPES[l.id].d}" fill="${BRIGHT[l.id]}"/>`).join('')
     + lands.map(l => { const [x, y] = STAND[l.id], [cx, cy] = COUNTRY_SHAPES[l.id].at; return Math.hypot(x - cx, y - cy) > 45 ? `<path class="ekline" d="M${x} ${y + 30}L${cx} ${cy}"/><circle class="ekpin" cx="${cx}" cy="${cy}" r="5"/>` : ''; }).join('') + '</svg>'
-    + DECOR.filter(d => pic(d[0])).map(([p, x, y, w]) => `<i class="ekdecor" data-decor="${p.slice(10)}" style="left:${x - w / 2}px;top:${y + TOP - w / 2}px;width:${w}px;height:${w}px"><img alt="" src="${pic(p)}"></i>`).join('')
+    + DECOR.filter(d => pic(d[0])).map(([p, x, y, w], n) => `<i class="ekdecor" data-decor="${p.slice(10)}" style="animation-duration:${2.4 + n * 0.23}s;animation-direction:${n % 2 ? 'alternate' : 'alternate-reverse'};left:${x - w / 2}px;top:${y + TOP - w / 2}px;width:${w}px;height:${w}px"><img alt="" src="${pic(p)}"></i>`).join('')
     + lands.map(l => { const [x, y] = STAND[l.id]; return `<i class="ekland${S.encyk.stamps.includes(l.id) ? ' been' : ''}" data-land="${l.id}" style="left:${x - 65}px;top:${y + TOP - 70}px">${pic(`encyk/${l.id}-place`) ? `<img alt="" src="${pic(`encyk/${l.id}-place`)}">` : ''}<b>${esc(name(l))}</b></i>`; }).join('');
   a.pillBox.classList.remove('small');
   const travel = async (id: string) => {
@@ -122,7 +125,6 @@ function map(a: Act, tok: number, opening = false) {
   const to = (draw: () => void) => () => { sfx.chime(); page(a, tok, draw); };
   a.foot.append(btn('ek-t', I.topics, 'Animals, food, space and more', to(() => topics(a, tok))), btn('ek-a', I.az, 'Picture A to Z', to(() => letters(a, tok))), btn('ek-p', I.pass, 'My passport', to(() => passport(a, tok))), btn('ek-f', I.heart, 'My favourites', to(() => favourites(a, tok))),
     btn('ek-s', I.gift, 'A surprise', () => { sfx.fanfare(); const i = rnd(shown); page(a, tok, () => viewer(a, tok, [i], 0, () => page(a, tok, () => map(a, tok)))); }));
-  if (!reducedMotion()) world.querySelectorAll('.ekdecor').forEach((e, n) => decor.push(gsap.to(e, { y: n % 2 ? 9 : -9, rotation: n % 2 ? 3 : -3, duration: 2.4 + n * 0.23, yoyo: true, repeat: -1, ease: 'sine.inOut' })));
   if (last) void c.fly(last.x, last.y, last.s, 0.01); else void c.fly(1090, 330 + TOP, c.min() * 1.02, 0.01);
   if (opening && !reducedMotion() && pic('encyk/book')) {      // the book opens, and we are in the map
     const cover = el('div', 'ekopen', `<img alt="" src="${pic('encyk/book')}">`); box.appendChild(cover); sfx.whoosh();

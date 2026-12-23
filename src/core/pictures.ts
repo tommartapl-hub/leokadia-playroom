@@ -16,12 +16,13 @@ export const hasPics = (names: readonly string[]) => names.every(n => n in PIC);
 export const picsIn = (folder: string) => Object.keys(PIC).filter(n => n.startsWith(folder + '/'));
 
 const held = new Map<string, HTMLImageElement[]>();
-/** Load and decode a set of pictures before its screen appears. */
-export async function holdPics(section: string, names: readonly string[]): Promise<void> {
+/** Load and decode a set of pictures before its screen appears. With `first`, the screen waits only for those and the rest arrive while she looks at it. */
+export async function holdPics(section: string, names: readonly string[], first: readonly string[] = names): Promise<void> {
   if (held.has(section)) return;
   const list = names.filter(n => PIC[n]).map(n => { const i = new Image(); i.decoding = 'async'; i.src = PIC[n]; return i; });
   held.set(section, list);
-  await Promise.all(list.map(i => i.decode().catch(() => {})));
+  const ready = (l: HTMLImageElement[]) => Promise.all(l.map(i => i.decode().catch(() => {}))), now = new Set(first.map(pic));
+  const rest = list.filter(i => !now.has(i.getAttribute('src')!)); await ready(list.filter(i => !rest.includes(i))); void ready(rest);
 }
 export function dropPics(section: string) {
   held.get(section)?.forEach(i => { i.src = ''; });
