@@ -44,6 +44,10 @@ export const sceneState = { page: 'poland' };
 const file = (id: string, part: string | number) => `${import.meta.env.BASE_URL}find/${id}-${part}.webp`;
 const FLAT = 0.7;                                   // the flat picture and the ground are kept at this size
 async function picture(src: string) { const i = new Image(); i.decoding = 'async'; i.src = src; await i.decode(); return i; }
+/** The same, unpacked ready to draw with. Without this the first drawing would stop everything while it unpacks them all. */
+type Sheet = HTMLImageElement | ImageBitmap;
+async function sheet(src: string): Promise<Sheet> { try { return await createImageBitmap(await (await fetch(src)).blob()); } catch { return picture(src); } }     // from the file itself: unpacked away from the screen, so nothing waits
+const drop = (s: Sheet | null) => { if (s && 'close' in s) s.close(); };
 
 /* ---------------------------------------------------------------- how things move: t runs from 0 to 1 */
 interface Pose { x: number; y: number; r: number; sx: number; sy: number }   // sideways and up (parts of its height), turn, stretch; all about its feet
@@ -93,34 +97,37 @@ function startScene(a: Act) {
     <div class="fl-list" hidden><div class="fl-cards"></div><button class="fl-reset holdable" aria-label="Start this page again: press and hold"><span>↺</span><svg class="hold" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/></svg></button></div>`;
   a.foot.innerHTML = `<button class="fl-tab" aria-label="Find list"><span class="fl-leo">${icon('leokadia')}<i></i></span><span class="fl-count"></span><span class="fl-arrow">▲</span></button>`;
   const q = <E extends HTMLElement>(s: string) => a.play.querySelector<E>(s)!;
-  const view = q('.fl-view'), world = q('.fl-world'), over = q('.fl-over'), sharp = q<HTMLCanvasElement>('.fl-sharp'), ctx = sharp.getContext('2d', { alpha: false })!;
+  const view = q('.fl-view'), world = q('.fl-world'), over = q('.fl-over'), pen = (c: HTMLCanvasElement) => c.getContext('2d', { alpha: false })!;
+  let sharp = q<HTMLCanvasElement>('.fl-sharp'), ctx = pen(sharp), back = document.createElement('canvas'); back.className = 'fl-sharp'; back.hidden = true; sharp.after(back);
   const list = q('.fl-list'), cards = q('.fl-cards'), tab = a.foot.querySelector<HTMLElement>('.fl-tab')!;
   if (flat) { flat.style.width = W + 'px'; flat.style.height = H + 'px'; flat.alt = ''; world.insertBefore(flat, sharp); }
 
   /* Drawing: any part of the scene, at any size */
-  let alive = true, sheets: HTMLImageElement[] = [], ground: HTMLImageElement | null = null;
+  let alive = true, sheets: Sheet[] = [], ground: Sheet | null = null;
   let patch = { x: 0, y: 0, w: 0, h: 0, k: 1 };       // the part of the scene the sharp canvas holds, and its pixels per unit
-  const draw = (x0: number, y0: number, x1: number, y1: number) => {
-    x0 = Math.max(patch.x, x0); y0 = Math.max(patch.y, y0); x1 = Math.min(patch.x + patch.w, x1); y1 = Math.min(patch.y + patch.h, y1);
-    if (x1 <= x0 || y1 <= y0 || !ground) return;
-    const k = patch.k; ctx.save(); ctx.setTransform(k, 0, 0, k, -patch.x * k, -patch.y * k);
-    ctx.beginPath(); ctx.rect(x0, y0, x1 - x0, y1 - y0); ctx.clip();
+  /** rest: everybody standing still, for a part that is being got ready behind the scenes. */
+  const draw = (x0: number, y0: number, x1: number, y1: number, c = ctx, P = patch, rest = false) => {
+    // whole pixels, so that pieces drawn one after another meet without a seam
+    const k = P.k, l = Math.max(0, Math.floor((x0 - P.x) * k)), o = Math.max(0, Math.floor((y0 - P.y) * k)), r = Math.min(Math.ceil(P.w * k), Math.ceil((x1 - P.x) * k)), b = Math.min(Math.ceil(P.h * k), Math.ceil((y1 - P.y) * k));
+    if (r <= l || b <= o || !ground) return;
+    x0 = P.x + l / k; y0 = P.y + o / k; x1 = P.x + r / k; y1 = P.y + b / k;
+    const base = () => c.setTransform(k, 0, 0, k, -P.x * k, -P.y * k);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.beginPath(); c.rect(l, o, r - l, b - o); c.clip(); base();
     const gx = Math.max(0, x0 - 2), gy = Math.max(0, y0 - 2), gw = Math.min(W, x1 + 2) - gx, gh = Math.min(H, y1 + 2) - gy;
-    ctx.drawImage(ground, gx * FLAT, gy * FLAT, gw * FLAT, gh * FLAT, gx, gy, gw, gh);
+    c.drawImage(ground, gx * FLAT, gy * FLAT, gw * FLAT, gh * FLAT, gx, gy, gw, gh);
     const near = things.filter(t => { const e = t.move ? t.h * 0.4 : 0; return t.x + t.w / 2 + e > x0 && t.x - t.w / 2 - e < x1 && t.y + 20 > y0 && t.y - t.h - e < y1; });
-    ctx.fillStyle = 'rgba(70,45,60,.27)';
-    for (const t of near) { ctx.beginPath(); ctx.ellipse(t.x, t.y - 9, t.w * 0.42, Math.min(t.w * 0.084, 14), 0, 0, 7); ctx.fill(); }
+    c.fillStyle = 'rgba(70,45,60,.27)';
+    for (const t of near) { c.beginPath(); c.ellipse(t.x, t.y - 9, t.w * 0.42, Math.min(t.w * 0.084, 14), 0, 0, 7); c.fill(); }
     const now = performance.now();
     for (const t of near) {
-      const [s, sx, sy, sw, sh] = d.pics[t.n];
-      if (!t.move && !t.m) { ctx.drawImage(sheets[s], sx, sy, sw, sh, t.x - t.w / 2, t.y - t.h, t.w, t.h); continue; }
-      const mv = t.move ? MOVES[t.move] : null, o = mv ? mv[1](Math.min(1, (now - t.from!) / 1000 / mv[0])) : {};
-      ctx.save(); ctx.translate(t.x + (o.x || 0) * t.h, t.y - (o.y || 0) * t.h); ctx.rotate(o.r || 0); ctx.scale((o.sx ?? 1) * (t.m ? -1 : 1), o.sy ?? 1);
-      ctx.drawImage(sheets[s], sx, sy, sw, sh, -t.w / 2, -t.h, t.w, t.h); ctx.restore();
+      const [s, sx, sy, sw, sh] = d.pics[t.n], mv = t.move && !rest ? MOVES[t.move] : null;
+      if (!mv && !t.m) { c.drawImage(sheets[s], sx, sy, sw, sh, t.x - t.w / 2, t.y - t.h, t.w, t.h); continue; }
+      const p = mv ? mv[1](Math.min(1, (now - t.from!) / 1000 / mv[0])) : {};
+      c.translate(t.x + (p.x || 0) * t.h, t.y - (p.y || 0) * t.h); if (p.r) c.rotate(p.r); c.scale((p.sx ?? 1) * (t.m ? -1 : 1), p.sy ?? 1);
+      c.drawImage(sheets[s], sx, sy, sw, sh, -t.w / 2, -t.h, t.w, t.h); base();
     }
-    ctx.restore();
+    c.restore();
   };
-
   /* Moving things: only the patch around each one is drawn again */
   let raf = 0; const moving = new Set<T>();
   const frame = () => {
@@ -135,20 +142,27 @@ function startScene(a: Act) {
   const act = (t: T, move: string) => { if (!sheets.length || sharp.hidden || reducedMotion()) return; t.move = move; t.from = performance.now(); moving.add(t); if (!raf) raf = requestAnimationFrame(frame); };
 
   /* Camera. When the picture has been still for a moment, the part on the screen is drawn sharp. */
-  let still = 0;
+  let still = 0, job = 0;     // job: the next part is being got ready, a few pieces each frame, so nothing ever stops moving
   const settle = () => {
     if (!alive || !sheets.length) return;
     const m = cam.at(), vw = view.clientWidth, vh = view.clientHeight, k = Math.min(2, devicePixelRatio || 1) * m.s, x = Math.max(0, m.x - vw / 2 / m.s), y = Math.max(0, m.y - vh / 2 / m.s), w = Math.min(W - x, vw / m.s), h = Math.min(H - y, vh / m.s);
     if (patch.x === x && patch.y === y && patch.w === w && patch.h === h && patch.k === k && !sharp.hidden) return;
-    patch = { x, y, w, h, k }; const cw = Math.ceil(w * k), ch = Math.ceil(h * k); if (sharp.width !== cw || sharp.height !== ch) { sharp.width = cw; sharp.height = ch; }
-    sharp.style.cssText = `left:${x}px;top:${y}px;width:${cw / k}px;height:${ch / k}px`;
-    draw(x, y, x + w, y + h); sharp.hidden = false;
+    const next = { x, y, w, h, k }, cw = Math.ceil(w * k), ch = Math.ceil(h * k), c = pen(back), size = 256; if (back.width !== cw || back.height !== ch) { back.width = cw; back.height = ch; }
+    back.style.cssText = `left:${x}px;top:${y}px;width:${cw / k}px;height:${ch / k}px`;
+    let px = 0, py = 0; cancelAnimationFrame(job);
+    const piece = () => {
+      const t0 = performance.now();
+      while (py < ch && performance.now() - t0 < 7) { draw(x + px / k, y + py / k, x + Math.min(cw, px + size) / k, y + Math.min(ch, py + size) / k, c, next, true); px += size; if (px >= cw) { px = 0; py += size; } }
+      if (py < ch) { job = requestAnimationFrame(piece); return; }
+      [sharp, back] = [back, sharp]; ctx = c; patch = next; sharp.hidden = false; back.hidden = true;
+    };
+    job = requestAnimationFrame(piece);
   };
-  const cam = camera(view, world, W, H, (x, y) => tapAt(x, y), { max: 1.7, moved: () => { clearTimeout(still); still = window.setTimeout(settle, 140); } });
+  const cam = camera(view, world, W, H, (x, y) => tapAt(x, y), { max: 1.7, moved: () => { clearTimeout(still); cancelAnimationFrame(job); still = window.setTimeout(settle, 140); } });
   const whole = () => cam.fly(W / 2, H / 2, cam.min(), 1);
   void cam.fly(W / 2, H / 2, cam.min(), 0.01);
   const opening = window.setTimeout(() => void cam.fly(W * 0.5, H * 0.52, Math.max(cam.min() * 1.5, Math.min(0.85, view.clientWidth / 1500)), 1.3), 350);
-  void Promise.all([picture(file(p.id, 'ground')), ...Array.from({ length: d.sheets }, (_, i) => picture(file(p.id, i)))]).then(([g, ...s]) => { if (!alive) return; ground = g; sheets = s; clearTimeout(still); still = window.setTimeout(settle, 140); }).catch(() => { /* the flat picture is enough to play with */ });
+  void Promise.all([sheet(file(p.id, 'ground')), ...Array.from({ length: d.sheets }, (_, i) => sheet(file(p.id, i)))]).then(([g, ...s]) => { if (!alive) { [g, ...s].forEach(drop); return; } ground = g; sheets = s; clearTimeout(still); still = window.setTimeout(settle, 140); }).catch(() => { /* the flat picture is enough to play with */ });
   onTap(q('.fl-plus'), () => { sfx.tap(); cam.zoom(1.6); });
   onTap(q('.fl-minus'), () => { sfx.tap(); cam.zoom(1 / 1.6); });
 
@@ -233,7 +247,7 @@ function startScene(a: Act) {
   a.pill.innerHTML = wordsHTML('fl_title');
   say(['fl_title'], { hl: a.pill });
   a.cleanup = () => {                                  // give every big picture back
-    alive = false; clearTimeout(still); clearTimeout(opening); clearInterval(life); cancelAnimationFrame(raf); moving.clear(); cam.stop();
-    a.root.classList.remove('fl-on'); sheets = []; ground = null; flat = null; sharp.width = sharp.height = 1; a.play.innerHTML = ''; a.foot.innerHTML = '';
+    alive = false; clearTimeout(still); clearTimeout(opening); clearInterval(life); cancelAnimationFrame(raf); cancelAnimationFrame(job); moving.clear(); cam.stop();
+    a.root.classList.remove('fl-on'); [ground, ...sheets].forEach(drop); sheets = []; ground = null; flat = null; sharp.width = sharp.height = back.width = back.height = 1; a.play.innerHTML = ''; a.foot.innerHTML = '';
   };
 }

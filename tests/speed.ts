@@ -20,7 +20,7 @@ for (const id of want) {
     const w = window as any; w.__long.length = 0; const t = performance.now(); await w.__app.go(i);
     await new Promise<void>(done => requestAnimationFrame(() => setTimeout(done))); return { open: performance.now() - t, freeze: Math.max(0, ...w.__long) };
   }, id);
-  await p.waitForTimeout(id === 'findscene' ? 2800 : 700);     // a search scene opens with a slow glide over the crowd: wait until it has landed
+  await p.waitForTimeout(id === 'findscene' ? 2800 : 700);     // a search scene opens with a slow glide: measure from where it lands and is drawn sharp
   // Painting is left out: a test browser has no graphics chip, so it does by hand what an iPad does for nothing.
   const work = async () => await metric('ScriptDuration') + await metric('LayoutDuration') + await metric('RecalcStyleDuration');
   const a = await work(), t0 = Date.now(); await p.waitForTimeout(1200); const busy = (await work() - a) / ((Date.now() - t0) / 1000) * 100;

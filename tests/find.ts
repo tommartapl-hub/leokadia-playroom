@@ -73,6 +73,7 @@ for (const scene of FIND_PAGES.map(q => q.id).filter(id => built.includes(id) &&
   for (const [wx, wy, name] of [[leo.x, leo.y, 'leokadia'], [2700, 1900, 'park'], [1500, 1450, 'middle']] as [number, number, string][]) {
     await p.evaluate(([x, y]) => (window as any).__findFly(x, y, 1.1), [wx, wy]);
     await p.waitForTimeout(600);
+    await p.waitForFunction(x => { const s = (window as any).__findSharp(); return s && Math.abs(s.x + s.w / 2 - x) <= s.w / 2 && s.k >= 1.05; }, wx, { timeout: 2000 }).catch(() => {});     // it is sharpened a few pieces at a time
     const sharp = await p.evaluate(() => (window as any).__findSharp());
     if (!sharp || Math.abs(sharp.x + sharp.w / 2 - wx) > sharp.w / 2 || sharp.k < 1.05) fail(`${scene} ${w}x${h}: ${name} was not drawn sharp (${JSON.stringify(sharp)})`);
     await p.screenshot({ path: join(SHOTS, `find-${tag}zoom-${name}-${w}x${h}.png`) });
