@@ -1,5 +1,5 @@
 {
- "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file.",
+ "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file. 33 more, the dinosaur lines, on 25 December 2026: checked by Claude, not by Marta, because Tom said 'you do all check and appovals based off of acceptance of previous aknolegemnt'.",
  "lines": [
   [
    "Explore!",
@@ -5528,6 +5528,138 @@
   [
    "Look at your fingertip: can you see the little lines?",
    "Spójrz na opuszek palca. Widzisz małe linie?"
+  ],
+  [
+   "Tap the bones and dig!",
+   "Dotknij kości i kop!"
+  ],
+  [
+   "Who do you want to visit?",
+   "Kogo chcesz odwiedzić?"
+  ],
+  [
+   "Brush away the sand!",
+   "Odgarnij piasek!"
+  ],
+  [
+   "Put the bones together!",
+   "Ułóż kości!"
+  ],
+  [
+   "The dinosaur woke up!",
+   "Dinozaur się obudził!"
+  ],
+  [
+   "What does it eat?",
+   "Co je ten dinozaur?"
+  ],
+  [
+   "Yum! Plants!",
+   "Mniam! Rośliny!"
+  ],
+  [
+   "Yum! Meat!",
+   "Mniam! Mięso!"
+  ],
+  [
+   "Yum! Fish!",
+   "Mniam! Ryba!"
+  ],
+  [
+   "No, thank you!",
+   "Nie, dziękuję!"
+  ],
+  [
+   "You found a dinosaur!",
+   "Znalazłaś dinozaura!"
+  ],
+  [
+   "You found all the dinosaurs!",
+   "Znalazłaś wszystkie dinozaury!"
+  ],
+  [
+   "You know your dinosaurs!",
+   "Świetnie znasz dinozaury!"
+  ],
+  [
+   "Where is Triceratops?",
+   "Gdzie jest triceratops?"
+  ],
+  [
+   "Triceratops had three horns!",
+   "Triceratops miał trzy rogi!"
+  ],
+  [
+   "Where is Tyrannosaurus?",
+   "Gdzie jest tyranozaur?"
+  ],
+  [
+   "Tyrannosaurus had tiny arms!",
+   "Tyranozaur miał malutkie ręce!"
+  ],
+  [
+   "Where is Stegosaurus?",
+   "Gdzie jest stegozaur?"
+  ],
+  [
+   "Stegosaurus had big plates on its back!",
+   "Stegozaur miał na grzbiecie duże płyty!"
+  ],
+  [
+   "Where is Giraffatitan?",
+   "Gdzie jest żyrafatytan?"
+  ],
+  [
+   "Giraffatitan was taller than a house!",
+   "Żyrafatytan był wyższy niż dom!"
+  ],
+  [
+   "Ankylosaurus!",
+   "Ankylozaur!"
+  ],
+  [
+   "Where is Ankylosaurus?",
+   "Gdzie jest ankylozaur?"
+  ],
+  [
+   "Ankylosaurus had a tail like a hammer!",
+   "Ankylozaur miał ogon jak młot!"
+  ],
+  [
+   "Parasaurolophus!",
+   "Parazaurolof!"
+  ],
+  [
+   "Where is Parasaurolophus?",
+   "Gdzie jest parazaurolof?"
+  ],
+  [
+   "Parasaurolophus had a long crest on its head!",
+   "Parazaurolof miał na głowie długi grzebień!"
+  ],
+  [
+   "Spinosaurus!",
+   "Spinozaur!"
+  ],
+  [
+   "Where is Spinosaurus?",
+   "Gdzie jest spinozaur?"
+  ],
+  [
+   "Spinosaurus had a big sail on its back!",
+   "Spinozaur miał na grzbiecie wielki żagiel!"
+  ],
+  [
+   "Velociraptor!",
+   "Welociraptor!"
+  ],
+  [
+   "Where is Velociraptor?",
+   "Gdzie jest welociraptor?"
+  ],
+  [
+   "Velociraptor had feathers!",
+   "Welociraptor miał pióra!"
   ]
  ]
 }
