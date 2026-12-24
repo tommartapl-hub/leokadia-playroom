@@ -2,7 +2,9 @@
 // Usage: node tests/review.ts     (needs a build in dist/)
 import { join } from 'node:path';
 import type { Page } from 'playwright';
-import { SHOTS, TAP_JS, launch, openApp, serve } from './lib.ts';
+import { createServer } from 'node:http';
+import { existsSync, readFileSync } from 'node:fs';
+import { ROOT, SHOTS, TAP_JS, launch, openApp, serve } from './lib.ts';
 
 const fails: string[] = []; let checks = 0; const ok = (c: unknown, what: string) => { checks++; if (!c) fails.push(what); };
 const { url, server } = await serve(4391), b = await launch();
@@ -148,9 +150,25 @@ async function bubbles(w: number, h: number) {
 async function notices() {
   const ctx = await b.newContext({ viewport: { width: 1180, height: 820 }, hasTouch: true, serviceWorkers: 'block' }), p = await ctx.newPage(); await p.goto(url); await wait(p, `document.body.classList.contains('ready')&&window.__app`, 20000);
   await p.evaluate(`__app.openSheet()`); await p.waitForTimeout(500); ok(!await p.locator('#missingNote').isVisible(), 'grown-ups: no message while everything is there'); ok(await p.locator('#checkUpdate').isVisible(), 'grown-ups: there is a button to look for a new version'); ok(/202\d{9}/.test(await p.locator('#appState').innerText()), 'grown-ups: the version is shown'); await ctx.close();
+  // A picture that does not arrive: the grown-ups are told which section it is.
+  const c2 = await b.newContext({ viewport: { width: 1180, height: 820 }, hasTouch: true, serviceWorkers: 'block' }), q = await c2.newPage(); await q.route(/assets\/book-[\w-]+\.webp/, r => r.abort()); await q.goto(url); await wait(q, `document.body.classList.contains('ready')&&window.__app`, 20000);
+  await q.evaluate(`__app.go('home')`); await q.waitForTimeout(700); await q.evaluate(`__app.openSheet()`); await q.waitForTimeout(500); ok(await q.locator('#missingNote').isVisible() && /Encykleokadia/.test(await q.locator('#missingNote').innerText()), 'grown-ups: told that Encykleokadia did not load'); await q.screenshot({ path: join(SHOTS, 'review-missing-note.png') }); await c2.close();
 }
 
-const jobs: [string, () => Promise<void>][] = [...IPAD.flatMap(([w, h]) => [['stickers', () => stickers(w, h)], ['football', () => football(w, h)], ['bubbles', () => bubbles(w, h)], ['grids', () => grids(w, h)]] as [string, () => Promise<void>][]), ...SIZES.map(([w, h]) => ['rooms', () => rooms(w, h)] as [string, () => Promise<void>]), ['notices', notices]];
+/* 7. An installed app gets its new version, and everything saved is still there */
+async function update() {
+  const dist = join(ROOT, process.env.DIST || 'dist'), kinds: Record<string, string> = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', mp3: 'audio/mpeg', m4a: 'audio/mp4', woff2: 'font/woff2' }; let version = '';
+  const site = createServer((q, r) => { const f = decodeURIComponent(q.url!.split('?')[0]).replace(/\/$/, '/index.html'), path = join(dist, f); if (!path.startsWith(dist) || !existsSync(path)) { r.writeHead(404).end(); return; } r.writeHead(200, { 'content-type': kinds[f.split('.').pop()!] || 'application/octet-stream', 'cache-control': 'no-cache' }); r.end(f === '/sw.js' ? readFileSync(path, 'utf8') + version : readFileSync(path)); });
+  await new Promise<void>(r => site.listen(0, '127.0.0.1', r)); const at = `http://127.0.0.1:${(site.address() as { port: number }).port}/`;
+  const ctx = await b.newContext({ viewport: { width: 1180, height: 820 }, hasTouch: true }), p = await ctx.newPage(); await p.goto(at);
+  ok(await wait(p, `navigator.serviceWorker.controller||navigator.serviceWorker.getRegistration().then(r=>!!r?.active)`, 90000), 'update: the app is saved on the device'); await p.reload(); await wait(p, `document.body.classList.contains('ready')&&window.__app`, 20000); await p.evaluate(() => { const A = (window as any).__app; A.hooks.skipIntro = true; A.S.stickers = 7; A.save(); });
+  await p.evaluate(`__app.openSheet()`); await p.locator('#checkUpdate').click(); await wait(p, `!/Looking/.test(document.getElementById('checkNote').textContent)`, 30000); ok(/newest/.test(await p.locator('#checkNote').innerText()), 'update: says when there is nothing new (' + await p.locator('#checkNote').innerText() + ')');
+  version = '\n// a newer version'; await p.locator('#checkUpdate').click(); await wait(p, `/ready/.test(document.getElementById('checkNote').textContent)`, 90000); ok(await p.locator('#updateBanner').isVisible(), 'update: the new version is offered'); ok(await p.evaluate(() => document.getElementById('gear')!.classList.contains('news')), 'update: a dot on the gear'); await p.screenshot({ path: join(SHOTS, 'review-update-offered.png') });
+  const again = p.waitForEvent('load', { timeout: 30000 }).then(() => true, () => false); await p.locator('#updateBanner button').click(); ok(await again, 'update: Update now opens the new version'); await wait(p, `document.body.classList.contains('ready')&&window.__app`, 20000);
+  ok(await p.evaluate(`__app.S.stickers`) === 7, 'update: everything saved is still there'); ok(await p.evaluate(() => navigator.serviceWorker.getRegistration().then(r => !r?.waiting)), 'update: nothing is waiting any more'); await ctx.close(); site.closeAllConnections(); site.close();
+}
+
+const jobs: [string, () => Promise<void>][] = [...IPAD.flatMap(([w, h]) => [['stickers', () => stickers(w, h)], ['football', () => football(w, h)], ['bubbles', () => bubbles(w, h)], ['grids', () => grids(w, h)]] as [string, () => Promise<void>][]), ...SIZES.map(([w, h]) => ['rooms', () => rooms(w, h)] as [string, () => Promise<void>]), ['notices', notices], ['update', update]];
 await Promise.all([0, 1, 2, 3].map(async () => { for (let j; (j = jobs.shift());) await j[1]().catch(e => fails.push(j![0] + ' stopped: ' + String(e).slice(0, 300))); }));
 await b.close(); await server.close();
 if (seen.length) console.log('no grid of tiles (looked at separately): ' + seen.join(', '));

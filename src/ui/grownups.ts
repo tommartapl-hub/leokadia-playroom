@@ -93,7 +93,7 @@ export async function paintFamily() {
 async function paintApp() {
   $('updateBanner').hidden = !pwa.needRefresh; $('gear').classList.toggle('news', pwa.needRefresh);      // a dot on the gear, so a waiting version is noticed
   const gone = missingSections(); $('missingNote').hidden = !gone.length;
-  $('missingNote').textContent = gone.length ? `Not shown on Home, because part of it did not load: ${gone.join(', ')}. Check the internet, close the app completely and open it again. If it stays away, tap Update now when it is offered.` : '';
+  $('missingNote').textContent = gone.length ? `Part of this did not load, so it is missing or empty on Home: ${gone.join(', ')}. Check the internet, close the app completely and open it again. If it stays away, tap Update now when it is offered.` : '';
   const st = await storageState();
   const off = !('serviceWorker' in navigator) ? 'This browser can’t keep the app for offline use.'
     : pwa.offlineReady ? 'Ready to play offline: the app, its games and voices are saved on this device.'

@@ -33,5 +33,10 @@ export function initPWA() {
       setInterval(() => { if (navigator.onLine) reg.update().catch(() => {}); }, 60 * 60 * 1000);
     },
   });
-  pwa.apply = () => { update(true); };
+  // Always opens the new version, even when the button is tapped the moment it arrives.
+  pwa.apply = () => {
+    let done = false; const again = () => { if (!done) { done = true; location.reload(); } };
+    navigator.serviceWorker.addEventListener('controllerchange', again, { once: true }); setTimeout(again, 8000);
+    void update(true);
+  };
 }

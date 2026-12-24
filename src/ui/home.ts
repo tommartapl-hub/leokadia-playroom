@@ -54,8 +54,10 @@ const works = (t: Thing): boolean => hasPics(t.over ? [t.pic, t.over] : [t.pic])
   && (!t.game || !ACTS[t.game]?.ready || ACTS[t.game].ready());
 const rooms = () => ROOMS.filter(r => hasPics([r.scene]) && r.things.some(t => works(THINGS[t]) && !THINGS[t].says));
 
+/** Things whose picture did not arrive (a poor connection, a half-saved app). */
+const broken = new Set<string>();
 /** Sections that should be on Home but cannot open, for the message in the grown-ups' corner. Nothing goes missing without a word. */
-export const missingSections = () => ROOMS.flatMap(r => r.things.map(id => THINGS[id]).filter(t => t.key && (!works(t) || !hasPics([r.scene])))).map(t => T[t.key!][0].replace(/[!?]$/, ''));
+export const missingSections = () => ROOMS.flatMap(r => r.things.map(id => THINGS[id]).filter(t => t.key && (broken.has(t.id) || !works(t) || !hasPics([r.scene])))).map(t => T[t.key!][0].replace(/[!?]$/, ''));
 
 let room = 0, settle = 0, track: HTMLElement;
 
@@ -117,6 +119,7 @@ function drawThing(t: Thing, i: number) {
     + (t.key ? `<span class="sign"><span class="t1">${esc(l1)}</span>${l2 && l2 !== l1 ? `<span class="t2">${esc(l2)}</span>` : ''}</span>` : '')
     + (n ? `<b class="howmany">${n}</b>` : '');
   b.style.setProperty('--d', (i * 0.7 % 3) + 's'); b.dataset.thing = t.id;
+  const main = b.querySelector<HTMLImageElement>('.main')!; main.onerror = () => broken.add(t.id); main.onload = () => { broken.delete(t.id); };
   if (t.tab) b.dataset.tab = t.tab; else if (t.game) b.dataset.game = t.game;
   b.setAttribute('aria-label', l1 || (t.id === 'leo' ? 'Leokadia' : 'Grandma Bear: let’s cook'));
   onTap(b, () => {
