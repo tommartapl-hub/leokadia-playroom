@@ -9,6 +9,7 @@
 .pitch.party .fan{animation-duration:.42s}
 @keyframes fan{50%{transform:translateY(-1.6vmin) rotate(3deg)}}
 .pitch .goalbox{position:absolute}
+.pitch .goalbox::before{content:"";position:absolute;left:-1%;right:-1%;bottom:-3%;height:15%;border-radius:50%;background:radial-gradient(closest-side,#24501a59,#24501a00)}
 .pitch .net{position:absolute;inset:0;width:100%;height:100%}
 .pitch .net.bulge{animation:bulge .6s var(--ease-out)}
 @keyframes bulge{25%{transform:scale(1.045,1.06)}60%{transform:scale(.99)}}
@@ -19,7 +20,7 @@
 .pitch .stork{left:0;top:0;height:27vmin;width:27vmin}
 .pitch .leo{height:34vmin;width:30vmin;left:calc(50% - 40vmin);bottom:3vmin}
 .pitch .extra{height:17vmin;width:17vmin;transform:translate(-50%,-86%)}
-.pitch [hidden]{display:none}
+.pitch [hidden]{display:none!important}
 .pitch .ball,.pitch .ballshadow{position:absolute;left:0;top:0}
 .pitch .ball{z-index:3}
 .pitch .ball img{width:100%;height:100%}

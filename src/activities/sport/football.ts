@@ -29,7 +29,9 @@ interface Pitch {
   root: HTMLElement; goal: HTMLElement; net: HTMLElement; ball: HTMLElement; ballImg: HTMLElement; shadow: HTMLElement;
   leo: HTMLImageElement; stork: HTMLImageElement; extra: HTMLImageElement; board: HTMLElement; crowd: HTMLElement; discs: HTMLElement;
 }
-interface Box { w: number; h: number; vm: number; r: number; bx: number; by: number; gx: number; ground: number; gw: number; gh: number }
+interface Box { w: number; h: number; vm: number; r: number; bx: number; by: number; gx: number; ground: number; fence: number; gw: number; gh: number }
+/** Places in the painting of the pitch, from its top (0) to its bottom (1): where the fence stands, and the grass the goal and the keeper stand on. */
+const FENCE = 0.6, GRASS = 0.685, SHAPE = 0.5, ANCHOR = 0.6;      // SHAPE: the goal's height for its width. ANCHOR: object-position of .pitchbg
 
 activity({
   id: 'football', key: 'fb_title', art: 'football/tile', a: '#c9f2a5', b: '#58b947', s: '#2f8a2a', goal: 5,
@@ -79,17 +81,20 @@ function play(a: Act, tok: number) {
 
   function measure(): Box {
     const w = p.root.clientWidth || innerWidth, h = p.root.clientHeight || innerHeight, vm = Math.min(w, h) / 100;
-    const ground = h * 0.58, top = 25 * vm;
-    const gw = Math.min(w * 0.72, (ground - top) / 0.44, 92 * vm) * goalSize, gh = gw * 0.44;
+    // The painting covers the screen, so where its grass is depends on how it is cropped.
+    const bg = p.root.querySelector<HTMLImageElement>('.pitchbg')!, iw = bg.naturalWidth || 1210, ih = bg.naturalHeight || 912, tall = ih * Math.max(w / iw, h / ih);
+    const at = (part: number) => (h - tall) * ANCHOR + tall * part, r = Math.max(34, 8.5 * vm), by = h - Math.max(46, 15 * vm);
+    const ground = Math.min(at(GRASS), by - r - 2 * vm), fence = Math.min(at(FENCE), ground - 5 * vm), top = (prog.level === 5 ? 29 : 25.5) * vm;
+    const gw = Math.min(w * 0.86, (ground - top) / SHAPE, 100 * vm) * goalSize, gh = gw * SHAPE;
     const room = Math.max(0, (w - gw) / 2 - 3 * vm);
-    return { w, h, vm, r: Math.max(34, 8.5 * vm), bx: w / 2, by: h - Math.max(46, 15 * vm), gx: w / 2 + goalU * room, ground, gw, gh };
+    return { w, h, vm, r, bx: w / 2, by, gx: w / 2 + goalU * room, ground, fence, gw, gh };
   }
   const place = (s: Spot): [number, number] => [box.gx + s.u * box.gw / 2, box.ground - s.v * box.gh * 0.86 - box.r * 0.3];
 
   function layout() {
     box = measure();
     p.goal.style.cssText = `width:${box.gw}px;height:${box.gh}px;left:${box.gx - box.gw / 2}px;top:${box.ground - box.gh}px`;
-    p.crowd.style.top = `${box.ground - box.gh * (0.62 / goalSize)}px`;
+    p.crowd.style.top = `${box.fence - 14.5 * box.vm}px`;      // their feet are behind the fence
     p.discs.querySelectorAll<HTMLElement>('.disc').forEach((d, i) => {
       const t = targets[i]; if (!t) return;
       const size = Math.min(box.gh * 0.46, box.gw * 0.24) * (t.r / 0.2);
@@ -104,7 +109,7 @@ function play(a: Act, tok: number) {
   function setUp(announce: string | null) {
     const again = prog.level === 4 && targets.length > 0 && result !== 'goal';   // missed: the same call again
     if (!again) { targets = []; callKey = 'fb_kick'; }
-    goalSize = prog.level === 2 ? 0.52 : 1;
+    goalSize = prog.level === 2 ? 0.66 : 1;
     goalU = prog.level === 2 ? rnd([-0.9, -0.45, 0, 0.45, 0.9].filter(u => u !== goalU)) : 0;
     if (prog.level === 4 && !again) callTarget();
     if (prog.level === 5) { if (!need) startShootOut(); callKey = 'fb_goals_' + need; }

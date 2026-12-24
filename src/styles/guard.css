@@ -22,6 +22,6 @@ body.switching .stage, body.switching .sheet { pointer-events: none; }
 
 /* Grown-ups' corner additions */
 .banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: calc(10px * var(--pz, 1)); background: #e9fbe5; border: calc(2px * var(--pz, 1)) solid #9ee08f; border-radius: calc(14px * var(--pz, 1)); padding: calc(12px * var(--pz, 1)) calc(14px * var(--pz, 1)); margin-bottom: calc(14px * var(--pz, 1)); font-weight: 800; font-size: calc(15px * var(--pz, 1)); }
-.banner[hidden] { display: none !important; }
+[hidden] { display: none !important; }
 ul.credits { padding-left: 1.2em; }
 ul.credits li { margin: 0 0 calc(4px * var(--pz, 1)); }
