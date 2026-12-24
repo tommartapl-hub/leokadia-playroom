@@ -24,7 +24,9 @@
 .swcount i.on{background:var(--sun);transform:scale(1.15)}
 .swcount b{padding:.4vmin 3vmin;border-radius:4vmin;background:#fff;color:#0e7f99;font-size:6vmin;font-variant-numeric:tabular-nums}
 .drop{position:absolute;z-index:3;width:2.6vmin;height:2.6vmin;border-radius:50% 50% 50% 10%;background:linear-gradient(135deg,#fff,#6fd6ea);pointer-events:none}
-.bub{position:absolute;z-index:3;left:50%;bottom:36vmin;width:26vmin;height:26vmin;margin-bottom:-10vmin;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(.1);background:radial-gradient(circle at 32% 28%,#fff 0 7%,#ffffff70 12%,#9be8f630 45%,#ffffff70 92%);border:.4vmin solid #ffffffc0}
+/* --t tint, --l outline, --w keeps the outline equally thick while the bubble grows */
+.bub{position:absolute;z-index:3;left:50%;bottom:36vmin;width:26vmin;height:26vmin;margin-bottom:-10vmin;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(.24);border:calc(max(3px,.65vmin) * var(--w,4)) solid var(--l,#12386e);
+  background:radial-gradient(ellipse 17% 12% at 31% 25%,#fff 0 92%,transparent),radial-gradient(circle at 72% 74%,#ffffffd9 0 5%,transparent 6%),radial-gradient(circle,#ffffff66 0 34%,var(--t,#fff) 88%);box-shadow:inset 0 0 0 calc(.7vmin * var(--w,4)) #ffffffb3}
 .pool.calm::after{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:#123a6b;opacity:.18;pointer-events:none;transition:opacity 1.2s}
 .pool.calm.floating::after{opacity:.02}
 .pool.floating .swleo{filter:drop-shadow(0 0 3vmin #fff8c8)}

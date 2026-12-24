@@ -103,6 +103,8 @@ const loop = (p: Pool, live: () => boolean, fn: (dt: number) => boolean) => new 
   raf = requestAnimationFrame(f); p.off.push(() => cancelAnimationFrame(raf));
 });
 
+/** Bubble colours: a light tint and the dark line around it. All stand out from the turquoise water. */
+const BUBBLES: [string, string][] = [['#ffb3d1', '#8a1f56'], ['#fff0a6', '#7a4b00'], ['#d9c4ff', '#432a86'], ['#ffd0a8', '#8a3410'], ['#ffffff', '#12386e']];
 type Game = (a: Act, p: Pool, size: number, live: () => boolean) => Promise<void>;
 const GAMES: Record<SwimGame['id'], Game> = {
   /* Bounce and count on the edge, then jump. The bigger the count, the bigger the splash. */
@@ -138,9 +140,9 @@ const GAMES: Record<SwimGame['id'], Game> = {
       if (!big && ++tiny % 4) { sfx.pop(); if (tiny % 4 === 1) say('sw_longer'); return; }
       got++; a.test.done = got; dots(p, size, got); sfx.bubble(); say('n' + got).then(() => { if (got >= size) end(); });
     };
-    press(p, () => { if (got >= size) return; held = 0; b = el('div', 'bub'); p.root.appendChild(b); sfx.bubble(); }, free);
+    press(p, () => { if (got >= size) return; held = 0; b = el('div', 'bub'); const [tint, line] = BUBBLES[got % BUBBLES.length], big = 22 + Math.random() * 11; b.style.cssText = `--t:${tint};--l:${line};width:${big}vmin;height:${big}vmin`; p.root.appendChild(b); sfx.bubble(); }, free);
     a.test.ready = true;
-    loop(p, live, dt => { if (b) { held += dt; const s = 0.15 + Math.min(1, held / 1300) * 0.85; b.style.transform = `translate(-50%,-50%) scale(${s})`; if (held > 2600) free(); } return got >= size; });
+    loop(p, live, dt => { if (b) { held += dt; const s = 0.24 + Math.min(1, held / 1300) * 0.76; b.style.setProperty('--w', String(1 / s)); b.style.transform = `translate(-50%,-50%) scale(${s})`; if (held > 2600) free(); } return got >= size; });
     p.off.push(end); await over;
   },
 
