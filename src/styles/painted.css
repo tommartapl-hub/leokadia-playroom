@@ -51,7 +51,7 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .room.placed .roomgrid{display:block}
 .room.placed .roomthing{position:absolute;isolation:isolate;justify-content:flex-start}
 .room.placed .pic{flex:none}
-.room.placed .shade{position:absolute;z-index:-1;left:4%;right:4%;bottom:-1.7vmin;height:4.6vmin;border-radius:50%;background:radial-gradient(closest-side,#3b2a2566,#3b2a2538 55%,#3b2a2500)}
+.room.placed .shade{position:absolute;z-index:-1;left:4%;right:4%;bottom:-1.7vmin;height:4.6vmin;border-radius:50%;background:radial-gradient(closest-side,#3b2a2585,#3b2a2548 55%,#3b2a2500)}
 .room.placed .pic{position:relative;animation-name:settle3}
 .room.placed .sign{margin-top:.4vmin}
 .room.placed .hangs .pic{animation-name:sway3;transform-origin:50% 0}
