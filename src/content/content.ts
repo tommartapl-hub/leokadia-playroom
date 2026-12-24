@@ -7,6 +7,7 @@ import { eggClips } from './egg-words.ts';
 import { footballClips } from './football-words.ts';
 import { swimClips } from './swim-words.ts';
 import { spaceClips } from './space-words.ts';
+import { dinoClips } from './dino-words.ts';
 import { abcClips } from './abc-words.ts';
 import { puzzleClips } from './puzzle-words.ts';
 import { musicClips } from './music-words.ts';
@@ -188,6 +189,6 @@ export function allClips(): Record<string, Pair> {
   }
   for (let i = 3; i <= 20; i++) c[`countto${i}`] = [`Count to ${NUM_EN[i]}!`, `Policz do ${NUM_PL_GEN[i]}!`];
   for (const f of FAMILY) c[`fam_${f.id}`] = [f.en, f.pl];
-  Object.assign(c, findClips(), footballClips(NUM_EN, NUM_PL), eggClips(), cookClips(), swimClips(), spaceClips(), abcClips(), puzzleClips(), musicClips(), storyClips(), calmClips(), phraseClips(), encykClips());
+  Object.assign(c, findClips(), footballClips(NUM_EN, NUM_PL), eggClips(), cookClips(), swimClips(), spaceClips(), dinoClips(), abcClips(), puzzleClips(), musicClips(), storyClips(), calmClips(), phraseClips(), encykClips());
   return c;
 }

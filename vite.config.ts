@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -25,9 +25,10 @@ export default defineConfig({
     reportCompressedSize: false,
   },
   plugins: [
-    { name: 'no-drafts', apply: 'build', enforce: 'pre', load(id) { return /\/core\/drafts\.ts$/.test(id.replace(/\\/g, '/')) ? 'export const drafts = {};' : null; } },      // rough stand-in pictures stay on this PC
-    { name: 'packs', apply: 'build', generateBundle() { this.emitFile({ type: 'asset', fileName: 'packs.json', source: packs() }); } },
+    { name: 'no-drafts', apply: 'build', enforce: 'pre', load(id) { return !process.env.DRAFTS && /\/core\/drafts\.ts$/.test(id.replace(/\\/g, '/')) ? 'export const drafts = {};' : null; } },      // rough stand-in pictures stay on this PC
+    ...(process.env.DRAFTS ? [] : [{ name: 'packs', apply: 'build' as const, generateBundle() { this.emitFile({ type: 'asset', fileName: 'packs.json', source: packs() }); } } satisfies Plugin]),      // DRAFTS=1 is a quick build with the stand-ins, for tests only: no offline copy
     VitePWA({
+      disable: !!process.env.DRAFTS,
       registerType: 'prompt',          // a new version waits until a grown-up taps "Update now"
       injectRegister: false,
       manifest: {

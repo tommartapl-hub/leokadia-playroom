@@ -1,0 +1,82 @@
+/* Dinosaurs. --top is the bottom of the header, set by the game. */
+.dino{position:fixed;left:0;right:0;top:0;bottom:0;z-index:3;overflow:hidden;touch-action:none;background:#bfe0a4;--foot:calc(3vmin + env(safe-area-inset-bottom,0px))}
+.dino img{max-width:none}
+.dnbg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+#dino .bar{position:relative;z-index:6}
+#dino .progress,#dino .foot{pointer-events:none}
+.dntool{position:absolute;z-index:5;bottom:var(--foot);width:16vmin;height:16vmin;border-radius:50%;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.dntool img{width:76%;height:76%;object-fit:contain}
+.dntool.back{left:max(16px,3vmin)}
+.dntool.ask{right:max(16px,3vmin);background:var(--sun);animation:dnglow 1.8s ease-in-out infinite}
+.dntool.ask b{font-size:11vmin;line-height:1}
+.dntool:active{transform:scale(.94)}
+@keyframes dnglow{50%{transform:scale(1.07)}}
+@keyframes dnshake{20%,60%{transform:translateX(-1.6vmin) rotate(-3deg)}40%,80%{transform:translateX(1.6vmin) rotate(3deg)}}
+
+/* The valley: two rows of four, or four rows of two on an upright screen */
+.dnherd{position:absolute;left:max(16px,3vmin);right:max(16px,3vmin);top:var(--top);bottom:calc(var(--foot) + 17vmin);display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(4,minmax(0,1fr));gap:1vmin 2vmin}
+.dnspot{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;min-height:0}
+.dnspot>img{flex:none;width:calc(100% * var(--size));height:calc((100% - max(18px,4.8vmin)) * var(--size));object-fit:contain;object-position:50% 100%;transform-origin:50% 100%}
+.dnspot:not(.up)>img{margin-bottom:max(18px,4.8vmin)}
+.dnspot.up>img{animation:dnbreathe 3.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes dnbreathe{50%{transform:scale(1.02,.97)}}
+.dnspot.next>img{animation:dnhop 1.6s ease-in-out infinite;filter:drop-shadow(0 0 1.4vmin #ffe27a) drop-shadow(0 0 1.4vmin #ffe27a)}
+@keyframes dnhop{50%{transform:translateY(-5%) scale(1.05)}}
+.dnspot .sign{position:relative;margin:0;font-weight:700;white-space:nowrap;font-size:max(11px,min(2.7vmin,2.2vw));padding:.3vmin 1.4vmin .5vmin;border-radius:2vmin}
+@media (orientation:portrait){.dnherd{grid-template:repeat(4,minmax(0,1fr))/repeat(2,minmax(0,1fr))}.dnspot .sign{font-size:max(11px,3vmin)}}
+
+/* Pieces of a skeleton. --h: height of the whole skeleton; --r: its width over its height; --n: how many pieces. Long ones are cut upright, tall ones in bands. */
+.dnbit,.dnslot{position:relative;display:block;flex:none;width:calc(var(--h) * var(--r) / var(--n));height:var(--h)}
+.tall .dnbit,.tall .dnslot{width:calc(var(--h) * var(--r));height:calc(var(--h) / var(--n))}
+.dnbit{overflow:hidden}
+.dnbit img{position:absolute;top:0;left:calc(var(--h) * var(--r) / var(--n) * -1 * var(--i));width:calc(var(--h) * var(--r));height:var(--h)}
+.tall .dnbit img{left:0;top:calc(var(--h) / var(--n) * -1 * var(--i))}
+
+/* Digging */
+.dnpit{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:calc(var(--foot) + 19vmin);border-radius:5vmin;overflow:hidden;border:var(--line) solid var(--ink);background:#a9784a radial-gradient(ellipse at 50% 40%,#c4925c,#8f6239)}
+.dnsand{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+.dnbone{position:absolute;--h:26vmin;transform:translate(-50%,-50%) rotate(var(--turn));transition:transform .4s var(--ease-pop),opacity .4s}
+.dnbone.out{z-index:2;transform:translate(-50%,-50%) scale(1.35);opacity:0}
+.dntray{position:absolute;left:22vmin;right:22vmin;bottom:var(--foot);height:16vmin;display:flex;align-items:center;justify-content:center;gap:2vmin;--h:14vmin;border-radius:4vmin;background:#fffaf0d8;border:var(--line) solid var(--ink)}
+.dntray .land{animation:popin .4s var(--ease-pop)}
+
+/* Building */
+.dnbuild{position:absolute;left:0;right:0;top:var(--top);bottom:var(--foot);display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;--h:min(33vmin,calc(100vw * .7 / var(--r)),calc((100vh - var(--top) - var(--foot) - 15vmin) / 2))}
+.dnframe{position:relative;flex:none;margin:2vmin 0 3vmin;display:flex;width:calc(var(--h) * var(--r));height:var(--h);border-radius:2vmin;background:#fffaf0;box-shadow:0 0 0 2vmin #fffaf0,0 0 0 calc(2vmin + var(--line)) var(--ink)}
+.dnframe .ghost{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;filter:brightness(0);opacity:.16}
+.tall .dnframe,.tall .dnpieces{flex-direction:column;align-items:center}
+.dnslot+.dnslot{box-shadow:inset .3vmin 0 0 #3b2a2526}
+.tall .dnslot+.dnslot{box-shadow:inset 0 .3vmin 0 #3b2a2526}
+.dnslot.snap{animation:popin .35s var(--ease-pop)}
+.dnframe.shine{animation:dnshine .9s ease-in-out}
+.dnframe.shine .dnslot{box-shadow:none}
+@keyframes dnshine{50%{transform:scale(1.08);box-shadow:0 0 0 2vmin #ffe27a,0 0 9vmin 4vmin #ffe27a}}
+.dnpieces{flex:none;display:flex;justify-content:center;gap:2.4vmin;min-height:var(--h)}
+.dnpiece{position:relative;touch-action:none;border-radius:2vmin;background:#fffaf0c8;box-shadow:0 0 0 var(--line) var(--ink)}
+.dnpiece.held{z-index:4}
+.dnpiece.gone,.dnfood.gone{visibility:hidden}
+@media (orientation:portrait){.dnbuild{--h:min(44vmin,30vh,calc(100vw * .74 / var(--r)));bottom:calc(var(--foot) + 17vmin)}}
+
+/* Awake */
+.dnbig{position:absolute;left:50%;top:var(--top);bottom:calc(var(--foot) + 24vmin);width:min(94vw,96vmin);transform:translateX(-50%)}
+.dnbig img{position:absolute;left:0;right:0;bottom:0;margin:auto;width:calc(100% * var(--size));height:calc(100% * var(--size));object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;animation:dnbreathe 3.4s ease-in-out infinite}
+.dnbig.wake img{animation:dnwake 1.1s var(--ease-pop) both}
+@keyframes dnwake{from{transform:scale(.4);filter:brightness(2.2)}to{transform:none;filter:none}}
+.dnbig.roar img{animation:dnroar .9s ease-in-out}
+@keyframes dnroar{25%{transform:scale(1.07) rotate(-3deg)}40%,60%{transform:scale(1.09) rotate(-2deg) translateX(-.8vmin)}50%,70%{transform:scale(1.09) rotate(-2deg) translateX(.8vmin)}}
+.dnbig.eat img{animation:dneat .9s ease-in-out}
+@keyframes dneat{20%,60%{transform:scale(1.04,.92)}40%,80%{transform:scale(.98,1.04)}}
+.dnbig.shake img{animation:dnshake .6s}
+.dntable{position:absolute;z-index:4;left:20vmin;right:20vmin;bottom:var(--foot);height:22vmin;display:flex;align-items:center;justify-content:center;gap:min(5vmin,3vw)}
+.dnfood{position:relative;width:min(21vmin,24vw);height:21vmin;border-radius:4vmin;background:var(--paper);border:var(--line) solid var(--ink);box-shadow:var(--lift);display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr);touch-action:none;animation:popin .4s var(--ease-pop)}
+.dnfood img{width:82%;height:82%;object-fit:contain}
+.dnfood.held{z-index:3}
+.dnfood.no,.dnpick.no{animation:dnshake .5s}
+@media (orientation:portrait){.dntable{left:19vmin;right:3vmin;gap:2.4vmin}}
+
+/* Where is...? */
+.dnrow{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:calc(var(--foot) + 17vmin);display:flex;flex-wrap:wrap;align-items:center;align-content:space-evenly;justify-content:space-evenly;gap:2vmin}
+.dnpick{position:relative;width:min(56vmin,calc((100% - 2vmin * var(--n)) / var(--n)));height:min(56vmin,88%);border-radius:5vmin;background:#fffaf0c8;border:var(--line) solid var(--ink)}
+.dnpick img{position:absolute;left:5%;top:5%;width:90%;height:90%;object-fit:contain}
+.dnpick.yes{background:#dcf2c4;animation:dnroar .9s ease-in-out}
+@media (orientation:portrait){.dnpick{width:min(43vmin,46%);height:29%}}

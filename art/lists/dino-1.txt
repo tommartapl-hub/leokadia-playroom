@@ -1,0 +1,37 @@
+# Batch dino-1: the dinosaur section (Tom, 24 Dec 2026).
+# The app draws the sand, the frames and every word. Each skeleton is cut into upright slices by the app, so it must be one whole skeleton from the side.
+# Every dinosaur and every skeleton faces left, so a skeleton turns into its own dinosaur.
+
+@ kind=scene tries=6 size=1360x1024
+dino/valley | A wide green prehistoric valley with giant ferns and tall cycad palms at both sides, a small smoking volcano far away on the horizon, a calm blue lake, wide open empty grass across the bottom two thirds, nobody there, no animals
+dino/pit | A sandy golden desert digging place with low rounded orange rocks far away under a pale blue sky, a few small wooden pegs with string, a bucket and a shovel at the far edge, wide open empty sand across the bottom two thirds, nobody there
+
+@ kind=thing tries=8 size=1024x1024 bg=pale lilac
+# The dinosaurs: friendly and funny, but with the right body
+dino/tricer | A friendly plump blue-green triceratops standing on four legs, facing left, seen exactly from the side, three horns on its face, a round bony frill behind its head, a small beak, a daisy in its mouth | bg=pale pink
+dino/trex | A friendly orange-brown tyrannosaurus standing on two strong legs, facing left, seen exactly from the side, a very big head, two tiny arms, a long thick tail held out behind, a proud toothy grin | bg=pale blue
+dino/stego | A friendly yellow-green stegosaurus standing on four legs, facing left, seen exactly from the side, a small low head, two rows of large orange leaf-shaped plates along its arched back, four spikes on the end of its tail | bg=pale pink
+dino/giraffa | A friendly very tall blue-grey long-necked dinosaur standing on four thick legs, front legs longer than back legs, facing left, seen exactly from the side, its neck stretched high up like a giraffe, a small rounded head, a short tail | bg=pale pink
+dino/ankylo | A friendly low wide brown ankylosaurus standing on four short legs, facing left, seen exactly from the side, its back covered in rounded bony bumps, a heavy round club at the end of its tail, a sleepy smile | bg=pale blue
+dino/para | A friendly turquoise and cream parasaurolophus standing on its two back legs, facing left, seen exactly from the side, a duck-like beak, one long curved tube-shaped crest sweeping back from its head, singing | bg=pale pink
+dino/spino | A friendly teal spinosaurus standing, facing left, seen exactly from the side, a long narrow crocodile-like snout, one tall rounded red sail along its back, a long tail, short legs | bg=pale pink
+dino/raptor | A friendly small velociraptor covered in rust-brown and cream feathers like a bird, feathered arms like little wings, a long feathered tail, standing on two thin legs, facing left, seen exactly from the side, a cheeky curious face | bg=pale blue
+
+# Their skeletons
+@ kind=thing tries=10 size=1216x832 bg=pale blue
+dino/tricer-bones | One complete clean cream-coloured skeleton of a triceratops standing on four legs, facing left, seen exactly from the side, a big skull with three horns and a round bony frill, ribs, long tail bones, simple chunky bones, nothing scary
+dino/trex-bones | One complete clean cream-coloured skeleton of a tyrannosaurus standing on two legs, facing left, seen exactly from the side, a very big skull, two tiny arm bones, ribs, a long tail of bones held out behind, simple chunky bones, nothing scary
+dino/stego-bones | One complete clean cream-coloured skeleton of a stegosaurus standing on four legs, facing left, seen exactly from the side, a small low skull, large leaf-shaped bony plates along its arched back, four spikes on its tail, simple chunky bones, nothing scary
+dino/giraffa-bones | One complete clean cream-coloured skeleton of a long-necked dinosaur standing on four legs, front legs longer than back legs, facing left, seen exactly from the side, a long neck of bones stretched up high, a small skull, ribs, a tail, simple chunky bones, nothing scary
+dino/ankylo-bones | One complete clean cream-coloured skeleton of an ankylosaurus standing on four short legs, facing left, seen exactly from the side, a wide low body with bony bumps along the back, a heavy round club at the end of its tail, simple chunky bones, nothing scary
+dino/para-bones | One complete clean cream-coloured skeleton of a parasaurolophus standing on two back legs, facing left, seen exactly from the side, a skull with a duck-like beak and one long curved crest sweeping back, ribs, a long tail, simple chunky bones, nothing scary
+dino/spino-bones | One complete clean cream-coloured skeleton of a spinosaurus standing, facing left, seen exactly from the side, a long narrow crocodile-like skull, very tall thin spines standing up along its back in the shape of a sail, a long tail, simple chunky bones, nothing scary
+dino/raptor-bones | One complete clean cream-coloured skeleton of a small velociraptor standing on two legs, facing left, seen exactly from the side, a slim skull, arms with three claws, ribs, a long straight tail, simple chunky bones, nothing scary
+
+# Useful things
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+dino/mound | A small rounded heap of golden sand with two big cream-coloured bones sticking out of the top
+dino/fern | A big fresh bunch of bright green fern leaves
+dino/meat | One big round cartoon ham joint on a bone, brown and juicy
+dino/fish | One whole shiny silver-blue fish, seen from the side
+dino/tile | A small happy green baby dinosaur climbing out of a cracked cream egg with brown spots, both arms up | tries=8 bg=pale pink

@@ -34,6 +34,8 @@ export const sfx = {
   bubble: () => { tone(320, 0.12, 'sine', 0.14, 700); tone(480, 0.1, 'sine', 0.1, 1000, 0.09); },
   /** The rocket: a soft rumble that climbs. */
   rocket: () => { hiss(320, 1.6, 0.4, 0.25, 0.5); hiss(900, 1.4, 0.14, 0.4, 0.6, 0.1); tone(70, 1.5, 'sine', 0.2, 190); },
+  /** A friendly dinosaur: a wobbly low growl. deep: 1 is the lowest. */
+  roar: (deep = 1) => { [0, 0.09, 0.18].forEach((d, i) => tone(95 * deep * (1 + i * 0.12), 0.75, 'sawtooth', 0.07, 58 * deep, d)); hiss(420 * deep, 0.9, 0.3, 0.12, 0.7); },
   /** The kitchen: into the bowl, stirring, the hot pan, the oven bell, a big bite. */
   plop: () => { tone(420, 0.14, 'sine', 0.22, 160); hiss(700, 0.08, 0.2); },
   swish: () => hiss(1300, 0.22, 0.13, 0.08, 0.7),

@@ -14,7 +14,7 @@ if (!views.length) views.push([1920, 1080], [1080, 1920], [412, 915]);
 // --shard=1/3 runs every third screen, so parts can run side by side; all the shards together cover every screen.
 const shard = /^--shard=(\d+)\/(\d+)$/.exec(process.argv.find(a => a.startsWith('--shard=')) || '');
 const ALL_SCREENS = ['home:', 'home:cosy', 'home:kitchen', 'home:garden', 'home:numbers', 'home:words', 'home:art', 'findmap', 'findscene', 'count', 'find', 'howmany', 'train', 'bubbles', 'animals', 'vehicles', 'body',
-  'food', 'opposites', 'colours', 'shapes', 'paint', 'memory', 'family', 'stickers', 'football', 'cook', 'swim', 'space', 'egg', 'toys', 'abc', 'puzzles', 'guess', 'music', 'stories', 'calm', 'phrases', 'encyk', 'pause', 'start', 'sheet'];
+  'food', 'opposites', 'colours', 'shapes', 'paint', 'memory', 'family', 'stickers', 'football', 'cook', 'swim', 'space', 'dino', 'egg', 'toys', 'abc', 'puzzles', 'guess', 'music', 'stories', 'calm', 'phrases', 'encyk', 'pause', 'start', 'sheet'];
 const SCREENS = shard ? ALL_SCREENS.filter((_, i) => i % +shard[2] === +shard[1] - 1) : ALL_SCREENS;
 if (!SCREENS.length) throw new Error('empty shard');
 

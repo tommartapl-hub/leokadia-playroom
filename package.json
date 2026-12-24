@@ -20,6 +20,7 @@
     "test:intro": "node tests/intro.ts",
     "test:voices": "node tests/voices.ts",
     "test:review": "node tests/review.ts",
+    "test:dino": "node tests/dino.ts",
     "test": "npm run check-content && npm run build && npm run test:layout && npm run test:play && npm run test:touch && npm run test:pwa && npm run test:find && npm run test:football && npm run test:intro && npm run test:voices && npm run test:review"
   },
   "devDependencies": {

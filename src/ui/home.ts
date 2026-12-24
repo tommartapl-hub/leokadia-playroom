@@ -41,13 +41,14 @@ const THINGS: Record<string, Thing> = {
   football: { id: 'football', pic: 'football/tile', key: 'fb_title', game: 'football' },
   findmap: { id: 'findmap', pic: 'home/find', key: 'fl_title', game: 'findmap' },
   space: { id: 'space', pic: 'home/rocket', key: 'sp_title', game: 'space' },
+  dino: { id: 'dino', pic: 'dino/tile', key: 'dn_title', game: 'dino' },
   swim: { id: 'swim', pic: 'swim/duck', key: 'sw_title', game: 'swim' },
 };
 const ROOMS = [
   { id: 'playroom', scene: 'screens/home-room', things: ['encyk', 'leo', 'words', 'stickers', 'letters', 'numbers', 'art', 'puzzles'] },
   { id: 'cosy', scene: 'home/cosy', things: ['stories', 'music', 'family', 'phrases', 'calm'] },
   { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys', 'guess'] },
-  { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'swim'] },
+  { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'dino', 'swim'] },
 ];
 /** A thing is in the room only once it works: its pictures are there and its game is ready. */
 const works = (t: Thing): boolean => hasPics(t.over ? [t.pic, t.over] : [t.pic]) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))

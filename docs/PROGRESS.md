@@ -225,3 +225,15 @@ Leokadia loves surprise eggs. Tom asked whether they should be a game or a rewar
 
 ## Polish approved, 22 December 2026
 Tom replied "checked and approved" after being asked for a check of the 202 waiting Polish lines (football, Find Leokadia, eggs, cooking, swimming), with no corrections in docs/POLISH_FOR_MARTA.md. Family voices for them are being made. Any Polish line added or changed after commit 19485cf still needs Marta's check.
+
+## Added by Tom, 24 December 2026: dinosaurs (branch `dinosaurs`)
+
+`src/activities/dino/dino.ts`, words in `src/content/dino-words.ts`, opened from the garden on Home. Eight dinosaurs.
+
+- Loop: tap a heap of bones, brush the sand away (3, then 4, then 5 pieces), put the skeleton together, it wakes, says its name and one fact, and she feeds it. A sticker each time; a surprise egg at 4 and at 8.
+- "Where is...?" opens with the third dinosaur: 2 to 5 to choose from, up after 3 right in a row, down after 2 wrong.
+- Fish and meat are never offered together, because a fish-eater might take either.
+- Skeletons are cut to their own shape (`cutUp`): long ones upright, tall ones in bands, so no piece is empty.
+- Not finished: the 23 pictures (`art/lists/dino-1.txt`, notebook built with `node tools/build-notebook.ts dino-1`), Marta's check of the new Polish (`docs/POLISH_FOR_MARTA.md`), recordings. The section stays hidden on Home until every picture is there. The garden already has five places, so do not publish this branch before the pictures: there would be a gap.
+- When the pictures are in: look again at the valley (the back row must stand on grass) and at each skeleton's pieces, and add `dino` to `tests/layout-audit.ts`.
+- `DRAFTS=1` builds quickly with the rough stand-ins, for tests only: `DRAFTS=1 npx vite build --outDir <somewhere else>`, then `DIST=<there> node tests/dino.ts`. Never into `dist`.

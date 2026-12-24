@@ -5,7 +5,7 @@ import { allClips } from '../src/content/content.ts';
 
 const root = new URL('../', import.meta.url);
 const manifest: Record<string, string> = JSON.parse(readFileSync(new URL('voice/manifest-piper.json', root), 'utf8'));
-const NAMES: Record<string, string> = { ck: 'Cooking', eg: 'Surprise eggs', fb: 'Football', fl: 'Find Leokadia', sw: 'Swimming', sp: 'Space', ab: 'Letters', pz: 'Puzzles', eq: 'Guess the egg', mu: 'Music', mi: 'Instruments', mb: 'The band', mt: 'Tunes', st: 'Stories', cc: 'Quiet corner', ph: 'Phrases and sentences', ek: 'Encykleokadia: headings', en: 'Encykleokadia: names', es: 'Encykleokadia: first fact', em: 'Encykleokadia: tell me more', al: 'Letters: one word for each', aw: 'Letters: words to build' };
+const NAMES: Record<string, string> = { ck: 'Cooking', eg: 'Surprise eggs', fb: 'Football', fl: 'Find Leokadia', sw: 'Swimming', sp: 'Space', dn: 'Dinosaurs', ab: 'Letters', pz: 'Puzzles', eq: 'Guess the egg', mu: 'Music', mi: 'Instruments', mb: 'The band', mt: 'Tunes', st: 'Stories', cc: 'Quiet corner', ph: 'Phrases and sentences', ek: 'Encykleokadia: headings', en: 'Encykleokadia: names', es: 'Encykleokadia: first fact', em: 'Encykleokadia: tell me more', al: 'Letters: one word for each', aw: 'Letters: words to build' };
 const approved = new Set((JSON.parse(readFileSync(new URL('voice/approved-polish.json', root), 'utf8')).lines as string[][]).map(l => l.join('|')));
 const unvoiced = Object.entries(allClips()).filter(([k]) => !manifest['pl:' + k]), seen = new Set<string>();
 // Each line is listed once, and not at all if exactly these words were approved already.

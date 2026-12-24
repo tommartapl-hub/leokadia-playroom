@@ -4,7 +4,7 @@
 body{background:#fbeed5}
 #scenery{position:fixed;left:0;right:0;top:0;bottom:0;z-index:1;overflow:hidden;pointer-events:none}
 #scenery img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 100%}
-body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^="swim"] .sky,body[data-scene^="football"] .sky,body[data-scene^="space"] .sky{display:none}
+body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^="swim"] .sky,body[data-scene^="football"] .sky,body[data-scene^="space"] .sky,body[data-scene^="dino"] .sky{display:none}
 
 /* Shared controls */
 .round,.pill,.modeswitch,.queue,.tray,.track,.frame,.book,.clearbtn,.numbtn,.card,.sizecard,.diner,.food,.board,.easel,.spotcard,.fl-page,.empty-note,.gear{border:var(--line) solid var(--ink)}

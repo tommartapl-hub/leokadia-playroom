@@ -30,8 +30,8 @@ export const PLACES: Record<string, Place> = {
   },
   // The meadow begins at 0.66; behind it are the green hills.
   garden: {
-    wide: { football: { x: 0.13, y: 0.785, h: 0.27, w: 0.24 }, findmap: { x: 0.385, y: 0.785, h: 0.29, w: 0.22 }, space: { x: 0.625, y: 0.785, h: 0.3, w: 0.24 }, swim: { x: 0.87, y: 0.785, h: 0.27, w: 0.22 } },
-    tall: { football: { x: 0.26, y: 0.625, h: 0.21, w: 0.46 }, findmap: { x: 0.74, y: 0.625, h: 0.23, w: 0.44 }, space: { x: 0.26, y: 0.835, h: 0.13, w: 0.44 }, swim: { x: 0.74, y: 0.835, h: 0.13, w: 0.42 } },
+    wide: { football: { x: 0.1, y: 0.785, h: 0.27, w: 0.19 }, findmap: { x: 0.3, y: 0.785, h: 0.29, w: 0.19 }, space: { x: 0.5, y: 0.785, h: 0.3, w: 0.19 }, dino: { x: 0.7, y: 0.785, h: 0.26, w: 0.19 }, swim: { x: 0.9, y: 0.785, h: 0.27, w: 0.19 } },
+    tall: { football: { x: 0.26, y: 0.625, h: 0.21, w: 0.46 }, findmap: { x: 0.74, y: 0.625, h: 0.23, w: 0.44 }, space: { x: 0.165, y: 0.835, h: 0.13, w: 0.31 }, dino: { x: 0.5, y: 0.835, h: 0.13, w: 0.31 }, swim: { x: 0.835, y: 0.835, h: 0.13, w: 0.31 } },
   },
 };
 
