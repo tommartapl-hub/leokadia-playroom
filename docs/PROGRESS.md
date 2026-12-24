@@ -2,7 +2,7 @@
 
 Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next unfinished step.
 
-## Where we are (23 December 2026)
+## Where we are (24 December 2026)
 
 Everything is on the local branch `visual-rebuild`. Nothing has been pushed; the live website is unchanged until Tom says yes.
 Tom asked for no more stops for approval of pictures: build straight through, Tom changes things afterwards.
@@ -13,18 +13,18 @@ Tom asked for no more stops for approval of pictures: build straight through, To
 | 5, 7 | Home, Let's count, the other 14 games, all screens | Painted and tested. The face game uses her painted face; the picnic guests each react in their own way |
 | 6 | Football, five levels | Done; the medal, crowd cat and tile still need the last picture batch |
 | 8 | Find Leokadia: Poland | Done, full crowd |
-| 9 | The other nine scenes | Words and plans written for all nine. Pictures: London, Egypt, Aztecs being cut out; Moon, Safari being drawn; Japan, Brazil, Arctic, Sea ready to draw |
-| 10-11 | Encykleokadia: 12 countries, 5 topics, A-Z | Working, with photographs for 10 countries (Australia partly) and 15 films. Missing: photographs for the rest of Australia, Brazil, Mexico and the topics, and all real sounds |
-| 12 | Full test, credits, iPad checklist | Credits made by `scripts/credits.ts`; checklist in `docs/IPAD_CHECKLIST.md`; full test at the end |
+| 9 | The other nine scenes | Done |
+| 10-11 | Encykleokadia: 12 countries, 5 topics, A-Z | Working, with photographs, 15 films and 42 real sounds, all credited |
+| 12 | Full test, credits, iPad checklist | Credits made by `scripts/credits.ts`; checklist in `docs/IPAD_CHECKLIST.md`; full test passed on 24 December (37 parts; the alphabet part after two timing faults in the test itself were corrected). Still to do: English and Polish voices, iPad check, publishing |
 
-Added by Tom on 22 December: space game, alphabet, swimming, cooking, foods, phrases, music, stories, puzzles, calm corner, surprise eggs and Guess the egg. All are built and tested. Eggs and toys still use stand-in pictures.
+Added by Tom on 22 December: space game, alphabet, swimming, cooking, foods, phrases, music, stories, puzzles, calm corner, surprise eggs and Guess the egg. All are built and tested.
 
 Waiting for somebody:
 - Marta: new Polish lines (`docs/POLISH_FOR_MARTA.md`). Approved lines are recorded there; new voices are made only after approval.
 - Tom: yes to publishing; yes to a WebKit test browser (a download); a safe way to preview on the iPad.
 
 Things to know:
-- Sounds: nobody in the building of this app can hear them. Real sounds need a person to listen before they go in.
+- Sounds: nobody in the building of this app can hear them. Real sounds need a person to listen before they go in. The 42 real sounds in Encykleokadia: Tom was given them to listen to on 24 December 2026 and said they are good. Tom also likes Marta's recorded voice (this is about the voice, not a check of the waiting Polish lines).
 - The app saves itself for offline play; the two big sections are saved from the grown-ups' corner (`src/ui/packs.ts`, `packs.json`).
 - Pictures that are only stand-ins live in `src/art/preview` and never go into the repository; `node scripts/check-content.ts` counts them.
 ## This PC (22 December 2026)

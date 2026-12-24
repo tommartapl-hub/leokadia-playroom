@@ -16,7 +16,9 @@ const own = [...'LEOKADIA']; ok([...'KOALA'].every(c => { const i = own.indexOf(
 const { url, server } = await serve(4192), b = await launch();
 const until = (p: Page, js: string, ms = 9000) => p.waitForFunction(js, null, { timeout: ms }).then(() => true, () => false);
 const T = (p: Page) => p.evaluate(`JSON.parse(JSON.stringify(__app.ACTS.abc.test||{}))`) as Promise<any>;
-const note = async (p: Page, sels: string[], tag: string) => { checks++; fails.push(...await p.evaluate(({ sels, tag }) => {
+/** Sizes are measured once everything has finished popping up (on a busy PC that can take longer than the usual pause). */
+const grown = "!document.getAnimations().some(a=>a.playState==='running'&&a.effect?.target?.closest?.('.stage.on .grow')&&a.effect.getComputedTiming().endTime!==Infinity)";
+const note = async (p: Page, sels: string[], tag: string) => { checks++; await until(p, grown, 4000); fails.push(...await p.evaluate(({ sels, tag }) => {
   const out: string[] = [], head = document.querySelector('.stage.on .pill')!.getBoundingClientRect().bottom, vm = Math.min(innerWidth, innerHeight) / 100, box: [string, DOMRect][] = [];
   for (const s of sels) for (const e of document.querySelectorAll<HTMLElement>('.stage.on ' + s)) {
     const r = e.getBoundingClientRect(); if (!r.width || getComputedStyle(e).visibility === 'hidden') continue; if (e.tagName === 'BUTTON') box.push([s + (e.textContent || ''), r]);
@@ -51,10 +53,12 @@ async function letters(w: number, h: number, lang: AbcLang, ids: string[] | null
       const last = await path(p, n - 1, 0); await drag(p, last.slice().reverse().slice(0, 3)); ok((await T(p)).strokes === 0, tag + ': scribbling elsewhere does nothing');
       const half = await path(p, 0, 0); await drag(p, half.slice(0, Math.ceil(half.length / 2))); ok((await T(p)).strokes === 0, tag + ': half a line is kept'); await shot('drawing'); await drag(p, half.slice(Math.floor(half.length / 2) - 1)); ok((await T(p)).strokes === 1, tag + ': and she can lift her finger and go on');
     }
-    for (let i = drawn === 0 ? 1 : 0; i < n; i++) { await drag(p, await path(p, i, 5)); if ((await T(p)).strokes !== i + 1) { fails.push(`${tag}: stroke ${i + 1} of ${n} was not followed`); break; } }
+    for (let i = drawn === 0 ? 1 : 0; i < n; i++) { await drag(p, await path(p, i, 5)); if ((await T(p)).strokes !== i + 1) { fails.push(`${tag}: stroke ${i + 1} of ${n} was not followed (on screen: ${await p.evaluate(`__app.current`)})`); break; } }
     ok(await until(p, `__app.ACTS.abc.test.done`, 800) && await until(p, `JSON.parse(localStorage.leokadia).abc.${lang}.includes('${l.id}')`, 800), tag + ': drawn and saved'); drawn++;
     if (shots && ['A', 'Ą', 'S', 'Ż', 'Q'].includes(l.up)) { await p.waitForTimeout(700); await shot('done-' + l.id); } await p.waitForTimeout(shots ? 150 : 90);
-    if (await p.evaluate(`__app.current`) !== 'abc') { ok(true, 'egg'); await p.evaluate(`__app.go('abc')`); await until(p, `__app.current==='abc'&&__app.ACTS.abc.test.game==='wall'`); await p.waitForTimeout(450); }
+    // Every tenth letter, and the last, brings an egg. Wait for it: tapping by script would otherwise carry on in the page it is leaving, which a finger can't.
+    if (!ids && (drawn % 10 === 0 || drawn === ABC[lang].length)) ok(await until(p, `__app.current==='egg'`, 8000), tag + ': the egg comes');
+    if (await p.evaluate(`__app.current`) !== 'abc') { await p.evaluate(`__app.go('abc')`); await until(p, `__app.current==='abc'&&__app.ACTS.abc.test.game==='wall'`); await p.waitForTimeout(450); }
     else { await p.waitForTimeout(200); await p.evaluate(`__tap('.abtool.back')`); if (!await until(p, `__app.ACTS.abc.test.game==='wall'`, 2500)) { if (await p.evaluate(`__app.current`) !== 'abc') { await p.evaluate(`__app.go('abc')`); await until(p, `__app.current==='abc'&&__app.ACTS.abc.test.game==='wall'`); } else { fails.push(tag + ': no way back'); break; } } await p.waitForTimeout(520); }   // a new kind of page ignores left-over taps for 0.35 s
   }
   const s = await p.evaluate(`JSON.parse(localStorage.leokadia)`) as any; ok(s.abc[lang].length === drawn, `${at}: ${s.abc[lang].length} letters saved of ${drawn}`); if (!ids) ok(s.eggs.waiting === Math.floor(drawn / 10) + (drawn % 10 ? 1 : 0), `${at}: eggs ${s.eggs.waiting}`);

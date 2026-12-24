@@ -97,8 +97,8 @@ await p.evaluate(() => { (window as any).__app.hooks.skipIntro = true; }); await
 await p.evaluate(() => (window as any).__app.go('findscene')); await p.waitForTimeout(2500);
 ok(await p.evaluate(() => (window as any).__app.current === 'findscene' && !!document.querySelector('#findscene .fl-world img')), 'the saved scene opens with the network off');
 await ctx.setOffline(false); await p.evaluate(() => (window as any).__app.openSheet()); await p.locator('#photoCredits summary').click(); await p.waitForTimeout(800);
-const files = readdirSync(join(dist, 'encyk')).filter(f => /-\d+\.webp$|\.mp4$/.test(f)).length, credited = await p.locator('#photoCreditList li').count();
-ok(credited === files, `every photograph and film is credited: ${credited} of ${files}`);
+const files = readdirSync(join(dist, 'encyk')).filter(f => /-\d+\.webp$|\.mp4$|\.m4a$/.test(f)).length, credited = await p.locator('#photoCreditList li').count();
+ok(credited === files, `every photograph, film and sound is credited: ${credited} of ${files}`);
 await row.waitFor({ timeout: 9000 }).catch(() => fails.push('the list of sections is missing after a restart'));
 await row.locator('button').click(); await row.locator('button').click(); await p.waitForFunction(() => /not saved/.test(document.querySelector('[data-pack=find] small')!.textContent!), null, { timeout: 8000 }).then(() => ok(true, 'a section can be removed again'), () => ok(false, 'a section can be removed again'));
 await ctx.setOffline(false);
