@@ -1,5 +1,5 @@
 {
- "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026.",
+ "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file.",
  "lines": [
   [
    "Explore!",
@@ -856,6 +856,4678 @@
   [
    "On the Moon you can jump very high!",
    "Na Księżycu skacze się bardzo wysoko!"
+  ],
+  [
+   "Polish flag!",
+   "Flaga Polski!"
+  ],
+  [
+   "Red bus!",
+   "Czerwony autobus!"
+  ],
+  [
+   "Phone box!",
+   "Budka telefoniczna!"
+  ],
+  [
+   "Teapot!",
+   "Czajniczek!"
+  ],
+  [
+   "Corgi!",
+   "Corgi!"
+  ],
+  [
+   "Royal guard!",
+   "Królewski strażnik!"
+  ],
+  [
+   "Umbrella!",
+   "Parasol!"
+  ],
+  [
+   "Crown!",
+   "Korona!"
+  ],
+  [
+   "Fish and chips!",
+   "Ryba z frytkami!"
+  ],
+  [
+   "Black taxi!",
+   "Czarna taksówka!"
+  ],
+  [
+   "Postbox!",
+   "Skrzynka na listy!"
+  ],
+  [
+   "Bowler hat!",
+   "Melonik!"
+  ],
+  [
+   "Scone!",
+   "Bułeczka z dżemem!"
+  ],
+  [
+   "Fox!",
+   "Lis!"
+  ],
+  [
+   "Football!",
+   "Piłka!"
+  ],
+  [
+   "Pigeon in a tie!",
+   "Gołąb w krawacie!"
+  ],
+  [
+   "Mummy!",
+   "Mumia!"
+  ],
+  [
+   "Camel in sunglasses!",
+   "Wielbłąd w okularach!"
+  ],
+  [
+   "Sphinx!",
+   "Sfinks!"
+  ],
+  [
+   "Cat statue!",
+   "Posąg kota!"
+  ],
+  [
+   "Scarab beetle!",
+   "Skarabeusz!"
+  ],
+  [
+   "Golden mask!",
+   "Złota maska!"
+  ],
+  [
+   "Crocodile!",
+   "Krokodyl!"
+  ],
+  [
+   "Papyrus scroll!",
+   "Zwój papirusu!"
+  ],
+  [
+   "Boat!",
+   "Łódka!"
+  ],
+  [
+   "Palm tree!",
+   "Palma!"
+  ],
+  [
+   "Snake in a basket!",
+   "Wąż w koszyku!"
+  ],
+  [
+   "Pharaoh!",
+   "Faraon!"
+  ],
+  [
+   "Broken pot!",
+   "Rozbity dzban!"
+  ],
+  [
+   "Harp!",
+   "Harfa!"
+  ],
+  [
+   "Feather fan!",
+   "Wachlarz z piór!"
+  ],
+  [
+   "Feather headdress!",
+   "Pióropusz!"
+  ],
+  [
+   "Jaguar!",
+   "Jaguar!"
+  ],
+  [
+   "Cocoa cup!",
+   "Kubek kakao!"
+  ],
+  [
+   "Corn!",
+   "Kukurydza!"
+  ],
+  [
+   "Drum!",
+   "Bęben!"
+  ],
+  [
+   "Parrot!",
+   "Papuga!"
+  ],
+  [
+   "Sun stone!",
+   "Kamień słońca!"
+  ],
+  [
+   "Cactus!",
+   "Kaktus!"
+  ],
+  [
+   "Canoe!",
+   "Czółno!"
+  ],
+  [
+   "Turkey!",
+   "Indyk!"
+  ],
+  [
+   "Chilli pepper!",
+   "Papryczka chili!"
+  ],
+  [
+   "Clay whistle!",
+   "Gliniany gwizdek!"
+  ],
+  [
+   "Rubber ball!",
+   "Gumowa piłka!"
+  ],
+  [
+   "Axolotl!",
+   "Aksolotl!"
+  ],
+  [
+   "Jade necklace!",
+   "Naszyjnik z jadeitu!"
+  ],
+  [
+   "Rocket!",
+   "Rakieta!"
+  ],
+  [
+   "Green alien!",
+   "Zielony kosmita!"
+  ],
+  [
+   "Moon buggy!",
+   "Łazik księżycowy!"
+  ],
+  [
+   "Astronaut dog!",
+   "Pies astronauta!"
+  ],
+  [
+   "Flying saucer!",
+   "Latający spodek!"
+  ],
+  [
+   "Telescope!",
+   "Teleskop!"
+  ],
+  [
+   "Robot!",
+   "Robot!"
+  ],
+  [
+   "Ringed planet!",
+   "Planeta z pierścieniem!"
+  ],
+  [
+   "Cheese!",
+   "Ser!"
+  ],
+  [
+   "Satellite!",
+   "Satelita!"
+  ],
+  [
+   "Space burger!",
+   "Kosmiczny burger!"
+  ],
+  [
+   "Comet!",
+   "Kometa!"
+  ],
+  [
+   "Floating sock!",
+   "Latająca skarpetka!"
+  ],
+  [
+   "Jetpack!",
+   "Plecak odrzutowy!"
+  ],
+  [
+   "Moon flag!",
+   "Księżycowa flaga!"
+  ],
+  [
+   "Lion!",
+   "Lew!"
+  ],
+  [
+   "Elephant!",
+   "Słoń!"
+  ],
+  [
+   "Giraffe!",
+   "Żyrafa!"
+  ],
+  [
+   "Zebra!",
+   "Zebra!"
+  ],
+  [
+   "Hippo!",
+   "Hipopotam!"
+  ],
+  [
+   "Rhino!",
+   "Nosorożec!"
+  ],
+  [
+   "Meerkat!",
+   "Surykatka!"
+  ],
+  [
+   "Ostrich!",
+   "Struś!"
+  ],
+  [
+   "Monkey with a camera!",
+   "Małpka z aparatem!"
+  ],
+  [
+   "Jeep!",
+   "Dżip!"
+  ],
+  [
+   "Binoculars!",
+   "Lornetka!"
+  ],
+  [
+   "Tent!",
+   "Namiot!"
+  ],
+  [
+   "Flamingo!",
+   "Flaming!"
+  ],
+  [
+   "Warthog!",
+   "Guziec!"
+  ],
+  [
+   "Picnic basket!",
+   "Kosz piknikowy!"
+  ],
+  [
+   "Sushi!",
+   "Sushi!"
+  ],
+  [
+   "Bullet train!",
+   "Superszybki pociąg!"
+  ],
+  [
+   "Paper lantern!",
+   "Papierowy lampion!"
+  ],
+  [
+   "Koi fish!",
+   "Karp koi!"
+  ],
+  [
+   "Sumo wrestler!",
+   "Zawodnik sumo!"
+  ],
+  [
+   "Kite!",
+   "Latawiec!"
+  ],
+  [
+   "Folding fan!",
+   "Wachlarz!"
+  ],
+  [
+   "Lucky cat!",
+   "Kotek na szczęście!"
+  ],
+  [
+   "Bowl of noodles!",
+   "Miska makaronu!"
+  ],
+  [
+   "Origami crane!",
+   "Żuraw z papieru!"
+  ],
+  [
+   "Snow monkey!",
+   "Śnieżna małpa!"
+  ],
+  [
+   "Goldfish balloon!",
+   "Balonik ze złotą rybką!"
+  ],
+  [
+   "Temple gate!",
+   "Brama świątyni!"
+  ],
+  [
+   "Wooden sandals!",
+   "Drewniane sandały!"
+  ],
+  [
+   "Toucan!",
+   "Tukan!"
+  ],
+  [
+   "Samba dancer!",
+   "Tancerka samby!"
+  ],
+  [
+   "Coconut!",
+   "Kokos!"
+  ],
+  [
+   "Sloth!",
+   "Leniwiec!"
+  ],
+  [
+   "Tambourine!",
+   "Tamburyn!"
+  ],
+  [
+   "Carnival float!",
+   "Wóz karnawałowy!"
+  ],
+  [
+   "Pineapple!",
+   "Ananas!"
+  ],
+  [
+   "Butterfly!",
+   "Motyl!"
+  ],
+  [
+   "Hammock!",
+   "Hamak!"
+  ],
+  [
+   "Surfboard!",
+   "Deska surfingowa!"
+  ],
+  [
+   "Feather mask!",
+   "Maska z piórami!"
+  ],
+  [
+   "Whistle!",
+   "Gwizdek!"
+  ],
+  [
+   "Capybara!",
+   "Kapibara!"
+  ],
+  [
+   "Polar bear!",
+   "Niedźwiedź polarny!"
+  ],
+  [
+   "Igloo!",
+   "Igloo!"
+  ],
+  [
+   "Husky sled!",
+   "Psi zaprzęg!"
+  ],
+  [
+   "Walrus!",
+   "Mors!"
+  ],
+  [
+   "Snowman!",
+   "Bałwan!"
+  ],
+  [
+   "Ice skates!",
+   "Łyżwy!"
+  ],
+  [
+   "Narwhal!",
+   "Narwal!"
+  ],
+  [
+   "Fishing rod!",
+   "Wędka!"
+  ],
+  [
+   "Woolly hat!",
+   "Wełniana czapka!"
+  ],
+  [
+   "Hot chocolate!",
+   "Gorąca czekolada!"
+  ],
+  [
+   "Seal!",
+   "Foka!"
+  ],
+  [
+   "Reindeer!",
+   "Renifer!"
+  ],
+  [
+   "Snowy owl!",
+   "Sowa śnieżna!"
+  ],
+  [
+   "Skis!",
+   "Narty!"
+  ],
+  [
+   "Lost mitten!",
+   "Zgubiona rękawiczka!"
+  ],
+  [
+   "Octopus!",
+   "Ośmiornica!"
+  ],
+  [
+   "Treasure chest!",
+   "Skrzynia ze skarbami!"
+  ],
+  [
+   "Submarine!",
+   "Łódź podwodna!"
+  ],
+  [
+   "Seahorse!",
+   "Konik morski!"
+  ],
+  [
+   "Crab!",
+   "Krab!"
+  ],
+  [
+   "Mermaid!",
+   "Syrenka!"
+  ],
+  [
+   "Shipwreck!",
+   "Wrak statku!"
+  ],
+  [
+   "Starfish!",
+   "Rozgwiazda!"
+  ],
+  [
+   "Diver!",
+   "Nurek!"
+  ],
+  [
+   "Whale!",
+   "Wieloryb!"
+  ],
+  [
+   "Pearl!",
+   "Perła!"
+  ],
+  [
+   "Anchor!",
+   "Kotwica!"
+  ],
+  [
+   "Turtle!",
+   "Żółw!"
+  ],
+  [
+   "Clownfish!",
+   "Błazenek!"
+  ],
+  [
+   "Message in a bottle!",
+   "List w butelce!"
+  ],
+  [
+   "Guess the egg!",
+   "Zgadnij, co jest w jajku!"
+  ],
+  [
+   "Shine the torch! What is hiding?",
+   "Poświeć latarką! Co się tam chowa?"
+  ],
+  [
+   "Watch the toy!",
+   "Patrz na zabawkę!"
+  ],
+  [
+   "Which egg is it in?",
+   "W którym jest jajku?"
+  ],
+  [
+   "Space!",
+   "Kosmos!"
+  ],
+  [
+   "Tap the rocket to fly on!",
+   "Dotknij rakiety, lecimy dalej!"
+  ],
+  [
+   "A stamp for your space passport!",
+   "Pieczątka do kosmicznego paszportu!"
+  ],
+  [
+   "You have been everywhere in space!",
+   "Zwiedziłaś cały kosmos!"
+  ],
+  [
+   "Join the stars!",
+   "Połącz gwiazdy!"
+  ],
+  [
+   "What a beautiful star picture!",
+   "Jaki piękny obrazek z gwiazd!"
+  ],
+  [
+   "The Sun!",
+   "Słońce!"
+  ],
+  [
+   "Fly to the Sun!",
+   "Lecimy do Słońca!"
+  ],
+  [
+   "The Sun is a star, and it is very, very hot!",
+   "Słońce to gwiazda. Jest bardzo, bardzo gorące!"
+  ],
+  [
+   "Mercury!",
+   "Merkury!"
+  ],
+  [
+   "Fly to Mercury!",
+   "Lecimy na Merkurego!"
+  ],
+  [
+   "Mercury is the smallest planet!",
+   "Merkury to najmniejsza planeta!"
+  ],
+  [
+   "Venus!",
+   "Wenus!"
+  ],
+  [
+   "Fly to Venus!",
+   "Lecimy na Wenus!"
+  ],
+  [
+   "Venus is the hottest planet!",
+   "Wenus to najgorętsza planeta!"
+  ],
+  [
+   "Earth!",
+   "Ziemia!"
+  ],
+  [
+   "Fly to Earth!",
+   "Lecimy na Ziemię!"
+  ],
+  [
+   "Earth is our home!",
+   "Ziemia to nasz dom!"
+  ],
+  [
+   "Mars!",
+   "Mars!"
+  ],
+  [
+   "Fly to Mars!",
+   "Lecimy na Marsa!"
+  ],
+  [
+   "Mars is red, and robots drive on it!",
+   "Mars jest czerwony i jeżdżą po nim roboty!"
+  ],
+  [
+   "Jupiter!",
+   "Jowisz!"
+  ],
+  [
+   "Fly to Jupiter!",
+   "Lecimy na Jowisza!"
+  ],
+  [
+   "Jupiter is the biggest planet!",
+   "Jowisz to największa planeta!"
+  ],
+  [
+   "Saturn!",
+   "Saturn!"
+  ],
+  [
+   "Fly to Saturn!",
+   "Lecimy na Saturna!"
+  ],
+  [
+   "Saturn has beautiful rings!",
+   "Saturn ma piękne pierścienie!"
+  ],
+  [
+   "Uranus!",
+   "Uran!"
+  ],
+  [
+   "Fly to Uranus!",
+   "Lecimy na Urana!"
+  ],
+  [
+   "Uranus spins lying on its side!",
+   "Uran kręci się, leżąc na boku!"
+  ],
+  [
+   "Neptune!",
+   "Neptun!"
+  ],
+  [
+   "Fly to Neptune!",
+   "Lecimy na Neptuna!"
+  ],
+  [
+   "Neptune is very, very windy!",
+   "Na Neptunie bardzo, bardzo wieje!"
+  ],
+  [
+   "Cassiopeia! It looks like a letter W!",
+   "Kasjopeja! Wygląda jak litera W!"
+  ],
+  [
+   "The Swan!",
+   "Łabędź!"
+  ],
+  [
+   "The Big Dipper!",
+   "Wielki Wóz!"
+  ],
+  [
+   "The Lion!",
+   "Lew!"
+  ],
+  [
+   "Letters!",
+   "Literki!"
+  ],
+  [
+   "Choose a letter!",
+   "Wybierz literkę!"
+  ],
+  [
+   "Draw the letter with your finger!",
+   "Narysuj literkę palcem!"
+  ],
+  [
+   "Five new letters!",
+   "Pięć nowych literek!"
+  ],
+  [
+   "You know the whole alphabet!",
+   "Znasz cały alfabet!"
+  ],
+  [
+   "Find the little letter!",
+   "Znajdź małą literkę!"
+  ],
+  [
+   "Build the word!",
+   "Ułóż słowo!"
+  ],
+  [
+   "Build your name!",
+   "Ułóż swoje imię!"
+  ],
+  [
+   "Leokadia!",
+   "Leokadia!"
+  ],
+  [
+   "Koala!",
+   "Koala!"
+  ],
+  [
+   "Teddy!",
+   "Miś!"
+  ],
+  [
+   "Fish!",
+   "Ryba!"
+  ],
+  [
+   "A is for apple!",
+   "Jabłko!"
+  ],
+  [
+   "B is for balloon!",
+   "Balon!"
+  ],
+  [
+   "C is for cat!",
+   "Kot!"
+  ],
+  [
+   "D is for dog!",
+   "Pies!"
+  ],
+  [
+   "E is for elephant!",
+   "Słoń!"
+  ],
+  [
+   "F is for frog!",
+   "Żaba!"
+  ],
+  [
+   "G is for giraffe!",
+   "Żyrafa!"
+  ],
+  [
+   "H is for horse!",
+   "Koń!"
+  ],
+  [
+   "I is for igloo!",
+   "Igloo!"
+  ],
+  [
+   "J is for juice!",
+   "Sok!"
+  ],
+  [
+   "K is for koala!",
+   "Koala!"
+  ],
+  [
+   "L is for lion!",
+   "Lew!"
+  ],
+  [
+   "M is for monkey!",
+   "Małpa!"
+  ],
+  [
+   "N is for nest!",
+   "Gniazdo!"
+  ],
+  [
+   "O is for orange!",
+   "Pomarańcza!"
+  ],
+  [
+   "P is for pig!",
+   "Świnka!"
+  ],
+  [
+   "Q is for queen!",
+   "Królowa!"
+  ],
+  [
+   "R is for rocket!",
+   "Rakieta!"
+  ],
+  [
+   "S is for sun!",
+   "Słońce!"
+  ],
+  [
+   "T is for train!",
+   "Pociąg!"
+  ],
+  [
+   "U is for umbrella!",
+   "Parasol!"
+  ],
+  [
+   "V is for violin!",
+   "Skrzypce!"
+  ],
+  [
+   "W is for whale!",
+   "Wieloryb!"
+  ],
+  [
+   "X is in fox!",
+   "Lis!"
+  ],
+  [
+   "Y is for yo-yo!",
+   "Jojo!"
+  ],
+  [
+   "Z is for zebra!",
+   "Zebra!"
+  ],
+  [
+   "Bus!",
+   "A jak autobus!"
+  ],
+  [
+   "Snake!",
+   "Ą, jak w słowie wąż!"
+  ],
+  [
+   "Balloon!",
+   "B jak balon!"
+  ],
+  [
+   "Onion!",
+   "C jak cebula!"
+  ],
+  [
+   "Moth!",
+   "Ć jak ćma!"
+  ],
+  [
+   "Dolphin!",
+   "D jak delfin!"
+  ],
+  [
+   "Elf!",
+   "E jak elf!"
+  ],
+  [
+   "Goose!",
+   "Ę, jak w słowie gęś!"
+  ],
+  [
+   "Flamingo!",
+   "F jak flaming!"
+  ],
+  [
+   "Pear!",
+   "G jak gruszka!"
+  ],
+  [
+   "Helicopter!",
+   "H jak helikopter!"
+  ],
+  [
+   "Igloo!",
+   "I jak igloo!"
+  ],
+  [
+   "Apple!",
+   "J jak jabłko!"
+  ],
+  [
+   "Cat!",
+   "K jak kot!"
+  ],
+  [
+   "Lion!",
+   "L jak lew!"
+  ],
+  [
+   "Boat!",
+   "Ł jak łódka!"
+  ],
+  [
+   "Monkey!",
+   "M jak małpa!"
+  ],
+  [
+   "Scissors!",
+   "N jak nożyczki!"
+  ],
+  [
+   "Horse!",
+   "Ń, jak w słowie koń!"
+  ],
+  [
+   "Sheep!",
+   "O jak owca!"
+  ],
+  [
+   "Turtle!",
+   "Ó, jak w słowie żółw!"
+  ],
+  [
+   "Penguin!",
+   "P jak pingwin!"
+  ],
+  [
+   "Fish!",
+   "R jak ryba!"
+  ],
+  [
+   "Owl!",
+   "S jak sowa!"
+  ],
+  [
+   "Pig!",
+   "Ś jak świnka!"
+  ],
+  [
+   "Tiger!",
+   "T jak tygrys!"
+  ],
+  [
+   "Beehive!",
+   "U jak ul!"
+  ],
+  [
+   "Whale!",
+   "W jak wieloryb!"
+  ],
+  [
+   "Butterfly!",
+   "Y, jak w słowie motyl!"
+  ],
+  [
+   "Zebra!",
+   "Z jak zebra!"
+  ],
+  [
+   "Foal!",
+   "Ź jak źrebak!"
+  ],
+  [
+   "Frog!",
+   "Ż jak żaba!"
+  ],
+  [
+   "Puzzles!",
+   "Układanki!"
+  ],
+  [
+   "Choose a puzzle!",
+   "Wybierz układankę!"
+  ],
+  [
+   "Put the picture together!",
+   "Ułóż obrazek!"
+  ],
+  [
+   "What a beautiful picture!",
+   "Jaki piękny obrazek!"
+  ],
+  [
+   "Whose shadow is it?",
+   "Czyj to cień?"
+  ],
+  [
+   "What comes next?",
+   "Co będzie dalej?"
+  ],
+  [
+   "Music!",
+   "Muzyka!"
+  ],
+  [
+   "What shall we play?",
+   "Na czym zagramy?"
+  ],
+  [
+   "Tap the animals! Start the band!",
+   "Dotknij zwierzątek! Niech gra orkiestra!"
+  ],
+  [
+   "The whole band is playing!",
+   "Gra cała orkiestra!"
+  ],
+  [
+   "Tap the shining bars!",
+   "Stukaj w świecące klawisze!"
+  ],
+  [
+   "What a beautiful song!",
+   "Jaka piękna piosenka!"
+  ],
+  [
+   "Listen! Which one is playing?",
+   "Posłuchaj! Co teraz gra?"
+  ],
+  [
+   "Drum!",
+   "Bębenek!"
+  ],
+  [
+   "Bell!",
+   "Dzwonek!"
+  ],
+  [
+   "Trumpet!",
+   "Trąbka!"
+  ],
+  [
+   "Guitar!",
+   "Gitara!"
+  ],
+  [
+   "Xylophone!",
+   "Cymbałki!"
+  ],
+  [
+   "Maracas!",
+   "Marakasy!"
+  ],
+  [
+   "Triangle!",
+   "Trójkąt!"
+  ],
+  [
+   "Bear plays the drum!",
+   "Miś gra na bębenku!"
+  ],
+  [
+   "Fox plays the guitar!",
+   "Lisek gra na gitarze!"
+  ],
+  [
+   "Stork plays the trumpet!",
+   "Bocian gra na trąbce!"
+  ],
+  [
+   "Hedgehog shakes the maracas!",
+   "Jeżyk gra na marakasach!"
+  ],
+  [
+   "Twinkle, Twinkle, Little Star",
+   "Gwiazdko, gwiazdko, świeć"
+  ],
+  [
+   "The Kitten on the Fence",
+   "Wlazł kotek na płotek"
+  ],
+  [
+   "Frère Jacques",
+   "Panie Janie"
+  ],
+  [
+   "Mary Had a Little Lamb",
+   "Mała owieczka"
+  ],
+  [
+   "Stories!",
+   "Bajki!"
+  ],
+  [
+   "Choose a story!",
+   "Wybierz bajkę!"
+  ],
+  [
+   "The end!",
+   "Koniec!"
+  ],
+  [
+   "The Sleepy Bear",
+   "Śpiący miś"
+  ],
+  [
+   "Bear is very, very sleepy. Good night, Bear!",
+   "Miś jest bardzo, bardzo śpiący. Dobranoc, misiu!"
+  ],
+  [
+   "But what is this? Bear is walking in his sleep!",
+   "Ale co to? Miś chodzi przez sen!"
+  ],
+  [
+   "He walks past the cow. Shh, says the cow.",
+   "Mija krowę. Ciii, mówi krowa."
+  ],
+  [
+   "Oh no, the water! Quack, quack, says the duck!",
+   "Ojej, woda! Kwa, kwa, woła kaczka!"
+  ],
+  [
+   "Splash! Bear wakes up. How did I get here?",
+   "Plusk! Miś się budzi. Skąd ja się tu wziąłem?"
+  ],
+  [
+   "The duck takes Bear home to bed. Sweet dreams!",
+   "Kaczka odprowadza misia do łóżka. Kolorowych snów!"
+  ],
+  [
+   "The Hungry Fox",
+   "Głodny lisek"
+  ],
+  [
+   "Fox is hungry. His tummy says: rumble!",
+   "Lisek jest głodny. Burczy mu w brzuchu!"
+  ],
+  [
+   "Mmm! What smells so good? Dumplings!",
+   "Mmm! Co tak pachnie? Pierogi!"
+  ],
+  [
+   "Granny Bear sees him. Hello, little Fox!",
+   "Babcia miś go widzi. Dzień dobry, lisku!"
+  ],
+  [
+   "May I have some, please? asks Fox.",
+   "Czy mogę prosić? pyta lisek."
+  ],
+  [
+   "Of course! Enjoy your meal! says Granny.",
+   "Oczywiście! Smacznego! mówi babcia."
+  ],
+  [
+   "Now Fox is full and happy. Thank you, Granny!",
+   "Lisek jest najedzony i szczęśliwy. Dziękuję, babciu!"
+  ],
+  [
+   "A Trip to the Moon",
+   "Wycieczka na Księżyc"
+  ],
+  [
+   "Dog has a rocket. Three, two, one, up we go!",
+   "Piesek ma rakietę. Trzy, dwa, jeden, start!"
+  ],
+  [
+   "Hello, little star! How brightly you shine!",
+   "Witaj, gwiazdko! Jak pięknie świecisz!"
+  ],
+  [
+   "Someone is hiding on the moon. Who is it?",
+   "Ktoś chowa się na Księżycu. Kto to?"
+  ],
+  [
+   "It is a little alien. Shall we play together?",
+   "To mały kosmita. Pobawimy się razem?"
+  ],
+  [
+   "They share a marshmallow. Yummy!",
+   "Dzielą się pianką. Pycha!"
+  ],
+  [
+   "Time to go home. Goodbye, my friend!",
+   "Czas wracać do domu. Do widzenia, przyjacielu!"
+  ],
+  [
+   "Where Is Chick?",
+   "Gdzie jest kurczaczek?"
+  ],
+  [
+   "Mummy Hen is looking for her chick. Where is he?",
+   "Mama kura szuka kurczaczka. Gdzie on jest?"
+  ],
+  [
+   "Horse, is he with you? No, he is not here!",
+   "Koniku, jest u ciebie? Nie, tu go nie ma!"
+  ],
+  [
+   "Pig, is he with you? No, he is not here!",
+   "Świnko, jest u ciebie? Nie, tu go nie ma!"
+  ],
+  [
+   "What is moving in the basket?",
+   "Co się rusza w koszyku?"
+  ],
+  [
+   "Peep, peep! Here I am! says the chick.",
+   "Pi, pi! Tu jestem! woła kurczaczek."
+  ],
+  [
+   "Mummy hugs her chick. They are together again!",
+   "Mama tuli kurczaczka. Znów są razem!"
+  ],
+  [
+   "Quiet corner",
+   "Cichy kącik"
+  ],
+  [
+   "Let’s have a quiet moment.",
+   "Odpocznijmy chwilę."
+  ],
+  [
+   "Breathe with the cloud.",
+   "Oddychaj razem z chmurką."
+  ],
+  [
+   "Breathe in…",
+   "Wdech…"
+  ],
+  [
+   "And out…",
+   "I wydech…"
+  ],
+  [
+   "Shake the jar and watch it settle.",
+   "Potrząśnij słoikiem i popatrz."
+  ],
+  [
+   "Touch the fireflies.",
+   "Dotknij świetlików."
+  ],
+  [
+   "Let’s talk!",
+   "Porozmawiajmy!"
+  ],
+  [
+   "What shall we say?",
+   "Co powiemy?"
+  ],
+  [
+   "Touch a picture and say it too!",
+   "Dotknij obrazka i powtórz!"
+  ],
+  [
+   "Listen, and find the picture!",
+   "Posłuchaj i znajdź obrazek!"
+  ],
+  [
+   "Put the animals wherever you like!",
+   "Posadź zwierzątka, gdzie chcesz!"
+  ],
+  [
+   "Listen, and do it!",
+   "Posłuchaj i zrób to!"
+  ],
+  [
+   "Good morning!",
+   "Dzień dobry!"
+  ],
+  [
+   "Hi there!",
+   "Cześć!"
+  ],
+  [
+   "Thank you!",
+   "Dziękuję!"
+  ],
+  [
+   "I’m sorry!",
+   "Przepraszam!"
+  ],
+  [
+   "I love you!",
+   "Kocham cię!"
+  ],
+  [
+   "Some water, please!",
+   "Poproszę wodę!"
+  ],
+  [
+   "I’m hungry!",
+   "Chce mi się jeść!"
+  ],
+  [
+   "I’m cold!",
+   "Zimno mi!"
+  ],
+  [
+   "Help me, please!",
+   "Pomóż mi, proszę!"
+  ],
+  [
+   "I need the potty!",
+   "Chcę na nocnik!"
+  ],
+  [
+   "Enjoy your meal!",
+   "Smacznego!"
+  ],
+  [
+   "Happy birthday!",
+   "Wszystkiego najlepszego!"
+  ],
+  [
+   "Let’s play together!",
+   "Pobawmy się razem!"
+  ],
+  [
+   "Good night!",
+   "Dobranoc!"
+  ],
+  [
+   "The cat is in the basket!",
+   "Kotek jest w koszyku!"
+  ],
+  [
+   "The cat is under the umbrella!",
+   "Kotek jest pod parasolem!"
+  ],
+  [
+   "The cat is on the drum!",
+   "Kotek jest na bębenku!"
+  ],
+  [
+   "The cat is on the tractor!",
+   "Kotek jest na traktorze!"
+  ],
+  [
+   "The dog is in the basket!",
+   "Piesek jest w koszyku!"
+  ],
+  [
+   "The dog is under the umbrella!",
+   "Piesek jest pod parasolem!"
+  ],
+  [
+   "The dog is on the drum!",
+   "Piesek jest na bębenku!"
+  ],
+  [
+   "The dog is on the tractor!",
+   "Piesek jest na traktorze!"
+  ],
+  [
+   "The frog is in the basket!",
+   "Żabka jest w koszyku!"
+  ],
+  [
+   "The frog is under the umbrella!",
+   "Żabka jest pod parasolem!"
+  ],
+  [
+   "The frog is on the drum!",
+   "Żabka jest na bębenku!"
+  ],
+  [
+   "The frog is on the tractor!",
+   "Żabka jest na traktorze!"
+  ],
+  [
+   "The pig is in the basket!",
+   "Świnka jest w koszyku!"
+  ],
+  [
+   "The pig is under the umbrella!",
+   "Świnka jest pod parasolem!"
+  ],
+  [
+   "The pig is on the drum!",
+   "Świnka jest na bębenku!"
+  ],
+  [
+   "The pig is on the tractor!",
+   "Świnka jest na traktorze!"
+  ],
+  [
+   "Encykleokadia!",
+   "Encykleokadia!"
+  ],
+  [
+   "What shall we explore?",
+   "Co odkrywamy?"
+  ],
+  [
+   "Choose a letter!",
+   "Wybierz literę!"
+  ],
+  [
+   "My passport!",
+   "Mój paszport!"
+  ],
+  [
+   "My favourites!",
+   "Moje ulubione!"
+  ],
+  [
+   "Tap a heart to keep a picture here!",
+   "Dotknij serca, a obrazek tu zostanie!"
+  ],
+  [
+   "A gold stamp! You have seen it all!",
+   "Złota pieczątka! Wszystko obejrzane!"
+  ],
+  [
+   "Where is it? Find the picture!",
+   "Gdzie to jest? Znajdź obrazek!"
+  ],
+  [
+   "You know so much!",
+   "Ale dużo wiesz!"
+  ],
+  [
+   "This is how they say hello and thank you!",
+   "Tak się tu mówi cześć i dziękuję!"
+  ],
+  [
+   "Places",
+   "Miejsca"
+  ],
+  [
+   "Animals",
+   "Zwierzęta"
+  ],
+  [
+   "Food",
+   "Jedzenie"
+  ],
+  [
+   "Music",
+   "Muzyka"
+  ],
+  [
+   "Festivals",
+   "Święta i stroje"
+  ],
+  [
+   "Children",
+   "Dzieci"
+  ],
+  [
+   "Watch",
+   "Filmy"
+  ],
+  [
+   "England!",
+   "Anglia!"
+  ],
+  [
+   "Ireland!",
+   "Irlandia!"
+  ],
+  [
+   "Germany!",
+   "Niemcy!"
+  ],
+  [
+   "Italy!",
+   "Włochy!"
+  ],
+  [
+   "Kenya!",
+   "Kenia!"
+  ],
+  [
+   "India!",
+   "Indie!"
+  ],
+  [
+   "Australia!",
+   "Australia!"
+  ],
+  [
+   "Mexico!",
+   "Meksyk!"
+  ],
+  [
+   "Oceans!",
+   "Oceany!"
+  ],
+  [
+   "Dinosaurs!",
+   "Dinozaury!"
+  ],
+  [
+   "Bugs!",
+   "Robaczki!"
+  ],
+  [
+   "The Amazon!",
+   "Amazonia!"
+  ],
+  [
+   "Weather!",
+   "Pogoda!"
+  ],
+  [
+   "My body!",
+   "Moje ciało!"
+  ],
+  [
+   "Wawel Castle!",
+   "Zamek na Wawelu!"
+  ],
+  [
+   "Polish kings and queens lived in this castle.",
+   "W tym zamku mieszkali polscy królowie i królowe."
+  ],
+  [
+   "A story says that a dragon lived in a cave under the hill.",
+   "Legenda mówi, że w jaskini pod wzgórzem mieszkał smok."
+  ],
+  [
+   "Morskie Oko lake!",
+   "Morskie Oko!"
+  ],
+  [
+   "This big green lake lies high in the Tatra Mountains.",
+   "To duże zielone jezioro leży wysoko w Tatrach."
+  ],
+  [
+   "Its name means the eye of the sea.",
+   "Dawniej wierzono, że jezioro łączy się z morzem."
+  ],
+  [
+   "Warsaw Old Town!",
+   "Stare Miasto w Warszawie!"
+  ],
+  [
+   "Warsaw is the capital city of Poland.",
+   "Warszawa to stolica Polski."
+  ],
+  [
+   "The Old Town was destroyed in a war, and people built it again.",
+   "Stare Miasto zniszczyła wojna, a ludzie odbudowali je na nowo."
+  ],
+  [
+   "Gdańsk!",
+   "Gdańsk!"
+  ],
+  [
+   "Gdańsk is a city by the Baltic Sea.",
+   "Gdańsk to miasto nad Bałtykiem."
+  ],
+  [
+   "Ships have sailed here for a thousand years.",
+   "Statki przypływają tu od tysiąca lat."
+  ],
+  [
+   "European bison!",
+   "Żubr!"
+  ],
+  [
+   "The bison is the heaviest wild land animal in Europe.",
+   "Żubr to najcięższe dzikie zwierzę lądowe w Europie."
+  ],
+  [
+   "Many bison live in the Białowieża Forest.",
+   "Wiele żubrów mieszka w Puszczy Białowieskiej."
+  ],
+  [
+   "White stork!",
+   "Bocian biały!"
+  ],
+  [
+   "Storks build big nests on roofs and poles.",
+   "Bociany budują duże gniazda na dachach i słupach."
+  ],
+  [
+   "In autumn they fly all the way to Africa.",
+   "Jesienią odlatują aż do Afryki."
+  ],
+  [
+   "Red squirrel!",
+   "Wiewiórka!"
+  ],
+  [
+   "The red squirrel hides nuts for the winter.",
+   "Wiewiórka chowa orzechy na zimę."
+  ],
+  [
+   "Its bushy tail helps it to balance.",
+   "Puszysty ogon pomaga jej utrzymać równowagę."
+  ],
+  [
+   "Wolf!",
+   "Wilk!"
+  ],
+  [
+   "Wolves live together in a family called a pack.",
+   "Wilki żyją razem w rodzinie, która nazywa się wataha."
+  ],
+  [
+   "They howl to call one another.",
+   "Wyją, żeby się nawoływać."
+  ],
+  [
+   "Pierogi are little filled dumplings.",
+   "Pierogi to małe kluski z nadzieniem."
+  ],
+  [
+   "They can hide potato and cheese, cabbage, meat or fruit.",
+   "W środku mogą być ziemniaki z serem, kapusta, mięso albo owoce."
+  ],
+  [
+   "Barszcz!",
+   "Barszcz czerwony!"
+  ],
+  [
+   "This red soup is made from beetroot.",
+   "Ta czerwona zupa jest z buraków."
+  ],
+  [
+   "Many families eat it on Christmas Eve.",
+   "Wiele rodzin je ją w Wigilię."
+  ],
+  [
+   "Obwarzanek!",
+   "Obwarzanek krakowski!"
+  ],
+  [
+   "This twisted bread ring comes from Kraków.",
+   "Ten pleciony precel pochodzi z Krakowa."
+  ],
+  [
+   "It is boiled first, and then it is baked.",
+   "Najpierw się go obgotowuje, a potem piecze."
+  ],
+  [
+   "Pączki!",
+   "Pączki!"
+  ],
+  [
+   "Pączki are round doughnuts filled with jam.",
+   "Pączki są okrągłe i mają w środku dżem."
+  ],
+  [
+   "On Fat Thursday people in Poland eat millions of them.",
+   "W tłusty czwartek zjadamy ich miliony."
+  ],
+  [
+   "You squeeze an accordion and press its keys.",
+   "Akordeon się ściska i naciska klawisze."
+  ],
+  [
+   "The air you push makes little metal strips sing.",
+   "Powietrze porusza w środku małe metalowe blaszki."
+  ],
+  [
+   "Violin!",
+   "Skrzypce!"
+  ],
+  [
+   "A violin has four strings and a bow.",
+   "Skrzypce mają cztery struny i smyczek."
+  ],
+  [
+   "Folk bands in the Polish mountains love to play the violin.",
+   "Górale bardzo lubią grać na skrzypcach."
+  ],
+  [
+   "Biłgoraj suka!",
+   "Suka biłgorajska!"
+  ],
+  [
+   "This is a very old Polish instrument with a bow.",
+   "To bardzo stary polski instrument ze smyczkiem."
+  ],
+  [
+   "The player touches the strings with fingernails.",
+   "Muzyk dotyka strun paznokciami."
+  ],
+  [
+   "Kraków costume!",
+   "Strój krakowski!"
+  ],
+  [
+   "This is a folk costume from around Kraków.",
+   "To strój ludowy z okolic Krakowa."
+  ],
+  [
+   "The krakowiak dance has steps like a galloping horse.",
+   "W krakowiaku tańczy się tak, jakby galopował konik."
+  ],
+  [
+   "Lajkonik!",
+   "Lajkonik!"
+  ],
+  [
+   "Every June the Lajkonik dances through Kraków on his little horse.",
+   "Co roku w czerwcu Lajkonik tańczy na swoim koniku po Krakowie."
+  ],
+  [
+   "If he taps you with his golden stick, you will have good luck.",
+   "Kogo dotknie złotą buławą, temu przyniesie szczęście."
+  ],
+  [
+   "Pisanki!",
+   "Pisanki!"
+  ],
+  [
+   "At Easter people decorate eggs with beautiful patterns.",
+   "Na Wielkanoc ozdabiamy jajka pięknymi wzorami."
+  ],
+  [
+   "Some patterns are drawn with hot wax.",
+   "Niektóre wzory rysuje się gorącym woskiem."
+  ],
+  [
+   "At the playground!",
+   "Na placu zabaw!"
+  ],
+  [
+   "Children in Poland love the playground.",
+   "Dzieci w Polsce uwielbiają plac zabaw."
+  ],
+  [
+   "What do you like best: the swings or the slide?",
+   "Co lubisz najbardziej: huśtawki czy zjeżdżalnię?"
+  ],
+  [
+   "Big Ben!",
+   "Big Ben!"
+  ],
+  [
+   "Big Ben is the great bell inside this clock tower in London.",
+   "Big Ben to wielki dzwon w tej wieży zegarowej w Londynie."
+  ],
+  [
+   "The bell weighs more than two elephants.",
+   "Dzwon waży więcej niż dwa słonie."
+  ],
+  [
+   "Stonehenge!",
+   "Stonehenge!"
+  ],
+  [
+   "People put up these huge stones thousands of years ago.",
+   "Ludzie ustawili te ogromne kamienie tysiące lat temu."
+  ],
+  [
+   "On the longest day of the year, the sun rises in line with the stones.",
+   "W najdłuższy dzień roku słońce wschodzi dokładnie na wprost kamieni."
+  ],
+  [
+   "Tower Bridge!",
+   "Tower Bridge!"
+  ],
+  [
+   "This bridge can open in the middle.",
+   "Ten most otwiera się pośrodku."
+  ],
+  [
+   "It lifts its road so that tall ships can sail through.",
+   "Podnosi jezdnię, żeby mogły przepłynąć wysokie statki."
+  ],
+  [
+   "The Lake District!",
+   "Kraina Jezior!"
+  ],
+  [
+   "The Lake District is full of lakes and mountains.",
+   "Kraina Jezior jest pełna jezior i gór."
+  ],
+  [
+   "The highest mountain in England is here.",
+   "Jest tu najwyższa góra Anglii."
+  ],
+  [
+   "Hedgehog!",
+   "Jeż!"
+  ],
+  [
+   "A hedgehog has thousands of prickly spines.",
+   "Jeż ma tysiące kolców."
+  ],
+  [
+   "When it is scared, it rolls into a ball.",
+   "Kiedy się boi, zwija się w kulkę."
+  ],
+  [
+   "Robin!",
+   "Rudzik!"
+  ],
+  [
+   "The robin has a bright orange chest.",
+   "Rudzik ma jasnopomarańczową pierś."
+  ],
+  [
+   "Robins sing even in winter.",
+   "Rudziki śpiewają nawet zimą."
+  ],
+  [
+   "Badger!",
+   "Borsuk!"
+  ],
+  [
+   "Badgers dig long tunnels under the ground.",
+   "Borsuki kopią długie tunele pod ziemią."
+  ],
+  [
+   "They sleep in the day and come out at night.",
+   "W dzień śpią, a w nocy wychodzą."
+  ],
+  [
+   "Red fox!",
+   "Lis!"
+  ],
+  [
+   "Foxes live in the country and in cities too.",
+   "Lisy żyją na wsi, ale też w miastach."
+  ],
+  [
+   "A fox can hear a mouse under the snow.",
+   "Lis słyszy myszkę nawet pod śniegiem."
+  ],
+  [
+   "Crispy fried fish with thick chips.",
+   "Chrupiąca smażona ryba z grubymi frytkami."
+  ],
+  [
+   "People love to eat it by the sea.",
+   "Najlepiej smakuje nad morzem."
+  ],
+  [
+   "Sunday roast!",
+   "Niedzielna pieczeń!"
+  ],
+  [
+   "On Sundays many families eat a roast dinner.",
+   "W niedzielę wiele rodzin je pieczeń."
+  ],
+  [
+   "It comes with potatoes, vegetables and gravy.",
+   "Podaje się ją z ziemniakami, warzywami i sosem."
+  ],
+  [
+   "Scones!",
+   "Bułeczki scones!"
+  ],
+  [
+   "Scones are eaten with cream and jam.",
+   "Bułeczki scones je się ze śmietaną i dżemem."
+  ],
+  [
+   "People still argue: jam first, or cream first?",
+   "Ludzie wciąż się spierają: najpierw dżem czy śmietana?"
+  ],
+  [
+   "Beans on toast!",
+   "Tost z fasolką!"
+  ],
+  [
+   "Warm beans on crunchy toast.",
+   "Ciepła fasolka na chrupiącym toście."
+  ],
+  [
+   "It is quick and easy to make.",
+   "Robi się go szybko i łatwo."
+  ],
+  [
+   "Church bells!",
+   "Dzwony kościelne!"
+  ],
+  [
+   "Each person pulls a rope to ring one bell.",
+   "Każdy ciągnie za linę i dzwoni jednym dzwonem."
+  ],
+  [
+   "They ring one after another, in a pattern.",
+   "Dzwony biją jeden po drugim, według wzoru."
+  ],
+  [
+   "Brass band!",
+   "Orkiestra dęta!"
+  ],
+  [
+   "A brass band is full of big shiny instruments.",
+   "Orkiestra dęta ma pełno wielkich, błyszczących instrumentów."
+  ],
+  [
+   "Many bands were started by people who worked together.",
+   "Wiele orkiestr założyli ludzie, którzy razem pracowali."
+  ],
+  [
+   "Recorder!",
+   "Flet prosty!"
+  ],
+  [
+   "You blow into a recorder and cover its holes.",
+   "We flet prosty się dmucha i zakrywa dziurki."
+  ],
+  [
+   "Many children learn to play it at school.",
+   "Wiele dzieci uczy się na nim grać w szkole."
+  ],
+  [
+   "The King’s Guard!",
+   "Gwardia królewska!"
+  ],
+  [
+   "These soldiers guard the King’s palace.",
+   "Ci żołnierze pilnują pałacu króla."
+  ],
+  [
+   "Their tall black hats are called bearskins.",
+   "Noszą wysokie, czarne, futrzane czapy."
+  ],
+  [
+   "Morris dancing!",
+   "Taniec morris!"
+  ],
+  [
+   "Morris dancers wear little bells on their legs.",
+   "Tancerze mają na nogach małe dzwoneczki."
+  ],
+  [
+   "They wave hankies or tap sticks together.",
+   "Machają chustkami albo stukają kijkami."
+  ],
+  [
+   "Bonfire Night!",
+   "Noc ognisk!"
+  ],
+  [
+   "On the fifth of November the sky is full of fireworks.",
+   "Piątego listopada niebo jest pełne fajerwerków."
+  ],
+  [
+   "People stand around a big bonfire to keep warm.",
+   "Ludzie grzeją się przy wielkim ognisku."
+  ],
+  [
+   "Cricket!",
+   "Krykiet!"
+  ],
+  [
+   "In cricket you hit a ball with a flat bat.",
+   "W krykiecie odbija się piłkę płaskim kijem."
+  ],
+  [
+   "One match can last five whole days.",
+   "Jeden mecz może trwać aż pięć dni."
+  ],
+  [
+   "Cliffs of Moher!",
+   "Klify Moheru!"
+  ],
+  [
+   "These cliffs stand high above the ocean.",
+   "Te klify wznoszą się wysoko nad oceanem."
+  ],
+  [
+   "Thousands of sea birds nest here.",
+   "Gniazdują tu tysiące morskich ptaków."
+  ],
+  [
+   "Rock of Cashel!",
+   "Skała Cashel!"
+  ],
+  [
+   "Irish kings lived on this rocky hill.",
+   "Na tym skalistym wzgórzu mieszkali irlandzcy królowie."
+  ],
+  [
+   "It is many hundreds of years old.",
+   "Ma wiele setek lat."
+  ],
+  [
+   "Dublin!",
+   "Dublin!"
+  ],
+  [
+   "Dublin is the capital city of Ireland.",
+   "Dublin to stolica Irlandii."
+  ],
+  [
+   "Long ago people paid half a penny to cross this bridge.",
+   "Dawno temu za przejście tym mostem płaciło się pół pensa."
+  ],
+  [
+   "Skellig Michael!",
+   "Skellig Michael!"
+  ],
+  [
+   "Skellig Michael is a pointed island in the ocean.",
+   "Skellig Michael to spiczasta wyspa na oceanie."
+  ],
+  [
+   "Monks once lived here in little stone huts.",
+   "Kiedyś mieszkali tu mnisi w małych kamiennych chatkach."
+  ],
+  [
+   "Puffin!",
+   "Maskonur!"
+  ],
+  [
+   "A puffin can carry many little fish in its beak.",
+   "Maskonur mieści w dziobie dużo małych rybek."
+  ],
+  [
+   "It nests in a burrow under the ground.",
+   "Gniazdo ma w norce pod ziemią."
+  ],
+  [
+   "Red deer!",
+   "Jeleń!"
+  ],
+  [
+   "The red deer is the biggest land animal in Ireland.",
+   "Jeleń to największe zwierzę lądowe w Irlandii."
+  ],
+  [
+   "The male grows new antlers every year.",
+   "Samcowi co roku wyrastają nowe poroża."
+  ],
+  [
+   "Grey seal!",
+   "Foka szara!"
+  ],
+  [
+   "Grey seals rest on rocks and beaches.",
+   "Foki szare odpoczywają na skałach i plażach."
+  ],
+  [
+   "A baby seal has soft white fur.",
+   "Mała foczka ma miękkie białe futerko."
+  ],
+  [
+   "Connemara pony!",
+   "Kucyk Connemara!"
+  ],
+  [
+   "This strong and gentle pony comes from the west of Ireland.",
+   "Ten silny i łagodny kucyk pochodzi z zachodniej Irlandii."
+  ],
+  [
+   "It is very good at jumping.",
+   "Świetnie skacze."
+  ],
+  [
+   "Irish stew!",
+   "Gulasz irlandzki!"
+  ],
+  [
+   "Irish stew has lamb, potatoes and onions.",
+   "W tym gulaszu jest jagnięcina, ziemniaki i cebula."
+  ],
+  [
+   "It cooks slowly in one big pot.",
+   "Gotuje się powoli w jednym dużym garnku."
+  ],
+  [
+   "Soda bread!",
+   "Chleb na sodzie!"
+  ],
+  [
+   "This bread is made without yeast.",
+   "Ten chleb piecze się bez drożdży."
+  ],
+  [
+   "People cut a cross on top before baking.",
+   "Przed pieczeniem nacina się na nim krzyżyk."
+  ],
+  [
+   "Colcannon!",
+   "Colcannon!"
+  ],
+  [
+   "Colcannon is mashed potato with cabbage.",
+   "Colcannon to purée z ziemniaków z kapustą."
+  ],
+  [
+   "Families eat it at Halloween.",
+   "Rodziny jedzą je w Halloween."
+  ],
+  [
+   "Seafood chowder!",
+   "Zupa z owoców morza!"
+  ],
+  [
+   "This creamy soup is full of fish and shellfish.",
+   "Ta kremowa zupa jest pełna ryb i owoców morza."
+  ],
+  [
+   "It warms you up on a windy day.",
+   "Rozgrzewa w wietrzny dzień."
+  ],
+  [
+   "The harp is a symbol of Ireland.",
+   "Harfa to symbol Irlandii."
+  ],
+  [
+   "You can find it on Irish coins.",
+   "Jest nawet na irlandzkich monetach."
+  ],
+  [
+   "Tin whistle!",
+   "Flażolet!"
+  ],
+  [
+   "This small metal whistle has six holes.",
+   "Ten mały metalowy flecik ma sześć dziurek."
+  ],
+  [
+   "It plays fast and happy tunes.",
+   "Gra szybkie i wesołe melodie."
+  ],
+  [
+   "Bodhrán!",
+   "Bodhrán!"
+  ],
+  [
+   "This Irish drum is played with a little stick.",
+   "Na tym irlandzkim bębnie gra się małą pałeczką."
+  ],
+  [
+   "The other hand presses the skin from behind.",
+   "Druga ręka naciska membranę od tyłu."
+  ],
+  [
+   "Saint Patrick’s Day!",
+   "Dzień Świętego Patryka!"
+  ],
+  [
+   "On the seventeenth of March people wear green.",
+   "Siedemnastego marca ludzie ubierają się na zielono."
+  ],
+  [
+   "There are big parades with music.",
+   "Są wielkie parady z muzyką."
+  ],
+  [
+   "Irish dancing!",
+   "Taniec irlandzki!"
+  ],
+  [
+   "Irish dancers move their feet very fast.",
+   "Irlandzcy tancerze bardzo szybko poruszają nogami."
+  ],
+  [
+   "They often keep their arms still.",
+   "Ręce często trzymają nieruchomo."
+  ],
+  [
+   "Aran jumper!",
+   "Sweter z wysp Aran!"
+  ],
+  [
+   "These warm jumpers come from islands in the ocean.",
+   "Te ciepłe swetry pochodzą z wysp na oceanie."
+  ],
+  [
+   "Their patterns look like ropes and honeycomb.",
+   "Ich wzory wyglądają jak liny i plastry miodu."
+  ],
+  [
+   "Hurling!",
+   "Hurling!"
+  ],
+  [
+   "Hurling is a very fast game with sticks and a ball.",
+   "Hurling to bardzo szybka gra z kijami i piłką."
+  ],
+  [
+   "People in Ireland have played it for more than a thousand years.",
+   "Irlandczycy grają w nią od ponad tysiąca lat."
+  ],
+  [
+   "Neuschwanstein Castle!",
+   "Zamek Neuschwanstein!"
+  ],
+  [
+   "This castle looks like one from a fairy tale.",
+   "Ten zamek wygląda jak z bajki."
+  ],
+  [
+   "A king had it built high on a hill.",
+   "Kazał go zbudować król, wysoko na wzgórzu."
+  ],
+  [
+   "Brandenburg Gate!",
+   "Brama Brandenburska!"
+  ],
+  [
+   "This big gate stands in Berlin, the capital city.",
+   "Ta wielka brama stoi w Berlinie, stolicy Niemiec."
+  ],
+  [
+   "On top there is a chariot with four horses.",
+   "Na górze jest rydwan z czterema końmi."
+  ],
+  [
+   "The Black Forest!",
+   "Schwarzwald!"
+  ],
+  [
+   "The Black Forest is full of tall dark trees.",
+   "Schwarzwald to las pełen wysokich, ciemnych drzew."
+  ],
+  [
+   "It is famous for its cuckoo clocks.",
+   "Słynie z zegarów z kukułką."
+  ],
+  [
+   "Hamburg warehouses!",
+   "Magazyny w Hamburgu!"
+  ],
+  [
+   "These old brick warehouses stand in the water.",
+   "Te stare ceglane magazyny stoją w wodzie."
+  ],
+  [
+   "They were built to store coffee, tea and spices.",
+   "Trzymano w nich kawę, herbatę i przyprawy."
+  ],
+  [
+   "Wild boar!",
+   "Dzik!"
+  ],
+  [
+   "Wild boars dig in the ground with their snouts.",
+   "Dziki ryją w ziemi ryjem."
+  ],
+  [
+   "Their babies have stripes.",
+   "Małe dziki mają paski."
+  ],
+  [
+   "Dachshund!",
+   "Jamnik!"
+  ],
+  [
+   "This long dog with short legs comes from Germany.",
+   "Ten długi pies na krótkich łapkach pochodzi z Niemiec."
+  ],
+  [
+   "It was bred to go down badger holes.",
+   "Wyhodowano go, żeby wchodził do nor borsuków."
+  ],
+  [
+   "Woodpecker!",
+   "Dzięcioł!"
+  ],
+  [
+   "The woodpecker drums on trees with its beak.",
+   "Dzięcioł stuka dziobem w drzewa."
+  ],
+  [
+   "It drums to say: this is my tree!",
+   "Stuka, żeby powiedzieć: to moje drzewo!"
+  ],
+  [
+   "Marmot!",
+   "Świstak!"
+  ],
+  [
+   "Marmots live high up in the Alps.",
+   "Świstaki mieszkają wysoko w Alpach."
+  ],
+  [
+   "They whistle to warn their family.",
+   "Gwiżdżą, żeby ostrzec rodzinę."
+  ],
+  [
+   "Pretzel!",
+   "Precel!"
+  ],
+  [
+   "A pretzel is bread tied in a knot.",
+   "Precel to chlebek zawiązany w supełek."
+  ],
+  [
+   "It often has big grains of salt on top.",
+   "Często jest posypany grubą solą."
+  ],
+  [
+   "Bratwurst!",
+   "Kiełbaska bratwurst!"
+  ],
+  [
+   "Germany has many kinds of sausage.",
+   "W Niemczech jest wiele rodzajów kiełbasek."
+  ],
+  [
+   "People eat them in a roll with mustard.",
+   "Je się je w bułce z musztardą."
+  ],
+  [
+   "Black Forest cake!",
+   "Tort szwarcwaldzki!"
+  ],
+  [
+   "Chocolate cake with cherries and cream.",
+   "Czekoladowy tort z wiśniami i bitą śmietaną."
+  ],
+  [
+   "It is covered in chocolate curls.",
+   "Posypany jest wiórkami czekolady."
+  ],
+  [
+   "Gingerbread!",
+   "Pierniki!"
+  ],
+  [
+   "Gingerbread smells of honey and spices.",
+   "Pierniki pachną miodem i przyprawami."
+  ],
+  [
+   "Some are shaped like hearts.",
+   "Niektóre mają kształt serca."
+  ],
+  [
+   "Alphorn!",
+   "Róg alpejski!"
+  ],
+  [
+   "An alphorn is longer than a grown-up is tall.",
+   "Róg alpejski jest dłuższy niż dorosły człowiek."
+  ],
+  [
+   "You can hear it from far away in the mountains.",
+   "W górach słychać go z bardzo daleka."
+  ],
+  [
+   "Zither!",
+   "Cytra!"
+  ],
+  [
+   "A zither lies flat and has many strings.",
+   "Cytra leży płasko i ma wiele strun."
+  ],
+  [
+   "The player plucks the strings with both hands.",
+   "Muzyk szarpie struny obiema rękami."
+  ],
+  [
+   "Pipe organ!",
+   "Organy!"
+  ],
+  [
+   "An organ has hundreds of pipes.",
+   "Organy mają setki piszczałek."
+  ],
+  [
+   "The player uses hands and feet.",
+   "Organista gra rękami i nogami."
+  ],
+  [
+   "Christmas market!",
+   "Jarmark bożonarodzeniowy!"
+  ],
+  [
+   "Before Christmas the squares fill with little stalls and lights.",
+   "Przed świętami na placach stają małe stragany i lśnią światełka."
+  ],
+  [
+   "You can buy toys, decorations and sweets.",
+   "Można tam kupić zabawki, ozdoby i słodycze."
+  ],
+  [
+   "Lantern parade!",
+   "Pochód z lampionami!"
+  ],
+  [
+   "In November children walk through the dark with lanterns.",
+   "W listopadzie dzieci idą po ciemku z lampionami."
+  ],
+  [
+   "They sing songs as they walk.",
+   "Po drodze śpiewają piosenki."
+  ],
+  [
+   "Dirndl!",
+   "Dirndl!"
+  ],
+  [
+   "This dress with an apron is worn at festivals in the south.",
+   "Tę sukienkę z fartuszkiem nosi się na festynach na południu."
+  ],
+  [
+   "Men often wear leather shorts.",
+   "Mężczyźni często noszą skórzane spodenki."
+  ],
+  [
+   "School cone!",
+   "Tyta!"
+  ],
+  [
+   "On the first day of school children get a big paper cone.",
+   "Pierwszego dnia szkoły dzieci dostają wielki papierowy rożek."
+  ],
+  [
+   "It is full of sweets and little presents.",
+   "Jest pełen słodyczy i drobnych prezentów."
+  ],
+  [
+   "Colosseum!",
+   "Koloseum!"
+  ],
+  [
+   "The Colosseum in Rome is almost two thousand years old.",
+   "Koloseum w Rzymie ma prawie dwa tysiące lat."
+  ],
+  [
+   "It had seats for about fifty thousand people.",
+   "Mieściło około pięćdziesięciu tysięcy ludzi."
+  ],
+  [
+   "Venice!",
+   "Wenecja!"
+  ],
+  [
+   "In Venice the streets are made of water.",
+   "W Wenecji zamiast ulic są kanały."
+  ],
+  [
+   "People travel by boat instead of by car.",
+   "Ludzie pływają łodziami, a nie jeżdżą autami."
+  ],
+  [
+   "Leaning Tower of Pisa!",
+   "Krzywa Wieża w Pizie!"
+  ],
+  [
+   "This tower leans to one side.",
+   "Ta wieża przechyla się na bok."
+  ],
+  [
+   "It leans because the ground under it is soft.",
+   "Przechyla się, bo stoi na miękkiej ziemi."
+  ],
+  [
+   "Mount Etna!",
+   "Etna!"
+  ],
+  [
+   "Etna is a volcano, and it still erupts.",
+   "Etna to wulkan, który wciąż wybucha."
+  ],
+  [
+   "It is on the island of Sicily.",
+   "Leży na wyspie Sycylii."
+  ],
+  [
+   "Ibex!",
+   "Koziorożec!"
+  ],
+  [
+   "The ibex climbs very steep rocks.",
+   "Koziorożec wspina się po bardzo stromych skałach."
+  ],
+  [
+   "The male has long curved horns.",
+   "Samiec ma długie, zakrzywione rogi."
+  ],
+  [
+   "Dolphin!",
+   "Delfin!"
+  ],
+  [
+   "Dolphins swim in the warm sea around Italy.",
+   "Delfiny pływają w ciepłym morzu wokół Włoch."
+  ],
+  [
+   "They talk with clicks and whistles.",
+   "Porozumiewają się klikaniem i gwizdami."
+  ],
+  [
+   "Porcupine!",
+   "Jeżozwierz!"
+  ],
+  [
+   "A porcupine has long black and white quills.",
+   "Jeżozwierz ma długie czarno-białe kolce."
+  ],
+  [
+   "It rattles them to scare others away.",
+   "Grzechocze nimi, żeby odstraszyć innych."
+  ],
+  [
+   "Wall lizard!",
+   "Jaszczurka murowa!"
+  ],
+  [
+   "This little lizard loves warm sunny walls.",
+   "Ta mała jaszczurka uwielbia ciepłe, słoneczne murki."
+  ],
+  [
+   "If its tail comes off, it grows a new one.",
+   "Gdy straci ogonek, odrośnie jej nowy."
+  ],
+  [
+   "This pizza has tomato, cheese and basil.",
+   "Na tej pizzy są pomidory, ser i bazylia."
+  ],
+  [
+   "It is red, white and green, like the Italian flag.",
+   "Jest czerwona, biała i zielona, jak flaga Włoch."
+  ],
+  [
+   "Spaghetti!",
+   "Spaghetti!"
+  ],
+  [
+   "Spaghetti is long thin pasta.",
+   "Spaghetti to długi, cienki makaron."
+  ],
+  [
+   "Twirl it round your fork!",
+   "Zakręć nim na widelcu!"
+  ],
+  [
+   "Gelato!",
+   "Gelato!"
+  ],
+  [
+   "Gelato is soft Italian ice cream.",
+   "Gelato to miękkie włoskie lody."
+  ],
+  [
+   "What flavour would you choose?",
+   "Jaki smak wybierasz?"
+  ],
+  [
+   "Lasagne!",
+   "Lazania!"
+  ],
+  [
+   "Lasagne is made in layers, like a cake.",
+   "Lazania ma warstwy, jak tort."
+  ],
+  [
+   "It has flat pasta, sauce and cheese.",
+   "Jest w niej płaski makaron, sos i ser."
+  ],
+  [
+   "Mandolin!",
+   "Mandolina!"
+  ],
+  [
+   "The mandolin has pairs of strings.",
+   "Mandolina ma podwójne struny."
+  ],
+  [
+   "You pluck them quickly with a little plectrum.",
+   "Szarpie się je szybko małą kostką."
+  ],
+  [
+   "People play the tambourine for a fast dance called the tarantella.",
+   "Na tamburynie gra się do szybkiego tańca, tarantelli."
+  ],
+  [
+   "You hit it, shake it and spin!",
+   "Uderzasz, potrząsasz i wirujesz!"
+  ],
+  [
+   "You play the violin with a long bow.",
+   "Na skrzypcach gra się długim smyczkiem."
+  ],
+  [
+   "Antonio Stradivari made the most famous violins in Italy, three hundred years ago.",
+   "Najsłynniejsze skrzypce zrobił we Włoszech Antonio Stradivari, trzysta lat temu."
+  ],
+  [
+   "Carnival of Venice!",
+   "Karnawał w Wenecji!"
+  ],
+  [
+   "At the carnival people wear beautiful masks.",
+   "W karnawale ludzie noszą piękne maski."
+  ],
+  [
+   "With a mask on, nobody knows who you are.",
+   "Za maską nikt cię nie pozna."
+  ],
+  [
+   "Palio di Siena!",
+   "Palio w Sienie!"
+  ],
+  [
+   "In Siena horses race round the town square.",
+   "W Sienie konie ścigają się wokół rynku."
+  ],
+  [
+   "Each part of the town has its own flag and colours.",
+   "Każda dzielnica ma swoją flagę i swoje barwy."
+  ],
+  [
+   "Flag throwers!",
+   "Rzucanie flagami!"
+  ],
+  [
+   "Flag throwers toss flags high into the air.",
+   "Chorążowie wyrzucają flagi wysoko w powietrze."
+  ],
+  [
+   "Then they catch them again.",
+   "A potem znów je łapią."
+  ],
+  [
+   "Children play football in squares and streets.",
+   "Dzieci grają w piłkę na placach i ulicach."
+  ],
+  [
+   "The Italian team wears blue.",
+   "Włoska drużyna gra na niebiesko."
+  ],
+  [
+   "They are more than four thousand years old.",
+   "Mają ponad cztery tysiące lat."
+  ],
+  [
+   "The Great Sphinx!",
+   "Wielki Sfinks!"
+  ],
+  [
+   "The Sphinx has a lion’s body and a human head.",
+   "Sfinks ma ciało lwa i głowę człowieka."
+  ],
+  [
+   "It was carved from one huge rock.",
+   "Wykuto go z jednej ogromnej skały."
+  ],
+  [
+   "The River Nile!",
+   "Rzeka Nil!"
+  ],
+  [
+   "The Nile is one of the longest rivers in the world.",
+   "Nil to jedna z najdłuższych rzek na świecie."
+  ],
+  [
+   "These sailing boats are called feluccas.",
+   "Te żaglówki nazywają się feluki."
+  ],
+  [
+   "Abu Simbel!",
+   "Abu Simbel!"
+  ],
+  [
+   "Giant stone statues sit in front of this temple.",
+   "Przed tą świątynią siedzą olbrzymie kamienne posągi."
+  ],
+  [
+   "The whole temple was moved to keep it safe from the water.",
+   "Całą świątynię przeniesiono, żeby nie zalała jej woda."
+  ],
+  [
+   "Camel!",
+   "Wielbłąd!"
+  ],
+  [
+   "This camel has one hump, full of fat.",
+   "Ten wielbłąd ma jeden garb pełen tłuszczu."
+  ],
+  [
+   "It can go for many days without water.",
+   "Potrafi nie pić przez wiele dni."
+  ],
+  [
+   "Its huge ears help it to stay cool.",
+   "Wielkie uszy pomagają mu się ochłodzić."
+  ],
+  [
+   "Hoopoe!",
+   "Dudek!"
+  ],
+  [
+   "The hoopoe can open its feathers like a crown.",
+   "Dudek rozkłada pióra jak koronę."
+  ],
+  [
+   "Its call sounds like: hoop hoop hoop!",
+   "Woła: hup, hup, hup!"
+  ],
+  [
+   "Green sea turtle!",
+   "Żółw zielony!"
+  ],
+  [
+   "Green turtles swim in the Red Sea.",
+   "Żółwie zielone pływają w Morzu Czerwonym."
+  ],
+  [
+   "Grown-up turtles eat mostly sea grass.",
+   "Dorosłe żółwie jedzą głównie trawę morską."
+  ],
+  [
+   "Koshary!",
+   "Koszari!"
+  ],
+  [
+   "Koshary has rice, pasta and lentils all together.",
+   "W koszari jest razem ryż, makaron i soczewica."
+  ],
+  [
+   "It has tomato sauce and crunchy onions on top.",
+   "Na wierzchu jest sos pomidorowy i chrupiąca cebulka."
+  ],
+  [
+   "Falafel!",
+   "Falafel!"
+  ],
+  [
+   "Falafel are crunchy little fried balls.",
+   "Falafel to małe chrupiące smażone kulki."
+  ],
+  [
+   "In Egypt they are made from beans.",
+   "W Egipcie robi się je z bobu."
+  ],
+  [
+   "Flat bread!",
+   "Płaski chlebek!"
+  ],
+  [
+   "Egyptians eat flat bread with almost every meal.",
+   "Egipcjanie jedzą płaski chleb prawie do każdego posiłku."
+  ],
+  [
+   "You can use it to scoop up your food.",
+   "Można nim nabierać jedzenie."
+  ],
+  [
+   "Dates!",
+   "Daktyle!"
+  ],
+  [
+   "Dates are sweet fruits that grow on palm trees.",
+   "Daktyle to słodkie owoce, które rosną na palmach."
+  ],
+  [
+   "They grow in big heavy bunches.",
+   "Rosną w wielkich, ciężkich kiściach."
+  ],
+  [
+   "Oud!",
+   "Oud!"
+  ],
+  [
+   "The oud has a round back like half a pear.",
+   "Oud ma z tyłu okrągły brzuszek, jak połówka gruszki."
+  ],
+  [
+   "It is a cousin of the guitar.",
+   "To kuzyn gitary."
+  ],
+  [
+   "Goblet drum!",
+   "Darbuka!"
+  ],
+  [
+   "This drum is shaped like a big cup.",
+   "Ten bębenek ma kształt wielkiego kielicha."
+  ],
+  [
+   "You play it with your fingers and hands.",
+   "Gra się na nim palcami i dłońmi."
+  ],
+  [
+   "Ney!",
+   "Ney!"
+  ],
+  [
+   "The ney is a flute made from a reed.",
+   "Ney to flet zrobiony z trzciny."
+  ],
+  [
+   "People have played flutes like this for thousands of years.",
+   "Na takich fletach gra się od tysięcy lat."
+  ],
+  [
+   "Tanoura dance!",
+   "Taniec tanoura!"
+  ],
+  [
+   "The dancer spins round and round in a colourful skirt.",
+   "Tancerz wiruje w kolorowej spódnicy."
+  ],
+  [
+   "The skirt flies up like a spinning top.",
+   "Spódnica unosi się i kręci jak bąk."
+  ],
+  [
+   "Ramadan lantern!",
+   "Lampion na Ramadan!"
+  ],
+  [
+   "During Ramadan streets and homes shine with lanterns.",
+   "W Ramadanie ulice i domy rozświetlają lampiony."
+  ],
+  [
+   "Children play and sing with them.",
+   "Dzieci bawią się nimi i śpiewają."
+  ],
+  [
+   "Khan el-Khalili market!",
+   "Targ Chan al-Chalili!"
+  ],
+  [
+   "This old market in Cairo is full of little shops.",
+   "Ten stary targ w Kairze jest pełen małych sklepików."
+  ],
+  [
+   "You can find lamps, spices and jewellery.",
+   "Można tu znaleźć lampy, przyprawy i biżuterię."
+  ],
+  [
+   "At school!",
+   "W szkole!"
+  ],
+  [
+   "Children in Egypt learn to read and write in Arabic.",
+   "Dzieci w Egipcie uczą się czytać i pisać po arabsku."
+  ],
+  [
+   "Arabic is written from right to left.",
+   "Po arabsku pisze się od prawej do lewej."
+  ],
+  [
+   "Mount Kenya!",
+   "Góra Kenia!"
+  ],
+  [
+   "Mount Kenya is the highest mountain in Kenya.",
+   "Góra Kenia to najwyższa góra w Kenii."
+  ],
+  [
+   "It is near the equator, but there is ice at the top.",
+   "Leży blisko równika, a na szczycie jest lód."
+  ],
+  [
+   "Maasai Mara!",
+   "Masai Mara!"
+  ],
+  [
+   "This wide grassland is home to many wild animals.",
+   "Na tej rozległej sawannie żyje mnóstwo dzikich zwierząt."
+  ],
+  [
+   "Huge herds of wildebeest come here every year.",
+   "Co roku przychodzą tu ogromne stada antylop gnu."
+  ],
+  [
+   "Nairobi!",
+   "Nairobi!"
+  ],
+  [
+   "Nairobi is the capital city of Kenya.",
+   "Nairobi to stolica Kenii."
+  ],
+  [
+   "It has tall buildings, and a park with lions next to the city.",
+   "Są tu wieżowce, a tuż obok miasta park z lwami."
+  ],
+  [
+   "Diani Beach!",
+   "Plaża Diani!"
+  ],
+  [
+   "Kenya has beaches with soft white sand.",
+   "W Kenii są plaże z miękkim, białym piaskiem."
+  ],
+  [
+   "The warm water is part of the Indian Ocean.",
+   "Ta ciepła woda to Ocean Indyjski."
+  ],
+  [
+   "Lions live in families called prides.",
+   "Lwy żyją w rodzinach, czyli w stadach."
+  ],
+  [
+   "You can hear a lion roar from far, far away.",
+   "Ryk lwa słychać z bardzo, bardzo daleka."
+  ],
+  [
+   "African elephant!",
+   "Słoń afrykański!"
+  ],
+  [
+   "The African elephant is the biggest land animal in the world.",
+   "Słoń afrykański to największe zwierzę lądowe na świecie."
+  ],
+  [
+   "It drinks and showers with its trunk.",
+   "Trąbą nabiera wodę i polewa się nią."
+  ],
+  [
+   "The giraffe is the tallest animal in the world.",
+   "Żyrafa to najwyższe zwierzę na świecie."
+  ],
+  [
+   "Its tongue is long and dark.",
+   "Ma długi, ciemny język."
+  ],
+  [
+   "Flamingos are pink because of the food they eat.",
+   "Flamingi są różowe od tego, co jedzą."
+  ],
+  [
+   "They often stand on one leg.",
+   "Często stoją na jednej nodze."
+  ],
+  [
+   "Ugali!",
+   "Ugali!"
+  ],
+  [
+   "Ugali is made from maize flour and water.",
+   "Ugali robi się z mąki kukurydzianej i wody."
+  ],
+  [
+   "You roll it into a ball with your fingers.",
+   "Palcami robi się z niego kulkę."
+  ],
+  [
+   "Chapati!",
+   "Czapati!"
+  ],
+  [
+   "Chapati is a soft round flat bread.",
+   "Czapati to miękki, okrągły, płaski chlebek."
+  ],
+  [
+   "It is cooked on a hot pan.",
+   "Smaży się je na gorącej patelni."
+  ],
+  [
+   "Samosa!",
+   "Samosa!"
+  ],
+  [
+   "A samosa is a crunchy triangle with a filling.",
+   "Samosa to chrupiący trójkąt z nadzieniem."
+  ],
+  [
+   "Inside there is meat, or vegetables.",
+   "W środku jest mięso albo warzywa."
+  ],
+  [
+   "Mandazi!",
+   "Mandazi!"
+  ],
+  [
+   "Mandazi are fried buns, a little like doughnuts.",
+   "Mandazi to smażone bułeczki, trochę jak pączki."
+  ],
+  [
+   "People eat them for breakfast with tea.",
+   "Je się je na śniadanie z herbatą."
+  ],
+  [
+   "Ngoma drum!",
+   "Bęben ngoma!"
+  ],
+  [
+   "Ngoma drums are carved from wood.",
+   "Bębny ngoma są wyrzeźbione z drewna."
+  ],
+  [
+   "People drum and dance together.",
+   "Ludzie razem bębnią i tańczą."
+  ],
+  [
+   "Thumb piano!",
+   "Kalimba!"
+  ],
+  [
+   "You play these metal strips with your thumbs.",
+   "Na tych metalowych blaszkach gra się kciukami."
+  ],
+  [
+   "It sounds like soft little bells.",
+   "Brzmi jak ciche dzwoneczki."
+  ],
+  [
+   "Nyatiti!",
+   "Nyatiti!"
+  ],
+  [
+   "The nyatiti has eight strings.",
+   "Nyatiti ma osiem strun."
+  ],
+  [
+   "It comes from the Luo people of Kenya.",
+   "Pochodzi od ludu Luo z Kenii."
+  ],
+  [
+   "Maasai jumping dance!",
+   "Taniec Masajów!"
+  ],
+  [
+   "Maasai men jump very high when they dance.",
+   "Masajowie w tańcu skaczą bardzo wysoko."
+  ],
+  [
+   "Many Maasai wear bright red cloth.",
+   "Wielu Masajów nosi jaskrawoczerwone tkaniny."
+  ],
+  [
+   "Maasai beads!",
+   "Koraliki Masajów!"
+  ],
+  [
+   "Maasai women make jewellery from tiny beads.",
+   "Masajki robią biżuterię z maleńkich koralików."
+  ],
+  [
+   "They wear beads in their ears, too.",
+   "Koraliki noszą też w uszach."
+  ],
+  [
+   "Kanga!",
+   "Kanga!"
+  ],
+  [
+   "A kanga is a colourful piece of cotton cloth.",
+   "Kanga to kolorowa bawełniana chusta."
+  ],
+  [
+   "It often has a wise saying written on it.",
+   "Często jest na niej zapisane mądre powiedzenie."
+  ],
+  [
+   "Children in Kenya learn Swahili and English at school.",
+   "Dzieci w Kenii uczą się w szkole suahili i angielskiego."
+  ],
+  [
+   "Many of them wear a school uniform.",
+   "Wiele z nich nosi szkolne mundurki."
+  ],
+  [
+   "Taj Mahal!",
+   "Tadż Mahal!"
+  ],
+  [
+   "The Taj Mahal is made of shining white marble.",
+   "Tadż Mahal jest z lśniącego białego marmuru."
+  ],
+  [
+   "An emperor built it for the wife he loved.",
+   "Cesarz zbudował go dla ukochanej żony."
+  ],
+  [
+   "The Himalayas!",
+   "Himalaje!"
+  ],
+  [
+   "The Himalayas are the highest mountains in the world.",
+   "Himalaje to najwyższe góry na świecie."
+  ],
+  [
+   "Their name means home of snow.",
+   "Ich nazwa znaczy: dom śniegu."
+  ],
+  [
+   "Hawa Mahal!",
+   "Hawa Mahal!"
+  ],
+  [
+   "This pink palace has almost a thousand little windows.",
+   "Ten różowy pałac ma prawie tysiąc małych okienek."
+  ],
+  [
+   "It is called the Palace of Winds.",
+   "Nazywa się go Pałacem Wiatrów."
+  ],
+  [
+   "Kerala backwaters!",
+   "Rozlewiska Kerali!"
+  ],
+  [
+   "Boats glide between palm trees here.",
+   "Łodzie płyną tu między palmami."
+  ],
+  [
+   "You can even sleep on a houseboat.",
+   "Można nawet spać na łodzi."
+  ],
+  [
+   "Bengal tiger!",
+   "Tygrys bengalski!"
+  ],
+  [
+   "Every tiger has its own pattern of stripes.",
+   "Każdy tygrys ma swój własny wzór pasków."
+  ],
+  [
+   "Tigers love to swim.",
+   "Tygrysy lubią pływać."
+  ],
+  [
+   "Peacock!",
+   "Paw!"
+  ],
+  [
+   "The peacock opens his long tail like a fan.",
+   "Paw rozkłada długi ogon jak wachlarz."
+  ],
+  [
+   "It is the national bird of India.",
+   "To narodowy ptak Indii."
+  ],
+  [
+   "Asian elephant!",
+   "Słoń indyjski!"
+  ],
+  [
+   "The Asian elephant has smaller ears than the African one.",
+   "Słoń indyjski ma mniejsze uszy niż afrykański."
+  ],
+  [
+   "Mothers and babies stay close together.",
+   "Mamy i maluchy trzymają się blisko siebie."
+  ],
+  [
+   "Langur monkey!",
+   "Langur!"
+  ],
+  [
+   "Langurs have black faces and very long tails.",
+   "Langury mają czarne buzie i bardzo długie ogony."
+  ],
+  [
+   "They eat leaves and fruit.",
+   "Jedzą liście i owoce."
+  ],
+  [
+   "Thali!",
+   "Thali!"
+  ],
+  [
+   "A thali is one big plate with many little dishes.",
+   "Thali to duży talerz z wieloma małymi daniami."
+  ],
+  [
+   "You can try something sweet, sour and spicy all at once.",
+   "Można naraz spróbować czegoś słodkiego, kwaśnego i ostrego."
+  ],
+  [
+   "Dosa!",
+   "Dosa!"
+  ],
+  [
+   "Dosa is a thin crispy pancake.",
+   "Dosa to cienki, chrupiący naleśnik."
+  ],
+  [
+   "It is made from rice and lentils.",
+   "Robi się go z ryżu i soczewicy."
+  ],
+  [
+   "Mango!",
+   "Mango!"
+  ],
+  [
+   "The mango is the national fruit of India.",
+   "Mango to narodowy owoc Indii."
+  ],
+  [
+   "It is sweet, juicy and orange inside.",
+   "W środku jest pomarańczowe, słodkie i soczyste."
+  ],
+  [
+   "Jalebi!",
+   "Dżalebi!"
+  ],
+  [
+   "Jalebi are sticky orange swirls.",
+   "Dżalebi to lepkie pomarańczowe zawijasy."
+  ],
+  [
+   "They are fried and dipped in sugar syrup.",
+   "Smaży się je i macza w cukrowym syropie."
+  ],
+  [
+   "Sitar!",
+   "Sitar!"
+  ],
+  [
+   "The sitar has a long neck and many strings.",
+   "Sitar ma długą szyjkę i wiele strun."
+  ],
+  [
+   "Some strings hum all by themselves.",
+   "Niektóre struny brzęczą same z siebie."
+  ],
+  [
+   "Tabla!",
+   "Tabla!"
+  ],
+  [
+   "The tabla is a pair of drums.",
+   "Tabla to dwa bębenki."
+  ],
+  [
+   "One is small and high, one is big and deep.",
+   "Mniejszy gra wysoko, a większy nisko."
+  ],
+  [
+   "Bansuri!",
+   "Bansuri!"
+  ],
+  [
+   "The bansuri is a flute made from bamboo.",
+   "Bansuri to flet z bambusa."
+  ],
+  [
+   "It has six or seven finger holes.",
+   "Ma sześć albo siedem dziurek."
+  ],
+  [
+   "Holi!",
+   "Holi!"
+  ],
+  [
+   "At Holi people throw colourful powder at one another.",
+   "W święto Holi ludzie obsypują się kolorowym proszkiem."
+  ],
+  [
+   "It celebrates the coming of spring.",
+   "Tak wita się wiosnę."
+  ],
+  [
+   "Diwali!",
+   "Diwali!"
+  ],
+  [
+   "Diwali is the festival of lights.",
+   "Diwali to święto świateł."
+  ],
+  [
+   "People light rows of little oil lamps.",
+   "Ludzie zapalają rzędy małych lampek."
+  ],
+  [
+   "Bharatanatyam dance!",
+   "Taniec bharatanatjam!"
+  ],
+  [
+   "This dance tells a story with hands and eyes.",
+   "Ten taniec opowiada historię dłońmi i oczami."
+  ],
+  [
+   "The dancer wears little bells on her ankles.",
+   "Tancerka ma na kostkach dzwoneczki."
+  ],
+  [
+   "Flying kites!",
+   "Puszczanie latawców!"
+  ],
+  [
+   "In January the sky fills with kites.",
+   "W styczniu niebo jest pełne latawców."
+  ],
+  [
+   "People fly them from the roofs of their houses.",
+   "Ludzie puszczają je z dachów domów."
+  ],
+  [
+   "Mount Fuji!",
+   "Góra Fudżi!"
+  ],
+  [
+   "Mount Fuji is the highest mountain in Japan.",
+   "Fudżi to najwyższa góra w Japonii."
+  ],
+  [
+   "It is a volcano with snow on top.",
+   "To wulkan ze śniegiem na szczycie."
+  ],
+  [
+   "Shibuya Crossing!",
+   "Skrzyżowanie Shibuya!"
+  ],
+  [
+   "Thousands of people cross this road in Tokyo together.",
+   "Tysiące ludzi naraz przechodzi przez tę ulicę w Tokio."
+  ],
+  [
+   "When the light is green, they walk in every direction.",
+   "Na zielonym świetle idą we wszystkie strony."
+  ],
+  [
+   "Itsukushima gate!",
+   "Brama Itsukushima!"
+  ],
+  [
+   "When the sea is high, this red gate seems to float.",
+   "Podczas przypływu ta czerwona brama jakby unosi się na wodzie."
+  ],
+  [
+   "When the water goes out, you can walk to it.",
+   "Gdy woda opadnie, można do niej podejść."
+  ],
+  [
+   "Himeji Castle!",
+   "Zamek Himeji!"
+  ],
+  [
+   "People call it the White Heron Castle.",
+   "Nazywa się go Zamkiem Białej Czapli."
+  ],
+  [
+   "Its paths twist like a maze to confuse enemies.",
+   "Jego ścieżki wiją się jak labirynt, żeby zmylić wrogów."
+  ],
+  [
+   "Snow monkey!",
+   "Makak japoński!"
+  ],
+  [
+   "These monkeys sit in hot pools to keep warm.",
+   "Te małpy siedzą w gorących źródłach, żeby się ogrzać."
+  ],
+  [
+   "They play with snowballs too.",
+   "Bawią się też śnieżkami."
+  ],
+  [
+   "Red-crowned crane!",
+   "Żuraw mandżurski!"
+  ],
+  [
+   "These cranes dance together in the snow.",
+   "Te żurawie tańczą razem na śniegu."
+  ],
+  [
+   "In Japan the crane means good luck and a long life.",
+   "W Japonii żuraw oznacza szczęście i długie życie."
+  ],
+  [
+   "Sika deer!",
+   "Jeleń sika!"
+  ],
+  [
+   "In the city of Nara deer walk freely in the park.",
+   "W mieście Nara jelenie chodzą swobodnie po parku."
+  ],
+  [
+   "Some of them have learned to bow for a biscuit.",
+   "Niektóre nauczyły się kłaniać za ciasteczko."
+  ],
+  [
+   "Tanuki!",
+   "Tanuki!"
+  ],
+  [
+   "The tanuki looks like a raccoon, but it is related to dogs.",
+   "Tanuki wygląda jak szop, ale jest krewnym psa."
+  ],
+  [
+   "In stories it plays tricks on people.",
+   "W bajkach płata ludziom figle."
+  ],
+  [
+   "Sushi is made with rice, and often with fish.",
+   "Sushi robi się z ryżu i często z ryby."
+  ],
+  [
+   "You eat it with chopsticks or your fingers.",
+   "Je się je pałeczkami albo palcami."
+  ],
+  [
+   "Ramen!",
+   "Ramen!"
+  ],
+  [
+   "Ramen is hot soup with long noodles.",
+   "Ramen to gorąca zupa z długim makaronem."
+  ],
+  [
+   "In Japan it is fine to slurp!",
+   "W Japonii wolno przy tym siorbać!"
+  ],
+  [
+   "Onigiri!",
+   "Onigiri!"
+  ],
+  [
+   "Onigiri is a rice ball wrapped in seaweed.",
+   "Onigiri to ryżowa kulka owinięta wodorostem."
+  ],
+  [
+   "It is perfect for a picnic.",
+   "Świetnie nadaje się na piknik."
+  ],
+  [
+   "Dango!",
+   "Dango!"
+  ],
+  [
+   "Dango are little rice balls on a stick.",
+   "Dango to małe ryżowe kuleczki na patyku."
+  ],
+  [
+   "Some of them are pink, white and green.",
+   "Niektóre są różowe, białe i zielone."
+  ],
+  [
+   "Taiko drum!",
+   "Bęben taiko!"
+  ],
+  [
+   "Taiko drums can be bigger than a person.",
+   "Bębny taiko bywają większe od człowieka."
+  ],
+  [
+   "The players use their whole body.",
+   "Bębniarze grają całym ciałem."
+  ],
+  [
+   "Koto!",
+   "Koto!"
+  ],
+  [
+   "The koto is long and has thirteen strings.",
+   "Koto jest długie i ma trzynaście strun."
+  ],
+  [
+   "The player wears little picks on three fingers.",
+   "Muzyk ma na trzech palcach małe kostki."
+  ],
+  [
+   "Shamisen!",
+   "Shamisen!"
+  ],
+  [
+   "The shamisen has only three strings.",
+   "Shamisen ma tylko trzy struny."
+  ],
+  [
+   "It is played with a big flat pick.",
+   "Gra się na nim dużą, płaską kostką."
+  ],
+  [
+   "Hanami!",
+   "Hanami!"
+  ],
+  [
+   "In spring people have picnics under the cherry blossom.",
+   "Wiosną ludzie robią pikniki pod kwitnącymi wiśniami."
+  ],
+  [
+   "The flowers last only about a week.",
+   "Kwiaty utrzymują się tylko około tygodnia."
+  ],
+  [
+   "Koinobori!",
+   "Koinobori!"
+  ],
+  [
+   "These carp streamers swim in the wind.",
+   "Te karpie z materiału pływają na wietrze."
+  ],
+  [
+   "They fly for Children’s Day, on the fifth of May.",
+   "Wiesza się je na Dzień Dziecka, piątego maja."
+  ],
+  [
+   "Kimono!",
+   "Kimono!"
+  ],
+  [
+   "A kimono is a long robe with wide sleeves.",
+   "Kimono to długa szata z szerokimi rękawami."
+  ],
+  [
+   "A wide belt called an obi holds it closed.",
+   "Wiąże się je szerokim pasem, który nazywa się obi."
+  ],
+  [
+   "Kendama!",
+   "Kendama!"
+  ],
+  [
+   "Kendama is a wooden toy with a ball on a string.",
+   "Kendama to drewniana zabawka z kulką na sznurku."
+  ],
+  [
+   "You swing the ball and catch it in a cup.",
+   "Trzeba rozhuśtać kulkę i złapać ją do miseczki."
+  ],
+  [
+   "Uluru!",
+   "Uluru!"
+  ],
+  [
+   "Uluru is a giant red rock in the desert.",
+   "Uluru to olbrzymia czerwona skała na pustyni."
+  ],
+  [
+   "It is a very special place for the Anangu people.",
+   "To bardzo ważne miejsce dla ludu Anangu."
+  ],
+  [
+   "Sydney Opera House!",
+   "Opera w Sydney!"
+  ],
+  [
+   "The roof of this building looks like white sails.",
+   "Dach tego budynku wygląda jak białe żagle."
+  ],
+  [
+   "It is covered with more than a million tiles.",
+   "Pokrywa go ponad milion płytek."
+  ],
+  [
+   "Great Barrier Reef!",
+   "Wielka Rafa Koralowa!"
+  ],
+  [
+   "This is the biggest coral reef in the world.",
+   "To największa rafa koralowa na świecie."
+  ],
+  [
+   "Tiny animals built it.",
+   "Zbudowały ją maleńkie zwierzęta."
+  ],
+  [
+   "The Twelve Apostles!",
+   "Dwunastu Apostołów!"
+  ],
+  [
+   "These tall rocks stand in the sea.",
+   "Te wysokie skały stoją w morzu."
+  ],
+  [
+   "Wind and waves carved them.",
+   "Wyrzeźbiły je wiatr i fale."
+  ],
+  [
+   "Kangaroo!",
+   "Kangur!"
+  ],
+  [
+   "Kangaroos hop on strong back legs.",
+   "Kangury skaczą na silnych tylnych nogach."
+  ],
+  [
+   "The baby grows in its mother’s pouch.",
+   "Maluch rośnie w torbie mamy."
+  ],
+  [
+   "Koalas sleep for most of the day.",
+   "Koale przesypiają większą część doby."
+  ],
+  [
+   "They eat eucalyptus leaves.",
+   "Jedzą liście eukaliptusa."
+  ],
+  [
+   "Kookaburra!",
+   "Kukabura!"
+  ],
+  [
+   "The kookaburra sounds as if it is laughing.",
+   "Kukabura brzmi tak, jakby się śmiała."
+  ],
+  [
+   "It is the biggest kind of kingfisher.",
+   "To największy z zimorodków."
+  ],
+  [
+   "Echidna!",
+   "Kolczatka!"
+  ],
+  [
+   "The echidna has spines and a long nose.",
+   "Kolczatka ma kolce i długi ryjek."
+  ],
+  [
+   "It lays an egg, and then feeds its baby milk.",
+   "Składa jajko, a potem karmi malucha mlekiem."
+  ],
+  [
+   "Pavlova!",
+   "Pavlova!"
+  ],
+  [
+   "Pavlova is a crunchy meringue with cream and fruit.",
+   "Pavlova to chrupiąca beza z kremem i owocami."
+  ],
+  [
+   "It is named after a dancer.",
+   "Nazwano ją na cześć tancerki."
+  ],
+  [
+   "Lamington!",
+   "Lamington!"
+  ],
+  [
+   "A lamington is a little sponge cake square.",
+   "Lamington to mała kostka z biszkoptu."
+  ],
+  [
+   "It is dipped in chocolate and coconut.",
+   "Macza się ją w czekoladzie i kokosie."
+  ],
+  [
+   "Barbecue!",
+   "Grill!"
+  ],
+  [
+   "Families cook outside on a barbecue.",
+   "Rodziny gotują na dworze, na grillu."
+  ],
+  [
+   "Many parks and beaches have one to share.",
+   "W wielu parkach i na plażach są wspólne grille."
+  ],
+  [
+   "Meat pie!",
+   "Pasztecik z mięsem!"
+  ],
+  [
+   "You can hold this little pie in your hand.",
+   "Ten mały pasztecik mieści się w dłoni."
+  ],
+  [
+   "People eat them at football matches.",
+   "Ludzie jedzą je na meczach."
+  ],
+  [
+   "Didgeridoo!",
+   "Didgeridoo!"
+  ],
+  [
+   "The didgeridoo is a long wooden tube that hums.",
+   "Didgeridoo to długa drewniana rura, która buczy."
+  ],
+  [
+   "Termites often make the hole inside.",
+   "Dziurę w środku często robią termity."
+  ],
+  [
+   "Clapsticks!",
+   "Drewniane pałeczki!"
+  ],
+  [
+   "You tap two sticks together to keep the beat.",
+   "Stukasz pałeczką o pałeczkę i wybijasz rytm."
+  ],
+  [
+   "Aboriginal people have used them for a very long time.",
+   "Aborygeni używają ich od bardzo dawna."
+  ],
+  [
+   "Lagerphone!",
+   "Kapslofon!"
+  ],
+  [
+   "This stick is covered in bottle tops.",
+   "Ten kij jest obwieszony kapslami."
+  ],
+  [
+   "It jingles when you bang it on the floor.",
+   "Brzęczy, gdy stuka się nim o podłogę."
+  ],
+  [
+   "Aboriginal dance!",
+   "Taniec Aborygenów!"
+  ],
+  [
+   "Aboriginal dancers paint their bodies and tell old stories.",
+   "Aborygeńscy tancerze malują ciała i opowiadają dawne historie."
+  ],
+  [
+   "Their culture is one of the oldest in the world.",
+   "Ich kultura jest jedną z najstarszych na świecie."
+  ],
+  [
+   "New Year in Sydney!",
+   "Nowy Rok w Sydney!"
+  ],
+  [
+   "At New Year fireworks light up the harbour bridge.",
+   "W Nowy Rok fajerwerki rozświetlają most w porcie."
+  ],
+  [
+   "In Australia New Year comes in the summer.",
+   "W Australii Nowy Rok przypada latem."
+  ],
+  [
+   "Surf lifesavers!",
+   "Ratownicy na plaży!"
+  ],
+  [
+   "These lifesavers keep swimmers safe.",
+   "Ci ratownicy dbają o bezpieczeństwo pływaków."
+  ],
+  [
+   "Always swim between the red and yellow flags.",
+   "Pływaj tylko między czerwono-żółtymi flagami."
+  ],
+  [
+   "Australian football!",
+   "Futbol australijski!"
+  ],
+  [
+   "In this game players kick, catch and jump very high.",
+   "W tej grze zawodnicy kopią, łapią i skaczą bardzo wysoko."
+  ],
+  [
+   "The ball is shaped like an egg.",
+   "Piłka ma kształt jajka."
+  ],
+  [
+   "Christ the Redeemer!",
+   "Chrystus Odkupiciel!"
+  ],
+  [
+   "This giant statue looks over Rio de Janeiro.",
+   "Ten olbrzymi pomnik patrzy na Rio de Janeiro."
+  ],
+  [
+   "Its arms are open wide.",
+   "Ma szeroko rozłożone ramiona."
+  ],
+  [
+   "Iguazu Falls!",
+   "Wodospady Iguazú!"
+  ],
+  [
+   "There are more than two hundred waterfalls here.",
+   "Jest tu ponad dwieście wodospadów."
+  ],
+  [
+   "The biggest one is called the Devil’s Throat.",
+   "Największy nazywa się Diabelska Gardziel."
+  ],
+  [
+   "Amazon rainforest!",
+   "Las amazoński!"
+  ],
+  [
+   "This is the biggest rainforest in the world.",
+   "To największy las deszczowy na świecie."
+  ],
+  [
+   "Millions of kinds of insects live here.",
+   "Żyją tu miliony gatunków owadów."
+  ],
+  [
+   "Sugarloaf Mountain!",
+   "Głowa Cukru!"
+  ],
+  [
+   "A cable car takes you to the top of this mountain.",
+   "Na szczyt tej góry wjeżdża się kolejką linową."
+  ],
+  [
+   "From there you can see the city and the sea.",
+   "Widać stamtąd miasto i morze."
+  ],
+  [
+   "The toucan has a huge orange beak.",
+   "Tukan ma ogromny pomarańczowy dziób."
+  ],
+  [
+   "The beak is big, but it is very light.",
+   "Dziób jest wielki, ale bardzo lekki."
+  ],
+  [
+   "The jaguar is the biggest cat in the Americas.",
+   "Jaguar to największy kot w Ameryce."
+  ],
+  [
+   "It loves water and swims very well.",
+   "Lubi wodę i świetnie pływa."
+  ],
+  [
+   "The capybara is the biggest rodent in the world.",
+   "Kapibara to największy gryzoń na świecie."
+  ],
+  [
+   "It spends a lot of time in the water.",
+   "Dużo czasu spędza w wodzie."
+  ],
+  [
+   "The sloth moves very, very slowly.",
+   "Leniwiec rusza się bardzo, bardzo powoli."
+  ],
+  [
+   "It hangs upside down from the branches.",
+   "Wisi na gałęziach do góry nogami."
+  ],
+  [
+   "Feijoada!",
+   "Feijoada!"
+  ],
+  [
+   "Feijoada is a stew of beans and meat.",
+   "Feijoada to gulasz z fasoli i mięsa."
+  ],
+  [
+   "It is eaten with rice and slices of orange.",
+   "Je się ją z ryżem i plasterkami pomarańczy."
+  ],
+  [
+   "Cheese bread!",
+   "Serowe bułeczki!"
+  ],
+  [
+   "These little cheese breads are chewy inside.",
+   "Te serowe bułeczki ciągną się w środku."
+  ],
+  [
+   "People eat them for breakfast.",
+   "Je się je na śniadanie."
+  ],
+  [
+   "Açaí bowl!",
+   "Miseczka açaí!"
+  ],
+  [
+   "Açaí is a dark purple berry from a palm tree.",
+   "Açaí to ciemnofioletowa jagoda z palmy."
+  ],
+  [
+   "It is eaten ice cold, with fruit on top.",
+   "Je się ją lodowatą, z owocami na wierzchu."
+  ],
+  [
+   "Brigadeiro!",
+   "Brigadeiro!"
+  ],
+  [
+   "Brigadeiros are little chocolate balls.",
+   "Brigadeiro to małe czekoladowe kulki."
+  ],
+  [
+   "No birthday party in Brazil is complete without them.",
+   "W Brazylii nie ma bez nich urodzin."
+  ],
+  [
+   "Surdo drum!",
+   "Bęben surdo!"
+  ],
+  [
+   "The big surdo drum is the heartbeat of samba.",
+   "Wielki bęben surdo to serce samby."
+  ],
+  [
+   "Hundreds of drummers play together at the carnival.",
+   "W karnawale gra razem kilkuset bębniarzy."
+  ],
+  [
+   "Berimbau!",
+   "Berimbau!"
+  ],
+  [
+   "The berimbau looks like a bow with one string.",
+   "Berimbau wygląda jak łuk z jedną struną."
+  ],
+  [
+   "A hollow gourd makes the sound louder.",
+   "Wydrążona tykwa wzmacnia dźwięk."
+  ],
+  [
+   "Pandeiro!",
+   "Pandeiro!"
+  ],
+  [
+   "The pandeiro is a Brazilian tambourine.",
+   "Pandeiro to brazylijski tamburyn."
+  ],
+  [
+   "Its little metal plates jingle.",
+   "Dzwonią w nim małe metalowe blaszki."
+  ],
+  [
+   "Rio Carnival!",
+   "Karnawał w Rio!"
+  ],
+  [
+   "People dance in costumes covered with feathers.",
+   "Ludzie tańczą w strojach pełnych piór."
+  ],
+  [
+   "Giant decorated floats roll through the street.",
+   "Ulicą jadą wielkie ozdobione platformy."
+  ],
+  [
+   "Festa Junina!",
+   "Festa Junina!"
+  ],
+  [
+   "In June people dance in check shirts and straw hats.",
+   "W czerwcu ludzie tańczą w kraciastych koszulach i słomkowych kapeluszach."
+  ],
+  [
+   "Little colourful flags hang everywhere.",
+   "Wszędzie wiszą kolorowe chorągiewki."
+  ],
+  [
+   "Capoeira!",
+   "Capoeira!"
+  ],
+  [
+   "Capoeira is a dance and a fight at the same time.",
+   "Capoeira to taniec i walka jednocześnie."
+  ],
+  [
+   "Players kick, spin and do cartwheels.",
+   "Zawodnicy kopią, wirują i robią gwiazdy."
+  ],
+  [
+   "Beach football!",
+   "Piłka na plaży!"
+  ],
+  [
+   "Children in Brazil love to play football on the beach.",
+   "Dzieci w Brazylii uwielbiają grać w piłkę na plaży."
+  ],
+  [
+   "Brazil has won the World Cup more often than any other country.",
+   "Brazylia najczęściej ze wszystkich zdobywała Puchar Świata."
+  ],
+  [
+   "Chichen Itza!",
+   "Chichén Itzá!"
+  ],
+  [
+   "The Maya people built this pyramid.",
+   "Tę piramidę zbudowali Majowie."
+  ],
+  [
+   "In spring and autumn the sun draws a snake on its stairs.",
+   "Wiosną i jesienią słońce rysuje na schodach węża."
+  ],
+  [
+   "Teotihuacan!",
+   "Teotihuacán!"
+  ],
+  [
+   "This ancient city has a Pyramid of the Sun and a Pyramid of the Moon.",
+   "W tym starożytnym mieście są Piramida Słońca i Piramida Księżyca."
+  ],
+  [
+   "It was one of the biggest cities in the world.",
+   "Było to jedno z największych miast na świecie."
+  ],
+  [
+   "Guanajuato!",
+   "Guanajuato!"
+  ],
+  [
+   "The houses in this city are all the colours of the rainbow.",
+   "Domy w tym mieście mają wszystkie kolory tęczy."
+  ],
+  [
+   "Many of its streets run under the ground.",
+   "Wiele ulic biegnie tu pod ziemią."
+  ],
+  [
+   "Cenote!",
+   "Cenota!"
+  ],
+  [
+   "A cenote is a deep natural pool.",
+   "Cenota to głęboka naturalna studnia z wodą."
+  ],
+  [
+   "It appears when the roof of a cave falls in.",
+   "Powstaje, gdy zapadnie się strop jaskini."
+  ],
+  [
+   "The axolotl can grow back a lost leg.",
+   "Aksolotlowi może odrosnąć utracona noga."
+  ],
+  [
+   "Wild axolotls live only in water near Mexico City.",
+   "Dzikie aksolotle żyją tylko w wodach koło miasta Meksyk."
+  ],
+  [
+   "Monarch butterfly!",
+   "Motyl monarcha!"
+  ],
+  [
+   "Millions of these butterflies fly to Mexico for the winter.",
+   "Miliony tych motyli lecą na zimę do Meksyku."
+  ],
+  [
+   "They cover the trees like orange leaves.",
+   "Pokrywają drzewa jak pomarańczowe liście."
+  ],
+  [
+   "Quetzal!",
+   "Kwezal!"
+  ],
+  [
+   "The quetzal has shining green feathers.",
+   "Kwezal ma lśniące zielone pióra."
+  ],
+  [
+   "The male’s tail is longer than his body.",
+   "Ogon samca jest dłuższy niż jego ciało."
+  ],
+  [
+   "Coati!",
+   "Ostronos!"
+  ],
+  [
+   "The coati sniffs for food with its long bendy nose.",
+   "Ostronos szuka jedzenia długim, giętkim noskiem."
+  ],
+  [
+   "It walks with its tail up in the air.",
+   "Chodzi z ogonem uniesionym w górę."
+  ],
+  [
+   "Tacos!",
+   "Tacos!"
+  ],
+  [
+   "A taco is a small tortilla folded round a filling.",
+   "Taco to mała tortilla złożona wokół nadzienia."
+  ],
+  [
+   "Tortillas are made from maize or wheat.",
+   "Tortille robi się z kukurydzy albo pszenicy."
+  ],
+  [
+   "Guacamole!",
+   "Guacamole!"
+  ],
+  [
+   "Guacamole is made from mashed avocado.",
+   "Guacamole robi się z rozgniecionego awokado."
+  ],
+  [
+   "The Aztecs made it long ago.",
+   "Robili je już dawno temu Aztekowie."
+  ],
+  [
+   "Tamales!",
+   "Tamales!"
+  ],
+  [
+   "Tamales are steamed inside maize leaves.",
+   "Tamales gotuje się na parze w liściach kukurydzy."
+  ],
+  [
+   "You unwrap them like a present.",
+   "Odwija się je jak prezent."
+  ],
+  [
+   "Churros!",
+   "Churros!"
+  ],
+  [
+   "Churros are long crunchy sticks with sugar.",
+   "Churros to długie, chrupiące paluszki z cukrem."
+  ],
+  [
+   "You can dip them in chocolate.",
+   "Można je maczać w czekoladzie."
+  ],
+  [
+   "Mariachi!",
+   "Mariachi!"
+  ],
+  [
+   "A mariachi band plays violins, guitars and trumpets.",
+   "Zespół mariachi gra na skrzypcach, gitarach i trąbkach."
+  ],
+  [
+   "The musicians wear wide hats called sombreros.",
+   "Muzycy noszą szerokie kapelusze, sombrera."
+  ],
+  [
+   "Marimba!",
+   "Marimba!"
+  ],
+  [
+   "The marimba has wooden bars, and you hit them with soft sticks.",
+   "Marimba ma drewniane klawisze, w które uderza się miękkimi pałeczkami."
+  ],
+  [
+   "Several people can play it together.",
+   "Może na niej grać kilka osób naraz."
+  ],
+  [
+   "You shake a maraca in each hand.",
+   "W każdej ręce potrząsa się jedną marakasą."
+  ],
+  [
+   "There are seeds or beads inside.",
+   "W środku są nasiona albo koraliki."
+  ],
+  [
+   "Day of the Dead!",
+   "Dzień Zmarłych!"
+  ],
+  [
+   "Families remember the people they love with flowers and candles.",
+   "Rodziny wspominają swoich bliskich kwiatami i świecami."
+  ],
+  [
+   "The orange flowers are marigolds.",
+   "Te pomarańczowe kwiaty to aksamitki."
+  ],
+  [
+   "Piñata!",
+   "Piniata!"
+  ],
+  [
+   "A piñata is full of sweets.",
+   "Piniata jest pełna słodyczy."
+  ],
+  [
+   "You hit it with a stick until it breaks.",
+   "Uderza się w nią kijem, aż pęknie."
+  ],
+  [
+   "Folk dance!",
+   "Taniec ludowy!"
+  ],
+  [
+   "The dancers swirl their wide colourful skirts.",
+   "Tancerki wirują w szerokich, kolorowych spódnicach."
+  ],
+  [
+   "Every part of Mexico has its own dances.",
+   "Każda część Meksyku ma swoje tańce."
+  ],
+  [
+   "Lotería!",
+   "Lotería!"
+  ],
+  [
+   "Lotería is a game like bingo, but with pictures.",
+   "Lotería to gra jak bingo, tylko z obrazkami."
+  ],
+  [
+   "Players cover the pictures with beans.",
+   "Gracze zakrywają obrazki fasolkami."
+  ],
+  [
+   "The Sun is a star, a giant ball of hot glowing gas.",
+   "Słońce to gwiazda, olbrzymia kula gorącego, świecącego gazu."
+  ],
+  [
+   "Never look straight at it, not even with sunglasses.",
+   "Nigdy nie patrz prosto na nie, nawet w okularach."
+  ],
+  [
+   "The Moon travels round the Earth.",
+   "Księżyc krąży wokół Ziemi."
+  ],
+  [
+   "Twelve people have walked on it.",
+   "Chodziło po nim dwunastu ludzi."
+  ],
+  [
+   "Saturn has wide bright rings.",
+   "Saturn ma szerokie, jasne pierścienie."
+  ],
+  [
+   "The rings are made of ice and rock.",
+   "Pierścienie są z lodu i skał."
+  ],
+  [
+   "Jupiter is the biggest planet.",
+   "Jowisz to największa planeta."
+  ],
+  [
+   "Its red spot is a storm bigger than the Earth.",
+   "Jego czerwona plama to burza większa od Ziemi."
+  ],
+  [
+   "Space station!",
+   "Stacja kosmiczna!"
+  ],
+  [
+   "Astronauts live and work here, high above the Earth.",
+   "Tu, wysoko nad Ziemią, mieszkają i pracują astronauci."
+  ],
+  [
+   "It goes round the Earth about sixteen times a day.",
+   "Okrąża Ziemię około szesnastu razy na dobę."
+  ],
+  [
+   "The Milky Way!",
+   "Droga Mleczna!"
+  ],
+  [
+   "The Milky Way is our galaxy, with billions of stars.",
+   "Droga Mleczna to nasza galaktyka. Ma miliardy gwiazd."
+  ],
+  [
+   "On a dark night it looks like a pale path in the sky.",
+   "W ciemną noc wygląda jak jasna ścieżka na niebie."
+  ],
+  [
+   "Humpback whale!",
+   "Humbak!"
+  ],
+  [
+   "This giant whale can jump out of the water.",
+   "Ten olbrzymi wieloryb potrafi wyskoczyć z wody."
+  ],
+  [
+   "Humpback whales sing long songs.",
+   "Humbaki śpiewają długie pieśni."
+  ],
+  [
+   "An octopus has eight arms and three hearts.",
+   "Ośmiornica ma osiem ramion i trzy serca."
+  ],
+  [
+   "It changes colour to hide.",
+   "Zmienia kolor, żeby się ukryć."
+  ],
+  [
+   "Whale shark!",
+   "Rekin wielorybi!"
+  ],
+  [
+   "The whale shark is the biggest fish in the world.",
+   "Rekin wielorybi to największa ryba na świecie."
+  ],
+  [
+   "It eats some of the tiniest things in the sea.",
+   "Je jedne z najmniejszych stworzeń w morzu."
+  ],
+  [
+   "The clownfish lives in a stinging sea anemone.",
+   "Błazenek mieszka w parzącym ukwiale."
+  ],
+  [
+   "The anemone keeps it safe.",
+   "Ukwiał go chroni."
+  ],
+  [
+   "The seahorse is a fish that swims standing up.",
+   "Konik morski to ryba, która pływa pionowo."
+  ],
+  [
+   "The daddy carries the babies in his pouch.",
+   "To tata nosi maluchy w torbie."
+  ],
+  [
+   "Jellyfish!",
+   "Meduza!"
+  ],
+  [
+   "A jellyfish has no bones and no brain.",
+   "Meduza nie ma kości ani mózgu."
+  ],
+  [
+   "It is made mostly of water.",
+   "Składa się głównie z wody."
+  ],
+  [
+   "Tyrannosaurus!",
+   "Tyranozaur!"
+  ],
+  [
+   "Tyrannosaurus had huge teeth and tiny arms.",
+   "Tyranozaur miał ogromne zęby i malutkie ręce."
+  ],
+  [
+   "One tooth was as long as a banana.",
+   "Jeden ząb był długi jak banan."
+  ],
+  [
+   "Triceratops!",
+   "Triceratops!"
+  ],
+  [
+   "Triceratops had three horns on its head.",
+   "Triceratops miał na głowie trzy rogi."
+  ],
+  [
+   "It ate plants.",
+   "Jadł rośliny."
+  ],
+  [
+   "Giraffatitan!",
+   "Żyrafatytan!"
+  ],
+  [
+   "This dinosaur had a neck like a giraffe.",
+   "Ten dinozaur miał szyję jak żyrafa."
+  ],
+  [
+   "It was taller than a house.",
+   "Był wyższy niż dom."
+  ],
+  [
+   "Stegosaurus!",
+   "Stegozaur!"
+  ],
+  [
+   "Stegosaurus had big plates along its back.",
+   "Stegozaur miał na grzbiecie duże płyty."
+  ],
+  [
+   "It had sharp spikes on its tail.",
+   "Na ogonie miał ostre kolce."
+  ],
+  [
+   "Ammonite!",
+   "Amonit!"
+  ],
+  [
+   "Ammonites swam in the sea when dinosaurs lived.",
+   "Amonity pływały w morzu w czasach dinozaurów."
+  ],
+  [
+   "Now we find their shells in stone.",
+   "Dziś znajdujemy ich muszle w kamieniu."
+  ],
+  [
+   "Dinosaur footprint!",
+   "Ślad dinozaura!"
+  ],
+  [
+   "A dinosaur stepped in mud, and the mud turned to stone.",
+   "Dinozaur stanął w błocie, a błoto zmieniło się w kamień."
+  ],
+  [
+   "Footprints show us how dinosaurs walked.",
+   "Ślady pokazują nam, jak chodziły dinozaury."
+  ],
+  [
+   "Honey bee!",
+   "Pszczoła miodna!"
+  ],
+  [
+   "Honey bees make honey from the nectar of flowers.",
+   "Pszczoły robią miód z nektaru kwiatów."
+  ],
+  [
+   "They dance to show the others where the flowers are.",
+   "Tańczą, żeby pokazać innym, gdzie są kwiaty."
+  ],
+  [
+   "Ladybird!",
+   "Biedronka!"
+  ],
+  [
+   "This ladybird has seven black spots.",
+   "Ta biedronka ma siedem czarnych kropek."
+  ],
+  [
+   "It eats tiny insects called aphids.",
+   "Zjada maleńkie owady, czyli mszyce."
+  ],
+  [
+   "Leafcutter ant!",
+   "Mrówka grzybiarka!"
+  ],
+  [
+   "Leafcutter ants carry pieces of leaves to their nest.",
+   "Te mrówki noszą kawałki liści do mrowiska."
+  ],
+  [
+   "They use the leaves to grow their own food.",
+   "Na liściach hodują swoje jedzenie."
+  ],
+  [
+   "Peacock butterfly!",
+   "Rusałka pawik!"
+  ],
+  [
+   "The spots on its wings look like big eyes.",
+   "Plamy na jego skrzydłach wyglądają jak wielkie oczy."
+  ],
+  [
+   "They can frighten hungry birds away.",
+   "Potrafią odstraszyć głodne ptaki."
+  ],
+  [
+   "Dragonfly!",
+   "Ważka!"
+  ],
+  [
+   "A dragonfly can stay still in the air.",
+   "Ważka potrafi zawisnąć w powietrzu."
+  ],
+  [
+   "Its babies live under the water.",
+   "Jej młode mieszkają pod wodą."
+  ],
+  [
+   "Cricket!",
+   "Świerszcz!"
+  ],
+  [
+   "A cricket sings by rubbing its wings together.",
+   "Świerszcz gra, pocierając skrzydłami."
+  ],
+  [
+   "Its ears are on its legs.",
+   "Uszy ma na nogach."
+  ],
+  [
+   "Garden spider!",
+   "Pająk krzyżak!"
+  ],
+  [
+   "A spider has eight legs, so it is not an insect.",
+   "Pająk ma osiem nóg, więc nie jest owadem."
+  ],
+  [
+   "It makes a web to catch its food.",
+   "Robi sieć, żeby złapać jedzenie."
+  ],
+  [
+   "Firefly!",
+   "Świetlik!"
+  ],
+  [
+   "Fireflies make their own light.",
+   "Świetliki same wytwarzają światło."
+  ],
+  [
+   "They flash to find each other in the dark.",
+   "Błyskają, żeby odnaleźć się w ciemności."
+  ],
+  [
+   "The Amazon River!",
+   "Rzeka Amazonka!"
+  ],
+  [
+   "The Amazon carries more water than any other river.",
+   "Amazonka niesie więcej wody niż każda inna rzeka."
+  ],
+  [
+   "It flows all the way to the Atlantic Ocean.",
+   "Płynie aż do Oceanu Atlantyckiego."
+  ],
+  [
+   "Howler monkey!",
+   "Wyjec!"
+  ],
+  [
+   "Howler monkeys are some of the loudest animals on land.",
+   "Wyjce to jedne z najgłośniejszych zwierząt na lądzie."
+  ],
+  [
+   "You can hear them from far away in the forest.",
+   "W lesie słychać je z bardzo daleka."
+  ],
+  [
+   "Scarlet macaw!",
+   "Ara żółtoskrzydła!"
+  ],
+  [
+   "This big parrot is red, yellow and blue.",
+   "Ta duża papuga jest czerwona, żółta i niebieska."
+  ],
+  [
+   "Its strong beak can crack hard nuts.",
+   "Mocnym dziobem rozłupuje twarde orzechy."
+  ],
+  [
+   "Pink river dolphin!",
+   "Różowy delfin rzeczny!"
+  ],
+  [
+   "This dolphin lives in a river, not in the sea.",
+   "Ten delfin mieszka w rzece, a nie w morzu."
+  ],
+  [
+   "Some of them turn pink when they grow up.",
+   "Niektóre robią się różowe, gdy dorosną."
+  ],
+  [
+   "Poison dart frog!",
+   "Drzewołaz!"
+  ],
+  [
+   "This little frog is blue, yellow and black.",
+   "Ta mała żaba jest niebieska, żółta i czarna."
+  ],
+  [
+   "Its bright colours say: do not touch me!",
+   "Jaskrawe kolory mówią: nie dotykaj mnie!"
+  ],
+  [
+   "Blue morpho butterfly!",
+   "Niebieski motyl morfo!"
+  ],
+  [
+   "This butterfly has shiny blue wings.",
+   "Ten motyl ma lśniące niebieskie skrzydła."
+  ],
+  [
+   "Underneath they are brown, so it can hide.",
+   "Od spodu są brązowe, więc umie się ukryć."
+  ],
+  [
+   "Green anaconda!",
+   "Anakonda zielona!"
+  ],
+  [
+   "The anaconda is one of the biggest snakes in the world.",
+   "Anakonda to jeden z największych węży na świecie."
+  ],
+  [
+   "It swims very well.",
+   "Świetnie pływa."
+  ],
+  [
+   "Giant water lily!",
+   "Wiktoria królewska!"
+  ],
+  [
+   "Its round leaves are wider than you are tall.",
+   "Jej okrągłe liście są szersze, niż ty masz wzrostu."
+  ],
+  [
+   "The flower opens white, and turns pink the next night.",
+   "Kwiat jest najpierw biały, a następnej nocy różowieje."
+  ],
+  [
+   "Rainbow!",
+   "Tęcza!"
+  ],
+  [
+   "A rainbow appears when the sun shines through raindrops.",
+   "Tęcza pojawia się, gdy słońce świeci przez krople deszczu."
+  ],
+  [
+   "Stand with the sun behind you to see it.",
+   "Żeby ją zobaczyć, stań tyłem do słońca."
+  ],
+  [
+   "Lightning!",
+   "Błyskawica!"
+  ],
+  [
+   "Lightning is a giant spark in the sky.",
+   "Błyskawica to olbrzymia iskra na niebie."
+  ],
+  [
+   "Thunder is the sound that it makes.",
+   "Grzmot to dźwięk, który przy tym powstaje."
+  ],
+  [
+   "Snowflake!",
+   "Płatek śniegu!"
+  ],
+  [
+   "Snowflakes often have six arms.",
+   "Płatki śniegu często mają sześć ramion."
+  ],
+  [
+   "They are made of tiny ice crystals.",
+   "Są zrobione z maleńkich kryształków lodu."
+  ],
+  [
+   "Clouds!",
+   "Chmury!"
+  ],
+  [
+   "Clouds are made of tiny drops of water.",
+   "Chmury składają się z maleńkich kropelek wody."
+  ],
+  [
+   "These fluffy ones are called cumulus.",
+   "Te puszyste nazywają się cumulusy."
+  ],
+  [
+   "Fog!",
+   "Mgła!"
+  ],
+  [
+   "Fog is a cloud that touches the ground.",
+   "Mgła to chmura, która dotyka ziemi."
+  ],
+  [
+   "It is hard to see far in fog.",
+   "We mgle niewiele widać."
+  ],
+  [
+   "Tornado!",
+   "Tornado!"
+  ],
+  [
+   "A tornado is a spinning column of wind.",
+   "Tornado to wirujący słup wiatru."
+  ],
+  [
+   "Scientists watch the sky to warn people in time.",
+   "Naukowcy obserwują niebo, żeby w porę ostrzec ludzi."
+  ],
+  [
+   "Skeleton!",
+   "Szkielet!"
+  ],
+  [
+   "Bones hold up your body.",
+   "Kości podtrzymują twoje ciało."
+  ],
+  [
+   "A grown-up has two hundred and six bones.",
+   "Dorosły człowiek ma dwieście sześć kości."
+  ],
+  [
+   "X-ray!",
+   "Zdjęcie rentgenowskie!"
+  ],
+  [
+   "An X-ray shows the bones inside your hand.",
+   "Rentgen pokazuje kości w środku dłoni."
+  ],
+  [
+   "It helps doctors to see if a bone is broken.",
+   "Pomaga lekarzom sprawdzić, czy kość jest złamana."
+  ],
+  [
+   "Eye!",
+   "Oko!"
+  ],
+  [
+   "The black dot in your eye lets the light in.",
+   "Czarna kropka w oku wpuszcza światło."
+  ],
+  [
+   "In the dark it gets bigger.",
+   "W ciemności robi się większa."
+  ],
+  [
+   "Ear!",
+   "Ucho!"
+  ],
+  [
+   "Your ears catch sounds.",
+   "Uszy łapią dźwięki."
+  ],
+  [
+   "They also help you to keep your balance.",
+   "Pomagają też utrzymać równowagę."
+  ],
+  [
+   "Milk teeth!",
+   "Mleczne zęby!"
+  ],
+  [
+   "Children have twenty milk teeth.",
+   "Dzieci mają dwadzieścia mlecznych zębów."
+  ],
+  [
+   "Later they fall out, and big teeth grow.",
+   "Potem wypadają i wyrastają stałe."
+  ],
+  [
+   "Fingerprint!",
+   "Odcisk palca!"
+  ],
+  [
+   "Nobody else has the same fingerprints as you.",
+   "Nikt inny nie ma takich odcisków palców jak ty."
+  ],
+  [
+   "Look at your fingertip: can you see the little lines?",
+   "Spójrz na opuszek palca. Widzisz małe linie?"
   ]
  ]
 }

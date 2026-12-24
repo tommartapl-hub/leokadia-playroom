@@ -15,12 +15,12 @@ Tom asked for no more stops for approval of pictures: build straight through, To
 | 8 | Find Leokadia: Poland | Done, full crowd |
 | 9 | The other nine scenes | Done |
 | 10-11 | Encykleokadia: 12 countries, 5 topics, A-Z | Working, with photographs, 15 films and 42 real sounds, all credited |
-| 12 | Full test, credits, iPad checklist | Credits made by `scripts/credits.ts`; checklist in `docs/IPAD_CHECKLIST.md`; full test passed on 24 December (37 parts; the alphabet part after two timing faults in the test itself were corrected). Still to do: English and Polish voices, iPad check, publishing |
+| 12 | Full test, credits, iPad checklist | Credits made by `scripts/credits.ts`; checklist in `docs/IPAD_CHECKLIST.md`; full test passed on 24 December (37 parts; the alphabet part after two timing faults in the test itself were corrected). Still to do: record the rest of both voices (`voice/gen.py --voice tom-en --voice marta-pl`; needs about 4.4 GB of free memory, carries on where it stopped), iPad check, publishing |
 
 Added by Tom on 22 December: space game, alphabet, swimming, cooking, foods, phrases, music, stories, puzzles, calm corner, surprise eggs and Guess the egg. All are built and tested.
 
 Waiting for somebody:
-- Marta: new Polish lines (`docs/POLISH_FOR_MARTA.md`). Approved lines are recorded there; new voices are made only after approval.
+- Marta: nothing waiting. All 1,168 lines on the list were approved on 24 December 2026, with no corrections (recorded in `voice/approved-polish.json`). Any Polish line added or changed after that still needs Marta's check.
 - Tom: yes to publishing; yes to a WebKit test browser (a download); a safe way to preview on the iPad.
 
 Things to know:
