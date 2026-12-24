@@ -52,6 +52,9 @@ export const STATES: [string, string | null, number?, boolean?][] = [
   ['stories', goto('stories'), 1600], ['stories-page', `__tap('[data-story]')`, 1600, true],
   ['calm', goto('calm'), 1600], ['calm-cloud', `__tap('[data-calm]')`, 1600, true],
   ['phrases', goto('phrases'), 1600], ...['book', 'find', 'put'].map(m => ['phrases-' + m, `(async()=>{${A}await A.go('phrases');await new Promise(r=>setTimeout(r,700));__tap('[data-talk="${m}"]')})()`, 2400] as [string, string, number]),
+  ['dino', goto('dino', `A.S.dino.woken=[]`), 1800], ['dino-dig', `__tap('.dnspot.next')`, 1200, true],
+  ['dino-valley-8', goto('dino', `A.S.dino.woken=['tricer','trex','stego','giraffa','ankylo','para','spino','raptor'];A.S.dino.level=4`), 1800], ['dino-meet', `__tap('.dnspot.up')`, 3500, true],
+  ['dino-ask', `(async()=>{${A}await A.go('dino');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
   ['cheer', `(async()=>{${A}await A.go('home');A.celebrate('count20')})()`, 1400],
   ['pause', goto('pause'), 900],
   ['settings', `(async()=>{${A}await A.go('home');A.openSheet()})()`, 900],
@@ -66,8 +69,8 @@ const CHECK = () => {
   const root = sheetOpen ? $('sheet') : spotOpen ? $('spot') : cheerOpen ? $('cheer') : document.querySelector('.stage.on');
   if (!root) return ['no active stage'];
   const visible = (e: Element) => { const s = getComputedStyle(e); if (s.visibility === 'hidden' || s.display === 'none' || +s.opacity === 0) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
-  const skip = (e: Element) => e.closest('.skyfield,.twinkle,.floatup,.shard,.flyword,.train.away,.hole,.yes,.mirror .head');      // (the mirror shows only part of the painting, on purpose; the mirror itself is checked)
-  const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.roomthing,.sign,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag')].filter(e => visible(e) && !skip(e));
+  const skip = (e: Element) => e.closest('.skyfield,.twinkle,.floatup,.shard,.flyword,.train.away,.hole,.yes,.mirror .head,.dnbit img,.dnbg');      // (the mirror shows only part of the painting, on purpose; the mirror itself is checked. So does a piece of a skeleton, and the valley behind the dinosaurs)
+  const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.roomthing,.sign,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag,.dnbit')].filter(e => visible(e) && !skip(e));
   // A jigsaw piece has a wide see-through edge for its knobs, so the boxes of two pieces may cross while the pieces don't.
   for (const e of els) {
     const r = e.getBoundingClientRect();

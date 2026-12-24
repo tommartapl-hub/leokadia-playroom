@@ -1,0 +1,23 @@
+# Picks from batch dino-1 (24 Dec 2026), after looking at every try.
+# Not here, redone in dino-2: para (all eight tries were ducks), giraffa-bones (all ten stood on two legs).
+dino/valley 6
+dino/pit 6
+dino/tricer 1
+dino/trex 1
+dino/stego 2
+dino/giraffa 2      # the only one on four legs
+dino/ankylo 7
+dino/spino 2
+dino/raptor 6
+dino/tricer-bones 8 800
+dino/trex-bones 10 800
+dino/stego-bones 7 800
+dino/ankylo-bones 3 800
+dino/para-bones 8 800   # stands on four legs, so the new para must too
+dino/spino-bones 6 800
+dino/raptor-bones 7 800
+dino/mound 2
+dino/fern 4
+dino/meat 4         # the ones with faces are no food for a dinosaur
+dino/fish 2
+dino/tile 1

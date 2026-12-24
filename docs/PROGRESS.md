@@ -234,6 +234,8 @@ Tom replied "checked and approved" after being asked for a check of the 202 wait
 - "Where is...?" opens with the third dinosaur: 2 to 5 to choose from, up after 3 right in a row, down after 2 wrong.
 - Fish and meat are never offered together, because a fish-eater might take either.
 - Skeletons are cut to their own shape (`cutUp`): long ones upright, tall ones in bands, so no piece is empty.
-- Not finished: the 23 pictures (`art/lists/dino-1.txt`, notebook built with `node tools/build-notebook.ts dino-1`), Marta's check of the new Polish (`docs/POLISH_FOR_MARTA.md`), recordings. The section stays hidden on Home until every picture is there. The garden already has five places, so do not publish this branch before the pictures: there would be a gap.
-- When the pictures are in: look again at the valley (the back row must stand on grass) and at each skeleton's pieces, and add `dino` to `tests/layout-audit.ts`.
+- Pictures: all 23 in `src/art/painted/dino`. 21 from `dino-1`; the parasaurolophus and the long-neck skeleton from `dino-2`, because `dino-1` drew ducks and two-legged skeletons.
+- The valley is try 2 with more grass, made by `tools/dino_valley.py`: in the painting as drawn, the back row hung in the sky.
+- Not finished: Marta's check of the new Polish (`docs/POLISH_FOR_MARTA.md`), then the recordings. Until then the device voice speaks here.
+- Checked on a real build, 24 December 2026: `tests/dino.ts`, the layout check, the touch checks for the section and the garden, and the rooms part of `tests/review.ts`. The full `npm test` has not been run on this branch.
 - `DRAFTS=1` builds quickly with the rough stand-ins, for tests only: `DRAFTS=1 npx vite build --outDir <somewhere else>`, then `DIST=<there> node tests/dino.ts`. Never into `dist`.

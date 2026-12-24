@@ -70,7 +70,7 @@ async function play(w: number, h: number, from: number, to: number) {
     ok(!((await saved(p)).dino?.woken || []).includes(id), tag + ': the wrong food changes nothing');
     const yes = await box(p, `[data-food="${d.eats}"]`); await p.mouse.click(yes.x + yes.w / 2, yes.y + yes.h / 2);
     ok(await until(p, `(JSON.parse(localStorage.leokadia).dino.woken||[]).includes('${id}')`), tag + ': saved');
-    await p.waitForTimeout(1600); if (await p.evaluate(`__app.current`) !== 'dino') await p.evaluate(`__app.go('dino')`);
+    if (i === 3 || i === 7) ok(await until(p, `__app.current!=='dino'`), tag + ': the surprise egg opens'); await p.waitForTimeout(1600); if (await p.evaluate(`__app.current`) !== 'dino') await p.evaluate(`__app.go('dino')`);
     if (!await until(p, `__app.ACTS.dino.test.game==='valley'&&document.querySelector('[data-dino="${id}"].up')`)) { fails.push(tag + ': not back in the valley'); break; }
   }
   const s = await saved(p); ok(s.dino.woken.length === ids.length, `${at}: woke ${s.dino.woken.length} of ${ids.length}`);

@@ -1,0 +1,3 @@
+# Picks from batch dino-2 (24 Dec 2026), after looking at every try. Copied to dino/para and dino/giraffa-bones when finished.
+redo/para 2                 # four legs, like its skeleton
+redo/giraffa-bones 7 800    # four clear legs, one tail
