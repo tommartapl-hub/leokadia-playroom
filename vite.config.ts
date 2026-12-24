@@ -25,6 +25,7 @@ export default defineConfig({
     reportCompressedSize: false,
   },
   plugins: [
+    { name: 'no-drafts', apply: 'build', enforce: 'pre', load(id) { return /\/core\/drafts\.ts$/.test(id.replace(/\\/g, '/')) ? 'export const drafts = {};' : null; } },      // rough stand-in pictures stay on this PC
     { name: 'packs', apply: 'build', generateBundle() { this.emitFile({ type: 'asset', fileName: 'packs.json', source: packs() }); } },
     VitePWA({
       registerType: 'prompt',          // a new version waits until a grown-up taps "Update now"

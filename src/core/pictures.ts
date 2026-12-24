@@ -1,10 +1,9 @@
 /* The painted pictures (src/art/painted/<section>/<name>.webp), made for the visual rebuild.
    Unlike the small emoji, these are loaded a section at a time and let go when she leaves it,
    so Safari on the iPad never holds the whole app's artwork in memory. */
+import { drafts } from './drafts';
 const urls = import.meta.glob('../art/painted/**/*.webp', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;
 const PIC: Record<string, string> = {};
-// Small stand-ins (tools/preview_art.py, never in git) so a game can be tried before its real pictures are finished.
-const drafts = import.meta.env.DEV ? import.meta.glob('../art/preview/**/*.webp', { eager: true, query: '?url', import: 'default' }) as Record<string, string> : {};      // never in a finished build
 for (const [path, url] of Object.entries(drafts)) PIC[path.replace('../art/preview/', '').replace('.webp', '')] = url;
 for (const [path, url] of Object.entries(urls)) PIC[path.replace('../art/painted/', '').replace('.webp', '')] = url;
 

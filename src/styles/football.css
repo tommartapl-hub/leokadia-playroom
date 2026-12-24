@@ -18,7 +18,7 @@
 .pitch .disc[data-id^="c_"]{background:var(--c)}
 .pitch .stork,.pitch .leo,.pitch .extra{position:absolute;object-fit:contain;object-position:50% 100%}
 .pitch .stork{left:0;top:0;height:27vmin;width:27vmin}
-.pitch .leo{height:34vmin;width:30vmin;left:calc(50% - 40vmin);bottom:3vmin}
+.pitch .leo{height:31vmin;width:27vmin;left:max(1vmin,calc(50% - 71vmin));bottom:3vmin}      /* beside the goal, never in front of a post */
 .pitch .extra{height:17vmin;width:17vmin;transform:translate(-50%,-86%)}
 .pitch [hidden]{display:none!important}
 .pitch .ball,.pitch .ballshadow{position:absolute;left:0;top:0}

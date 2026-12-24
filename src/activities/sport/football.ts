@@ -129,7 +129,7 @@ function play(a: Act, tok: number) {
     if (kind === 'colour') { const cs = shuffle(COLOURS).slice(0, 3), want = rnd(cs); targets = cs.map((c, i) => mk('c_' + c.id, TARGET_SPOTS[i], c === want)); callKey = 'fb_c_' + want.id; }
     if (kind === 'number') { const ns = shuffle(Array.from({ length: MAX() }, (_, i) => i + 1)).slice(0, 3), want = rnd(ns); targets = ns.map((n, i) => mk('n_' + n, TARGET_SPOTS[i], n === want)); callKey = 'fb_n_' + want; }
     if (kind === 'side') { const left = Math.random() < 0.5; targets = [mk('star', [-0.6, 0.45], left), mk('star', [0.6, 0.45], !left)]; callKey = left ? 'fb_left' : 'fb_right'; }
-    if (kind === 'height') { const high = Math.random() < 0.5; targets = [mk('star', [0, 0.78], high), mk('star', [0, 0.18], !high)]; callKey = high ? 'fb_high' : 'fb_low'; }
+    if (kind === 'height') { const high = Math.random() < 0.5; targets = [mk('star', [0, 0.78], high), mk('star', [0, 0.25], !high)]; callKey = high ? 'fb_high' : 'fb_low'; }
     if (kind === 'size') { const big = Math.random() < 0.5, flip = Math.random() < 0.5 ? 1 : -1; targets = [mk('star', [-0.52 * flip, 0.48], big, 0.3), mk('star', [0.58 * flip, 0.48], !big, 0.13)]; callKey = big ? 'fb_big' : 'fb_little'; }
   }
   const discFace = (t: Target) => t.id.startsWith('n_') ? `<b>${t.id.slice(2)}</b>` : t.id === 'star' ? '<b>★</b>' : '';
