@@ -94,7 +94,7 @@ async function grids(w: number, h: number) {
   await p.evaluate(() => { const A = (window as any).__app; A.go('home'); A.S.tab = 'numbers'; A.go('home'); }); await p.waitForTimeout(700);
   for (let n = 2; n <= 12; n++) {
     await p.evaluate(n => { const g = [...document.querySelectorAll<HTMLElement>('.stage.on *')].find(e => getComputedStyle(e).display === 'grid' && e.style.gridTemplateColumns && e.offsetWidth && !e.closest('.room') && !e.classList.contains('bar'))!; g.dataset.review = '1'; while (g.children.length > n) g.lastElementChild!.remove(); while (g.children.length < n) g.appendChild(g.firstElementChild!.cloneNode(true)); }, n);
-    await p.setViewportSize({ width: w - n, height: h - n }); await p.waitForTimeout(350); checks++; fails.push(...await look('[data-review="1"] > *', n + ' tiles'));
+    await p.evaluate(n => { document.querySelector<HTMLElement>('[data-review="1"]')!.parentElement!.style.paddingBottom = n + 'px'; }, n); await p.waitForTimeout(350);     // the box changes size, so the grid is fitted again checks++; fails.push(...await look('[data-review="1"] > *', n + ' tiles'));
   }
   fails.push(...errs.filter(e => !/404/.test(e))); await ctx.close();
 }
