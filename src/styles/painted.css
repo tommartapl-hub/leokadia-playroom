@@ -182,6 +182,10 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .stkreset.none{opacity:.45}
 #stickers .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.4vmin 0}
 
+.gear.news::after{content:"";position:absolute;right:-.4vmin;top:-.4vmin;width:3vmin;height:3vmin;border-radius:50%;background:#f2594b;border:var(--line) solid var(--ink)}
+.note.warn{background:#fff0c9;border:2px solid #e0a52c;border-radius:12px;padding:10px 12px;color:#5b3b00}
+.rowbtn{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+
 /* Opening */
 .intro{background:#fbeed5}
 .intro .i-door{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 100%}

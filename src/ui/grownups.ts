@@ -8,7 +8,7 @@ import { Photos, storageState } from '../core/store';
 import { forgetClip, hush, say } from '../core/voice';
 import { famLabel, shrinkImage } from '../activities/family/family';
 import { exportBackup, importBackup } from './backup';
-import { drawHome } from './home';
+import { drawHome, missingSections } from './home';
 import { paintPacks } from './packs';
 import { pwa } from './pwa';
 import { initRecorder, paintRecorder } from './recorder';
@@ -61,6 +61,11 @@ export function initGrownups() {
   });
   $('updateNow').addEventListener('click', () => { $('updateNow').textContent = 'Updating…'; pwa.apply(); });
   pwa.listeners.push(paintApp);
+  $('checkUpdate').addEventListener('click', async () => {
+    const n = $('checkNote'); n.textContent = 'Looking for a new version…';
+    n.textContent = { none: 'You have the newest version.', ready: 'A new version is ready. Tap Update now, at the top.', offline: 'No answer from the internet just now. Try again later.' }[await pwa.check()];
+    if (pwa.needRefresh) document.querySelector('.panel')!.scrollTop = 0;
+  });
 }
 
 export function openSheet() {
@@ -86,7 +91,9 @@ export async function paintFamily() {
   });
 }
 async function paintApp() {
-  $('updateBanner').hidden = !pwa.needRefresh;
+  $('updateBanner').hidden = !pwa.needRefresh; $('gear').classList.toggle('news', pwa.needRefresh);      // a dot on the gear, so a waiting version is noticed
+  const gone = missingSections(); $('missingNote').hidden = !gone.length;
+  $('missingNote').textContent = gone.length ? `Not shown on Home, because part of it did not load: ${gone.join(', ')}. Check the internet, close the app completely and open it again. If it stays away, tap Update now when it is offered.` : '';
   const st = await storageState();
   const off = !('serviceWorker' in navigator) ? 'This browser can’t keep the app for offline use.'
     : pwa.offlineReady ? 'Ready to play offline: the app, its games and voices are saved on this device.'

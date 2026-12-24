@@ -6,10 +6,10 @@ import { $, centre, el, esc, sleep, vmin } from '../core/dom';
 import { burst } from '../core/fx';
 import { isRejected, onTap } from '../core/input';
 import { fitGrid } from '../core/layout';
-import { PLACES, arrange } from './rooms';
+import { PLACES, arrange, arrangePlayroom } from './rooms';
 import { hasPics, holdPics, pic } from '../core/pictures';
 import { ACTS, alive, current, go, registerScreen, screenToken } from '../core/screens';
-import { S, label, save } from '../core/settings';
+import { S, T, label, save } from '../core/settings';
 import { sfx } from '../core/sfx';
 import { say } from '../core/voice';
 import { eggsReady, nextFoil } from '../activities/eggs/basket';
@@ -44,7 +44,7 @@ const THINGS: Record<string, Thing> = {
   swim: { id: 'swim', pic: 'swim/duck', key: 'sw_title', game: 'swim' },
 };
 const ROOMS = [
-  { id: 'playroom', scene: 'screens/home-room', things: ['encyk', 'words', 'stickers', 'letters', 'numbers', 'leo', 'art', 'puzzles'] },
+  { id: 'playroom', scene: 'screens/home-room', things: ['encyk', 'leo', 'words', 'stickers', 'letters', 'numbers', 'art', 'puzzles'] },
   { id: 'cosy', scene: 'home/cosy', things: ['stories', 'music', 'family', 'phrases', 'calm'] },
   { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys', 'guess'] },
   { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'swim'] },
@@ -53,6 +53,9 @@ const ROOMS = [
 const works = (t: Thing): boolean => hasPics(t.over ? [t.pic, t.over] : [t.pic]) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))
   && (!t.game || !ACTS[t.game]?.ready || ACTS[t.game].ready());
 const rooms = () => ROOMS.filter(r => hasPics([r.scene]) && r.things.some(t => works(THINGS[t]) && !THINGS[t].says));
+
+/** Sections that should be on Home but cannot open, for the message in the grown-ups' corner. Nothing goes missing without a word. */
+export const missingSections = () => ROOMS.flatMap(r => r.things.map(id => THINGS[id]).filter(t => t.key && (!works(t) || !hasPics([r.scene])))).map(t => T[t.key!][0].replace(/[!?]$/, ''));
 
 let room = 0, settle = 0, track: HTMLElement;
 
@@ -99,14 +102,13 @@ function drawRooms() {
     const grid = box.querySelector<HTMLElement>('.roomgrid')!;
     r.things.map(t => THINGS[t]).filter(works).forEach((t, i) => grid.appendChild(drawThing(t, i)));
     track.appendChild(box); box.classList.toggle('placed', !!PLACES[r.id]); box.dataset.id = r.id;
-    if (!PLACES[r.id]) fitGrid(grid, [{ aspect: 0.86, max: 46 }]);
   });
   settleRooms();
   place(0, false);
 }
 
 /** Things stand on their spots in the painting; worked out again when the screen turns. */
-function settleRooms() { for (const r of track.children as HTMLCollectionOf<HTMLElement>) if (PLACES[r.dataset.id!]) arrange(r, PLACES[r.dataset.id!]); }
+function settleRooms() { for (const r of track.children as HTMLCollectionOf<HTMLElement>) if (PLACES[r.dataset.id!]) arrange(r, PLACES[r.dataset.id!]); else arrangePlayroom(r.querySelector('.roomgrid')!); }
 
 function drawThing(t: Thing, i: number) {
   const b = el('button', 'roomthing t-' + t.id), [l1, l2] = t.key ? label(t.key) : ['', ''];

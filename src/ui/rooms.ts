@@ -55,3 +55,24 @@ export function arrange(room: HTMLElement, place: Place) {
     e.style.left = px(Math.max(4, Math.min(W - box - 4, left + s.x * span - box / 2))); e.style.top = px(feet - tall);
   }
 }
+
+/** The playroom keeps its tidy rows, with Encykleokadia as a big book two rows tall and Leokadia beside it. */
+export function arrangePlayroom(grid: HTMLElement) {
+  const box = grid.parentElement!, W = box.clientWidth, H = box.clientHeight, wide = W > H, n = grid.children.length; if (!W || !H) return;
+  const vm = Math.min(innerWidth, innerHeight) / 100, gx = 2 * vm, gy = 2 * vm, others = Math.max(1, n - 2), shape = 0.86;
+  const cols = 3, rows = Math.ceil(others / cols), side = 1.9, band = 1.75;       // side, band: the book's own part, in ordinary tiles
+  const u = Math.floor(Math.min(46 * vm, wide ? (W - gx * cols) / (cols + side) : (W - gx * (cols - 1)) / cols, wide ? (H - gy * (rows - 1)) / rows / shape : (H - gy * rows) / (rows + band) / shape));
+  grid.style.gap = `${px(gy)} ${px(gx)}`; grid.style.setProperty('--cw', u + 'px');
+  grid.style.gridTemplateColumns = (wide ? px(u * side) + ' ' : '') + `repeat(${cols}, ${u}px)`;
+  grid.style.gridTemplateRows = (wide ? '' : px(u * shape * band) + ' ') + `repeat(${rows}, ${px(u * shape)})`;
+  let k = 0;
+  for (const e of grid.children as HTMLCollectionOf<HTMLElement>) {
+    const id = e.dataset.thing;
+    if (id === 'encyk' || id === 'leo') {
+      e.style.gridArea = wide ? `1 / 1 / ${rows + 1} / 2` : '1 / 1 / 2 / 4'; e.style.alignSelf = 'end';
+      e.style.justifySelf = wide ? (id === 'encyk' ? 'start' : 'end') : 'center';
+      e.style.width = px(u * (id === 'encyk' ? 1.15 : 0.72)); e.style.height = px(id === 'encyk' ? u * shape * (wide ? 1.8 : band) : u * 1.1);
+      e.style.marginLeft = wide ? '' : px(u * (id === 'encyk' ? -0.75 : 1.35)); e.style.setProperty('--cw', px(u * (id === 'encyk' ? 1.35 : 1)));
+    } else { e.style.gridColumn = String((k % cols) + (wide ? 2 : 1)); e.style.gridRow = String(Math.floor(k / cols) + (wide ? 1 : 2)); k++; }
+  }
+}
