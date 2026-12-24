@@ -12,6 +12,7 @@ import { drawHome } from './home';
 import { paintPacks } from './packs';
 import { pwa } from './pwa';
 import { initRecorder, paintRecorder } from './recorder';
+import { resetStickers } from './stickers';
 
 export function initGrownups() {
   initRecorder();
@@ -28,7 +29,7 @@ export function initGrownups() {
   $('resetStk').addEventListener('click', () => {
     const b = $('resetStk');
     if (!resetArmed) { resetArmed = true; b.textContent = 'Tap again to clear'; setTimeout(() => { resetArmed = false; b.textContent = 'Clear sticker book'; }, 3000); return; }
-    S.stickers = 0; save(); resetArmed = false; b.textContent = 'Sticker book cleared'; drawHome();
+    resetStickers(); resetArmed = false; b.textContent = 'Sticker book cleared'; drawHome();
   });
   $('famForm').addEventListener('submit', async e => {
     e.preventDefault();
