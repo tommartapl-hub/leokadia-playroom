@@ -1,6 +1,6 @@
 // Tom's review: each fault that was found on the iPad gets a check here, so it can't come back unseen.
 // Usage: node tests/review.ts     (needs a build in dist/)
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import type { Page } from 'playwright';
 import { createServer } from 'node:http';
 import { existsSync, readFileSync } from 'node:fs';
@@ -96,7 +96,8 @@ async function grids(w: number, h: number) {
   await p.evaluate(() => { const A = (window as any).__app; A.go('home'); A.S.tab = 'numbers'; A.go('home'); }); await p.waitForTimeout(700);
   for (let n = 2; n <= 12; n++) {
     await p.evaluate(n => { const g = [...document.querySelectorAll<HTMLElement>('.stage.on *')].find(e => getComputedStyle(e).display === 'grid' && e.style.gridTemplateColumns && e.offsetWidth && !e.closest('.room') && !e.classList.contains('bar'))!; g.dataset.review = '1'; while (g.children.length > n) g.lastElementChild!.remove(); while (g.children.length < n) g.appendChild(g.firstElementChild!.cloneNode(true)); }, n);
-    await p.evaluate(n => { document.querySelector<HTMLElement>('[data-review="1"]')!.parentElement!.style.paddingBottom = n + 'px'; }, n); await p.waitForTimeout(350);     // the box changes size, so the grid is fitted again checks++; fails.push(...await look('[data-review="1"] > *', n + ' tiles'));
+    await p.evaluate(n => { const h = document.querySelector<HTMLElement>('[data-review="1"]')!.parentElement!; h.dataset.was ??= String(h.offsetHeight); h.style.flex = 'none'; h.style.height = +h.dataset.was - n + 'px'; }, n); await p.waitForTimeout(350);     // the box changes size, so the grid is fitted again
+    checks++; fails.push(...await look('[data-review="1"] > *', n + ' tiles'));
   }
   fails.push(...errs.filter(e => !/404/.test(e))); await ctx.close();
 }
@@ -115,7 +116,7 @@ async function football(w: number, h: number) {
     ok(g.posts > 0.62 && g.posts < 0.72, `${at} level ${level}: the posts are on the grass (${g.posts.toFixed(2)})`); ok(g.wide > (level === 2 ? 0.3 : 0.45), `${at} level ${level}: the goal is large (${g.wide.toFixed(2)})`);
     if (level === 3 || level === 5) ok(g.keeper > 0.62 && g.keeper < 0.76, `${at} level ${level}: the keeper stands on the grass (${g.keeper.toFixed(2)})`);
     ok(!g.broken && !g.empty.length, `${at} level ${level}: no missing picture or empty white box (${g.broken}, ${g.empty})`);
-    if (level === 3 || level === 5) { const a = (await st()).k; await p.waitForTimeout(600); ok(Math.abs((await st()).k - a) > 0.02, `${at} level ${level}: the keeper moves`); }
+    if (level === 3 || level === 5) { const k = [(await st()).k]; for (let i = 0; i < 4; i++) { await p.waitForTimeout(150); k.push((await st()).k); } ok(Math.max(...k) - Math.min(...k) > 0.02, `${at} level ${level}: the keeper moves`); }
     for (const how of ['tap', 'flick']) {
       await p.evaluate(`${T}.level=${level}`); await ready(); let goals = 0, s = await st(); const wins = async () => {
         s = await st(); const spot = level === 4 ? `${T}.targets.find(t=>t.ok)` : level === 3 || level === 5 ? `{u:${T}.keeperU>0?-0.75:0.75,v:0.4}` : '{u:0,v:0.35}', [x, y] = await p.evaluate(`${T}.place(${spot})`) as number[], { bx, by } = s.box;
@@ -157,7 +158,7 @@ async function notices() {
 
 /* 7. An installed app gets its new version, and everything saved is still there */
 async function update() {
-  const dist = join(ROOT, process.env.DIST || 'dist'), kinds: Record<string, string> = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', mp3: 'audio/mpeg', m4a: 'audio/mp4', woff2: 'font/woff2' }; let version = '';
+  const dist = resolve(ROOT, process.env.DIST || 'dist'), kinds: Record<string, string> = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', mp3: 'audio/mpeg', m4a: 'audio/mp4', woff2: 'font/woff2' }; let version = '';
   const site = createServer((q, r) => { const f = decodeURIComponent(q.url!.split('?')[0]).replace(/\/$/, '/index.html'), path = join(dist, f); if (!path.startsWith(dist) || !existsSync(path)) { r.writeHead(404).end(); return; } r.writeHead(200, { 'content-type': kinds[f.split('.').pop()!] || 'application/octet-stream', 'cache-control': 'no-cache' }); r.end(f === '/sw.js' ? readFileSync(path, 'utf8') + version : readFileSync(path)); });
   await new Promise<void>(r => site.listen(0, '127.0.0.1', r)); const at = `http://127.0.0.1:${(site.address() as { port: number }).port}/`;
   const ctx = await b.newContext({ viewport: { width: 1180, height: 820 }, hasTouch: true }), p = await ctx.newPage(); await p.goto(at);
