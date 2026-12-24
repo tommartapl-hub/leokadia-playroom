@@ -50,11 +50,11 @@ export function initGrownups() {
     n.textContent = 'Reading the backup…';
     try { n.textContent = await importBackup(f); paintFamily(); paintRecorder(); } catch (e) { n.textContent = (e as Error).message; }
   });
-  $('photoCredits').addEventListener('toggle', async () => {      // every photograph and film, its maker and its licence: read only when asked for
+  $('photoCredits').addEventListener('toggle', async () => {      // every photograph, film and sound, its maker and its licence: read only when asked for
     const box = $('photoCreditList'); if (box.childElementCount || !($('photoCredits') as HTMLDetailsElement).open) return;
     try {
       type Credit = { title: string; author: string; licence: string; page: string };
-      const lists = await Promise.all(['credits', 'film-credits'].map(async f => Object.values(await (await fetch(`${import.meta.env.BASE_URL}encyk/${f}.json`)).json() as Record<string, Credit | Credit[]>).flat() as Credit[]));
+      const lists = await Promise.all(['credits', 'film-credits', 'sound-credits'].map(async f => Object.values(await (await fetch(`${import.meta.env.BASE_URL}encyk/${f}.json`)).json() as Record<string, Credit | Credit[]>).flat() as Credit[]));
       for (const c of lists.flat()) { const li = el('li'); li.textContent = `“${c.title}”, ${c.author || 'maker not named'}. ${c.licence}. ${c.page}`; box.appendChild(li); }
     } catch { box.innerHTML = '<li>The list could not be opened just now.</li>'; }
   });

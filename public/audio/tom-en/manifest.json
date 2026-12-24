@@ -3995,6 +3995,456 @@
    "take": 0,
    "checked": true,
    "tempo": 1.15
+  },
+  "fl_poland_flag2": {
+   "text": "Polish flag!",
+   "sig": "8c03762a3e6e4dac",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "fl_london_bus": {
+   "text": "Red bus!",
+   "sig": "9033d8314f3f8cee",
+   "engine": "chatterbox",
+   "seconds": 0.82,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_london_phonebox": {
+   "text": "Phone box!",
+   "sig": "46d29c3d8b1dfbea",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_london_teapot": {
+   "text": "Teapot!",
+   "sig": "85027e3d9875a97b",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "fl_london_corgi": {
+   "text": "Corgi!",
+   "sig": "800cfec01113ca59",
+   "engine": "chatterbox",
+   "seconds": 0.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_london_guard": {
+   "text": "Royal guard!",
+   "sig": "fac22619c7acb0c0",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "fl_london_umbrella": {
+   "text": "Umbrella!",
+   "sig": "c97a6fdfdfe744c3",
+   "engine": "chatterbox",
+   "seconds": 1.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "fl_london_crown": {
+   "text": "Crown!",
+   "sig": "2bfa6a999282988f",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fl_london_fishchips": {
+   "text": "Fish and chips!",
+   "sig": "dcc070490cdca2d5",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_london_taxi": {
+   "text": "Black taxi!",
+   "sig": "ed564cef8b3efd32",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "fl_london_postbox": {
+   "text": "Postbox!",
+   "sig": "425b92acbe509564",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "fl_london_hat": {
+   "text": "Bowler hat!",
+   "sig": "09fd9edba798d52b",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_london_scone": {
+   "text": "Scone!",
+   "sig": "4003bc416770a214",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "fl_london_fox": {
+   "text": "Fox!",
+   "sig": "993c7f6982130378",
+   "engine": "chatterbox",
+   "seconds": 0.61,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_london_football": {
+   "text": "Football!",
+   "sig": "c1f3b1f291ead105",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_london_pigeon": {
+   "text": "Pigeon in a tie!",
+   "sig": "424e40416a7e36fb",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "fl_egypt_mummy": {
+   "text": "Mummy!",
+   "sig": "15271037fc378b61",
+   "engine": "chatterbox",
+   "seconds": 0.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_egypt_camel": {
+   "text": "Camel in sunglasses!",
+   "sig": "2ecbb0698162643c",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "fl_egypt_sphinx": {
+   "text": "Sphinx!",
+   "sig": "dafa39430c048812",
+   "engine": "chatterbox",
+   "seconds": 0.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_egypt_cat": {
+   "text": "Cat statue!",
+   "sig": "c191910484228139",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "fl_egypt_scarab": {
+   "text": "Scarab beetle!",
+   "sig": "fa48fdc76369a189",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "fl_egypt_mask": {
+   "text": "Golden mask!",
+   "sig": "099216e1fdc72831",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_egypt_crocodile": {
+   "text": "Crocodile!",
+   "sig": "197dd3fc2606cee5",
+   "engine": "chatterbox",
+   "seconds": 1.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_egypt_scroll": {
+   "text": "Papyrus scroll!",
+   "sig": "2a5a3d1574387658",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_egypt_boat": {
+   "text": "Boat!",
+   "sig": "9c9dbe460898a92e",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_egypt_palm": {
+   "text": "Palm tree!",
+   "sig": "8dc8d669bae75bc9",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "fl_egypt_snake": {
+   "text": "Snake in a basket!",
+   "sig": "7c4a28641eb03395",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "fl_egypt_pharaoh": {
+   "text": "Pharaoh!",
+   "sig": "965bdc798ed992be",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "fl_egypt_pot": {
+   "text": "Broken pot!",
+   "sig": "e3ba443284c7321c",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_egypt_harp": {
+   "text": "Harp!",
+   "sig": "844550f82ea2bc33",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "fl_egypt_fan": {
+   "text": "Feather fan!",
+   "sig": "eb7cd0833d410eef",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_aztecs_headdress": {
+   "text": "Feather headdress!",
+   "sig": "9c408d0ead533fac",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_aztecs_jaguar": {
+   "text": "Jaguar!",
+   "sig": "9458b9878165d206",
+   "engine": "chatterbox",
+   "seconds": 0.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_aztecs_cocoa": {
+   "text": "Cocoa cup!",
+   "sig": "818d5abfc61c1bae",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_aztecs_corn": {
+   "text": "Corn!",
+   "sig": "f8bfe32479b06248",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fl_aztecs_drum": {
+   "text": "Drum!",
+   "sig": "2a165f8a378b13eb",
+   "engine": "chatterbox",
+   "seconds": 0.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "fl_aztecs_parrot": {
+   "text": "Parrot!",
+   "sig": "479971d6e1fd9888",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_aztecs_sunstone": {
+   "text": "Sun stone!",
+   "sig": "334a43b57eb1c873",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "fl_aztecs_cactus": {
+   "text": "Cactus!",
+   "sig": "8fe9503aad866dff",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_aztecs_canoe": {
+   "text": "Canoe!",
+   "sig": "7894a4aecaef766b",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "fl_aztecs_turkey": {
+   "text": "Turkey!",
+   "sig": "69574d05971638a5",
+   "engine": "chatterbox",
+   "seconds": 1.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_aztecs_chilli": {
+   "text": "Chilli pepper!",
+   "sig": "f5fe9127a7d7d3d7",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.58
+  },
+  "fl_aztecs_whistle": {
+   "text": "Clay whistle!",
+   "sig": "516c27f9f0f3e8e7",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_aztecs_ball": {
+   "text": "Rubber ball!",
+   "sig": "f5a067b12839d236",
+   "engine": "chatterbox",
+   "seconds": 1.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_aztecs_axolotl": {
+   "text": "Axolotl!",
+   "sig": "b66391d82eaa4ed6",
+   "engine": "chatterbox",
+   "seconds": 1.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_aztecs_necklace": {
+   "text": "Jade necklace!",
+   "sig": "727aa84de00217aa",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_moon_rocket": {
+   "text": "Rocket!",
+   "sig": "e892ca884e24f004",
+   "engine": "chatterbox",
+   "seconds": 0.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "fl_moon_alien": {
+   "text": "Green alien!",
+   "sig": "41ab09d9241fcdd0",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "fl_moon_buggy": {
+   "text": "Moon buggy!",
+   "sig": "6913a5fe54610d73",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "fl_moon_dog": {
+   "text": "Astronaut dog!",
+   "sig": "c1831570a2b8d738",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
   }
  },
  "voice": "tom-en",

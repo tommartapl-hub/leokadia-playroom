@@ -3519,6 +3519,70 @@
    "seconds": 2.5,
    "take": 0,
    "checked": true
+  },
+  "ek_l_pl": {
+   "text": "Polska!",
+   "sig": "431ee46efe0ee92f",
+   "engine": "chatterbox",
+   "seconds": 0.96,
+   "take": 0,
+   "checked": true
+  },
+  "ek_l_jp": {
+   "text": "Japonia!",
+   "sig": "fa4785766885d0a6",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true
+  },
+  "ek_l_br": {
+   "text": "Brazylia!",
+   "sig": "7d627aa92711d2af",
+   "engine": "chatterbox",
+   "seconds": 2.35,
+   "take": 0,
+   "checked": true
+  },
+  "en_pl_pierogi": {
+   "text": "Pierogi!",
+   "sig": "863fc7df708ff1e9",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true
+  },
+  "en_pl_accordion": {
+   "text": "Akordeon!",
+   "sig": "54ce4fa9698791e8",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true
+  },
+  "en_it_pizza": {
+   "text": "Pizza!",
+   "sig": "e351d599d27226fb",
+   "engine": "chatterbox",
+   "seconds": 0.94,
+   "take": 0,
+   "checked": true
+  },
+  "en_it_football": {
+   "text": "Piłka nożna!",
+   "sig": "809184cdcd3a4e2e",
+   "engine": "chatterbox",
+   "seconds": 2.71,
+   "take": 0,
+   "checked": true
+  },
+  "en_sp_moon": {
+   "text": "Księżyc!",
+   "sig": "dbcb6fd982c90e3c",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true
   }
  },
  "voice": "marta-pl",

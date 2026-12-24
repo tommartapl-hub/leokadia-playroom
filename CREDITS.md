@@ -669,3 +669,52 @@ How many of each: CC BY-SA 4.0: 220; CC BY-SA 3.0: 148; CC BY 2.0: 80; CC BY-SA 
 | we-snow | [ComputerHotline - Snow crystals (by)](https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Snow_crystals_(by).jpg) | Thomas Bresson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | we-tornado | [F5 tornado Elie Manitoba 2007](https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg) | Justin Hobson ( Justin1569 at English Wikipedia ) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | we-tornado | [Rope tornado in LaGrange, Wyoming](https://commons.wikimedia.org/wiki/File:Rope_tornado_in_LaGrange,_Wyoming.jpg) | VORTEX II | Public domain |
+
+## Sounds in Encykleokadia
+
+Changes made to all of them: cut to a few seconds, made one channel, faded at the ends and set to one loudness. Recordings under a ShareAlike licence stay under that licence in the changed form used here.
+
+| Thing | Recording | Maker | Licence |
+|---|---|---|---|
+| pl-stork | [Klapperstorch](https://commons.wikimedia.org/wiki/File:Klapperstorch.ogg) | Jugrü | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| pl-wolf | [Wolf howls](https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg) | U.S. Fish and Wildlife Service | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| pl-accordion | [Accordion chords-01](https://commons.wikimedia.org/wiki/File:Accordion_chords-01.ogg) | Clngre | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| pl-fiddle | [Jazz violin](https://commons.wikimedia.org/wiki/File:Jazz_violin.ogg) | Serolillo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| en-hedgehog | [Sleeping Hegehog](https://commons.wikimedia.org/wiki/File:Sleeping_Hegehog.ogg) | Fiver, der Hellseher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| en-robin | [Erithacus rubecula](https://commons.wikimedia.org/wiki/File:Erithacus_rubecula.ogg) | Vladimir Yu. Arkhipov, Arkhivov | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| en-fox | [Bellender Fuchs](https://commons.wikimedia.org/wiki/File:Bellender_Fuchs.ogg) | Jugrü | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| en-recorder | [SopranoRecorder](https://commons.wikimedia.org/wiki/File:SopranoRecorder.ogg) | User:Thparkth | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| ie-puffin | [Atlantic Puffin (Fratercula arctica) (W1CDR0001416 BD3)](https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_%28Fratercula_arctica%29_%28W1CDR0001416_BD3%29.ogg) | Lawrence Shove, The British Library Board | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| ie-deer | [Hirsch roehrt](https://commons.wikimedia.org/wiki/File:Hirsch_roehrt.ogg) | Jugrü | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| ie-pony | [Wiehern](https://commons.wikimedia.org/wiki/File:Wiehern.ogg) | Hü . | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| ie-harp | [Gliss](https://commons.wikimedia.org/wiki/File:Gliss.ogg) | Daniel Musiklexikon | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| ie-whistle | [MetalTinWhistleWoodenStop](https://commons.wikimedia.org/wiki/File:MetalTinWhistleWoodenStop.ogg) | Tim Ross | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| ie-bodhran | [Bodhran-improvisation hinnerk-ruemenapf](https://commons.wikimedia.org/wiki/File:Bodhran-improvisation_hinnerk-ruemenapf.ogg) | Hinnerk R Hinnerk Rümenapf | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| de-boar | [Boar.Grwls(1)](https://commons.wikimedia.org/wiki/File:Boar.Grwls%281%29.ogg) | GrWolf1129 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| de-woodpecker | [Dendrocopos major](https://commons.wikimedia.org/wiki/File:Dendrocopos_major.ogg) | Vladimir Yu. Arkhipov, Arkhivov | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| de-zither | [Zither solo from G'schichten aus dem Wienerwald Op.325](https://commons.wikimedia.org/wiki/File:Zither_solo_from_G%27schichten_aus_dem_Wienerwald_Op.325.ogg) | Unknown author Unknown author | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| de-organ | [FCouperin-petit plein jeu deo gratias messe pour les couvents](https://commons.wikimedia.org/wiki/File:FCouperin-petit_plein_jeu_deo_gratias_messe_pour_les_couvents.ogg) | François Couperin (1668-1733): composer BastienM : uploader | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| it-mandolin | [Oh Little Town of Bethlehem mandolin version](https://en.wikipedia.org/wiki/File:Oh_Little_Town_of_Bethlehem_mandolin_version.ogg) | Will Taylor | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| it-violin | [Violin démanché, on G major scale, on G string](https://commons.wikimedia.org/wiki/File:Violin_d%C3%A9manch%C3%A9,_on_G_major_scale,_on_G_string.ogg) | Myself | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| eg-camel | [Cri du chameau](https://commons.wikimedia.org/wiki/File:Cri_du_chameau.ogg) | J.P Longre. S. Mercier. M.Harry. P. Louisons. C. Ferry. G. Muys. K. Lens. B. Picard. V. Sandrilli. H. Van Hoeven. L. Rod | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| eg-ibis | [Upupa epops](https://commons.wikimedia.org/wiki/File:Upupa_epops.ogg) | Vladimir Yu. Arkhipov, Arkhivov | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| eg-oud | [Oud open Strings](https://commons.wikimedia.org/wiki/File:Oud_open_Strings.ogg) | User:Bottomline | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| eg-tabla | [Darbuka](https://commons.wikimedia.org/wiki/File:Darbuka.ogg) | Cassa342 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| ke-lion | [Lionroar](https://commons.wikimedia.org/wiki/File:Lionroar.wav) | Jonathan Growcott, Alex Lobora, Andrew Markham, Charlotte E. Searle, Johan Wahlström, Matthew Wijers, Benno I. Simmons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| ke-kalimba | [Kalimba Mavembe (C Phrygian Mode)](https://commons.wikimedia.org/wiki/File:Kalimba_Mavembe_%28C_Phrygian_Mode%29.ogg) | Emropa | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| in-peacock | [Indian Peafowl](https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg) | Gypsypkd | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| in-sitar | [Sitar clipping](https://commons.wikimedia.org/wiki/File:Sitar_clipping.ogg) | Sanath311 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| in-bansuri | [Bansuri sample E bass](https://commons.wikimedia.org/wiki/File:Bansuri_sample_E_bass.ogg) | own work | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| jp-deer | [Sika Deer (Cervus nippon) (W1CDR0001426 BD2)](https://commons.wikimedia.org/wiki/File:Sika_Deer_%28Cervus_nippon%29_%28W1CDR0001426_BD2%29.ogg) | Lawrence Shove, The British Library Board | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| jp-koto | [Koto performance](https://commons.wikimedia.org/wiki/File:Koto_performance.ogg) | Torsodog | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| au-kookaburra | [LaughingKookaburra](https://commons.wikimedia.org/wiki/File:LaughingKookaburra.ogg) | Kuco | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| au-didge | [Didgeridoo sound](https://commons.wikimedia.org/wiki/File:Didgeridoo_sound.ogg) | Cassa342 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| br-toucan | [Toco Toucan call (Ramphastos toco)](https://commons.wikimedia.org/wiki/File:Toco_Toucan_call_%28Ramphastos_toco%29.ogg) | Fabrício Grigolin | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| br-samba | [Extrait d'une Samba Funk jouée par une batucada](https://commons.wikimedia.org/wiki/File:Extrait_d%27une_Samba_Funk_jou%C3%A9e_par_une_batucada.ogg) | association Pulsabatouk | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| br-berimbau | [Toque-de-angola](https://commons.wikimedia.org/wiki/File:Toque-de-angola.ogg) | Aarchiba | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| mx-quetzal | [Resplendent Quetzal song (Pharomachrus mocinno)](https://commons.wikimedia.org/wiki/File:Resplendent_Quetzal_song_%28Pharomachrus_mocinno%29.ogg) | Leander Khil | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| mx-maracas | [Maracas](https://commons.wikimedia.org/wiki/File:Maracas.ogg) | wikipedia-ce | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| oc-whale | [Humpbackwhale2](https://commons.wikimedia.org/wiki/File:Humpbackwhale2.ogg) | Spyrogumas | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| bu-cricket | [Gryllus campestris 02 (HS)](https://commons.wikimedia.org/wiki/File:Gryllus_campestris_02_%28HS%29.ogg) | Harald Süpfle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| am-howler | [Howler monkey](https://commons.wikimedia.org/wiki/File:Howler_monkey.ogg) | David O'Hara | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| we-lightning | [Thunder](https://commons.wikimedia.org/wiki/File:Thunder.ogg) | Bidgee | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |

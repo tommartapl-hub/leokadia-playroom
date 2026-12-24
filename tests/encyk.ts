@@ -3,6 +3,7 @@
 import { join } from 'node:path';
 import type { Page } from 'playwright';
 import { SHOTS, launch, openApp, serve } from './lib.ts';
+import media from '../src/content/encyk/media.json' with { type: 'json' };
 
 const views = process.argv.slice(2).filter(s => /^\d+x\d+$/.test(s)).map(s => s.split('x').map(Number)); if (!views.length) views.push([1180, 820], [820, 1180], [844, 390], [375, 667]);
 const fails: string[] = []; let checks = 0; const ok = (c: unknown, what: string) => { checks++; if (!c) fails.push(what); };
@@ -25,6 +26,8 @@ const fits = async (p: Page, sels: string[], tag: string) => { checks++; fails.p
 
 await Promise.all(views.map(async ([w, h]) => {
   const { ctx, p, errs } = await openApp(b, url, w, h, { touch: true }), at = `${w}x${h}`, wait = (ms: number) => p.waitForTimeout(ms), shot = (n: string) => p.screenshot({ path: join(SHOTS, `encyk-${w}-${n}.png`) });
+  // Every real recording opens and is long and loud enough to hear (once is enough).
+  if (w === views[0][0]) { const ids = Object.entries(media as Record<string, { s?: number }>).filter(([, m]) => m.s).map(([id]) => id), bad = await p.evaluate(async ids => { const c = new OfflineAudioContext(1, 48000, 48000), out: string[] = []; for (const id of ids) { try { const r = await fetch('encyk/' + id + '.m4a'), d = (await c.decodeAudioData(await r.arrayBuffer())), a = d.getChannelData(0); let top = 0; for (let k = 0; k < a.length; k += 7) top = Math.max(top, Math.abs(a[k])); if (d.duration < 1.5 || d.duration > 11 || top < 0.15) out.push(`{id} {d.duration.toFixed(1)} s, {top.toFixed(2)}`); } catch { out.push(id + ' will not open'); } } return out; }, ids); ok(ids.length > 30 && !bad.length, `real sounds ({ids.length}): {bad.join('; ')}`); }
   await p.evaluate(() => { const A = (window as any).__app; A.hooks.say = async () => { await new Promise(r => setTimeout(r, 40)); return true; }; A.hooks.preload = async () => {}; A.hooks.celebrate = async () => true; });
   const at0 = async (js: string, ms = 7000) => p.waitForFunction(js, null, { timeout: ms }).then(() => true, () => false), on = (id: string) => at0(`document.querySelector('#encyk').dataset.page==='${id}'`);
   const click = async (sel: string) => { const q = await p.locator('#encyk ' + sel).first().boundingBox(); if (!q) { fails.push(`${at}: nothing to tap for ${sel}`); return; } await p.mouse.click(q.x + q.width / 2, q.y + q.height / 2); await wait(420); };
@@ -56,7 +59,11 @@ await Promise.all(views.map(async ([w, h]) => {
     await click('.ekback'); if (!await on('country')) { fails.push(`${at} ${t}: did not come back`); break; } await wait(450);
   }
   ok((await data()).gold.includes(land), at + ': everything seen gives a gold stamp');
-  await click('.ekcard[data-tile="animals"], .ekcard:nth-child(2)'); await on('viewer'); const words = () => p.locator('.ekcap').innerText(), first = await words(); await click('.ekmore'); ok(await words() !== first, at + ': tell me more says something new');
+  await click('.ekcard[data-tile="animals"]'); await on('viewer'); const words = () => p.locator('.ekcap').innerText(), first = await words(); await click('.ekmore'); ok(await words() !== first, at + ': tell me more says something new');
+  for (let i = 0; i < 6 && !await p.locator('#encyk .ekhear').count(); i++) { await click('.eknext'); await on('viewer'); await wait(700); }
+  { ok(await p.locator('#encyk .ekhear').count(), at + ': something here has a real sound'); await quietly(); const talking = (yes: boolean) => at0(`__app.isSpeaking()===${yes}`, 4000);
+    await p.evaluate(`window.stub=__app.hooks.say;__app.hooks.say=undefined`); await click('.ekhear'); ok(await talking(true), at + ': the real sound plays');      // the real player, just here
+    await p.evaluate(`__app.hooks.say=window.stub`); await click('.ekback'); ok(await talking(false), at + ': the sound stops when she leaves'); await on('country'); await wait(450); await click('.ekcard[data-tile="animals"]'); await on('viewer'); }
   await click('.ekfav'); ok((await data()).favs.length === 1, at + ': a heart keeps it'); const mute = () => p.evaluate(`document.querySelector('#encyk .ekmute').innerHTML`), loud = await mute(); await click('.ekmute'); ok(await mute() !== loud, at + ': mute'); await click('.ekmute'); await click('.ekback');
   // The picture game: the wrong one first, then three right.
   await wait(400); await click('.ekquiz'); ok(await on('quiz'), at + ': the picture game'); for (let i = 0; i < 3; i++) { await wait(500); await quietly(); const right = await p.evaluate(`__app.currentAct.test.right`); if (!i) { await fits(p, ['.ekcard', '.ekbtn'], at + ' quiz'); await shot('quiz'); await click(`.ekcard:not([data-item="${right}"])`); ok(await p.evaluate(`__app.currentAct.test.n`) === 0, at + ': another picture is only named'); await wait(400); } await click(`.ekcard[data-item="${right}"]`); }
