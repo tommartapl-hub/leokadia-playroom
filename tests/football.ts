@@ -15,6 +15,7 @@ ok(aim(100, -5, 300, 200, 0, 0.3) === null, 'a sideways flick is not a shot');
 ok(Math.abs(aim(0, -80, 300, 200, 0, 0.3)!.u) < 1e-9, 'a straight flick goes straight');
 ok(aim(20, -80, 300, 200, 0, 0.3)!.u > 0 && aim(-20, -80, 300, 200, 0, 0.3)!.u < 0, 'left goes left and right goes right');
 ok(aim(0, -80, 300, 200, 0, 0.6)!.v > aim(0, -80, 300, 200, 0, 0.1)!.v, 'a faster flick goes higher');
+{ const v = aim(0, -80, 200, 300, 0, 0.3, 250)!.v; ok(Math.abs(aim(180, -(200 + v * 250), 200, 300, 0, 0.3, 250)!.u - 0.6) < 1e-9, 'a flick straight at something high in the goal goes to it'); }
 ok(judge(steer({ u: 1.5, v: 0.3 }, open1), open1).outcome === 'goal', 'level 1 steers a near miss in');
 ok(judge(steer({ u: 4, v: 0.3 }, open1), open1).outcome === 'wide', 'a wild kick can still miss');
 ok(judge({ u: 0.1, v: 0.3 }, { level: 3, targets: [], keeper: { u: 0, reach: 0.24 } }).outcome === 'saved', 'the stork saves a shot straight at them');

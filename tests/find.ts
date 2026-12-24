@@ -68,6 +68,12 @@ for (const scene of FIND_PAGES.map(q => q.id).filter(id => built.includes(id) &&
   const found1 = await p.evaluate(id => JSON.parse(localStorage.getItem('leokadia-find') || '{}')[id]?.f?.length || 0, scene);
   if (found1 !== found0) fail(`${scene} ${w}x${h}: a drag counted as a tap`);
 
+  // The buttons: closer, further, and a hint that flies to something still hidden and makes it sparkle.
+  const s0 = (await cam()).s; await p.evaluate(() => (window as any).__tap('.fl-plus')); await p.waitForTimeout(600); const s1 = (await cam()).s; await p.evaluate(() => (window as any).__tap('.fl-minus')); await p.waitForTimeout(600); const s2 = (await cam()).s;
+  if (!(s1 > s0 * 1.05 && s2 < s1 * 0.95)) fail(`${scene} ${w}x${h}: the zoom buttons (${[s0, s1, s2].map(n => n.toFixed(2))})`);
+  await p.evaluate(() => (window as any).__tap('.fl-hint')); await p.waitForSelector('.fl-sparkle', { state: 'attached', timeout: 4000 }).catch(() => fail(`${scene} ${w}x${h}: the hint showed nothing`));
+  if (!await p.evaluate(() => { const e = document.querySelector('.fl-sparkle'); if (!e) return true; const q = e.getBoundingClientRect(), x = q.left + q.width / 2, y = q.top + q.height / 2; return x > 0 && x < innerWidth && y > 0 && y < innerHeight; })) fail(`${scene} ${w}x${h}: the hint is off the screen`);
+
   // Close-ups: fly the camera to a spot at a comfortable zoom (as a child would after pinching in).
   const leo = (await p.evaluate(() => (window as any).__findThings())).find((t: any) => t.k === 'leokadia');
   for (const [wx, wy, name] of [[leo.x, leo.y, 'leokadia'], [2700, 1900, 'park'], [1500, 1450, 'middle']] as [number, number, string][]) {
@@ -108,6 +114,16 @@ for (const scene of FIND_PAGES.map(q => q.id).filter(id => built.includes(id) &&
   const prog = await p.evaluate(id => JSON.parse(localStorage.getItem('leokadia-find') || '{}')[id], scene);
   if (!prog || prog.f.length !== 15) fail(`${scene} ${w}x${h}: found ${prog ? prog.f.length : 0}/15 by tapping (missing: ${(await p.evaluate(() => (window as any).__findThings())).filter((t: any) => t.k.startsWith('item:') && !prog?.f.includes(t.k.slice(5))).map((t: any) => t.k).join(', ')})`);
   if (!prog || !prog.leo) fail(`${scene} ${w}x${h}: Leokadia not found by tapping`);
+  // Everything is still found after closing the app and opening it again, and the list opens and closes.
+  await p.waitForTimeout(400); await p.reload(); await p.waitForFunction(() => document.body.classList.contains('ready') && (window as any).__app, null, { timeout: 20000 });
+  await p.evaluate(() => { const a = (window as any).__app; a.hooks.skipIntro = true; a.hooks.celebrate = async () => true; HTMLMediaElement.prototype.play = function () { return Promise.resolve(); }; try { (speechSynthesis as any).speak = () => {}; } catch { /* none */ } });
+  await p.addScriptTag({ content: TAP_JS }); await p.addScriptTag({ content: FIT_JS });
+  await p.evaluate(() => (window as any).__app.go('findmap')); await p.waitForTimeout(1300);
+  await p.evaluate(i => (window as any).__tap(document.querySelectorAll('.fl-page')[i]), FIND_PAGES.findIndex(q => q.id === scene));
+  await p.waitForFunction(() => (window as any).__app.current === 'findscene', null, { timeout: 20000 }); await p.waitForTimeout(1500);
+  const listOpen = () => p.evaluate(() => !(document.querySelector('.fl-list') as HTMLElement).hidden);
+  await p.evaluate(() => (window as any).__tap('.fl-tab')); await p.waitForTimeout(300); if (!await listOpen()) fail(`${scene} ${w}x${h}: the list did not open`);
+  await p.evaluate(() => (window as any).__tap('.fl-tab')); await p.waitForTimeout(300); if (await listOpen()) fail(`${scene} ${w}x${h}: the list did not close`);
   // Open the list and photograph it
   await p.evaluate(() => (window as any).__tap('.fl-tab'));
   await p.waitForTimeout(500);

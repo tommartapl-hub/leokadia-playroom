@@ -273,7 +273,7 @@ function play(a: Act, tok: number) {
   function flick(g: NonNullable<typeof f>, x: number, y: number) {
     f = null; if (isQuiet(g.t)) return;
     const [ox, oy, ot] = g.trail[0], ms = Math.max(16, performance.now() - ot), speed = Math.hypot(x - ox, y - oy) / box.vm / ms;
-    const s = aim(x - g.x, y - g.y, box.by - box.ground, box.gw / 2, box.gx - box.bx, speed);
+    const s = aim(x - g.x, y - g.y, box.by - box.ground, box.gw / 2, box.gx - box.bx, speed, box.gh * 0.86);
     if (s) kick(s, speed / 0.45);
   }
 

@@ -44,15 +44,19 @@ export function arrange(room: HTMLElement, place: Place) {
   const w = iw * scale, h = ih * scale, x0 = (W - w) / 2, y0 = H - h;      // .roombg: cover, held to the bottom
   const pad = Math.max(12, 2 * vm), left = Math.max(pad, x0 + (place.left ?? 0) * w), right = Math.min(W - pad, x0 + (place.right ?? 1) * w), span = right - left;
   const top = 16 * vm, floor = H - 17.5 * vm;                              // the name above, the arrows below
-  for (const e of room.querySelectorAll<HTMLElement>('.roomthing')) {
-    const s = place[W > H ? 'wide' : 'tall'][e.dataset.thing!], img = e.querySelector<HTMLImageElement>('.pic .main')!, over = e.querySelector<HTMLImageElement>('.pic .over'), sign = e.querySelector<HTMLElement>('.sign'); if (!s) continue;
+  const spots = place[W > H ? 'wide' : 'tall'], signs: { l: number; r: number; b: number }[] = [];      // from the back to the front, so nothing in front covers a sign
+  const things = [...room.querySelectorAll<HTMLElement>('.roomthing')].filter(e => spots[e.dataset.thing!]).sort((a, b) => spots[a.dataset.thing!].y - spots[b.dataset.thing!].y);
+  for (const e of things) {
+    const s = spots[e.dataset.thing!], img = e.querySelector<HTMLImageElement>('.pic .main')!, over = e.querySelector<HTMLImageElement>('.pic .over'), sign = e.querySelector<HTMLElement>('.sign');
     const box = s.w * span, shape = (img.naturalWidth || 1) / (img.naturalHeight || 1) / (s.behind || 1);   // of the part that shows
     e.style.width = px(box); e.style.setProperty('--cw', px(Math.max(108, Math.min(box * 1.15, 40 * vm))));
-    const below = sign ? sign.offsetHeight : 0, feet = Math.min(y0 + s.y * h, floor - below);
-    const tall = Math.max(9.5 * vm, Math.min(s.h * h, feet - top, box / shape));
+    const below = sign ? sign.offsetHeight : 0, feet = Math.max(top + 14 * vm, Math.min(y0 + s.y * h, floor - below)), mid = left + s.x * span;
+    const above = Math.max(top, ...signs.filter(q => q.l < mid + box / 2 && q.r > mid - box / 2 && q.b < feet).map(q => q.b));
+    const tall = Math.max(9.5 * vm, Math.min(s.h * h, feet - above, box / shape));
     const pic = e.querySelector<HTMLElement>('.pic')!; pic.style.height = px(tall); pic.style.width = px(Math.min(box, tall * shape));
     for (const i of [img, over]) if (i) i.style.height = s.behind ? `${100 / s.behind}%` : ''; e.classList.toggle('behind', !!s.behind); e.classList.toggle('hangs', !!s.hangs);
     e.style.left = px(Math.max(4, Math.min(W - box - 4, left + s.x * span - box / 2))); e.style.top = px(feet - tall);
+    if (sign) signs.push({ l: mid - sign.offsetWidth / 2, r: mid + sign.offsetWidth / 2, b: feet + below + 1.2 * vm });
   }
 }
 

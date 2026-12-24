@@ -63,6 +63,8 @@ async function play(a: Act, tok: number, g: SwimGame) {
   /** Where the water starts on this screen: the painting is anchored to the bottom and cropped to fit. */
   const line = () => { const w = root.clientWidth, h = root.clientHeight, iw = bg.naturalWidth || 4, ih = bg.naturalHeight || 3; return h - ih * Math.max(w / iw, h / ih) * 0.5; };
   const p: Pool = { root, line, leo: root.querySelector('.swleo')!, count: root.querySelector('.swcount')!, off };
+  // The dots stay under the title, also when it needs two lines on an upright screen.
+  const title = new ResizeObserver(() => { let y = a.pill.offsetHeight; for (let e: HTMLElement | null = a.pill; e; e = e.offsetParent as HTMLElement | null) y += e.offsetTop; p.count.style.top = y + 1.8 * vmin() + 'px'; }); title.observe(a.pill); off.push(() => title.disconnect());
   a.repeat = () => prompt(a, a.promptKey || 'sw_go_' + g.id);
   a.test = { game: g.id, size, done: 0, ready: false };
   prompt(a, 'sw_go_' + g.id);

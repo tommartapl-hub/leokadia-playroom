@@ -8,12 +8,13 @@ export interface Rules { level: number; targets: Target[]; keeper: { u: number; 
 const clamp = (n: number, a: number, b: number) => Math.max(a, Math.min(b, n));
 
 /** Where a flick is heading. dx, dy: finger travel (up is negative). rise: ball to goal line. half: half the goal's width.
-    offset: goal centre minus ball, sideways. speed: finger speed in vmin per ms. All lengths in the same unit.
+    offset: goal centre minus ball, sideways. speed: finger speed in vmin per ms. tall: how high the crossbar is,
+    so that a flick straight at something high in the goal goes to it. All lengths in the same unit.
     Returns null when the flick doesn't go up the pitch. */
-export function aim(dx: number, dy: number, rise: number, half: number, offset: number, speed: number): Spot | null {
+export function aim(dx: number, dy: number, rise: number, half: number, offset: number, speed: number, tall = 0): Spot | null {
   if (dy > -0.35 * Math.abs(dx) || dy >= 0) return null;
-  const across = (dx / -dy) * rise;
-  return { u: (across - offset) / half, v: clamp(0.12 + (speed - 0.05) * 1.9, 0.12, 0.82) };
+  const v = clamp(0.12 + (speed - 0.05) * 1.9, 0.12, 0.82), across = (dx / -dy) * (rise + v * tall);
+  return { u: (across - offset) / half, v };
 }
 
 /** Gently steer near-misses into the goal, and near-hits onto a target. */
