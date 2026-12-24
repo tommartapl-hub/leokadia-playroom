@@ -45,13 +45,13 @@ export function arrange(room: HTMLElement, place: Place) {
   const pad = Math.max(12, 2 * vm), left = Math.max(pad, x0 + (place.left ?? 0) * w), right = Math.min(W - pad, x0 + (place.right ?? 1) * w), span = right - left;
   const top = 16 * vm, floor = H - 17.5 * vm;                              // the name above, the arrows below
   for (const e of room.querySelectorAll<HTMLElement>('.roomthing')) {
-    const s = place[W > H ? 'wide' : 'tall'][e.dataset.thing!], img = e.querySelector<HTMLImageElement>('.pic img')!, sign = e.querySelector<HTMLElement>('.sign'); if (!s) continue;
+    const s = place[W > H ? 'wide' : 'tall'][e.dataset.thing!], img = e.querySelector<HTMLImageElement>('.pic .main')!, over = e.querySelector<HTMLImageElement>('.pic .over'), sign = e.querySelector<HTMLElement>('.sign'); if (!s) continue;
     const box = s.w * span, shape = (img.naturalWidth || 1) / (img.naturalHeight || 1) / (s.behind || 1);   // of the part that shows
     e.style.width = px(box); e.style.setProperty('--cw', px(Math.max(108, Math.min(box * 1.15, 40 * vm))));
     const below = sign ? sign.offsetHeight : 0, feet = Math.min(y0 + s.y * h, floor - below);
     const tall = Math.max(9.5 * vm, Math.min(s.h * h, feet - top, box / shape));
     const pic = e.querySelector<HTMLElement>('.pic')!; pic.style.height = px(tall); pic.style.width = px(Math.min(box, tall * shape));
-    img.style.height = s.behind ? `${100 / s.behind}%` : ''; e.classList.toggle('behind', !!s.behind); e.classList.toggle('hangs', !!s.hangs);
+    for (const i of [img, over]) if (i) i.style.height = s.behind ? `${100 / s.behind}%` : ''; e.classList.toggle('behind', !!s.behind); e.classList.toggle('hangs', !!s.hangs);
     e.style.left = px(Math.max(4, Math.min(W - box - 4, left + s.x * span - box / 2))); e.style.top = px(feet - tall);
   }
 }

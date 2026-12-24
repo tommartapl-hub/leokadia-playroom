@@ -58,6 +58,12 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .room.placed .hangs .shade,.room.placed .behind .shade{display:none}
 .room.placed .behind .pic{overflow:hidden;align-items:flex-start}
 .room.placed .behind .pic img{flex:none;object-position:50% 0}
+/* Grandma Bear's arm, behind her elbow. She waves now and then, and properly when she is tapped. */
+.roomthing .over{position:absolute;left:0;top:0;transform-origin:72.4% 48.9%;animation:hello3 7s ease-in-out infinite}
+.roomthing .over+.main{position:relative}
+.roomthing.waving .over{animation:wave3 .5s ease-in-out infinite alternate}
+@keyframes hello3{0%,72%,100%{transform:rotate(8deg)}76%,84%,92%{transform:rotate(-14deg)}80%,88%{transform:rotate(12deg)}}
+@keyframes wave3{from{transform:rotate(16deg)}to{transform:rotate(-20deg)}}
 @keyframes settle3{50%{transform:scale(1.015,.985)}}
 .roomthing.hop3>.pic{animation:hop3 .6s var(--ease-pop)}
 @keyframes hop3{35%{transform:translateY(-12%) scale(1.06,.96) rotate(-4deg)}70%{transform:scale(.96,1.04)}}

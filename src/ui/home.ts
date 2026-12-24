@@ -2,13 +2,13 @@
    Drag the room, or use the arrows, to walk to the next one. Numbers, Words and Colours open a shelf with their games.
    Things are ordinary taps; the gear is press-and-hold. */
 import { img } from '../core/art';
-import { $, centre, el, esc, vmin } from '../core/dom';
+import { $, centre, el, esc, sleep, vmin } from '../core/dom';
 import { burst } from '../core/fx';
 import { isRejected, onTap } from '../core/input';
 import { fitGrid } from '../core/layout';
 import { PLACES, arrange } from './rooms';
 import { hasPics, holdPics, pic } from '../core/pictures';
-import { ACTS, current, go, registerScreen } from '../core/screens';
+import { ACTS, alive, current, go, registerScreen, screenToken } from '../core/screens';
 import { S, label, save } from '../core/settings';
 import { sfx } from '../core/sfx';
 import { say } from '../core/voice';
@@ -19,7 +19,7 @@ export const TABS = [
   { id: 'words', key: 'tab_words', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
   { id: 'art', key: 'tab_art', games: ['colours', 'shapes', 'paint', 'memory'] },
 ];
-interface Thing { id: string; pic: string; key?: string; tab?: string; game?: string; says?: string }
+interface Thing { id: string; pic: string; key?: string; tab?: string; game?: string; says?: string; over?: string; then?: string }
 const THINGS: Record<string, Thing> = {
   numbers: { id: 'numbers', pic: 'home/numbers', key: 'tab_numbers', tab: 'numbers' },
   words: { id: 'words', pic: 'home/words', key: 'tab_words', tab: 'words' },
@@ -31,7 +31,7 @@ const THINGS: Record<string, Thing> = {
   encyk: { id: 'encyk', pic: 'encyk/book', key: 'ek_title', game: 'encyk' },
   leo: { id: 'leo', pic: 'leokadia/jumping', says: 'hello' },
   cook: { id: 'cook', pic: 'cook/pot', key: 'ck_title', game: 'cook' },
-  babcia: { id: 'babcia', pic: 'cook/babcia-bear', says: 'yum' },
+  babcia: { id: 'babcia', pic: 'cook/babcia-wave', over: 'cook/babcia-arm', says: 'ck_title', then: 'cook' },
   toys: { id: 'toys', pic: 'egg/foil-flowers', key: 'eg_toys', game: 'toys' },
   guess: { id: 'guess', pic: 'egg/foil-stars', key: 'eq_title', game: 'guess' },
   music: { id: 'music', pic: 'home/music', key: 'mu_title', game: 'music' },
@@ -50,7 +50,7 @@ const ROOMS = [
   { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'swim'] },
 ];
 /** A thing is in the room only once it works: its pictures are there and its game is ready. */
-const works = (t: Thing): boolean => hasPics([t.pic]) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))
+const works = (t: Thing): boolean => hasPics(t.over ? [t.pic, t.over] : [t.pic]) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))
   && (!t.game || !ACTS[t.game]?.ready || ACTS[t.game].ready());
 const rooms = () => ROOMS.filter(r => hasPics([r.scene]) && r.things.some(t => works(THINGS[t]) && !THINGS[t].says));
 
@@ -67,8 +67,8 @@ export function initHome() {
   onTap($('shelfBack'), () => { sfx.tap(); S.tab = ''; save(); drawHome(); });
   dragRooms($('rooms')); new ResizeObserver(settleRooms).observe($('rooms'));
   registerScreen('home', {
-    keys: () => ['hello', 'home', 'yum', ...Object.values(THINGS).filter(t => t.key).map(t => t.key!)],
-    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).map(t => t.pic)]),
+    keys: () => ['hello', 'home', ...Object.values(THINGS).filter(t => t.key).map(t => t.key!)],
+    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).flatMap(t => t.over ? [t.pic, t.over] : [t.pic])]),
     draw: drawHome,
   });
 }
@@ -111,20 +111,29 @@ function settleRooms() { for (const r of track.children as HTMLCollectionOf<HTML
 function drawThing(t: Thing, i: number) {
   const b = el('button', 'roomthing t-' + t.id), [l1, l2] = t.key ? label(t.key) : ['', ''];
   const src = t.id === 'toys' ? 'egg/foil-' + nextFoil() : t.pic, n = t.id === 'stickers' ? S.stickers : t.id === 'toys' ? S.eggs.waiting : 0;
-  b.innerHTML = `<span class="pic"><i class="shade"></i><img alt="" draggable="false" src="${pic(src)}"></span>`
+  b.innerHTML = `<span class="pic"><i class="shade"></i>${t.over ? `<img class="over" alt="" draggable="false" src="${pic(t.over)}">` : ''}<img class="main" alt="" draggable="false" src="${pic(src)}"></span>`
     + (t.key ? `<span class="sign"><span class="t1">${esc(l1)}</span>${l2 && l2 !== l1 ? `<span class="t2">${esc(l2)}</span>` : ''}</span>` : '')
     + (n ? `<b class="howmany">${n}</b>` : '');
   b.style.setProperty('--d', (i * 0.7 % 3) + 's'); b.dataset.thing = t.id;
   if (t.tab) b.dataset.tab = t.tab; else if (t.game) b.dataset.game = t.game;
-  b.setAttribute('aria-label', l1 || (t.id === 'leo' ? 'Leokadia' : 'Grandma Bear'));
+  b.setAttribute('aria-label', l1 || (t.id === 'leo' ? 'Leokadia' : 'Grandma Bear: let’s cook'));
   onTap(b, () => {
     const [x, y] = centre(b); burst(x, y, 20); b.classList.remove('hop3'); void b.offsetWidth; b.classList.add('hop3');
+    if (t.then) { void invite(b, t); return; }
     if (t.says) { sfx.boing(); say(t.says); return; }
     sfx.chime();
     if (t.tab) { S.tab = t.tab; save(); drawHome(); say(t.key!); return; }
     if (t.game === 'stickers') go('stickers').then(() => { if (current === 'stickers') say('t_stickers'); }); else go(t.game!);
   });
   return b;
+}
+
+/** Grandma Bear waves, says "Let's cook!" and takes her to the cooking game. Leaving Home in the meantime calls it off. */
+async function invite(b: HTMLElement, t: Thing) {
+  if (b.classList.contains('waving')) return;
+  b.classList.add('waving'); sfx.chime(); const tok = screenToken;
+  await Promise.all([say(t.says!), sleep(1300)]);
+  b.classList.remove('waving'); if (alive(tok) && b.isConnected && !S.tab) go(t.then!);
 }
 
 /* ---------- Walking between rooms ---------- */
