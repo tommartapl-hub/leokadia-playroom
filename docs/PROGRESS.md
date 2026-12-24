@@ -4,7 +4,7 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 
 ## Where we are (24 December 2026)
 
-The website has the version of 24 December, commit 0598ac6 (published with Tom's yes; before that it still had the build of 22 December). Tom's review of that version is on the local branch `tom-review-1` (restore point: tag `before-tom-review-1`). It has not been pushed: **nothing more is published until Tom says yes.**
+The website has the version of 24 December, commit 0598ac6 (published with Tom's yes; before that it still had the build of 22 December). Tom's review of that version is on the local branch `tom-review-1` (restore point: tag `before-tom-review-1`). Tom said yes to publishing it on 24 December 2026.
 
 ### Tom's review, 24 December (branch `tom-review-1`)
 
