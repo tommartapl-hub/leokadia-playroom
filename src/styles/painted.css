@@ -46,6 +46,19 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .t-leo .pic,.t-babcia .pic{animation-name:breathe3}
 @keyframes sway3{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg) translateY(-2%)}}
 @keyframes breathe3{50%{transform:scale(1.025,.975)}}
+/* Rooms where things stand on the painting (src/ui/rooms.ts) */
+.room.placed .roomplay{left:0;right:0;top:0;bottom:0;display:block}
+.room.placed .roomgrid{display:block}
+.room.placed .roomthing{position:absolute;isolation:isolate;justify-content:flex-start}
+.room.placed .pic{flex:none}
+.room.placed .shade{position:absolute;z-index:-1;left:4%;right:4%;bottom:-1.7vmin;height:4.6vmin;border-radius:50%;background:radial-gradient(closest-side,#3b2a2566,#3b2a2538 55%,#3b2a2500)}
+.room.placed .pic{position:relative;animation-name:settle3}
+.room.placed .sign{margin-top:.4vmin}
+.room.placed .hangs .pic{animation-name:sway3;transform-origin:50% 0}
+.room.placed .hangs .shade,.room.placed .behind .shade{display:none}
+.room.placed .behind .pic{overflow:hidden;align-items:flex-start}
+.room.placed .behind .pic img{flex:none;object-position:50% 0}
+@keyframes settle3{50%{transform:scale(1.015,.985)}}
 .roomthing.hop3>.pic{animation:hop3 .6s var(--ease-pop)}
 @keyframes hop3{35%{transform:translateY(-12%) scale(1.06,.96) rotate(-4deg)}70%{transform:scale(.96,1.04)}}
 .sign{position:relative;flex:none;margin-top:-1vmin;max-width:100%;background:var(--paper);border:var(--line) solid var(--ink);border-radius:2.6vmin;padding:calc(var(--cw) * .012) calc(var(--cw) * .05) calc(var(--cw) * .018);text-align:center;line-height:1.05}

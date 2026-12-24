@@ -6,6 +6,7 @@ import { $, centre, el, esc, vmin } from '../core/dom';
 import { burst } from '../core/fx';
 import { isRejected, onTap } from '../core/input';
 import { fitGrid } from '../core/layout';
+import { PLACES, arrange } from './rooms';
 import { hasPics, holdPics, pic } from '../core/pictures';
 import { ACTS, current, go, registerScreen } from '../core/screens';
 import { S, label, save } from '../core/settings';
@@ -64,7 +65,7 @@ export function initHome() {
   track = el('div', 'track3'); $('rooms').appendChild(track);
   $('home').querySelectorAll<HTMLElement>('[data-room]').forEach(b => onTap(b, () => { sfx.whoosh(); walk(room + +b.dataset.room!); }));
   onTap($('shelfBack'), () => { sfx.tap(); S.tab = ''; save(); drawHome(); });
-  dragRooms($('rooms'));
+  dragRooms($('rooms')); new ResizeObserver(settleRooms).observe($('rooms'));
   registerScreen('home', {
     keys: () => ['hello', 'home', 'yum', ...Object.values(THINGS).filter(t => t.key).map(t => t.key!)],
     prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).map(t => t.pic)]),
@@ -97,19 +98,23 @@ function drawRooms() {
     const box = el('div', 'room r-' + r.id, `<img class="roombg" alt="" draggable="false" src="${pic(r.scene)}"><div class="roomplay"><div class="roomgrid"></div></div>`);
     const grid = box.querySelector<HTMLElement>('.roomgrid')!;
     r.things.map(t => THINGS[t]).filter(works).forEach((t, i) => grid.appendChild(drawThing(t, i)));
-    track.appendChild(box);
-    fitGrid(grid, [{ aspect: 0.86, max: 46 }]);
+    track.appendChild(box); box.classList.toggle('placed', !!PLACES[r.id]); box.dataset.id = r.id;
+    if (!PLACES[r.id]) fitGrid(grid, [{ aspect: 0.86, max: 46 }]);
   });
+  settleRooms();
   place(0, false);
 }
+
+/** Things stand on their spots in the painting; worked out again when the screen turns. */
+function settleRooms() { for (const r of track.children as HTMLCollectionOf<HTMLElement>) if (PLACES[r.dataset.id!]) arrange(r, PLACES[r.dataset.id!]); }
 
 function drawThing(t: Thing, i: number) {
   const b = el('button', 'roomthing t-' + t.id), [l1, l2] = t.key ? label(t.key) : ['', ''];
   const src = t.id === 'toys' ? 'egg/foil-' + nextFoil() : t.pic, n = t.id === 'stickers' ? S.stickers : t.id === 'toys' ? S.eggs.waiting : 0;
-  b.innerHTML = `<span class="pic"><img alt="" draggable="false" src="${pic(src)}"></span>`
+  b.innerHTML = `<span class="pic"><i class="shade"></i><img alt="" draggable="false" src="${pic(src)}"></span>`
     + (t.key ? `<span class="sign"><span class="t1">${esc(l1)}</span>${l2 && l2 !== l1 ? `<span class="t2">${esc(l2)}</span>` : ''}</span>` : '')
     + (n ? `<b class="howmany">${n}</b>` : '');
-  b.style.setProperty('--d', (i * 0.7 % 3) + 's');
+  b.style.setProperty('--d', (i * 0.7 % 3) + 's'); b.dataset.thing = t.id;
   if (t.tab) b.dataset.tab = t.tab; else if (t.game) b.dataset.game = t.game;
   b.setAttribute('aria-label', l1 || (t.id === 'leo' ? 'Leokadia' : 'Grandma Bear'));
   onTap(b, () => {
