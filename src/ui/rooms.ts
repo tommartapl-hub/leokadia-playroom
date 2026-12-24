@@ -20,7 +20,7 @@ export const PLACES: Record<string, Place> = {
   // The table top in the painting runs from 0.66 (its back edge) to 0.84 (its front edge), and ends at 0.8 of the width.
   kitchen: {
     right: 0.8,
-    wide: { babcia: { x: 0.43, y: 0.668, h: 0.42, w: 0.33, behind: 0.62 }, cook: { x: 0.15, y: 0.765, h: 0.2, w: 0.27 }, toys: { x: 0.7, y: 0.765, h: 0.22, w: 0.2 }, guess: { x: 0.9, y: 0.765, h: 0.22, w: 0.2 } },
+    wide: { babcia: { x: 0.435, y: 0.668, h: 0.42, w: 0.325, behind: 0.62 }, cook: { x: 0.135, y: 0.765, h: 0.2, w: 0.25 }, toys: { x: 0.7, y: 0.765, h: 0.22, w: 0.2 }, guess: { x: 0.9, y: 0.765, h: 0.22, w: 0.2 } },
     tall: { babcia: { x: 0.5, y: 0.668, h: 0.34, w: 0.62, behind: 0.62 }, cook: { x: 0.18, y: 0.806, h: 0.14, w: 0.35 }, toys: { x: 0.54, y: 0.806, h: 0.138, w: 0.28 }, guess: { x: 0.84, y: 0.806, h: 0.138, w: 0.31 } },
   },
   // The floor begins at 0.66.
@@ -56,6 +56,7 @@ export function arrange(room: HTMLElement, place: Place) {
     const pic = e.querySelector<HTMLElement>('.pic')!; pic.style.height = px(tall); pic.style.width = px(Math.min(box, tall * shape));
     for (const i of [img, over]) if (i) i.style.height = s.behind ? `${100 / s.behind}%` : ''; e.classList.toggle('behind', !!s.behind); e.classList.toggle('hangs', !!s.hangs);
     e.style.left = px(Math.max(4, Math.min(W - box - 4, left + s.x * span - box / 2))); e.style.top = px(feet - tall);
+    if (s.behind) signs.push({ l: mid - box / 2, r: mid + box / 2, b: feet + 2 });      // the ones on the table stay in front of the bear, not over them
     if (sign) signs.push({ l: mid - sign.offsetWidth / 2, r: mid + sign.offsetWidth / 2, b: feet + below + 1.2 * vm });
   }
 }

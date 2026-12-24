@@ -79,7 +79,7 @@ const CHECK = () => {
     for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) {
       const s = getComputedStyle(p);
       if (s.overflowX !== 'visible' || s.overflowY !== 'visible') {
-        if (p.classList.contains('panel') || p.classList.contains('skyfield') || p.classList.contains('mcard') || p.classList.contains('card') || (p.classList.contains('spotcard') && e.tagName === 'IMG')) break;
+        if (p.classList.contains('panel') || p.classList.contains('skyfield') || p.classList.contains('mcard') || p.classList.contains('card') || (p.classList.contains('spotcard') && e.tagName === 'IMG') || (e.tagName === 'IMG' && p.matches('.roomthing.behind > .pic'))) break;      // Grandma Bear stands behind her table
         const q = p.getBoundingClientRect();
         if (r.left < q.left - 2 || r.top < q.top - 2 || r.right > q.right + 2 || r.bottom > q.bottom + 2) fails.push(`clipped ${name(e)} inside ${name(p).slice(0, 40)}`);
         break;
