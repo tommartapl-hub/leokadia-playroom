@@ -4445,6 +4445,699 @@
    "take": 0,
    "checked": true,
    "tempo": 1.27
+  },
+  "fl_moon_saucer": {
+   "text": "Flying saucer!",
+   "sig": "85ee209f0d6e82c7",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "fl_moon_telescope": {
+   "text": "Telescope!",
+   "sig": "8ad0dbb608cbf202",
+   "engine": "chatterbox",
+   "seconds": 1.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_moon_robot": {
+   "text": "Robot!",
+   "sig": "c671e4a9696f7044",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "fl_moon_planet": {
+   "text": "Ringed planet!",
+   "sig": "b1dd6e1fe3b32d86",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "fl_moon_cheese": {
+   "text": "Cheese!",
+   "sig": "b16ecf6c3fadfe6e",
+   "engine": "chatterbox",
+   "seconds": 0.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_moon_satellite": {
+   "text": "Satellite!",
+   "sig": "5f0f18117fabcc01",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "fl_moon_burger": {
+   "text": "Space burger!",
+   "sig": "5301ac43a4110c1c",
+   "engine": "chatterbox",
+   "seconds": 1.43,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_moon_comet": {
+   "text": "Comet!",
+   "sig": "4d5122027c0dce27",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "fl_moon_sock": {
+   "text": "Floating sock!",
+   "sig": "5ab48919946715fd",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_moon_jetpack": {
+   "text": "Jetpack!",
+   "sig": "423f86ae8caec405",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_moon_flag": {
+   "text": "Moon flag!",
+   "sig": "28c98b22b3ed2a1a",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_lion": {
+   "text": "Lion!",
+   "sig": "a39874651b66594c",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_elephant": {
+   "text": "Elephant!",
+   "sig": "e40ec52a85151509",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_safari_giraffe": {
+   "text": "Giraffe!",
+   "sig": "4e98836f60cac127",
+   "engine": "chatterbox",
+   "seconds": 0.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_safari_zebra": {
+   "text": "Zebra!",
+   "sig": "9ccc7a37c6641433",
+   "engine": "chatterbox",
+   "seconds": 0.82,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_hippo": {
+   "text": "Hippo!",
+   "sig": "07c5e9231c0660c7",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_rhino": {
+   "text": "Rhino!",
+   "sig": "8003490f42b6cb3d",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_meerkat": {
+   "text": "Meerkat!",
+   "sig": "d2ea32b2c74293ba",
+   "engine": "chatterbox",
+   "seconds": 0.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_safari_ostrich": {
+   "text": "Ostrich!",
+   "sig": "c6d20281ae3182ee",
+   "engine": "chatterbox",
+   "seconds": 0.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_safari_monkey": {
+   "text": "Monkey with a camera!",
+   "sig": "ef96b60abe804718",
+   "engine": "chatterbox",
+   "seconds": 2.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_jeep": {
+   "text": "Jeep!",
+   "sig": "ce2b0aabad578b41",
+   "engine": "chatterbox",
+   "seconds": 0.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_safari_binoculars": {
+   "text": "Binoculars!",
+   "sig": "439c9fd2496191f9",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.58
+  },
+  "fl_safari_tent": {
+   "text": "Tent!",
+   "sig": "51491f406cecf695",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_safari_flamingo": {
+   "text": "Flamingo!",
+   "sig": "ee679ece59a8775c",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "fl_safari_warthog": {
+   "text": "Warthog!",
+   "sig": "3a763b49d471f3c6",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_safari_picnic": {
+   "text": "Picnic basket!",
+   "sig": "7b4808270ed2fc5e",
+   "engine": "chatterbox",
+   "seconds": 1.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "fl_japan_sushi": {
+   "text": "Sushi!",
+   "sig": "394c3d059877bc61",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "fl_japan_train": {
+   "text": "Bullet train!",
+   "sig": "448c3fede0ffb5f6",
+   "engine": "chatterbox",
+   "seconds": 0.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_japan_lantern": {
+   "text": "Paper lantern!",
+   "sig": "0c6b6d1dd4595c63",
+   "engine": "chatterbox",
+   "seconds": 1.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "fl_japan_koi": {
+   "text": "Koi fish!",
+   "sig": "74b9212d25316667",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "fl_japan_sumo": {
+   "text": "Sumo wrestler!",
+   "sig": "c80d0df5296df576",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_japan_kite": {
+   "text": "Kite!",
+   "sig": "50b8a1594ed2587c",
+   "engine": "chatterbox",
+   "seconds": 0.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_japan_fan": {
+   "text": "Folding fan!",
+   "sig": "b5ecc9f18d8de756",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "fl_japan_luckycat": {
+   "text": "Lucky cat!",
+   "sig": "4d4c066de3fcbc02",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "fl_japan_noodles": {
+   "text": "Bowl of noodles!",
+   "sig": "f919478ab2645277",
+   "engine": "chatterbox",
+   "seconds": 2.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_japan_crane": {
+   "text": "Origami crane!",
+   "sig": "47e09c36f985b219",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "fl_japan_snowmonkey": {
+   "text": "Snow monkey!",
+   "sig": "1a0beaf98d550d92",
+   "engine": "chatterbox",
+   "seconds": 1.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_japan_drum": {
+   "text": "Drum!",
+   "sig": "2a165f8a378b13eb",
+   "engine": "chatterbox",
+   "seconds": 0.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "fl_japan_goldfish": {
+   "text": "Goldfish balloon!",
+   "sig": "516ec7af6ab974fd",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "fl_japan_gate": {
+   "text": "Temple gate!",
+   "sig": "574438a2e49b515b",
+   "engine": "chatterbox",
+   "seconds": 1.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_japan_sandals": {
+   "text": "Wooden sandals!",
+   "sig": "8a06898ce3807318",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "fl_brazil_toucan": {
+   "text": "Toucan!",
+   "sig": "c18c8d2f4b279b28",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_brazil_samba": {
+   "text": "Samba dancer!",
+   "sig": "4a2ad1433bf6e82c",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_brazil_football": {
+   "text": "Football!",
+   "sig": "c1f3b1f291ead105",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_brazil_coconut": {
+   "text": "Coconut!",
+   "sig": "282408d9a435db94",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "fl_brazil_sloth": {
+   "text": "Sloth!",
+   "sig": "93490866531f2af4",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "fl_brazil_tambourine": {
+   "text": "Tambourine!",
+   "sig": "e26e93f876059b84",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_brazil_float": {
+   "text": "Carnival float!",
+   "sig": "b560e62e21c8ccd7",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "fl_brazil_pineapple": {
+   "text": "Pineapple!",
+   "sig": "dd1f15f5096dcfe0",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_brazil_butterfly": {
+   "text": "Butterfly!",
+   "sig": "fc7f605c200af63e",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "fl_brazil_hammock": {
+   "text": "Hammock!",
+   "sig": "724e11801253d544",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "fl_brazil_surfboard": {
+   "text": "Surfboard!",
+   "sig": "6c6b4b14543d657c",
+   "engine": "chatterbox",
+   "seconds": 1.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "fl_brazil_kite": {
+   "text": "Kite!",
+   "sig": "50b8a1594ed2587c",
+   "engine": "chatterbox",
+   "seconds": 0.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "fl_brazil_mask": {
+   "text": "Feather mask!",
+   "sig": "de67472bf9821799",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_brazil_whistle": {
+   "text": "Whistle!",
+   "sig": "a8076846aa1efccb",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_brazil_capybara": {
+   "text": "Capybara!",
+   "sig": "af2cf260aee3ac0d",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_arctic_polarbear": {
+   "text": "Polar bear!",
+   "sig": "32a622c950386d31",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.58
+  },
+  "fl_arctic_igloo": {
+   "text": "Igloo!",
+   "sig": "440d2bc2f8921107",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "fl_arctic_sled": {
+   "text": "Husky sled!",
+   "sig": "30210edabffc8a0c",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_arctic_walrus": {
+   "text": "Walrus!",
+   "sig": "b9856bf3689f53b0",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "fl_arctic_snowman": {
+   "text": "Snowman!",
+   "sig": "9c39f2718d9e0ec4",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_arctic_skates": {
+   "text": "Ice skates!",
+   "sig": "fdcc59d3e707855b",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "fl_arctic_narwhal": {
+   "text": "Narwhal!",
+   "sig": "48c6e7a7604e2a6b",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "fl_arctic_rod": {
+   "text": "Fishing rod!",
+   "sig": "32401fa1815609ff",
+   "engine": "chatterbox",
+   "seconds": 1.17,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_arctic_woollyhat": {
+   "text": "Woolly hat!",
+   "sig": "af8e180b0a5c0bd3",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "fl_arctic_hotchocolate": {
+   "text": "Hot chocolate!",
+   "sig": "cc79b4f4e7b3be5e",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "fl_arctic_seal": {
+   "text": "Seal!",
+   "sig": "1aff607ba3f6fdbf",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "fl_arctic_reindeer": {
+   "text": "Reindeer!",
+   "sig": "4c3a0162c3673a9e",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_arctic_owl": {
+   "text": "Snowy owl!",
+   "sig": "d2ad2a553cfb7b69",
+   "engine": "chatterbox",
+   "seconds": 1.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.58
+  },
+  "fl_arctic_skis": {
+   "text": "Skis!",
+   "sig": "888e2c5795018354",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "fl_arctic_mitten": {
+   "text": "Lost mitten!",
+   "sig": "51e0e1985961daf8",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "fl_sea_octopus": {
+   "text": "Octopus!",
+   "sig": "c4b13da02612e67f",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "fl_sea_chest": {
+   "text": "Treasure chest!",
+   "sig": "a3f34ab4a8479445",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "fl_sea_submarine": {
+   "text": "Submarine!",
+   "sig": "1e09bb289257a393",
+   "engine": "chatterbox",
+   "seconds": 1.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "fl_sea_seahorse": {
+   "text": "Seahorse!",
+   "sig": "f49c086ab6fa1152",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "fl_sea_crab": {
+   "text": "Crab!",
+   "sig": "4b038b16d81be1e9",
+   "engine": "chatterbox",
+   "seconds": 0.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "fl_sea_mermaid": {
+   "text": "Mermaid!",
+   "sig": "56bae52344fee0ea",
+   "engine": "chatterbox",
+   "seconds": 1.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
   }
  },
  "voice": "tom-en",
