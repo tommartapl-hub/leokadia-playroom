@@ -88,7 +88,9 @@ for (const scene of FIND_PAGES.map(q => q.id).filter(id => built.includes(id) &&
   const crowd = await p.evaluate(() => { const c = (window as any).__findThings().filter((t: any) => t.k === 'crowd'); return { n: c.length, one: c[Math.floor(c.length / 2)] }; });
   if (crowd.n < 200) fail(`${scene} ${w}x${h}: only ${crowd.n} in the crowd`);
   await p.evaluate(t => (window as any).__findFly(t.x, t.y, 1.1), crowd.one); await p.waitForTimeout(500);
-  const foundB = await p.evaluate(() => { const r = document.querySelector('.fl-view')!.getBoundingClientRect(), v = document.querySelector('.fl-view')!, o = { bubbles: true, pointerId: 5, isPrimary: true, pointerType: 'touch', clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 } as PointerEventInit; v.dispatchEvent(new PointerEvent('pointerdown', o)); v.dispatchEvent(new PointerEvent('pointerup', o)); return (window as any).__findMoving(); });
+  const foundB = await p.evaluate(who => {      // where that person really is: near an edge the camera can't put them in the middle
+    const m = /translate\(([-\d.e+]+)px, ?([-\d.e+]+)px\) scale\(([-\d.e+]+)\)/.exec((document.querySelector('.fl-world') as HTMLElement).style.transform)!; document.querySelectorAll('.fl-puff').forEach(e => e.remove());
+    const r = document.querySelector('.fl-view')!.getBoundingClientRect(), v = document.querySelector('.fl-view')!, o = { bubbles: true, pointerId: 5, isPrimary: true, pointerType: 'touch', clientX: r.left + +m[1] + who.x * +m[3], clientY: r.top + +m[2] + who.y * +m[3] } as PointerEventInit; v.dispatchEvent(new PointerEvent('pointerdown', o)); v.dispatchEvent(new PointerEvent('pointerup', o)); return (window as any).__findMoving() > 0 && !document.querySelector('.fl-puff'); }, crowd.one);
   if (!foundB) fail(`${scene} ${w}x${h}: nobody moved when tapped`);
   await p.evaluate(() => (window as any).__findFly(1800, 1250, 0.01));
   await p.waitForTimeout(200);
@@ -122,8 +124,8 @@ for (const scene of FIND_PAGES.map(q => q.id).filter(id => built.includes(id) &&
   await p.evaluate(i => (window as any).__tap(document.querySelectorAll('.fl-page')[i]), FIND_PAGES.findIndex(q => q.id === scene));
   await p.waitForFunction(() => (window as any).__app.current === 'findscene', null, { timeout: 20000 }); await p.waitForTimeout(1500);
   const listOpen = () => p.evaluate(() => !(document.querySelector('.fl-list') as HTMLElement).hidden);
-  await p.evaluate(() => (window as any).__tap('.fl-tab')); await p.waitForTimeout(300); if (!await listOpen()) fail(`${scene} ${w}x${h}: the list did not open`);
-  await p.evaluate(() => (window as any).__tap('.fl-tab')); await p.waitForTimeout(300); if (await listOpen()) fail(`${scene} ${w}x${h}: the list did not close`);
+  await p.evaluate(() => (window as any).__tap('.fl-tab')); await p.waitForTimeout(500); if (!await listOpen()) fail(`${scene} ${w}x${h}: the list did not open`);
+  await p.evaluate(() => (window as any).__tap('.fl-tab')); await p.waitForTimeout(500); if (await listOpen()) fail(`${scene} ${w}x${h}: the list did not close`);
   // Open the list and photograph it
   await p.evaluate(() => (window as any).__tap('.fl-tab'));
   await p.waitForTimeout(500);

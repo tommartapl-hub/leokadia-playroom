@@ -4,7 +4,22 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 
 ## Where we are (24 December 2026)
 
-Everything is on the local branch `visual-rebuild`. Nothing has been pushed; the live website is unchanged until Tom says yes.
+The website has the version of 24 December, commit 0598ac6 (published with Tom's yes; before that it still had the build of 22 December). Tom's review of that version is on the local branch `tom-review-1` (restore point: tag `before-tom-review-1`). It has not been pushed: **nothing more is published until Tom says yes.**
+
+### Tom's review, 24 December (branch `tom-review-1`)
+
+| No. | What was found | What changed |
+|---|---|---|
+| 1 | Resetting was only in the grown-ups' corner | Press-and-hold button on the sticker page |
+| 2 | Things on Home were set in rows and took no notice of the painting | `src/ui/rooms.ts`: every thing has a spot in the painting, with a soft shadow |
+| 3 | `fitGrid` put a short last row on the left | A short row is centred; one tile alone is avoided |
+| 4 | Grandma Bear only said "Yum" | She waves, says "Let's cook!" (`ck_title`, approved) and opens the cooking game |
+| 5 | The white box was a rough stand-in goal kept in an old saved copy; the real goal also stood on the fence | Stand-ins never reach a build (`src/core/drafts.ts`); goal, keeper and crowd are placed from the painting; flicks are aimed at the target's height |
+| 6 | Bubbles were white on light water | Dark outline, highlight, five colours, different sizes |
+| 7 | The website still had the build of 22 December, without Encykleokadia | Big book on Home; button to look for a new version; dot on the gear; message when a section did not load; Update now always reopens the app |
+| 8 | Nothing broken | The test now also covers hints, zoom buttons, closing the list, and progress after opening the app again |
+
+`npm run test:review` checks all of this. Things to know: the `[hidden]` rule is now `!important` everywhere, and a new thing on Home needs a spot in `src/ui/rooms.ts`.
 Tom asked for no more stops for approval of pictures: build straight through, Tom changes things afterwards.
 
 | Step | Work | Status |

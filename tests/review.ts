@@ -123,7 +123,7 @@ async function football(w: number, h: number) {
         if (how === 'tap') await go([[x, y], [x, y]]); else { const k = Math.min(1, 20 * s.box.vm / Math.hypot(x - bx, y - by)); const high = level === 4 && s.targets.find((t: any) => t.ok).v > 0.6; await go([0, .25, .5, .75, 1, 1].map(q => [bx + (x - bx) * k * q, by + (y - by) * k * q]), high ? 6 : 16); }
         const n = await st(); ok(n.kicks === s.kicks + 1, `${at} level ${level}: a ${how} kicks`); await wait(p, `${T}.phase!=='flying'`); const res = (await st()).result; await ready(); return res;
       };
-      for (let i = 0; i < 2; i++) if (await wins() === 'goal') goals++;
+      for (let i = 0; i < 2; i++) { if (level === 3 || level === 5) await wait(p, `Math.abs(${T}.keeperU)>0.45`); if (await wins() === 'goal') goals++; }      // a kick while the keeper crosses the middle may fairly be saved
       ok(goals === 2, `${at} level ${level}: two good ${how}s are two goals (${goals}) ${level === 4 ? JSON.stringify(s.targets) : ''}`);
       if (level === 5) ok((await st()).got === goals, `${at} level 5: the board counts the goals (${(await st()).got} of ${goals})`);
       const e = await p.evaluate(() => { const T = (window as any).__app.ACTS.football.test, q = document.querySelector('.ball')!.getBoundingClientRect(), o = document.querySelector('.pitch')!.getBoundingClientRect(); return Math.hypot(q.left + q.width / 2 - o.left - T.box.bx, q.top + q.height / 2 - o.top - T.box.by); }); ok(e < 12, `${at} level ${level}: the ball is back after a ${how} (${Math.round(e)} px off)`);
@@ -168,7 +168,8 @@ async function update() {
   ok(await p.evaluate(`__app.S.stickers`) === 7, 'update: everything saved is still there'); ok(await p.evaluate(() => navigator.serviceWorker.getRegistration().then(r => !r?.waiting)), 'update: nothing is waiting any more'); await ctx.close(); site.closeAllConnections(); site.close();
 }
 
-const jobs: [string, () => Promise<void>][] = [...IPAD.flatMap(([w, h]) => [['stickers', () => stickers(w, h)], ['football', () => football(w, h)], ['bubbles', () => bubbles(w, h)], ['grids', () => grids(w, h)]] as [string, () => Promise<void>][]), ...SIZES.map(([w, h]) => ['rooms', () => rooms(w, h)] as [string, () => Promise<void>]), ['notices', notices], ['update', update]];
+const only = process.argv[2];      // for one part: node tests/review.ts update
+const all: [string, () => Promise<void>][] = [...IPAD.flatMap(([w, h]) => [['stickers', () => stickers(w, h)], ['football', () => football(w, h)], ['bubbles', () => bubbles(w, h)], ['grids', () => grids(w, h)]] as [string, () => Promise<void>][]), ...SIZES.map(([w, h]) => ['rooms', () => rooms(w, h)] as [string, () => Promise<void>]), ['notices', notices], ['update', update]], jobs = all.filter(j => !only || j[0] === only);
 await Promise.all([0, 1, 2, 3].map(async () => { for (let j; (j = jobs.shift());) await j[1]().catch(e => fails.push(j![0] + ' stopped: ' + String(e).slice(0, 300))); }));
 await b.close(); await server.close();
 if (seen.length) console.log('no grid of tiles (looked at separately): ' + seen.join(', '));

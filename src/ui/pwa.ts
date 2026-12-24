@@ -23,7 +23,8 @@ export function initPWA() {
       if (!reg) return;
       if (reg.active && !reg.installing && !reg.waiting) { pwa.offlineReady = true; changed(); }
       pwa.check = async () => {
-        try { await reg.update(); } catch { return 'offline'; }
+        // A browser can leave this question unanswered on a poor connection: stop waiting after a while and say so.
+        try { await Promise.race([reg.update(), new Promise((_, no) => setTimeout(no, 20000))]); } catch { if (!reg.installing && !reg.waiting) return 'offline'; }
         const w = reg.installing; if (w) await new Promise<void>(r => { const f = () => { if (w.state !== 'installing') r(); }; w.addEventListener('statechange', f); f(); setTimeout(r, 180000); });
         if (reg.waiting) { pwa.needRefresh = true; changed(); return 'ready'; } return 'none';
       };
