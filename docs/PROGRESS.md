@@ -236,6 +236,7 @@ Tom replied "checked and approved" after being asked for a check of the 202 wait
 - Skeletons are cut to their own shape (`cutUp`): long ones upright, tall ones in bands, so no piece is empty.
 - Pictures: all 23 in `src/art/painted/dino`. 21 from `dino-1`; the parasaurolophus and the long-neck skeleton from `dino-2`, because `dino-1` drew ducks and two-legged skeletons.
 - The valley is try 2 with more grass, made by `tools/dino_valley.py`: in the painting as drawn, the back row hung in the sky.
+- Voices are made on Kaggle since 24 December 2026. Tom said yes, for the two voice samples only, to a private dataset that is deleted afterwards; family photos still never go online. Steps: `voice/kaggle_pack.py`, then `tools/voices.ipynb` on Kaggle, then `voice/kaggle_take.py`.
 - Not finished: Marta's check of the new Polish (`docs/POLISH_FOR_MARTA.md`), then the recordings. Until then the device voice speaks here.
 - Checked on a real build, 24 December 2026: `tests/dino.ts`, the layout check, the touch checks for the section and the garden, and the rooms part of `tests/review.ts`. The full `npm test` has not been run on this branch.
 - `DRAFTS=1` builds quickly with the rough stand-ins, for tests only: `DRAFTS=1 npx vite build --outDir <somewhere else>`, then `DIST=<there> node tests/dino.ts`. Never into `dist`.

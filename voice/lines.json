@@ -2435,6 +2435,158 @@
   "en": "The Lion!",
   "pl": "Lew!"
  },
+ "dn_title": {
+  "en": "Dinosaurs!",
+  "pl": "Dinozaury!"
+ },
+ "dn_valley": {
+  "en": "Tap the bones and dig!",
+  "pl": "Dotknij kości i kop!"
+ },
+ "dn_visit": {
+  "en": "Who do you want to visit?",
+  "pl": "Kogo chcesz odwiedzić?"
+ },
+ "dn_dig": {
+  "en": "Brush away the sand!",
+  "pl": "Odgarnij piasek!"
+ },
+ "dn_build": {
+  "en": "Put the bones together!",
+  "pl": "Ułóż kości!"
+ },
+ "dn_wake": {
+  "en": "The dinosaur woke up!",
+  "pl": "Dinozaur się obudził!"
+ },
+ "dn_feed": {
+  "en": "What does it eat?",
+  "pl": "Co je ten dinozaur?"
+ },
+ "dn_fern": {
+  "en": "Yum! Plants!",
+  "pl": "Mniam! Rośliny!"
+ },
+ "dn_meat": {
+  "en": "Yum! Meat!",
+  "pl": "Mniam! Mięso!"
+ },
+ "dn_fish": {
+  "en": "Yum! Fish!",
+  "pl": "Mniam! Ryba!"
+ },
+ "dn_no": {
+  "en": "No, thank you!",
+  "pl": "Nie, dziękuję!"
+ },
+ "dn_found": {
+  "en": "You found a dinosaur!",
+  "pl": "Znalazłaś dinozaura!"
+ },
+ "dn_all": {
+  "en": "You found all the dinosaurs!",
+  "pl": "Znalazłaś wszystkie dinozaury!"
+ },
+ "dn_know": {
+  "en": "You know your dinosaurs!",
+  "pl": "Świetnie znasz dinozaury!"
+ },
+ "dn_n_tricer": {
+  "en": "Triceratops!",
+  "pl": "Triceratops!"
+ },
+ "dn_w_tricer": {
+  "en": "Where is Triceratops?",
+  "pl": "Gdzie jest triceratops?"
+ },
+ "dn_f_tricer": {
+  "en": "Triceratops had three horns!",
+  "pl": "Triceratops miał trzy rogi!"
+ },
+ "dn_n_trex": {
+  "en": "Tyrannosaurus!",
+  "pl": "Tyranozaur!"
+ },
+ "dn_w_trex": {
+  "en": "Where is Tyrannosaurus?",
+  "pl": "Gdzie jest tyranozaur?"
+ },
+ "dn_f_trex": {
+  "en": "Tyrannosaurus had tiny arms!",
+  "pl": "Tyranozaur miał malutkie ręce!"
+ },
+ "dn_n_stego": {
+  "en": "Stegosaurus!",
+  "pl": "Stegozaur!"
+ },
+ "dn_w_stego": {
+  "en": "Where is Stegosaurus?",
+  "pl": "Gdzie jest stegozaur?"
+ },
+ "dn_f_stego": {
+  "en": "Stegosaurus had big plates on its back!",
+  "pl": "Stegozaur miał na grzbiecie duże płyty!"
+ },
+ "dn_n_giraffa": {
+  "en": "Giraffatitan!",
+  "pl": "Żyrafatytan!"
+ },
+ "dn_w_giraffa": {
+  "en": "Where is Giraffatitan?",
+  "pl": "Gdzie jest żyrafatytan?"
+ },
+ "dn_f_giraffa": {
+  "en": "Giraffatitan was taller than a house!",
+  "pl": "Żyrafatytan był wyższy niż dom!"
+ },
+ "dn_n_ankylo": {
+  "en": "Ankylosaurus!",
+  "pl": "Ankylozaur!"
+ },
+ "dn_w_ankylo": {
+  "en": "Where is Ankylosaurus?",
+  "pl": "Gdzie jest ankylozaur?"
+ },
+ "dn_f_ankylo": {
+  "en": "Ankylosaurus had a tail like a hammer!",
+  "pl": "Ankylozaur miał ogon jak młot!"
+ },
+ "dn_n_para": {
+  "en": "Parasaurolophus!",
+  "pl": "Parazaurolof!"
+ },
+ "dn_w_para": {
+  "en": "Where is Parasaurolophus?",
+  "pl": "Gdzie jest parazaurolof?"
+ },
+ "dn_f_para": {
+  "en": "Parasaurolophus had a long crest on its head!",
+  "pl": "Parazaurolof miał na głowie długi grzebień!"
+ },
+ "dn_n_spino": {
+  "en": "Spinosaurus!",
+  "pl": "Spinozaur!"
+ },
+ "dn_w_spino": {
+  "en": "Where is Spinosaurus?",
+  "pl": "Gdzie jest spinozaur?"
+ },
+ "dn_f_spino": {
+  "en": "Spinosaurus had a big sail on its back!",
+  "pl": "Spinozaur miał na grzbiecie wielki żagiel!"
+ },
+ "dn_n_raptor": {
+  "en": "Velociraptor!",
+  "pl": "Welociraptor!"
+ },
+ "dn_w_raptor": {
+  "en": "Where is Velociraptor?",
+  "pl": "Gdzie jest welociraptor?"
+ },
+ "dn_f_raptor": {
+  "en": "Velociraptor had feathers!",
+  "pl": "Welociraptor miał pióra!"
+ },
  "ab_title": {
   "en": "Letters!",
   "pl": "Literki!"
