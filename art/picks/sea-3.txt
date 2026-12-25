@@ -1,0 +1,2 @@
+# Pick from batch sea-3 (25 Dec 2026). Placed as es-animal.
+encyk/es-animal3 8

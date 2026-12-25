@@ -421,3 +421,20 @@ za-rooibos | 6 2 4 | p9
 za-table | 1 4 6 | p9
 za-vuvuzela | 1 4 | p9
 za-zebra | 3 7 4 | p9
+za-ndebele | 1 2 | p9
+za-flowers | 3 2 4 | p9
+za-languages | 1 | p9
+fr-louvre | 2 3 1 | q9
+fr-rooster | 5 8 | q9
+fr-school | 4 7 | q9
+es-castell | 1 2 8 | q9
+gr-santorini | 5 8 6 1 | q9
+ge-amber | 4 7 3 | q9
+ge-amethyst | 6 2 5 | q9
+ge-gold | 4 7 8 | q9
+ge-malachite | 2 5 7 | q9
+ge-opal | 6 5 | q9
+ge-pumice | 1 4 2 | q9
+ge-pyrite | 6 7 8 | q9
+es-school | 5 6 1 | q9
+no-school | 3 1 6 | q9

@@ -1,0 +1,4 @@
+# Picks from batch kind-2 (25 Dec 2026). Placed as sorry-b, share-b and invite-b.
+kind/sorry-b2 6
+kind/share-b2 2
+kind/invite-b2 5

@@ -4191,6 +4191,10 @@
   "en": "My body!",
   "pl": "Moje ciało!"
  },
+ "ek_o_ge": {
+  "en": "Gems and rocks!",
+  "pl": "Kamienie i skały!"
+ },
  "en_pl_wawel": {
   "en": "Wawel Castle!",
   "pl": "Zamek na Wawelu!"
@@ -9302,5 +9306,101 @@
  "em_bo_finger": {
   "en": "Look at your fingertip: can you see the little lines?",
   "pl": "Spójrz na opuszek palca. Widzisz małe linie?"
+ },
+ "en_ge_amber": {
+  "en": "Amber!",
+  "pl": "Bursztyn!"
+ },
+ "es_ge_amber": {
+  "en": "Amber is tree resin that turned hard millions of years ago.",
+  "pl": "Bursztyn to żywica drzew, która stwardniała miliony lat temu."
+ },
+ "em_ge_amber": {
+  "en": "Sometimes there is a little insect inside.",
+  "pl": "Czasem w środku jest mały owad."
+ },
+ "en_ge_amethyst": {
+  "en": "Amethyst!",
+  "pl": "Ametyst!"
+ },
+ "es_ge_amethyst": {
+  "en": "Amethyst is a purple kind of quartz.",
+  "pl": "Ametyst to fioletowa odmiana kwarcu."
+ },
+ "em_ge_amethyst": {
+  "en": "Its crystals can grow inside a hollow rock.",
+  "pl": "Jego kryształy mogą rosnąć w środku pustej skały."
+ },
+ "en_ge_gold": {
+  "en": "Gold!",
+  "pl": "Złoto!"
+ },
+ "es_ge_gold": {
+  "en": "Gold is a soft and shiny metal.",
+  "pl": "Złoto to miękki i błyszczący metal."
+ },
+ "em_ge_gold": {
+  "en": "Little lumps of gold are called nuggets.",
+  "pl": "Małe bryłki złota to samorodki."
+ },
+ "en_ge_pyrite": {
+  "en": "Pyrite!",
+  "pl": "Piryt!"
+ },
+ "es_ge_pyrite": {
+  "en": "Pyrite often grows in the shape of a cube.",
+  "pl": "Piryt często rośnie w kształcie kostki."
+ },
+ "em_ge_pyrite": {
+  "en": "People call it fool’s gold.",
+  "pl": "Nazywa się go złotem głupców."
+ },
+ "en_ge_malachite": {
+  "en": "Malachite!",
+  "pl": "Malachit!"
+ },
+ "es_ge_malachite": {
+  "en": "Malachite is green because there is copper in it.",
+  "pl": "Malachit jest zielony, bo jest w nim miedź."
+ },
+ "em_ge_malachite": {
+  "en": "When it is cut, you can see pretty bands.",
+  "pl": "Po przecięciu widać w nim ładne paski."
+ },
+ "en_ge_pumice": {
+  "en": "Pumice!",
+  "pl": "Pumeks!"
+ },
+ "es_ge_pumice": {
+  "en": "Pumice is a rock from a volcano, full of little holes.",
+  "pl": "Pumeks to skała z wulkanu, pełna małych dziurek."
+ },
+ "em_ge_pumice": {
+  "en": "It is so light that it floats on water.",
+  "pl": "Jest tak lekki, że pływa po wodzie."
+ },
+ "en_ge_opal": {
+  "en": "Opal!",
+  "pl": "Opal!"
+ },
+ "es_ge_opal": {
+  "en": "An opal flashes with many colours when you turn it.",
+  "pl": "Opal mieni się wieloma kolorami, gdy się go obraca."
+ },
+ "em_ge_opal": {
+  "en": "Many opals come from Australia.",
+  "pl": "Wiele opali pochodzi z Australii."
+ },
+ "en_ge_diamond": {
+  "en": "Diamond!",
+  "pl": "Diament!"
+ },
+ "es_ge_diamond": {
+  "en": "The diamond is the hardest natural stone.",
+  "pl": "Diament to najtwardszy naturalny kamień."
+ },
+ "em_ge_diamond": {
+  "en": "Most diamonds are more than a billion years old.",
+  "pl": "Większość diamentów ma ponad miliard lat."
  }
 }

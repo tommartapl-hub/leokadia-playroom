@@ -21,7 +21,10 @@
 .kind.tale .dntool.back{left:auto;right:max(16px,3vmin)}
 .kind .khpage.big{left:50%;transform:translateX(-50%);--side:min(calc(100vh - var(--top) - var(--foot)),92vw);animation:khopen .7s var(--ease-pop)}
 @keyframes khopen{from{opacity:0;scale:.7}}
+/* The soil comes up behind the back row, so that nothing seems to float in the sky. */
+.dino.kind .dnbg{top:auto;bottom:0;height:128%}
 @media (orientation:portrait){
+  .dino.kind .dnbg{height:150%}
   .khbed{grid-template:repeat(4,minmax(0,1fr))/repeat(3,minmax(0,1fr))}
   .khplant .sign{font-size:max(10px,2.6vmin)}
   .kind .khpage{left:50%;transform:translateX(-50%);--side:min(calc(100vh - var(--top) - var(--foot) - 64vmin),92vw)}

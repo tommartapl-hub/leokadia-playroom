@@ -1,5 +1,5 @@
 {
- "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file. 33 more, the dinosaur lines, on 25 December 2026: checked by Claude, not by Marta, because Tom said 'you do all check and appovals based off of acceptance of previous aknolegemnt'. 624 more (pirates, ocean, gems, Kind hearts and eight more countries) on 25 December 2026: checked by Claude, not by Marta, by the same decision.",
+ "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file. 33 more, the dinosaur lines, on 25 December 2026: checked by Claude, not by Marta, because Tom said 'you do all check and appovals based off of acceptance of previous aknolegemnt'. 624 more (pirates, ocean, gems, Kind hearts and eight more countries) on 25 December 2026: checked by Claude, not by Marta, by the same decision. 17 more (the Encykleokadia topic Gems and rocks) on 25 December 2026: checked by Claude, not by Marta, by the same decision.",
  "lines": [
   [
    "Explore!",
@@ -8156,6 +8156,74 @@
   [
    "There are twelve official ones, and one is sign language.",
    "Urzędowych jest dwanaście, a jeden z nich to język migowy."
+  ],
+  [
+   "Gems and rocks!",
+   "Kamienie i skały!"
+  ],
+  [
+   "Amber is tree resin that turned hard millions of years ago.",
+   "Bursztyn to żywica drzew, która stwardniała miliony lat temu."
+  ],
+  [
+   "Sometimes there is a little insect inside.",
+   "Czasem w środku jest mały owad."
+  ],
+  [
+   "Amethyst is a purple kind of quartz.",
+   "Ametyst to fioletowa odmiana kwarcu."
+  ],
+  [
+   "Its crystals can grow inside a hollow rock.",
+   "Jego kryształy mogą rosnąć w środku pustej skały."
+  ],
+  [
+   "Gold is a soft and shiny metal.",
+   "Złoto to miękki i błyszczący metal."
+  ],
+  [
+   "Little lumps of gold are called nuggets.",
+   "Małe bryłki złota to samorodki."
+  ],
+  [
+   "Pyrite often grows in the shape of a cube.",
+   "Piryt często rośnie w kształcie kostki."
+  ],
+  [
+   "People call it fool’s gold.",
+   "Nazywa się go złotem głupców."
+  ],
+  [
+   "Malachite is green because there is copper in it.",
+   "Malachit jest zielony, bo jest w nim miedź."
+  ],
+  [
+   "When it is cut, you can see pretty bands.",
+   "Po przecięciu widać w nim ładne paski."
+  ],
+  [
+   "Pumice is a rock from a volcano, full of little holes.",
+   "Pumeks to skała z wulkanu, pełna małych dziurek."
+  ],
+  [
+   "It is so light that it floats on water.",
+   "Jest tak lekki, że pływa po wodzie."
+  ],
+  [
+   "An opal flashes with many colours when you turn it.",
+   "Opal mieni się wieloma kolorami, gdy się go obraca."
+  ],
+  [
+   "Many opals come from Australia.",
+   "Wiele opali pochodzi z Australii."
+  ],
+  [
+   "The diamond is the hardest natural stone.",
+   "Diament to najtwardszy naturalny kamień."
+  ],
+  [
+   "Most diamonds are more than a billion years old.",
+   "Większość diamentów ma ponad miliard lat."
   ]
  ]
 }

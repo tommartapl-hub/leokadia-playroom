@@ -2,7 +2,7 @@
 
     voice\\.venv\\Scripts\\python.exe voice\\kaggle_pack.py trial      20 lines we already have, to compare
     voice\\.venv\\Scripts\\python.exe voice\\kaggle_pack.py all        every line still missing
-    voice\\.venv\\Scripts\\python.exe voice\\kaggle_pack.py dn_        only the missing lines whose name starts like this
+    voice\\.venv\\Scripts\\python.exe voice\\kaggle_pack.py dn_        only the missing lines whose name starts like this (or several: dn_,pr_)
 
 Writes tools/voices.ipynb (the words and the program) and voice/work/kaggle/voice-a.wav and voice-b.wav (the samples: sound only,
 12 seconds, no names). The samples go in a PRIVATE dataset, never in the notebook or in git, and are deleted when the voices are done.
@@ -64,7 +64,7 @@ def main():
             long = [h for h in have if len(h[1]) > 14]
             mine = long[::max(1, len(long) // 10)][:10]
         elif mode != 'all':
-            mine = [m for m in mine if m[0].startswith(mode)]
+            mine = [m for m in mine if m[0].startswith(tuple(mode.split(',')))]
         jobs += [{'voice': alias, 'lang': lang, 'key': k, 'text': t, 'take': n} for k, t, n in mine]
         print(f'{voice}: {len(have)} there already, {len(mine)} packed, {waiting} waiting for approval')
     jobs.sort(key=lambda j: (j['voice'], len(j['text'])))      # both cards get the same mix of long and short
