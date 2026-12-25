@@ -52,6 +52,17 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .room.placed .roomthing{position:absolute;isolation:isolate;justify-content:flex-start}
 .room.placed .pic{flex:none}
 .room.placed .shade{position:absolute;z-index:-1;left:4%;right:4%;bottom:-1.7vmin;height:4.6vmin;border-radius:50%;background:radial-gradient(closest-side,#3b2a2585,#3b2a2548 55%,#3b2a2500)}
+/* Leokadia stands and blinks, jumps when she is tapped, and walks: four pictures in turn (src/ui/home.ts) */
+.t-leo .pic{position:relative}
+.t-leo .blink,.t-leo .up,.step{position:absolute;left:0;bottom:0;opacity:0;pointer-events:none}
+.t-leo .blink{animation:blink3 5.2s 2s step-end infinite}
+@keyframes blink3{0%,100%{opacity:0}40%{opacity:1}43%{opacity:0}91%{opacity:1}94%{opacity:0}96%{opacity:1}98.500%{opacity:0}}
+.t-leo.jumps .up{opacity:1}.t-leo.jumps .main,.t-leo.jumps .blink,.t-leo.walks .main,.t-leo.walks .blink{visibility:hidden}
+.t-leo.away .pic{visibility:hidden}.t-leo.walks .pic{animation:none}
+.roomthing .pic .step,.along .step{width:100%;height:106.25%;max-width:none;object-fit:contain;object-position:50% 100%;scale:var(--turn,1) 1}
+.t-leo.walks .step,.along .step{animation:step3 var(--step) calc(var(--step) * (var(--n) / 4 - 1)) step-end infinite}
+@keyframes step3{0%{opacity:1}25%,100%{opacity:0}}
+.along{position:absolute;z-index:3;left:0;bottom:1vmin;height:38vmin;width:29vmin;pointer-events:none}
 .room.placed .pic{position:relative;animation-name:settle3}
 .room.placed .sign{margin-top:.4vmin}
 .room.placed .hangs .pic{animation-name:sway3;transform-origin:50% 0}

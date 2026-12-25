@@ -205,7 +205,7 @@ Tom expects the pictures to move as she plays. Each picture is a still painting,
 - Objects: bounce, wobble, spin, roll or fall when touched, with a sound.
 - Backgrounds: gentle drift only (clouds, water, leaves), kept calm behind the game.
 - Find Leokadia: a few things on screen move by themselves; everyone reacts when tapped. Never all 200+ at once, to stay smooth on the iPad.
-- Still to draw, with references: a blink and a second walking pose for Leokadia, so she looks alive when standing and walking.
+- Done, 25 December 2026: Leokadia blinks, jumps when tapped, walks in when Home opens and goes along from room to room (`src/ui/home.ts`; pictures made from her approved paintings by `tools/leo_moves.py`; test `tests/leo.ts`).
 - Word pictures stay mostly still, so the picture is easy to recognise. Calm corner moves very slowly. Respect the device's reduced-motion setting.
 - Check smoothness on the real iPad.
 

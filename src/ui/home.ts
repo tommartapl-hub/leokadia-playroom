@@ -2,7 +2,7 @@
    Drag the room, or use the arrows, to walk to the next one. Numbers, Words and Colours open a shelf with their games.
    Things are ordinary taps; the gear is press-and-hold. */
 import { img } from '../core/art';
-import { $, centre, el, esc, sleep, vmin } from '../core/dom';
+import { $, centre, el, esc, reducedMotion, sleep, vmin } from '../core/dom';
 import { burst } from '../core/fx';
 import { isRejected, onTap } from '../core/input';
 import { fitGrid } from '../core/layout';
@@ -19,7 +19,9 @@ export const TABS = [
   { id: 'words', key: 'tab_words', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
   { id: 'art', key: 'tab_art', games: ['colours', 'shapes', 'paint', 'memory'] },
 ];
-interface Thing { id: string; pic: string; key?: string; tab?: string; game?: string; says?: string; over?: string; then?: string }
+interface Thing { id: string; pic: string; key?: string; tab?: string; game?: string; says?: string; over?: string; then?: string; more?: string[] }
+/** Leokadia's four walking steps (tools/leo_moves.py): one canvas, a little taller than her other pictures. */
+const STEPS = [1, 2, 3, 4].map(n => 'leokadia/step-' + n), STEP_MS = 520;
 const THINGS: Record<string, Thing> = {
   numbers: { id: 'numbers', pic: 'home/numbers', key: 'tab_numbers', tab: 'numbers' },
   words: { id: 'words', pic: 'home/words', key: 'tab_words', tab: 'words' },
@@ -29,7 +31,7 @@ const THINGS: Record<string, Thing> = {
   letters: { id: 'letters', pic: 'home/letters', key: 'ab_title', game: 'abc' },
   puzzles: { id: 'puzzles', pic: 'home/puzzles', key: 'pz_title', game: 'puzzles' },
   encyk: { id: 'encyk', pic: 'encyk/book', key: 'ek_title', game: 'encyk' },
-  leo: { id: 'leo', pic: 'leokadia/jumping', says: 'hello' },
+  leo: { id: 'leo', pic: 'leokadia/front', says: 'hello', more: ['leokadia/blink', 'leokadia/jumping', ...STEPS] },
   cook: { id: 'cook', pic: 'cook/pot', key: 'ck_title', game: 'cook' },
   babcia: { id: 'babcia', pic: 'cook/babcia-wave', over: 'cook/babcia-arm', says: 'ck_title', then: 'cook' },
   toys: { id: 'toys', pic: 'egg/foil-flowers', key: 'eg_toys', game: 'toys' },
@@ -51,7 +53,8 @@ const ROOMS = [
   { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'dino', 'swim'] },
 ];
 /** A thing is in the room only once it works: its pictures are there and its game is ready. */
-const works = (t: Thing): boolean => hasPics(t.over ? [t.pic, t.over] : [t.pic]) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))
+const picsOf = (t: Thing) => [t.pic, ...(t.over ? [t.over] : []), ...(t.more || [])];
+const works = (t: Thing): boolean => hasPics(picsOf(t)) && (t.id !== 'toys' || eggsReady()) && (t.id !== 'babcia' || works(THINGS.cook))
   && (!t.game || !ACTS[t.game]?.ready || ACTS[t.game].ready());
 const rooms = () => ROOMS.filter(r => hasPics([r.scene]) && r.things.some(t => works(THINGS[t]) && !THINGS[t].says));
 
@@ -74,7 +77,7 @@ export function initHome() {
   dragRooms($('rooms')); new ResizeObserver(settleRooms).observe($('rooms'));
   registerScreen('home', {
     keys: () => ['hello', 'home', ...Object.values(THINGS).filter(t => t.key).map(t => t.key!)],
-    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).flatMap(t => t.over ? [t.pic, t.over] : [t.pic])]),
+    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).flatMap(picsOf)]),
     draw: drawHome,
   });
 }
@@ -107,7 +110,7 @@ function drawRooms() {
     track.appendChild(box); box.classList.toggle('placed', !!PLACES[r.id]); box.dataset.id = r.id;
   });
   settleRooms();
-  place(0, false);
+  place(0, false); if (!S.tab) walkIn(-1);
 }
 
 /** Things stand on their spots in the painting; worked out again when the screen turns. */
@@ -116,7 +119,7 @@ function settleRooms() { for (const r of track.children as HTMLCollectionOf<HTML
 function drawThing(t: Thing, i: number) {
   const b = el('button', 'roomthing t-' + t.id), [l1, l2] = t.key ? label(t.key) : ['', ''];
   const src = t.id === 'toys' ? 'egg/foil-' + nextFoil() : t.pic, n = t.id === 'stickers' ? S.stickers : t.id === 'toys' ? S.eggs.waiting : 0;
-  b.innerHTML = `<span class="pic"><i class="shade"></i>${t.over ? `<img class="over" alt="" draggable="false" src="${pic(t.over)}">` : ''}<img class="main" alt="" draggable="false" src="${pic(src)}"></span>`
+  b.innerHTML = `<span class="pic"><i class="shade"></i>${t.over ? `<img class="over" alt="" draggable="false" src="${pic(t.over)}">` : ''}<img class="main" alt="" draggable="false" src="${pic(src)}">${t.id === 'leo' ? `<img class="blink" alt="" draggable="false" src="${pic('leokadia/blink')}"><img class="up" alt="" draggable="false" src="${pic('leokadia/jumping')}">${steps()}` : ''}</span>`
     + (t.key ? `<span class="sign"><span class="t1">${esc(l1)}</span>${l2 && l2 !== l1 ? `<span class="t2">${esc(l2)}</span>` : ''}</span>` : '')
     + (n ? `<b class="howmany">${n}</b>` : '');
   b.style.setProperty('--d', (i * 0.7 % 3) + 's'); b.dataset.thing = t.id;
@@ -126,12 +129,44 @@ function drawThing(t: Thing, i: number) {
   onTap(b, () => {
     const [x, y] = centre(b); burst(x, y, 20); b.classList.remove('hop3'); void b.offsetWidth; b.classList.add('hop3');
     if (t.then) { void invite(b, t); return; }
-    if (t.says) { sfx.boing(); say(t.says); return; }
+    if (t.says) { sfx.boing(); say(t.says); if (t.id === 'leo') jump(b); return; }
     sfx.chime();
     if (t.tab) { S.tab = t.tab; save(); drawHome(); say(t.key!); return; }
     if (t.game === 'stickers') go('stickers').then(() => { if (current === 'stickers') say('t_stickers'); }); else go(t.game!);
   });
   return b;
+}
+
+/* ---------- Leokadia moves ---------- */
+const steps = () => STEPS.map((s, i) => `<img class="step" style="--n:${i}" alt="" draggable="false" src="${pic(s)}">`).join('');
+const strides = (b: HTMLElement) => { for (const i of b.querySelectorAll<HTMLElement>('.step')) i.style.setProperty('--step', STEP_MS + 'ms'); };
+
+/** She walks to her place in the playroom, then stands there and blinks. from: -1 from the left, 1 from the right. wait: until the room has
+    stopped sliding. Taps work all the while. */
+let walkNo = 0;
+function walkIn(from: number, wait = 0) {
+  const b = track.children[room]?.querySelector<HTMLElement>('.t-leo'); if (!b || reducedMotion() || !hasPics(STEPS)) return;
+  const no = ++walkNo; b.classList.remove('walks', 'jumps');
+  if (wait) { b.classList.add('away'); window.setTimeout(() => { if (no === walkNo && b.classList.contains('away')) walkIn(from); }, wait); return; }
+  b.classList.remove('away');
+  const me = b.getBoundingClientRect(), host = $('rooms').getBoundingClientRect(), x = b.offsetLeft + (b.offsetParent as HTMLElement).getBoundingClientRect().left - track.children[room].getBoundingClientRect().left;
+  const far = from < 0 ? -(x + me.width * 1.3) : host.width - x + me.width * 0.3, ms = Math.max(900, Math.min(2100, Math.abs(far) / me.width * 420));
+  strides(b); b.style.setProperty('--turn', String(-from)); b.classList.add('walks');
+  b.querySelectorAll<HTMLElement>('.step').forEach(i => i.animate([{ translate: far + 'px' }, { translate: '0px' }], { duration: ms, easing: 'linear' }));
+  window.setTimeout(() => { if (no === walkNo) b.classList.remove('walks'); }, ms);
+}
+
+function jump(b: HTMLElement) {
+  walkNo++; b.classList.remove('walks', 'away'); b.classList.add('jumps'); clearTimeout(+b.dataset.down!);
+  b.dataset.down = String(window.setTimeout(() => b.classList.remove('jumps'), 1300));
+}
+
+/** She goes along to the next room, across the front of the screen. Only a picture: it never catches a tap. */
+function walkAlong(way: number) {
+  $('rooms').querySelector('.along')?.remove(); if (reducedMotion() || !hasPics(STEPS)) return;
+  const w = el('div', 'along', steps()); strides(w); w.style.setProperty('--turn', String(way)); $('rooms').appendChild(w);
+  const from = -w.offsetWidth, to = $('rooms').clientWidth, a = way > 0 ? [from, to] : [to, from];
+  w.animate(a.map(x => ({ transform: `translateX(${x}px)` })), { duration: Math.max(1500, Math.min(2600, (to - from) / w.offsetWidth * 420)), easing: 'linear', fill: 'both' }).finished.catch(() => {}).then(() => w.remove());
 }
 
 /** Grandma Bear waves, says "Let's cook!" and takes her to the cooking game. Leaving Home in the meantime calls it off. */
@@ -153,7 +188,10 @@ function place(dx: number, slide: boolean) {
   $('dots').innerHTML = all.map((_, i) => `<i class="${i === room ? 'on' : ''}"></i>`).join('');
   $('home').querySelectorAll<HTMLElement>('[data-room]').forEach(b => { const to = room + +b.dataset.room!; b.classList.toggle('off', to < 0 || to >= all.length); });
 }
-export function walk(to: number) { room = Math.max(0, Math.min(track.children.length - 1, to)); place(0, true); }
+export function walk(to: number) {
+  const was = room; room = Math.max(0, Math.min(track.children.length - 1, to)); place(0, true); if (room === was || S.tab) return;
+  if (track.children[room].querySelector('.t-leo')) { $('rooms').querySelector('.along')?.remove(); walkIn(room < was ? 1 : -1, 580); } else walkAlong(room > was ? 1 : -1);
+}
 
 function dragRooms(host: HTMLElement) {
   let id = -1, x0 = 0, moved = false, t0 = 0;
