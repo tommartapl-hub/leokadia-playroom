@@ -4,7 +4,7 @@
 body{background:#fbeed5}
 #scenery{position:fixed;left:0;right:0;top:0;bottom:0;z-index:1;overflow:hidden;pointer-events:none}
 #scenery img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 100%}
-body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^="swim"] .sky,body[data-scene^="football"] .sky,body[data-scene^="space"] .sky,body[data-scene^="dino"] .sky{display:none}
+body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^="swim"] .sky,body[data-scene^="football"] .sky,body[data-scene^="space"] .sky,body[data-scene^="dino"] .sky,body[data-scene^="pirate"] .sky,body[data-scene^="ocean"] .sky,body[data-scene^="gem"] .sky,body[data-scene^="kind"] .sky{display:none}
 
 /* Shared controls */
 .round,.pill,.modeswitch,.queue,.tray,.track,.frame,.book,.clearbtn,.numbtn,.card,.sizecard,.diner,.food,.board,.easel,.spotcard,.fl-page,.empty-note,.gear{border:var(--line) solid var(--ink)}
@@ -60,7 +60,7 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .t-leo.jumps .up{opacity:1}.t-leo.jumps .main,.t-leo.jumps .blink,.t-leo.walks .main,.t-leo.walks .blink{visibility:hidden}
 .t-leo.away .pic{visibility:hidden}.t-leo.walks .pic{animation:none}
 .roomthing .pic .step,.along .step{width:100%;height:106.25%;max-width:none;object-fit:contain;object-position:50% 100%;scale:var(--turn,1) 1}
-.t-leo.walks .step,.along .step{animation:step3 var(--step) calc(var(--step) * (var(--n) / 4 - 1)) step-end infinite}
+.t-leo.walks .step,.along .step,.i-girl.walks .step{animation:step3 var(--step) calc(var(--step) * (var(--n) / 4 - 1)) step-end infinite}
 @keyframes step3{0%{opacity:1}25%,100%{opacity:0}}
 .along{position:absolute;z-index:3;left:0;bottom:1vmin;height:38vmin;width:29vmin;pointer-events:none}
 .room.placed .pic{position:relative;animation-name:settle3}
@@ -206,7 +206,13 @@ body[data-scene^="screens"] .sky,body[data-scene^="cook"] .sky,body[data-scene^=
 .intro .i-name span{-webkit-text-stroke:.7vmin #3b2a25;paint-order:stroke fill;text-shadow:none}
 .intro .i-sub{color:var(--ink);text-shadow:0 0 1.500vmin #fff6e5,0 0 1.500vmin #fff6e5}
 .intro .i-sub .s2{color:var(--violet)}
-.intro .i-girl img{width:100%;display:block}
+.intro .i-door{transform-origin:52% 55%;will-change:transform}
+.intro .i-girl{height:36vmin;width:28vmin;margin-left:-14vmin;bottom:1vmin}
+@media (orientation:portrait){.intro .i-girl{height:42vmin;width:33vmin;margin-left:-16.5vmin}}
+.intro .i-girl img{position:absolute;left:0;bottom:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:0}
+.intro .i-girl .step{height:106.25%}
+.intro .i-girl .g-stand,.intro .i-girl.blinks .g-blink,.intro .i-girl.jumps .g-jump{opacity:1}
+.intro .i-girl.walks .g-stand,.intro .i-girl.jumps .g-stand,.intro .i-girl.blinks .g-stand{opacity:0}
 .intro .i-sparks i{background:#ffc83d}
 .intro .i-sparks i:nth-child(4n){background:#f2594b}
 .pausebear{width:52vmin;height:38vmin;object-fit:contain}

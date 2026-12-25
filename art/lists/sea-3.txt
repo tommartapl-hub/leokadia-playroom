@@ -1,0 +1,3 @@
+# Batch sea-3: the animal that stands for Spain on the map (place as encyk/es-animal). The lynx would not come out right.
+@ kind=thing tries=8 size=1024x1024 bg=pale pink
+encyk/es-animal3 | One cute bright green chameleon with a small crest on its head, one big round eye and a curled spiral tail, standing on a short brown branch, seen from the side

@@ -1,0 +1,30 @@
+/* Kind hearts. The screen frame and the tools come from dino.css. */
+#kind .bar{position:relative;z-index:6}
+#kind .progress,#kind .foot{pointer-events:none}
+.khbed{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:var(--foot);display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(6,minmax(0,1fr));gap:1.6vmin 2vmin}
+.khplant{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;min-height:0}
+.khplant img{flex:1;min-height:0;width:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%}
+.khplant:not(.up) img{flex:none;height:46%;margin-bottom:max(16px,4.4vmin)}
+.khplant.up img{animation:khsway 4.4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes khsway{0%,100%{transform:rotate(-2.500deg)}50%{transform:rotate(2.500deg)}}
+.khplant.next img{animation:dnhop 1.6s ease-in-out infinite;filter:drop-shadow(0 0 1.2vmin #ffe27a) drop-shadow(0 0 1.2vmin #ffe27a)}
+.khplant.fresh img{animation:khgrow 1.4s var(--ease-pop) both}
+@keyframes khgrow{from{transform:scale(.15)}to{transform:none}}
+.khplant .sign{position:relative;margin:0;font-weight:700;text-align:center;line-height:1.05;font-size:max(10px,min(2.3vmin,1.7vw));padding:.4vmin 1vmin .6vmin;border-radius:2vmin;max-width:108%}
+.khpage,.khpick{border-radius:4vmin;overflow:hidden;background:#fffaf0;border:var(--line) solid var(--ink)}
+.khpage img,.khpick img{display:block;width:100%;height:100%;object-fit:cover}
+.kind .khpage{position:absolute;left:max(16px,4vmin);top:var(--top);--side:min(calc(100vh - var(--top) - var(--foot)),46vw);width:var(--side);height:var(--side)}
+.khrow{position:absolute;right:max(16px,4vmin);top:var(--top);width:calc(100vw - 2 * max(16px,4vmin) - min(calc(100vh - var(--top) - var(--foot)),46vw) - 4vmin);bottom:calc(var(--foot) + 18vmin);display:flex;align-items:center;justify-content:center;gap:3vmin}
+.khpick{position:relative;flex:0 1 44vmin;aspect-ratio:1;min-width:0;max-height:100%;animation:popin .5s var(--ease-pop);box-shadow:var(--lift)}
+.khpick.wait{animation:dnshake .5s}
+.khpick.yes{box-shadow:0 0 0 1.2vmin #ffe27a,0 0 6vmin 2vmin #ffe27a}
+.kind.tale .dntool.back{left:auto;right:max(16px,3vmin)}
+.kind .khpage.big{left:50%;transform:translateX(-50%);--side:min(calc(100vh - var(--top) - var(--foot)),92vw);animation:khopen .7s var(--ease-pop)}
+@keyframes khopen{from{opacity:0;scale:.7}}
+@media (orientation:portrait){
+  .khbed{grid-template:repeat(4,minmax(0,1fr))/repeat(3,minmax(0,1fr))}
+  .khplant .sign{font-size:max(10px,2.6vmin)}
+  .kind .khpage{left:50%;transform:translateX(-50%);--side:min(calc(100vh - var(--top) - var(--foot) - 64vmin),92vw)}
+  .khrow{left:max(16px,4vmin);width:auto;top:auto;bottom:calc(var(--foot) + 17vmin);height:44vmin}
+  .kind .khpage.big{--side:min(calc(100vh - var(--top) - var(--foot) - 8vh),92vw);top:calc(var(--top) + 4vh)}
+}

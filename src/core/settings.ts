@@ -29,6 +29,14 @@ export interface Settings {
   space: { stamps: string[]; stars: string[]; trips: number };
   /** Dinosaurs: the ones she has woken, her level at "Where is...?" (1-4), and her run of right (+) or wrong (-) rounds. */
   dino: { woken: string[]; level: number; run: number };
+  /** Pirates: the islands whose treasure she has, and her level at counting coins (1-4). */
+  pirate: { isles: string[]; level: number };
+  /** The ocean: the animals she has met, her level and run at "Where is...?", and how often she has cleaned the sea. */
+  ocean: { met: string[]; level: number; run: number; clean: number };
+  /** Gems: the stones in her collection, and her level and run at "Where is...?". */
+  gems: { found: string[]; level: number; run: number };
+  /** Kind hearts: the deeds that have grown a flower. */
+  kind: string[];
   /** Letters: which alphabet is open, the letters she has drawn in each, words built, and her level at big and little letters (1-5). */
   abc: { lang: '' | Lang; en: string[]; pl: string[]; words: number; level: number };
   /** Puzzles: jigsaws finished, and her level in each puzzle. */
@@ -48,7 +56,7 @@ export interface Settings {
   /** Settings version: 2 = family voices (Marta and Tom) became the default. */
   v: number;
 }
-const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: '', introDay: '', football: { level: 1, goals: 0, cups: 0 }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, dino: { woken: [], level: 1, run: 0 }, abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, puzzles: { pictures: 0, jigsaw: 0, shadow: 1, next: 1 }, guess: { level: 1 }, music: { tunes: [], level: 1 }, talk: { level: 1 }, stories: [], encyk: { stamps: [], gold: [], seen: [], favs: [] }, v: 2 };
+const DEFAULTS: Settings = { mode: 'both', first: 'pl', max: '20', limit: '15', sfx: 'on', ownVoice: 'on', voicePl: 'marta-pl', voiceEn: 'tom-en', stickers: 0, tab: '', introDay: '', football: { level: 1, goals: 0, cups: 0 }, eggs: { waiting: 0, opened: 0, toys: [] }, cook: { made: [], total: 0 }, swim: {}, space: { stamps: [], stars: [], trips: 0 }, dino: { woken: [], level: 1, run: 0 }, pirate: { isles: [], level: 1 }, ocean: { met: [], level: 1, run: 0, clean: 0 }, gems: { found: [], level: 1, run: 0 }, kind: [], abc: { lang: '', en: [], pl: [], words: 0, level: 1 }, puzzles: { pictures: 0, jigsaw: 0, shadow: 1, next: 1 }, guess: { level: 1 }, music: { tunes: [], level: 1 }, talk: { level: 1 }, stories: [], encyk: { stamps: [], gold: [], seen: [], favs: [] }, v: 2 };
 const KEY = 'leokadia';
 export let S: Settings = { ...DEFAULTS };
 // A fresh copy of the defaults (so nothing is shared), then whatever this device has saved on top.

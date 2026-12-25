@@ -1,5 +1,5 @@
 /* Encykleokadia: a picture encyclopedia for someone who can't read yet.
-   A map of the world to travel on, twelve countries with real photographs, picture tabs, a picture A to Z, a passport and favourites.
+   A map of the world to travel on, twenty countries with real photographs, picture tabs, a picture A to Z, a passport and favourites.
    Everything is spoken; nothing can be got wrong. One activity with pages inside it, so Home and the speaker are always in the same place. */
 import { gsap } from 'gsap';
 import media from '../../content/encyk/media.json';
@@ -86,12 +86,14 @@ function frame(a: Act, id: string, back?: () => void): HTMLElement {
 /* ---------- The map ---------- */
 const TOP = 215, WW = 2000, WH = 1145;     // room for the header above the Arctic; the empty bottom of Antarctica is left off
 /** Where each country's picture stands. The European ones step out into the sea, with a line back to their country. */
-const STAND: Record<string, [number, number]> = { ie: [850, 205], en: [925, 85], de: [1062, 62], pl: [1200, 105], it: [1000, 325], eg: [1195, 365], ke: [1295, 525], in: [1445, 385], jp: [1790, 270], au: [1713, 672], br: [690, 625], mx: [430, 375] };
-const DECOR: [string, number, number, number][] = [['encyk/map-ship', 640, 420, 110], ['encyk/map-whale', 260, 640, 130], ['encyk/map-balloon', 1580, 170, 105], ['encyk/map-plane', 700, 190, 105], ['encyk/map-iceberg', 1010, 780, 110], ['encyk/map-polar', 1400, 55, 95], ['encyk/map-turtle', 1480, 720, 90], ['encyk/map-octopus', 1880, 520, 105]];
+const STAND: Record<string, [number, number]> = { ie: [850, 205], en: [925, 85], de: [1062, 62], pl: [1200, 105], it: [1000, 325], eg: [1195, 365], ke: [1295, 525], in: [1445, 385], jp: [1790, 270], au: [1713, 672], br: [690, 625], mx: [430, 375],
+  fr: [840, 322], es: [885, 450], gr: [1080, 432], no: [1140, -48], us: [512, 262], pe: [520, 560], cn: [1570, 262], za: [1140, 715] };
+const DECOR: [string, number, number, number][] = [['encyk/map-ship', 640, 420, 110], ['encyk/map-whale', 260, 640, 130], ['encyk/map-balloon', 1320, 215, 105], ['encyk/map-plane', 700, 190, 105], ['encyk/map-iceberg', 1010, 780, 110], ['encyk/map-polar', 1400, 55, 95], ['encyk/map-turtle', 1480, 720, 90], ['encyk/map-octopus', 1880, 520, 105]];
 const COLOUR: Record<string, string> = { Africa: '#f3cf87', Europe: '#cdbce6', Asia: '#f7c39b', 'North America': '#b3dba9', 'South America': '#9bd3ab', Oceania: '#f4b3a8', Antarctica: '#f6f8fa' };
-const BRIGHT: Record<string, string> = { pl: '#e8707a', en: '#d9608f', ie: '#6bbf59', de: '#f2a65a', it: '#7b9fe0', eg: '#e8a13c', ke: '#d9713f', in: '#ef8f4c', jp: '#e0607e', au: '#e2725b', br: '#4fb06d', mx: '#59ad5b' };
+const BRIGHT: Record<string, string> = { pl: '#e8707a', en: '#d9608f', ie: '#6bbf59', de: '#f2a65a', it: '#7b9fe0', eg: '#e8a13c', ke: '#d9713f', in: '#ef8f4c', jp: '#e0607e', au: '#e2725b', br: '#4fb06d', mx: '#59ad5b',
+  fr: '#5f8fd8', es: '#e9a23b', gr: '#4aa3c7', no: '#c9605f', us: '#6f86cf', pe: '#dd6f52', cn: '#e25f56', za: '#4c9f78' };
 let last: { x: number; y: number; s: number } | null = null;
-/** The land and its shadow never change, so they are one ready picture; only the twelve countries are shapes she can touch. */
+/** The land and its shadow never change, so they are one ready picture; only the countries of the book are shapes she can touch. */
 let landPic = '';
 const landPicture = () => landPic ||= 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 ${-TOP} ${WW} ${WH}" width="${WW}" height="${WH}"><path transform="translate(3 6)" fill="#3b6f8c" stroke="#3b6f8c" stroke-width="1.5" stroke-linejoin="round" opacity=".3" d="${Object.values(LAND_SHAPES).flat().concat(Object.values(COUNTRY_SHAPES).map(c => c.d)).join('')}"/>`
   + Object.entries(LAND_SHAPES).map(([c, list]) => `<path fill="${COLOUR[c] || '#e9d9b8'}" stroke="#fff8ea" stroke-width=".9" stroke-linejoin="round" d="${list.join('')}"/>`).join('') + '</svg>');

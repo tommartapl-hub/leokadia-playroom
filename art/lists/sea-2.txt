@@ -1,0 +1,5 @@
+# Batch sea-2: three map pictures again. The lynx had a long tail, Table Mountain a pointed top, and Norway was a cropped postcard.
+@ kind=thing tries=8 size=1024x1024 bg=pale blue
+encyk/es-animal2 | One wild lynx cat with long pointed black hair tufts on top of its ears, a white beard on its cheeks, light brown spotted fur and a very short stubby bobtail no longer than its ear, standing on four long legs, seen from the side
+encyk/za-place2 | One very wide low grey-brown mountain shaped like a long table, its whole top one long perfectly flat horizontal line, steep cliffs on both sides, green grass at its foot, a thin white cloud lying on top, seen from the front | bg=pale pink
+encyk/no-place2 | One small red wooden house with a white door standing on green grass with a tall steep dark green mountain with a snowy top right behind it, all on one little round piece of land | bg=pale pink

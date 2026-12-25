@@ -1,0 +1,50 @@
+# Batch kind-1: Kind hearts, twelve little stories about manners, respect and kindness (Tom, 25 Dec 2026).
+# a = what happens, b = the kind thing, c = the other thing. Never frightening, nobody angry. The app writes every word.
+
+@ kind=scene tries=5 size=1024x1024 refs=leokadia-2.jpg
+kind/hello-a | The same little girl in the yellow coat stands inside an open front door, a big friendly brown grandmother bear in a flowery headscarf stands outside with a basket
+kind/hello-b | The same little girl in the yellow coat smiles and waves hello to a big friendly brown grandmother bear in a flowery headscarf, who waves back, at an open front door
+kind/hello-c | The same little girl in the yellow coat turns her back and looks at a toy, while a big brown grandmother bear in a flowery headscarf waits at the open front door
+kind/please-a | The same little girl in the yellow coat looks up at a plate of round biscuits on a kitchen table, a big friendly brown grandmother bear in a flowery headscarf stands beside it
+kind/please-b | The same little girl in the yellow coat politely holds out her open hand and a big friendly brown grandmother bear in a flowery headscarf gives her one biscuit, both smiling, kitchen
+kind/please-c | The same little girl in the yellow coat stretches over a kitchen table and grabs many biscuits from a plate with both hands, crumbs everywhere
+kind/thanks-a | A small white bunny holds out a present with a red ribbon to the same little girl in the yellow coat, in a meadow
+kind/thanks-b | The same little girl in the yellow coat hugs a small white bunny, a present with a red ribbon beside them, both very happy, in a meadow
+kind/thanks-c | The same little girl in the yellow coat walks away carrying a present with a red ribbon, a small white bunny looks after her, a little sad, in a meadow
+kind/sorry-a | A tower of colourful wooden blocks has fallen down on a rug, a small white bunny looks at it sadly, the same little girl in the yellow coat stands beside it surprised
+kind/sorry-b | The same little girl in the yellow coat and a small white bunny kneel on a rug and build a tower of colourful wooden blocks together, both smiling
+kind/sorry-c | The same little girl in the yellow coat plays with a toy car and looks away, a small white bunny sits sadly beside fallen colourful wooden blocks on a rug
+kind/share-a | The same little girl in the yellow coat sits on a picnic blanket with one big round biscuit, a small green frog sits next to her with an empty plate
+kind/share-b | The same little girl in the yellow coat gives half of a big round biscuit to a small green frog on a picnic blanket, each has one half, both smiling
+kind/share-c | The same little girl in the yellow coat eats a big round biscuit alone on a picnic blanket, a small green frog with an empty plate looks at her sadly
+kind/turn-a | A yellow playground slide with a ladder, a small white bunny and a small green frog and the same little girl in the yellow coat stand beside it
+kind/turn-b | A small green frog slides down a yellow playground slide, the same little girl in the yellow coat and a small white bunny wait in a neat line at the ladder, smiling
+kind/turn-c | The same little girl in the yellow coat squeezes past a small white bunny and a small green frog to the ladder of a yellow playground slide, the animals look surprised
+kind/help-a | A big brown grandmother bear in a flowery headscarf has dropped her basket, red apples roll all over a garden path, the same little girl in the yellow coat looks on
+kind/help-b | The same little girl in the yellow coat picks up red apples and puts them into the basket of a big brown grandmother bear in a flowery headscarf, both smiling, garden path
+kind/help-c | The same little girl in the yellow coat skips away along a garden path with a balloon, a big brown grandmother bear in a flowery headscarf picks up red apples alone
+kind/gentle-a | A small grey striped kitten sits on a rug and looks up at the same little girl in the yellow coat
+kind/gentle-b | The same little girl in the yellow coat sits on a rug and softly strokes a small grey striped kitten, the kitten has its eyes closed and smiles
+kind/gentle-c | The same little girl in the yellow coat holds the tail of a small grey striped kitten, the kitten looks unhappy and wants to walk away, on a rug
+kind/truth-a | A broken clay flowerpot with a spilled flower and soil on a kitchen floor, the same little girl in the yellow coat stands beside it with her hand on her mouth
+kind/truth-b | The same little girl in the yellow coat holds the hand of a big friendly brown grandmother bear in a flowery headscarf and points to a broken clay flowerpot on the floor, the bear smiles warmly
+kind/truth-c | The same little girl in the yellow coat hides behind a curtain, only her face and boots showing, a broken clay flowerpot lies on the floor
+kind/invite-a | A small brown hedgehog sits alone on a bench in a park, the same little girl in the yellow coat with a red ball stands further away
+kind/invite-b | The same little girl in the yellow coat and a small brown hedgehog and a small white bunny play with a red ball together in a park, all laughing
+kind/invite-c | The same little girl in the yellow coat and a small white bunny play with a red ball, a small brown hedgehog sits alone far behind them on a bench in a park
+kind/tidy-a | A playroom floor covered with toys, blocks and books, the same little girl in the yellow coat stands in the middle, a wooden toy box is open and empty
+kind/tidy-b | The same little girl in the yellow coat puts a teddy bear into a wooden toy box full of toys, the playroom floor is clean and tidy
+kind/tidy-c | The same little girl in the yellow coat lies on a bed and yawns, the playroom floor in front of her is covered with toys, blocks and books
+kind/different-a | A small orange fox sits in a blue wheelchair in a sunny garden and smiles, the same little girl in the yellow coat stands opposite with a red ball
+kind/different-b | The same little girl in the yellow coat and a small orange fox in a blue wheelchair throw a red ball to each other in a sunny garden, both laughing
+kind/different-c | The same little girl in the yellow coat plays alone with a red ball with her back turned, a small orange fox in a blue wheelchair watches from behind, sunny garden
+
+@ kind=scene tries=5 size=1360x1024
+kind/garden | A sunny garden with dark empty flower beds in neat curved rows across the bottom two thirds, a low white fence and green hills far away, blue sky, no flowers yet, nobody there
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue
+kind/flower-red | One big happy red flower with heart-shaped petals and two green leaves on a stem, a tiny smiling face in the middle
+kind/flower-yellow | One big happy golden yellow flower with heart-shaped petals and two green leaves on a stem, a tiny smiling face in the middle
+kind/flower-violet | One big happy violet flower with heart-shaped petals and two green leaves on a stem, a tiny smiling face in the middle | bg=pale yellow
+kind/bud | One small closed green flower bud on a short stem with two leaves | bg=pale pink
+kind/tile | One big red heart-shaped flower held by two small paws, a white bunny paw and a brown bear paw

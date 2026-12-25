@@ -8,7 +8,7 @@ export const SCENES: Record<string, string> = {
   count: 'screens/count-farm', find: 'screens/find-funfair', howmany: 'screens/howmany-market', train: 'screens/train-valley', bubbles: 'screens/bubbles-sea',
   animals: 'screens/words-meadow', vehicles: 'screens/words-road', body: 'screens/family-wall', food: 'screens/food-picnic', opposites: 'screens/size-hill',
   colours: 'screens/colours-town', shapes: 'screens/shapes-workshop', paint: 'screens/paint-table', memory: 'screens/memory-rug', family: 'screens/family-wall',
-  findmap: 'screens/stickers-desk', egg: 'screens/home-room', toys: 'screens/home-room', cook: 'cook/kitchen', swim: 'swim/pool', football: 'football/pitch', space: 'space/sky', dino: 'dino/valley', abc: 'abc/desk', puzzles: 'screens/memory-rug', guess: 'screens/home-room', music: 'music/stage', stories: 'home/cosy', calm: 'calm/night', phrases: 'phrase/street', encyk: 'encyk/library',
+  findmap: 'screens/stickers-desk', egg: 'screens/home-room', toys: 'screens/home-room', cook: 'cook/kitchen', swim: 'swim/pool', football: 'football/pitch', space: 'space/sky', dino: 'dino/valley', pirate: 'pirate/sea', ocean: 'ocean/sunny', gems: 'gem/cave', kind: 'kind/garden', abc: 'abc/desk', puzzles: 'screens/memory-rug', guess: 'screens/home-room', music: 'music/stage', stories: 'home/cosy', calm: 'calm/night', phrases: 'phrase/street', encyk: 'encyk/library',
 };
 /** Folders of small pictures each screen draws from. */
 const SETS: Record<string, string[]> = {

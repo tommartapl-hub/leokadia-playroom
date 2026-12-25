@@ -1,0 +1,90 @@
+# Batch sea-1: the pirate section, the ocean section and eight more countries for the Encykleokadia (Tom, 25 Dec 2026).
+# The app draws every word, number, footprint and light. Nothing frightening and no weapons.
+
+@ kind=scene tries=6 size=1360x1024
+pirate/sea | A wide calm turquoise sea seen from high above like a picture-book treasure map, gentle little waves, a few tiny white clouds and their shadows at the edges, wide open empty water everywhere, no islands, no ships, nobody there
+pirate/beach | A sunny tropical beach, palm trees at the far left and far right edges, turquoise sea and blue sky in the top third, wide open empty smooth golden sand across the bottom two thirds, nobody there
+ocean/sunny | Under the sea near the surface, bright turquoise water with sunbeams from above, colourful coral and sea anemones along the bottom and at both sides, wide open empty water in the middle, no fish, nobody there
+ocean/blue | Under the sea in the middle depths, deep blue water growing darker towards the bottom, a few faint sunbeams at the very top, a tall rocky underwater cliff at the left and right edges, wide open empty water in the middle, no fish, nobody there
+ocean/deep | The bottom of the deep sea, very dark navy blue water, a soft sandy sea floor with smooth rocks, a few small softly glowing plants at both sides, wide open empty dark water in the middle, no fish, nobody there
+
+@ kind=thing tries=8 size=1024x1024 bg=pale blue refs=leokadia-2.jpg
+pirate/leo | The same little girl as in the reference picture, same face and blonde bunches, dressed up as a friendly pirate: a big dark hat with a gold edge, a red and white striped shirt, a dark maroon waistcoat, brown trousers and the same chunky maroon snow boots, hands on hips, cheeky grin, whole body from head to feet, seen from the front
+pirate/leo-spy | The same little girl as in the reference picture, same face and blonde bunches, dressed up as a friendly pirate: a big dark hat with a gold edge, a red and white striped shirt, a dark maroon waistcoat, brown trousers and the same chunky maroon snow boots, looking through a brass telescope to the right, whole body from head to feet
+
+@ kind=thing tries=6 size=1024x1024 bg=pale pink
+pirate/ship | A small friendly wooden pirate ship with one big cream sail and a little plain red flag, round and chunky like a toy, facing right, seen exactly from the side, no people
+pirate/isle-palm | A tiny round island with golden sand and two palm trees, seen from the front and slightly above
+pirate/isle-rock | A tiny round island with one tall grey rock shaped like an elephant's head, a little grass and sand, seen from the front and slightly above
+pirate/isle-volcano | A tiny round island with one small green volcano puffing a little white cloud, sand around it, seen from the front and slightly above
+pirate/isle-hut | A tiny round island with a small wooden hut with a straw roof, sand and flowers, seen from the front and slightly above
+pirate/isle-flower | A tiny round island covered in huge colourful flowers, sand around it, seen from the front and slightly above
+pirate/isle-cave | A tiny round island with a small round grassy hill and one dark round cave door, sand around it, seen from the front and slightly above
+pirate/parrot | A friendly plump red, blue and yellow parrot standing on two feet, one wing raised to wave, facing left, seen from the side
+pirate/monkey | A friendly little brown monkey wearing a red headscarf, sitting and clapping its hands, seen from the front
+pirate/chest | One closed wooden treasure chest with golden bands and one big round empty golden plate on its front, no lock, seen from the front
+pirate/chest-open | One wide open wooden treasure chest with golden bands, completely empty, the lid up behind it, seen from the front and slightly above
+pirate/tile | A closed wooden treasure chest with golden bands on a little heap of golden sand, a red and blue parrot sitting on top of it
+
+@ kind=thing tries=6 size=1024x1024 bg=pale blue
+pirate/coin | One big round shiny gold coin with a simple smiling sun on it, seen straight from the front, no letters and no numbers
+pirate/key-heart | One large old golden key, its handle is one big heart shape, standing upright with the teeth at the bottom, seen straight from the front
+pirate/key-star | One large old golden key, its handle is one big five-pointed star shape, standing upright with the teeth at the bottom, seen straight from the front
+pirate/key-moon | One large old golden key, its handle is one big crescent moon shape, standing upright with the teeth at the bottom, seen straight from the front
+pirate/key-flower | One large old golden key, its handle is one big flower with five round petals, standing upright with the teeth at the bottom, seen straight from the front
+pirate/t-crown | One golden crown with red, blue and green jewels
+pirate/t-pearl | One big shiny white pearl lying in an open pink sea shell
+pirate/t-compass | One round brass compass with an open lid, a red and white needle, no letters
+pirate/t-telescope | One short brass and brown leather telescope, seen from the side
+pirate/t-ring | One golden ring with a huge round blue jewel
+pirate/t-banana | One shiny banana made of solid gold
+
+# The animals of the sea: friendly, but with the right body
+@ kind=thing tries=8 size=1024x1024 bg=pale pink
+ocean/sub | A small round yellow submarine with one big round glass window, a little propeller at the back and one lamp on the front, facing right, seen exactly from the side, nobody inside, no letters
+ocean/clown | A friendly orange clownfish with three white bands edged in black, facing left, seen exactly from the side
+ocean/turtle | A friendly green sea turtle swimming with long flippers, a brown patterned shell, facing left, seen from the side
+ocean/seahorse | A friendly yellow seahorse, upright, curled tail, facing left, seen exactly from the side
+ocean/sword | A friendly blue and silver swordfish with one long pointed bill and a tall back fin, facing left, seen exactly from the side
+ocean/whale | A friendly grey sperm whale with a huge square head and a small narrow lower jaw, a small tail, facing left, seen exactly from the side
+ocean/jelly | A friendly see-through pink and violet jellyfish with a round bell and long wavy tentacles, two small eyes, seen from the front | bg=pale green
+ocean/angler | A friendly funny round dark brown anglerfish with a big mouth, small teeth, and one glowing yellow light on a stalk above its head, facing left, seen exactly from the side
+ocean/squid | A friendly red giant squid with two very large round eyes, a long pointed body, eight arms and two longer tentacles, seen from the side | bg=pale green
+ocean/dumbo | A friendly small pale orange dumbo octopus with two round fins like big ears on its head and short webbed arms, seen from the front | bg=pale blue
+ocean/tile | A small round yellow submarine with one big round window and a friendly orange clownfish swimming in front of it, a few bubbles
+
+# Rubbish, and where it goes
+@ kind=thing tries=5 size=1024x1024 bg=pale pink
+ocean/net | One big round fishing net on a wooden handle, open and empty, the opening at the top, seen from the front
+ocean/bottle | One empty clear blue plastic bottle with a white cap, no label
+ocean/can | One dented empty red drinks can, plain, no letters | bg=pale blue
+ocean/bag | One crumpled empty white plastic shopping bag, plain, no letters | bg=pale blue
+ocean/tyre | One old black car tyre, seen from the front and slightly to the side
+ocean/boot | One old brown boot with a hole in the toe, seen from the side | bg=pale blue
+
+# Eight more countries: a place, an animal and something that moves, for the world map (as in atlas-1)
+@ kind=thing tries=5 size=1024x1024 bg=pale blue
+encyk/fr-place | One tall brown iron lattice tower with four wide curved legs and a pointed top, seen from the front | bg=pale pink
+encyk/fr-animal | One proud colourful rooster with a red comb and long green tail feathers, standing on two feet, seen from the side
+encyk/fr-move | One red bicycle with a wicker basket holding two long baguettes, no rider, seen exactly from the side
+encyk/es-place | One tall sandy stone church with many thin pointed towers like dripped sand castles, seen from the front and slightly above
+encyk/es-animal | One spotted Iberian lynx with long black ear tufts and a short tail, standing on four legs, seen from the side
+encyk/es-move | One small white and red cable car cabin hanging from a short piece of cable, empty, seen from the side
+encyk/gr-place | One ancient white marble temple with a row of tall columns and a low triangular roof, on a small rock, seen from the front and slightly above
+encyk/gr-animal | One friendly tortoise with a high domed yellow and brown shell, four legs, seen from the side
+encyk/gr-move | One small white and blue wooden fishing boat with a short mast, empty, seen from the side | bg=pale pink
+encyk/no-place | One steep green mountain beside deep blue water with a small red wooden house at the bottom, seen from the front | bg=pale pink
+encyk/no-animal | One brown and white reindeer with big antlers standing on four legs, seen from the side
+encyk/no-move | One old wooden Viking ship with a curled prow and one striped red and white sail, empty, no shields, seen from the side
+encyk/us-place | One tall green statue of a woman in a long robe and a spiky crown holding up a torch, on a stone base, seen from the front | bg=pale pink
+encyk/us-animal | One bald eagle with a white head, a yellow beak and brown wings, standing on two feet, seen from the side
+encyk/us-move | One yellow school bus, rounded, blank signs, seen from the side and slightly above
+encyk/pe-place | One green pointed mountain with grey stone walls and grassy terraces in front of it, seen from the front and slightly above | bg=pale pink
+encyk/pe-animal | One fluffy white llama with colourful tassels on its ears standing on four legs, seen from the side
+encyk/pe-move | One small golden boat woven from reeds with a curled front end, empty, seen from the side
+encyk/cn-place | One long grey stone wall with two square watchtowers winding over green hills, seen from slightly above | bg=pale pink
+encyk/cn-animal | One giant panda sitting and holding a green bamboo stem, seen from the front
+encyk/cn-move | One sleek white high-speed train engine with a long pointed nose and a red stripe, seen from the side
+encyk/za-place | One wide mountain with a completely flat top and a thin white cloud on it, seen from the front | bg=pale pink
+encyk/za-animal | One small black and white African penguin standing on two feet, seen from the side
+encyk/za-move | One open green safari jeep with three rows of empty seats, seen from the side and slightly above

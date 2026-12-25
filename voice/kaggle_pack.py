@@ -43,13 +43,18 @@ def main():
     subprocess.run(['node', os.path.join(ROOT, 'scripts', 'export-lines.ts')], check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
     lines = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
     ok, jobs = approved(), []
+    # Clips that were hard to understand get another take: a list of names such as voice-b/dn_build.
+    retake = os.path.join(HERE, 'work', 'retake.json')
+    again = set(json.load(open(retake, encoding='utf-8'))) if os.path.exists(retake) else set()
     for voice, alias in VOICES.items():
         lang = voice[-2:]
         man = json.load(open(os.path.join(ROOT, 'public', 'audio', voice, 'manifest.json'), encoding='utf-8'))
         have, waiting, mine = [], 0, []
         for key, words in lines.items():
             text, old = words[lang], man['lines'].get(key)
-            if old and old['sig'] == signature(text, man['reference']) and os.path.exists(os.path.join(ROOT, 'public', 'audio', voice, lang, key + '.m4a')):
+            if f'{alias}/{key}' in again:
+                mine.append((key, text, (old or {}).get('take', 0) + 1))
+            elif old and old['sig'] == signature(text, man['reference']) and os.path.exists(os.path.join(ROOT, 'public', 'audio', voice, lang, key + '.m4a')):
                 have.append((key, text, old.get('take', 0)))
             elif lang == 'pl' and text not in ok:
                 waiting += 1

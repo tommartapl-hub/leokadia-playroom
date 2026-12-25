@@ -15,13 +15,13 @@ for (const [w, h] of vps) {
   await p.evaluate(TAP_JS);
   const t0 = Date.now();
   await p.evaluate(() => (window as any).__tap('#goBtn'));
-  for (const [at, name] of [[700, 'toys'], [1900, 'name'], [3300, 'wave'], [4600, 'hold']] as [number, string][]) {
+  for (const [at, name] of [[1600, 'walk'], [2900, 'toys'], [4500, 'name'], [6350, 'jump'], [7700, 'hold'], [9000, 'door'], [9700, 'open']] as [number, string][]) {
     await p.waitForTimeout(Math.max(0, at - (Date.now() - t0)));
     await p.screenshot({ path: join(SHOTS, `${w}x${h}-intro-${name}.png`) });
   }
-  await p.waitForFunction(() => !document.querySelector('.intro') && (window as any).__app.current === 'home', null, { timeout: 9000 });
+  await p.waitForFunction(() => !document.querySelector('.intro') && (window as any).__app.current === 'home', null, { timeout: 16000 });
   const took = Date.now() - t0;
-  ok(took < 8000, `${w}x${h} full intro ends on Home (${(took / 1000).toFixed(1)} s)`);
+  ok(took > 9000 && took < 13000, `${w}x${h} full intro ends on Home (${(took / 1000).toFixed(1)} s)`);
   await p.screenshot({ path: join(SHOTS, `${w}x${h}-intro-end.png`) });
 
   // Same day again: the short version, and a tap skips it.

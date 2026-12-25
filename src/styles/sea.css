@@ -1,0 +1,120 @@
+/* Pirates, the ocean and the gems. The screen frame, the tools, the sand, the table and "Where is...?" come from dino.css. */
+#pirate .bar,#ocean .bar,#gems .bar{position:relative;z-index:6}
+#pirate .progress,#pirate .foot,#ocean .progress,#ocean .foot,#gems .progress,#gems .foot{pointer-events:none}
+@keyframes seafloat{50%{transform:translateY(-1.2vmin) rotate(1.5deg)}}
+
+/* The sea and its six islands */
+.princes{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:calc(var(--foot) + 17vmin);display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(3,minmax(0,1fr));gap:1vmin 5vmin}
+.prisle{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;min-height:0}
+.prisle .isle{flex:1;min-height:0;width:100%;object-fit:contain;object-position:50% 100%;animation:seafloat 4.6s ease-in-out infinite;animation-delay:calc(var(--d) * -1)}
+.prisle.next .isle{filter:drop-shadow(0 0 1.4vmin #ffe27a) drop-shadow(0 0 1.4vmin #ffe27a)}
+.prisle .got{position:absolute;right:4%;bottom:max(18px,5.4vmin);width:min(13vmin,34%);height:13vmin;object-fit:contain;object-position:50% 100%}
+.prisle .sign{position:relative;margin:0;font-weight:700;white-space:nowrap;font-size:max(11px,min(2.8vmin,2.4vw));padding:.3vmin 1.4vmin .5vmin;border-radius:2vmin}
+.prship{position:absolute;z-index:2;width:min(17vmin,15vw);height:17vmin;object-fit:contain;pointer-events:none;animation:seafloat 3s ease-in-out infinite}
+.prship.sails{transition:left 1.6s ease-in-out,top 1.6s ease-in-out}
+.prship.left{scale:-1 1}
+@media (orientation:portrait){.princes{grid-template:repeat(3,minmax(0,1fr))/repeat(2,minmax(0,1fr));gap:1vmin 9vmin}.prisle .sign{font-size:max(11px,3vmin)}}
+
+/* Footprints */
+.prpath{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:calc(var(--foot) + 17vmin)}
+.prpath>*{position:absolute;translate:-50% -50%}
+.prfoot{width:min(16vmin,23vh);height:min(19vmin,23vh);display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.prfoot svg{grid-area:1/1;width:100%;height:100%;opacity:.75}
+.prfoot b{grid-area:1/1;position:relative;top:-9%;font-size:min(8vmin,10vh);line-height:1;color:var(--paper);-webkit-text-stroke:.9vmin var(--ink);paint-order:stroke fill}
+.prfoot.next svg{opacity:1;filter:drop-shadow(0 0 1vmin #ffe27a) drop-shadow(0 0 1.4vmin #ffe27a)}
+.prfoot.next{animation:dnglow 1.5s ease-in-out infinite}
+.prfoot.been{opacity:.45}
+.prfoot.no{animation:dnshake .5s}.prfoot.look{animation:dnglow .5s 3}
+.prleo{width:min(24vmin,34vh);height:min(31vmin,40vh);object-fit:contain;object-position:50% 100%;translate:-50% -86%!important;pointer-events:none;transition:left .6s ease-in-out,top .6s ease-in-out;z-index:2}
+
+/* A thing under the sand */
+.prburied{position:absolute;width:30vmin;height:26vmin;transform:translate(-50%,-50%);transition:transform .7s var(--ease-pop)}
+.prburied img{width:100%;height:100%;object-fit:contain}
+.prburied.stone{width:22vmin;height:20vmin}
+.prburied.out{z-index:2;transform:translate(-50%,-62%) scale(1.3)}
+
+/* The chest and the keys */
+.prchest{position:absolute;left:50%;top:var(--top);bottom:calc(var(--foot) + 25vmin);width:min(80vw,72vmin);transform:translateX(-50%)}
+.prchest span{position:absolute;left:0;right:0;top:0;bottom:0;margin:auto;aspect-ratio:1;max-width:100%;max-height:100%}
+.prchest img{width:100%;height:100%;object-fit:contain}
+.prchest svg{position:absolute;left:var(--plx,50%);top:var(--ply,58%);width:var(--pls,20%);height:var(--pls,20%);transform:translate(-50%,-50%)}
+.prchest path{fill:#3b2a25}
+.prchest.shake span{animation:dnshake .6s}
+.prchest.ready span{animation:dnglow 1.2s ease-in-out infinite}.prchest.ready path{fill:#fff3b0}
+@media (orientation:portrait){.pirate.lock .dnfood{width:min(21vmin,17vw)}}
+.dntable.used .dnfood{pointer-events:none;opacity:0;transition:opacity .4s}
+.propen{position:absolute;left:50%;top:var(--top);bottom:calc(var(--foot) + 4vmin);width:min(86vw,80vmin);transform:translateX(-50%)}
+.propen .box{position:absolute;left:0;bottom:0;width:100%;height:78%;object-fit:contain;object-position:50% 100%}
+.propen .prize{position:absolute;left:50%;top:4%;width:44%;height:44%;object-fit:contain;translate:-50% 0;animation:prrise 1.4s var(--ease-pop) both,seafloat 3s 1.4s ease-in-out infinite;filter:drop-shadow(0 0 2.4vmin #ffe27a)}
+@keyframes prrise{from{transform:translateY(90%) scale(.2)}to{transform:none}}
+.prcap{position:absolute;left:max(3vw,calc(50vw - 78vmin));bottom:var(--foot);width:30vmin;height:42vmin;object-fit:contain;object-position:50% 100%;animation:dnbreathe 3s ease-in-out infinite}
+@media (orientation:portrait){.propen{bottom:calc(var(--foot) + 34vmin)}.prcap{left:4vmin}}
+
+/* Coins */
+.prmonkey{bottom:calc(var(--foot) + 38vmin)}
+.prbowl{position:absolute;left:0;right:0;bottom:calc(var(--foot) + 29vmin);height:8vmin;display:flex;justify-content:center;gap:.6vmin;pointer-events:none}
+.prbowl img{width:7.500vmin;height:8vmin;object-fit:contain;animation:popin .4s var(--ease-pop)}
+.prcoins{height:27vmin;flex-wrap:wrap;align-content:center;gap:1.6vmin!important}
+.prcoin{position:relative;width:12vmin;height:12vmin;touch-action:none;animation:popin .4s var(--ease-pop)}
+.prcoin img{width:100%;height:100%;object-fit:contain}
+@media (orientation:portrait){.prcoins{height:41vmin}.prbowl{bottom:calc(var(--foot) + 43vmin)}.prmonkey{bottom:calc(var(--foot) + 52vmin)}}
+.prcoin.held{z-index:3}.prcoin.gone{visibility:hidden}
+
+/* Under the sea */
+.ocean.dive{background:#0b2a4a}
+.seworld{position:absolute;left:0;right:0;top:0;height:300%;will-change:transform}
+.sezone{position:absolute;left:0;width:100%;top:calc(100% / 3 * var(--i) - 7%);height:calc(100% / 3 + 7%);object-fit:cover;object-position:50% 100%;-webkit-mask-image:linear-gradient(transparent,#000 17%);mask-image:linear-gradient(transparent,#000 17%)}
+.sezone:first-child{top:0;height:33.4%;-webkit-mask-image:none;mask-image:none}
+.sefish{position:absolute;margin:0;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center}
+.sefish img{flex:1;min-height:0;width:100%;object-fit:contain;animation:seswim 7s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes seswim{0%,100%{transform:translate(-2.4vmin,.8vmin) rotate(1deg)}50%{transform:translate(2.4vmin,-.8vmin) rotate(-2deg)}}
+.sefish .sign{position:relative;margin:0;font-weight:700;white-space:nowrap;font-size:max(11px,2.7vmin);padding:.3vmin 1.4vmin .5vmin;border-radius:2vmin}
+.sesub{position:absolute;left:0;top:0;width:20vmin;height:20vmin;margin:-10vmin;pointer-events:none;z-index:2;will-change:transform}
+.sesub>img:first-child{width:100%;height:100%;object-fit:contain;rotate:var(--tilt,0deg);transition:rotate .3s,scale .3s}
+.sesub .seface{position:absolute;left:var(--fx,46%);top:var(--fy,52%);width:32%;height:32%;object-fit:contain;translate:-50% -50%}
+.sesub.left>img:first-child{scale:-1 1;rotate:calc(var(--tilt,0deg) * -1)}
+.sesub.left .seface{left:calc(100% - var(--fx,46%))}
+.sedark{position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--x,50%) var(--y,50%),transparent 0,transparent 17vmin,#050b1ecc 46vmin,#050b1e 80vmin)}
+.dntool.chip{left:max(16px,3vmin)}
+.dntool.chip img{filter:brightness(0);opacity:.6}
+.dntool.chip i{position:absolute;right:-1vmin;top:-1vmin;width:6vmin;height:6vmin;border-radius:50%;background:var(--sun);border:var(--line) solid var(--ink)}
+.dntool.clean{right:max(16px,3vmin)}
+.ocean.dive .dntool.ask{right:calc(max(16px,3vmin) + 19vmin)}
+.dnbig.swims img{animation:seswim 5s ease-in-out infinite}
+.dnbig.swims.roar img{animation:dnroar .9s ease-in-out}
+.sejunk{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:calc(var(--foot) + 34vmin)}
+.sebit{position:absolute;width:17vmin;height:17vmin;margin:-8.500vmin;touch-action:none}
+.sebit img{width:100%;height:100%;object-fit:contain;animation:seswim 5s ease-in-out infinite;animation-delay:var(--d)}
+.sebit.held{z-index:3}.sebit.gone{visibility:hidden}
+.senet{position:absolute;left:50%;bottom:var(--foot);width:36vmin;height:33vmin;margin-left:-18vmin}
+.senet>img{width:100%;height:100%;object-fit:contain}
+.senet.catch>img{animation:dneat .6s ease-in-out}
+.senet span{position:absolute;left:22%;right:22%;top:30%;display:flex;flex-wrap:wrap;justify-content:center;pointer-events:none}
+.senet span img{width:7.500vmin;height:7.500vmin;object-fit:contain;margin:-.8vmin}
+.separade{position:absolute;left:100%;top:calc(4% + 17% * var(--k));object-fit:contain;animation:separade 3.6s calc(var(--k) * .28s) linear both;pointer-events:none}
+@keyframes separade{from{transform:translateX(10vw)}to{transform:translateX(-150vw)}}
+
+/* Gems */
+.gmshelf{position:absolute;left:max(16px,4vmin);right:max(16px,4vmin);top:var(--top);bottom:calc(var(--foot) + 17.500vmin);display:grid;grid-template:repeat(3,minmax(0,1fr))/repeat(4,minmax(0,1fr));gap:1.4vmin;padding:1.6vmin;border-radius:3vmin;background:#a8703f;border:var(--line) solid var(--ink)}
+@media (orientation:landscape){.gmshelf{max-width:150vmin;margin:auto}}
+.gmslot{position:relative;min-width:0;min-height:0;border-radius:2vmin;background:#fff3dc;box-shadow:inset 0 .8vmin 0 #0000001c;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:.6vmin}
+.gmslot:not(.has){background:#f0dcbc}
+.gmslot img{flex:1;min-height:0;width:100%;object-fit:contain;animation:gmtwinkle 5s ease-in-out infinite;animation-delay:var(--d)}
+.gmslot .sign{position:relative;margin:0;font-weight:700;white-space:nowrap;font-size:max(11px,min(2.4vmin,2vw));padding:.1vmin 1.2vmin .3vmin;border-radius:2vmin}
+.gmslot.fresh{box-shadow:0 0 0 .8vmin #ffe27a,0 0 4vmin 1vmin #ffe27a}
+.gmslot.shake{animation:dnshake .5s}
+@keyframes gmtwinkle{0%,86%,100%{filter:none}93%{filter:brightness(1.35)}}
+@media (orientation:portrait){.gmshelf{grid-template:repeat(4,minmax(0,1fr))/repeat(3,minmax(0,1fr))}.gmslot .sign{font-size:max(11px,2.6vmin)}}
+.dntool.dig{right:max(16px,3vmin);background:var(--sun);animation:dnglow 1.8s ease-in-out infinite}
+.gems.shelf .dntool.ask{right:auto;left:max(16px,3vmin)}
+.dnbig.gmrock img,.dnbig.gmstone img{animation:none;object-position:50% 50%;margin:auto;top:0}
+.dnbig.gmrock.shake img{animation:dnshake .35s}
+.gmhammer{position:absolute;z-index:4;left:calc(50% + 14vmin);top:calc(var(--top) + 2vmin);width:30vmin;height:30vmin;object-fit:contain;pointer-events:none;transform-origin:85% 90%;transition:none}
+.gmhammer.hit{animation:gmhit .3s ease-in}
+@keyframes gmhit{45%{transform:rotate(-46deg) translateX(-4vmin)}}
+.dnbig.gmstone{touch-action:none}
+.dnbig.gmstone img{filter:brightness(calc(.55 + .45 * var(--shine))) saturate(calc(.25 + .75 * var(--shine)))}
+.dnbig.gmstone.roar img{animation:dneat .9s ease-in-out}
+.dnbig.shines{filter:drop-shadow(0 0 4vmin #fff3b0)}
+.gmcloth{position:absolute;z-index:4;width:24vmin;height:24vmin;object-fit:contain;translate:-50% -50%;pointer-events:none;left:50%;top:auto;bottom:calc(var(--foot) - 12vmin);transition:none}
+.gmcloth.on{bottom:auto}

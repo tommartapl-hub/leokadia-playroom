@@ -1,0 +1,26 @@
+# Batch gem-1: the gem and rock collection (Tom, 25 Dec 2026).
+# The app draws the sand, the sparkles and every word. Real photographs of each stone are in the Encykleokadia.
+
+@ kind=scene tries=6 size=1360x1024
+gem/cave | Inside a friendly bright cave with warm lantern light, a few big purple and blue crystals at the far left and far right edges, smooth sandy floor, wide open empty space in the middle, nobody there
+
+@ kind=thing tries=6 size=1024x1024 bg=pale pink
+gem/rock-a | One plain rough round grey stone, lumpy, with tiny sparkling dots
+gem/rock-b | One plain rough brown stone, lumpy and egg-shaped, with a thin crack
+gem/hammer | One small geologist's hammer with a wooden handle, standing diagonally
+gem/cloth | One soft folded yellow polishing cloth
+gem/tile | One round grey stone broken open like a bowl, full of shining purple crystals inside | bg=pale yellow
+
+@ kind=thing tries=7 size=1024x1024 bg=pale blue
+gem/amber | One smooth rounded see-through golden orange piece of amber with a tiny mosquito inside it
+gem/amethyst | One cluster of pointed purple amethyst crystals on a small grey base | bg=pale yellow
+gem/gold | One lumpy shining yellow gold nugget
+gem/emerald | One long six-sided deep green emerald crystal standing in a piece of white rock | bg=pale pink
+gem/ruby | One bright red cut ruby gemstone with many flat shining faces
+gem/sapphire | One deep blue cut oval sapphire gemstone with many flat shining faces | bg=pale yellow
+gem/diamond | One clear sparkling cut diamond with a flat top and a pointed bottom, seen from the side | bg=pale lilac
+gem/malachite | One polished green malachite stone with light and dark green rings and stripes | bg=pale pink
+gem/agate | One round slice of agate with rings of red, orange, white and brown
+gem/opal | One smooth oval milky white opal with little patches of pink, green and blue shining inside | bg=pale yellow
+gem/pumice | One light grey pumice stone full of little round holes, floating in a small blue puddle of water | bg=pale yellow
+gem/pyrite | One cluster of shining golden metal cubes stuck together, perfectly square corners

@@ -1,0 +1,19 @@
+# Picks from batch gem-1 (25 Dec 2026), after looking at every try.
+gem/agate 3
+gem/amber 6
+gem/amethyst 4
+gem/cave 3
+gem/cloth 3
+gem/diamond 7
+gem/emerald 3
+gem/gold 6
+gem/hammer 3
+gem/malachite 6
+gem/opal 7
+gem/pumice 2
+gem/pyrite 7
+gem/rock-a 3
+gem/rock-b 5
+gem/ruby 7
+gem/sapphire 6
+gem/tile 2

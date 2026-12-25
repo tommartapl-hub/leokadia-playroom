@@ -26,7 +26,7 @@ export const EUROPE: Land[] = [
     music: [
       ['accordion', 'Accordion', 'Accordion', 'Akordeon', 'You squeeze an accordion and press its keys.', 'Akordeon się ściska i naciska klawisze.', 'The air you push makes little metal strips sing.', 'Powietrze porusza w środku małe metalowe blaszki.'],
       ['fiddle', 'Violin', 'Violin', 'Skrzypce', 'A violin has four strings and a bow.', 'Skrzypce mają cztery struny i smyczek.', 'Folk bands in the Polish mountains love to play the violin.', 'Górale bardzo lubią grać na skrzypcach.'],
-      ['suka', 'Suka (musical instrument)', 'Biłgoraj suka', 'Suka biłgorajska', 'This is a very old Polish instrument with a bow.', 'To bardzo stary polski instrument ze smyczkiem.', 'The player touches the strings with fingernails.', 'Muzyk dotyka strun paznokciami.'],
+      ['suka', 'Suka (string instrument)', 'Biłgoraj suka', 'Suka biłgorajska', 'This is a very old Polish instrument with a bow.', 'To bardzo stary polski instrument ze smyczkiem.', 'The player touches the strings with fingernails.', 'Muzyk dotyka strun paznokciami.'],
     ],
     fun: [
       ['krakow', 'Krakowiak', 'Kraków costume', 'Strój krakowski', 'This is a folk costume from around Kraków.', 'To strój ludowy z okolic Krakowa.', 'The krakowiak dance has steps like a galloping horse.', 'W krakowiaku tańczy się tak, jakby galopował konik.'],

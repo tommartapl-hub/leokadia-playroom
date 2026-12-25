@@ -1,10 +1,11 @@
 /* Encykleokadia: everything gathered in one place. Pure data (no drawing), so the voice pipeline and the checks can read it. */
 import { EUROPE } from './europe.ts';
 import { WORLD } from './world.ts';
+import { WORLD2 } from './world2.ts';
 import { TOPICS } from './topics.ts';
 import type { Entry, Land } from './types.ts';
 
-export const LANDS: Land[] = [...EUROPE, ...WORLD];
+export const LANDS: Land[] = [...EUROPE, ...WORLD, ...WORLD2];
 export { TOPICS };
 export const TILES = ['places', 'animals', 'food', 'music', 'fun', 'kids'] as const;
 export type Tile = typeof TILES[number];

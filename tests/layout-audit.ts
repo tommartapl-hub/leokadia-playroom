@@ -13,7 +13,7 @@ const goto = (id: string, pre = '') => `(async()=>{${A}${pre};await A.go('${id}'
 // [state id, js to reach it, wait ms, keep overlays from previous state]
 export const STATES: [string, string | null, number?, boolean?][] = [
   ['start', null, 400],
-  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-room', goto('home', `A.S.tab=''`)], ['home-cosy', `${A}A.walk(1)`, 900, true], ['home-kitchen', `${A}A.walk(2)`, 900, true], ['home-garden', `${A}A.walk(3)`, 900, true], ['findmap', goto('findmap'), 1600],
+  ['home-numbers', goto('home', `A.S.tab='numbers'`)], ['home-words', goto('home', `A.S.tab='words'`)], ['home-art', goto('home', `A.S.tab='art'`)], ['home-room', goto('home', `A.S.tab=''`)], ['home-cosy', `${A}A.walk(1)`, 900, true], ['home-kitchen', `${A}A.walk(2)`, 900, true], ['home-garden', `${A}A.walk(3)`, 900, true], ['home-beach', `${A}A.walk(4)`, 900, true], ['findmap', goto('findmap'), 1600],
   ['count', goto('count', `A.S.max='20'`), 1600],
   ['count-mid', `[...document.querySelectorAll('#count .cell')].slice(0,13).forEach(e=>__tap(e))`, 900, true],
   ['count-10', goto('count', `A.S.max='10'`), 1600],
@@ -55,6 +55,10 @@ export const STATES: [string, string | null, number?, boolean?][] = [
   ['dino', goto('dino', `A.S.dino.woken=[]`), 1800], ['dino-dig', `__tap('.dnspot.next')`, 1200, true],
   ['dino-valley-8', goto('dino', `A.S.dino.woken=['tricer','trex','stego','giraffa','ankylo','para','spino','raptor'];A.S.dino.level=4`), 1800], ['dino-meet', `__tap('.dnspot.up')`, 3500, true],
   ['dino-ask', `(async()=>{${A}await A.go('dino');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
+  ['pirate', goto('pirate', `A.S.pirate.isles=['palm','rock']`), 1800], ['pirate-steps', `__tap('.prisle.next')`, 3200, true], ['pirate-coins', `(async()=>{${A}A.S.pirate.level=4;await A.go('home');await A.go('pirate');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
+  ['ocean', goto('ocean', `A.S.ocean.met=['clown','turtle','seahorse','sword']`), 1800], ['ocean-clean', `__tap('.dntool.clean')`, 1500, true], ['ocean-ask', `(async()=>{${A}A.S.ocean.level=3;await A.go('home');await A.go('ocean');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
+  ['gems', goto('gems', `A.S.gems.found=['amber','amethyst','gold','emerald','ruby']`), 1800], ['gems-dig', `__tap('.dntool.dig')`, 1500, true], ['gems-ask', `(async()=>{${A}A.S.gems.level=4;await A.go('home');await A.go('gems');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
+  ['kind', goto('kind', `A.S.kind=['hello','please','thanks','sorry','share','turn','different']`), 1800], ['kind-story', `__tap('.khplant.next')`, 1700, true], ['kind-deed', `__tap('[data-pick="kind"]')`, 1700, true],
   ['cheer', `(async()=>{${A}await A.go('home');A.celebrate('count20')})()`, 1400],
   ['pause', goto('pause'), 900],
   ['settings', `(async()=>{${A}await A.go('home');A.openSheet()})()`, 900],
@@ -69,7 +73,7 @@ const CHECK = () => {
   const root = sheetOpen ? $('sheet') : spotOpen ? $('spot') : cheerOpen ? $('cheer') : document.querySelector('.stage.on');
   if (!root) return ['no active stage'];
   const visible = (e: Element) => { const s = getComputedStyle(e); if (s.visibility === 'hidden' || s.display === 'none' || +s.opacity === 0) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
-  const skip = (e: Element) => e.closest('.skyfield,.twinkle,.floatup,.shard,.flyword,.train.away,.hole,.yes,.mirror .head,.dnbit img,.dnbg');      // (the mirror shows only part of the painting, on purpose; the mirror itself is checked. So does a piece of a skeleton, and the valley behind the dinosaurs)
+  const skip = (e: Element) => e.closest('.skyfield,.twinkle,.floatup,.shard,.flyword,.train.away,.hole,.yes,.mirror .head,.dnbit img,.dnbg,.seworld');      // (the sea is three screens deep)      // (the mirror shows only part of the painting, on purpose; the mirror itself is checked. So does a piece of a skeleton, and the valley behind the dinosaurs)
   const els = [...root.querySelectorAll('button,img,.words>span,.t1,.t2,.lbl,.hint,.loadnote,.track,.tray,.frame,.board,.easel,.wagon,.engine,.queue,.diner,.sizecard,.piece,.food,.soap,.bubble,.numbtn,.card,.mcard,.book,.pill,.progress,.roomthing,.sign,.tile,.name,.face,.pager,.modeswitch,.crayon,.rec-cell,.fam-item,.empty-note,.panel,.box,.spotcard,.s3,.readout,.banner,.goal,.tag,.dnbit')].filter(e => visible(e) && !skip(e));
   // A jigsaw piece has a wide see-through edge for its knobs, so the boxes of two pieces may cross while the pieces don't.
   for (const e of els) {

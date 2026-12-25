@@ -2,10 +2,11 @@
    wakes up, says who it is and wants its dinner. The ones she has woken live in the valley, and once there are three
    she can play "Where is...?", which grows from two dinosaurs to five as she gets better. No timer, nothing to lose. */
 import { DINOS, type Dino } from '../../content/dino-words';
-import { rub, carry } from '../../core/carry';
-import { centre, el, esc, rnd, shuffle, sleep, vmin } from '../../core/dom';
+import { carry } from '../../core/carry';
+import { centre, el, esc, rnd, shuffle, sleep } from '../../core/dom';
 import { burst } from '../../core/fx';
-import { onTap, turned } from '../../core/input';
+import { onTap } from '../../core/input';
+import { act, dug, sandpit, scene as playScene } from '../../core/playscene';
 import { dropPics, hasPics, holdPics, pic } from '../../core/pictures';
 import { activity, alive, celebrate, currentAct, miss, prompt, type Act } from '../../core/screens';
 import { S, label, save } from '../../core/settings';
@@ -28,20 +29,12 @@ activity({
   start(tok: number) { valley(this, tok); },
 });
 
-function scene(a: Act, cls: string, bg = 'valley') {
-  a.stop?.(); const off: (() => void)[] = []; a.stop = () => off.splice(0).forEach(f => f()); a.locked = false; a.repeat = undefined; turned('dino-' + cls);
-  const root = el('div', 'dino ' + cls, `<img class="dnbg" alt="" src="${P(bg)}">`); a.play.innerHTML = ''; a.play.appendChild(root);
-  // Everything stays below the header, however many lines its words take.
-  const top = () => root.style.setProperty('--top', a.pillBox.getBoundingClientRect().bottom - a.root.getBoundingClientRect().top + 1.5 * vmin() + 'px');
-  const see = new ResizeObserver(top); see.observe(a.pillBox); see.observe(root); top(); off.push(() => see.disconnect());
-  return { root, off };
-}
+const scene = (a: Act, cls: string, bg = 'valley') => playScene(a, 'dino', cls, P(bg));
 function backButton(a: Act, tok: number, root: HTMLElement) {
   const b = el('button', 'dntool back', `<img alt="" src="${P('tile')}">`); b.setAttribute('aria-label', 'Back to the valley');
   onTap(b, () => { if (a.locked) return; sfx.whoosh(); valley(a, tok); }); root.appendChild(b);
 }
 const roar = (d: Dino) => sfx.roar(d.deep);
-const act = (e: Element, cls: string) => { e.classList.remove(cls); void (e as HTMLElement).offsetWidth; e.classList.add(cls); };
 /** Width over height of every skeleton. They are cut to their own shape, so no piece is ever empty. */
 const shape: Record<string, number> = {};
 const measure = () => Promise.all(DINOS.map(async d => { if (shape[d.id] || !P(d.id + '-bones')) return; const i = new Image(); i.src = P(d.id + '-bones'); await i.decode().catch(() => {}); if (i.naturalHeight) shape[d.id] = i.naturalWidth / i.naturalHeight; }));
@@ -76,51 +69,23 @@ function valley(a: Act, tok: number) {
 const HOLES: [number, number][] = [[20, 28], [78, 30], [49, 72], [18, 76], [82, 75]];
 
 function dig(a: Act, tok: number, d: Dino) {
-  const { root, off } = scene(a, 'dig', 'pit'), cut = cutUp(d), n = cut.n, pit = el('div', 'dnpit'), tray = el('div', 'dntray'), sand = el('canvas', 'dnsand');
+  const { root, off } = scene(a, 'dig', 'pit'), cut = cutUp(d), n = cut.n, pit = el('div', 'dnpit'), tray = el('div', 'dntray');
   cutVars(root, cut); const order = shuffle(HOLES.slice(0, n).map((_, i) => i));
   const bones = HOLES.slice(0, n).map(([x, y], i) => {
     const e = el('div', 'dnbone', slice(d, order[i])); e.style.cssText = `left:${x}%;top:${y}%;--turn:${[-14, 11, 7, 16, -9][i]}deg`; pit.appendChild(e);
     return { e, seen: new Set<number>(), out: false };
   });
-  pit.appendChild(sand); root.append(pit, tray); backButton(a, tok, root);
+  root.append(pit, tray); backButton(a, tok, root);
   a.test = { game: 'dig', dino: d.id, found: 0, of: n };
 
-  const ctx = sand.getContext('2d')!; let W = 0, H = 0;
-  const cover = () => {
-    const w = pit.clientWidth, h = pit.clientHeight; if (!w || !h || (w === W && h === H)) return;
-    const k = Math.min(devicePixelRatio || 1, 1.5), old = W ? el('canvas') : null;
-    if (old) { old.width = sand.width; old.height = sand.height; old.getContext('2d')!.drawImage(sand, 0, 0); }
-    W = w; H = h; sand.width = Math.round(w * k); sand.height = Math.round(h * k); ctx.setTransform(k, 0, 0, k, 0, 0); ctx.globalCompositeOperation = 'source-over';
-    if (old) { ctx.drawImage(old, 0, 0, w, h); return; }        // the screen turned: what she has dug stays dug
-    ctx.fillStyle = '#e6c48c'; ctx.fillRect(0, 0, w, h);
-    const v = vmin();
-    for (let i = 0; i < 26; i++) { ctx.strokeStyle = i % 2 ? '#d3aa6c70' : '#f6deb080'; ctx.lineWidth = 0.6 * v; const x = Math.random() * w, y = Math.random() * h, l = (8 + Math.random() * 14) * v; ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + l / 2, y - 2.4 * v, x + l, y); ctx.stroke(); }
-    for (let i = 0; i < 420; i++) { ctx.fillStyle = ['#c99a5a90', '#fff0cc90', '#b9874c80'][i % 3]; ctx.beginPath(); ctx.arc(Math.random() * w, Math.random() * h, (0.15 + Math.random() * 0.35) * v, 0, 7); ctx.fill(); }
-  };
-  const see = new ResizeObserver(cover); see.observe(pit); cover(); off.push(() => see.disconnect());
-
-  let last: { x: number; y: number; t: number } | null = null, heard = 0, found = 0;
-  const brush = (x: number, y: number) => {
-    const r = 8.5 * vmin(); ctx.globalCompositeOperation = 'destination-out';
-    for (const [k, alpha] of [[1, 0.45], [0.82, 1]] as const) { ctx.fillStyle = `rgba(0,0,0,${alpha})`; ctx.beginPath(); ctx.arc(x, y, r * k, 0, 7); ctx.fill(); }
-    for (const b of bones) {
-      if (b.out) continue; const cx = b.e.offsetLeft, cy = b.e.offsetTop, w = b.e.offsetWidth, h = b.e.offsetHeight;
-      for (let i = 0; i < 15; i++) if (Math.hypot(cx + ((i % 3) / 2 - 0.5) * w * 0.8 - x, cy + (Math.floor(i / 3) / 4 - 0.5) * h * 0.8 - y) < r * 0.9) b.seen.add(i);
-      if (b.seen.size >= 9) lift(b);
-    }
-  };
+  let found = 0;
+  off.push(sandpit(pit, () => found < n, (x, y, r) => { for (const b of bones) if (!b.out && dug(b.e, b.seen, x, y, r)) void lift(b); }));
   const lift = async (b: typeof bones[number]) => {
     b.out = true; found++; a.test.found = found; const mine = found, [x, y] = centre(b.e); b.e.classList.add('out'); burst(x, y, 22); sfx.pop();
     tray.insertAdjacentHTML('beforeend', b.e.innerHTML); act(tray.lastElementChild!, 'land');
     if (mine < n) { say('n' + mine); return; }
     a.locked = true; await Promise.all([say('n' + mine), sleep(900)]); if (alive(tok) && root.isConnected) build(a, tok, d, cut);
   };
-  off.push(rub(sand, (_px, cx, cy) => {
-    if (found >= n) return; const r = sand.getBoundingClientRect(), x = (cx - r.left) * W / r.width, y = (cy - r.top) * H / r.height, t = performance.now();
-    const from = last && t - last.t < 90 ? last : { x, y }, steps = Math.max(1, Math.ceil(Math.hypot(x - from.x, y - from.y) / (4 * vmin())));
-    for (let i = 1; i <= steps && found < n; i++) brush(from.x + (x - from.x) * i / steps, from.y + (y - from.y) * i / steps);
-    last = { x, y, t }; if (t - heard > 170) { heard = t; sfx.swish(); }
-  }, 12));
   prompt(a, 'dn_dig');
 }
 

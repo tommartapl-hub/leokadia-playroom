@@ -1,10 +1,11 @@
 // Draws the shapes of the one world map from Natural Earth (public domain, naturalearthdata.com).
 //   node tools/make_map.ts <ne_50m_admin_0_map_units.geojson>
 // Writes src/content/encyk/map-shapes.ts. The world is flattened with the Natural Earth projection (Tom Patterson),
-// in a 2000-wide picture. The twelve countries of the book keep more detail than the rest.
+// in a 2000-wide picture. The countries of the book keep more detail than the rest.
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const FEATURED: Record<string, string> = { Poland: 'pl', England: 'en', Ireland: 'ie', Germany: 'de', Italy: 'it', Egypt: 'eg', Kenya: 'ke', India: 'in', Japan: 'jp', Australia: 'au', Brazil: 'br', Mexico: 'mx' };
+const FEATURED: Record<string, string> = { Poland: 'pl', England: 'en', Ireland: 'ie', Germany: 'de', Italy: 'it', Egypt: 'eg', Kenya: 'ke', India: 'in', Japan: 'jp', Australia: 'au', Brazil: 'br', Mexico: 'mx',
+  France: 'fr', Spain: 'es', Greece: 'gr', Norway: 'no', 'United States of America': 'us', Peru: 'pe', China: 'cn', 'South Africa': 'za' };
 const W = 2000, R = W / (2 * 0.8707 * Math.PI);
 type P = [number, number];
 function project([lon, lat]: P): P {
@@ -48,7 +49,7 @@ for (const id of Object.values(FEATURED)) if (!out[id]) throw new Error('No shap
 const text = `/* Country shapes from Natural Earth (public domain, naturalearthdata.com). Made by tools/make_map.ts: do not edit. */
 export const MAP_W = ${W}, MAP_H = 1000;
 export interface Shape { d: string; box: number[]; at: number[] }
-/** The twelve countries of the book: outline, the box round the main part, and its middle. */
+/** The countries of the book: outline, the box round the main part, and its middle. */
 export const COUNTRY_SHAPES: Record<string, Shape> = ${JSON.stringify(out)};
 /** Every other country, by continent. */
 export const LAND_SHAPES: Record<string, string[]> = ${JSON.stringify(rest)};

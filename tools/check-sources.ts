@@ -4,11 +4,12 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { EUROPE } from '../src/content/encyk/europe.ts';
 import { WORLD } from '../src/content/encyk/world.ts';
+import { WORLD2 } from '../src/content/encyk/world2.ts';
 import { TOPICS } from '../src/content/encyk/topics.ts';
 
 const out = process.argv[2]; mkdirSync(out, { recursive: true });
 const headers = { 'User-Agent': 'PictureEncyclopediaBuilder/1.0 (offline educational app)' }, pause = (ms: number) => new Promise(r => setTimeout(r, ms));
-const entries = [...[...EUROPE, ...WORLD].flatMap(l => [...l.places, ...l.animals, ...l.food, ...l.music, ...l.fun, ...l.kids].map(e => [`${l.id}-${e[0]}`, e] as const)), ...TOPICS.flatMap(t => t.items.map(e => [`${t.id}-${e[0]}`, e] as const))];
+const entries = [...[...EUROPE, ...WORLD, ...WORLD2].flatMap(l => [...l.places, ...l.animals, ...l.food, ...l.music, ...l.fun, ...l.kids].map(e => [`${l.id}-${e[0]}`, e] as const)), ...TOPICS.flatMap(t => t.items.map(e => [`${t.id}-${e[0]}`, e] as const))];
 const titles = [...new Set(entries.map(([, e]) => e[1]))], file = join(out, 'articles.json');
 const have: Record<string, string> = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}, missing: string[] = [];
 for (const t of titles) {

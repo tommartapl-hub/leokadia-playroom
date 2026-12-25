@@ -1,5 +1,5 @@
 /* Encykleokadia: the picture tabs that are not about one country. Animals, food, music and places are gathered from the
-   countries; these seven have pictures of their own. Polish to be checked by Marta before the family voices are made. */
+   countries; these have pictures of their own. Polish to be checked by Marta before the family voices are made. */
 import type { Topic } from './types';
 
 export const TOPICS: Topic[] = [
@@ -62,5 +62,15 @@ export const TOPICS: Topic[] = [
     ['ear', 'Ear', 'Ear', 'Ucho', 'Your ears catch sounds.', 'Uszy łapią dźwięki.', 'They also help you to keep your balance.', 'Pomagają też utrzymać równowagę.'],
     ['teeth', 'Deciduous teeth', 'Milk teeth', 'Mleczne zęby', 'Children have twenty milk teeth.', 'Dzieci mają dwadzieścia mlecznych zębów.', 'Later they fall out, and big teeth grow.', 'Potem wypadają i wyrastają stałe.'],
     ['finger', 'Fingerprint', 'Fingerprint', 'Odcisk palca', 'Nobody else has the same fingerprints as you.', 'Nikt inny nie ma takich odcisków palców jak ty.', 'Look at your fingertip: can you see the little lines?', 'Spójrz na opuszek palca. Widzisz małe linie?'],
+  ] },
+  { id: 'ge', en: 'Gems and rocks', pl: 'Kamienie i skały', items: [
+    ['amber', 'Amber', 'Amber', 'Bursztyn', 'Amber is tree resin that turned hard millions of years ago.', 'Bursztyn to żywica drzew, która stwardniała miliony lat temu.', 'Sometimes there is a little insect inside.', 'Czasem w środku jest mały owad.'],
+    ['amethyst', 'Amethyst', 'Amethyst', 'Ametyst', 'Amethyst is a purple kind of quartz.', 'Ametyst to fioletowa odmiana kwarcu.', 'Its crystals can grow inside a hollow rock.', 'Jego kryształy mogą rosnąć w środku pustej skały.'],
+    ['gold', 'Gold', 'Gold', 'Złoto', 'Gold is a soft and shiny metal.', 'Złoto to miękki i błyszczący metal.', 'Little lumps of gold are called nuggets.', 'Małe bryłki złota to samorodki.'],
+    ['pyrite', 'Pyrite', 'Pyrite', 'Piryt', 'Pyrite often grows in the shape of a cube.', 'Piryt często rośnie w kształcie kostki.', 'People call it fool’s gold.', 'Nazywa się go złotem głupców.'],
+    ['malachite', 'Malachite', 'Malachite', 'Malachit', 'Malachite is green because there is copper in it.', 'Malachit jest zielony, bo jest w nim miedź.', 'When it is cut, you can see pretty bands.', 'Po przecięciu widać w nim ładne paski.'],
+    ['pumice', 'Pumice', 'Pumice', 'Pumeks', 'Pumice is a rock from a volcano, full of little holes.', 'Pumeks to skała z wulkanu, pełna małych dziurek.', 'It is so light that it floats on water.', 'Jest tak lekki, że pływa po wodzie.'],
+    ['opal', 'Opal', 'Opal', 'Opal', 'An opal flashes with many colours when you turn it.', 'Opal mieni się wieloma kolorami, gdy się go obraca.', 'Many opals come from Australia.', 'Wiele opali pochodzi z Australii.'],
+    ['diamond', 'Diamond', 'Diamond', 'Diament', 'The diamond is the hardest natural stone.', 'Diament to najtwardszy naturalny kamień.', 'Most diamonds are more than a billion years old.', 'Większość diamentów ma ponad miliard lat.'],
   ] },
 ];

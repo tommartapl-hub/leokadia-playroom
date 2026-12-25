@@ -30,8 +30,13 @@ export const PLACES: Record<string, Place> = {
   },
   // The meadow begins at 0.66; behind it are the green hills.
   garden: {
-    wide: { football: { x: 0.1, y: 0.785, h: 0.27, w: 0.19 }, findmap: { x: 0.3, y: 0.785, h: 0.29, w: 0.19 }, space: { x: 0.5, y: 0.785, h: 0.3, w: 0.19 }, dino: { x: 0.7, y: 0.785, h: 0.26, w: 0.19 }, swim: { x: 0.9, y: 0.785, h: 0.27, w: 0.19 } },
-    tall: { football: { x: 0.26, y: 0.625, h: 0.21, w: 0.46 }, findmap: { x: 0.74, y: 0.625, h: 0.23, w: 0.44 }, space: { x: 0.165, y: 0.835, h: 0.13, w: 0.31 }, dino: { x: 0.5, y: 0.835, h: 0.13, w: 0.31 }, swim: { x: 0.835, y: 0.835, h: 0.13, w: 0.31 } },
+    wide: { football: { x: 0.1, y: 0.785, h: 0.27, w: 0.19 }, findmap: { x: 0.3, y: 0.785, h: 0.29, w: 0.19 }, space: { x: 0.5, y: 0.785, h: 0.3, w: 0.19 }, dino: { x: 0.7, y: 0.785, h: 0.26, w: 0.19 }, kind: { x: 0.9, y: 0.785, h: 0.27, w: 0.19 } },
+    tall: { football: { x: 0.26, y: 0.625, h: 0.21, w: 0.46 }, findmap: { x: 0.74, y: 0.625, h: 0.23, w: 0.44 }, space: { x: 0.165, y: 0.835, h: 0.13, w: 0.31 }, dino: { x: 0.5, y: 0.835, h: 0.13, w: 0.31 }, kind: { x: 0.835, y: 0.835, h: 0.13, w: 0.31 } },
+  },
+  // The sand begins at a third of the way down.
+  beach: {
+    wide: { pirate: { x: 0.125, y: 0.785, h: 0.3, w: 0.23 }, ocean: { x: 0.375, y: 0.785, h: 0.29, w: 0.23 }, gems: { x: 0.625, y: 0.785, h: 0.25, w: 0.23 }, swim: { x: 0.875, y: 0.785, h: 0.27, w: 0.23 } },
+    tall: { pirate: { x: 0.26, y: 0.595, h: 0.2, w: 0.46 }, ocean: { x: 0.74, y: 0.595, h: 0.2, w: 0.44 }, gems: { x: 0.26, y: 0.825, h: 0.145, w: 0.44 }, swim: { x: 0.74, y: 0.825, h: 0.15, w: 0.44 } },
   },
 };
 

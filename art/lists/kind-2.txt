@@ -1,0 +1,5 @@
+# Batch kind-2: three story pictures again (two little girls came out instead of one). Place as sorry-b, share-b and invite-b.
+@ kind=scene tries=8 size=1024x1024 refs=leokadia-2.jpg
+kind/sorry-b2 | The same little girl in the yellow coat sits on a rug on the left and puts one wooden block on a small tower of colourful blocks, on the right a white rabbit animal with long ears watches the tower happily, only one child in the picture
+kind/share-b2 | The same little girl in the yellow coat sits on a picnic blanket on the left and holds out half a biscuit to a green frog animal sitting on the right, the frog reaches for it, only one child in the picture
+kind/invite-b2 | The same little girl in the yellow coat on the left rolls a red ball over the grass to a round brown hedgehog animal with spines on the right, a park with trees, only one child in the picture

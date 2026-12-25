@@ -62,6 +62,7 @@ async function rooms(w: number, h: number) {
   const home = await spots(0); apart(home, 'playroom'); const book = home.things.find(t => t.id === 'encyk');
   ok(book?.sign, at + ': Encykleokadia is in the first room with its name'); if (book) ok(home.things.every(t => t === book || t.id === 'leo' || t.h * t.w < book.h * book.w), at + ': it is the biggest thing there');
   apart(await spots(1), 'cosy room'); const garden = await spots(3); apart(garden, 'garden'); for (const t of garden.things) ok(t.foot > 0.59, `${at}: ${t.id} is on the grass (${t.foot.toFixed(2)})`);
+  const beach = await spots(4); apart(beach, 'beach'); ok(beach.things.length >= 3, at + ': pirates, the ocean and the gems are on the beach');
   const kitchen = await spots(2); apart(kitchen, 'kitchen');
   for (const t of kitchen.things) if (t.id === 'babcia') ok(Math.abs(t.foot - 0.668) < 0.012, `${at}: Grandma Bear is right behind the table (${t.foot.toFixed(3)})`); else ok(t.foot > 0.67 && t.foot < 0.835 && t.side < 0.81, `${at}: ${t.id} stands on the table top (${t.foot.toFixed(3)}, ${t.side.toFixed(2)})`);
   // The bear: waves, invites, and the cooking game opens.

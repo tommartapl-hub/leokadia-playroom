@@ -1,4 +1,4 @@
-/* Home: a little house with four rooms side by side (playroom, sitting room, kitchen, garden). Everything in a room is a button.
+/* Home: a little house with five rooms side by side (playroom, sitting room, kitchen, garden, beach). Everything in a room is a button.
    Drag the room, or use the arrows, to walk to the next one. Numbers, Words and Colours open a shelf with their games.
    Things are ordinary taps; the gear is press-and-hold. */
 import { img } from '../core/art';
@@ -45,12 +45,17 @@ const THINGS: Record<string, Thing> = {
   space: { id: 'space', pic: 'home/rocket', key: 'sp_title', game: 'space' },
   dino: { id: 'dino', pic: 'dino/tile', key: 'dn_title', game: 'dino' },
   swim: { id: 'swim', pic: 'swim/duck', key: 'sw_title', game: 'swim' },
+  pirate: { id: 'pirate', pic: 'pirate/tile', key: 'pr_title', game: 'pirate' },
+  ocean: { id: 'ocean', pic: 'ocean/tile', key: 'se_title', game: 'ocean' },
+  gems: { id: 'gems', pic: 'gem/tile', key: 'gm_title', game: 'gems' },
+  kind: { id: 'kind', pic: 'kind/tile', key: 'kh_title', game: 'kind' },
 };
 const ROOMS = [
   { id: 'playroom', scene: 'screens/home-room', things: ['encyk', 'leo', 'words', 'stickers', 'letters', 'numbers', 'art', 'puzzles'] },
   { id: 'cosy', scene: 'home/cosy', things: ['stories', 'music', 'family', 'phrases', 'calm'] },
   { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys', 'guess'] },
-  { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'dino', 'swim'] },
+  { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'dino', 'kind'] },
+  { id: 'beach', scene: 'pirate/beach', things: ['pirate', 'ocean', 'gems', 'swim'] },
 ];
 /** A thing is in the room only once it works: its pictures are there and its game is ready. */
 const picsOf = (t: Thing) => [t.pic, ...(t.over ? [t.over] : []), ...(t.more || [])];
@@ -155,6 +160,9 @@ function walkIn(from: number, wait = 0) {
   b.querySelectorAll<HTMLElement>('.step').forEach(i => i.animate([{ translate: far + 'px' }, { translate: '0px' }], { duration: ms, easing: 'linear' }));
   window.setTimeout(() => { if (no === walkNo) b.classList.remove('walks'); }, ms);
 }
+
+/** The opening calls this as Home comes into view, so that she is seen walking in. */
+export const arriveHome = () => { if (!S.tab) walkIn(-1); };
 
 function jump(b: HTMLElement) {
   walkNo++; b.classList.remove('walks', 'away'); b.classList.add('jumps'); clearTimeout(+b.dataset.down!);

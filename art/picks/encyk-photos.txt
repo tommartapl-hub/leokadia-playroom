@@ -285,3 +285,139 @@ bo-skeleton | 1 | p6
 di-brachi | 8 2 4 | p6
 jp-shaku | 1 2 | p6
 it-football | 2 | p8
+# France, Spain, Greece and Norway (25 Dec 2026)
+fr-baguette | 2 3 1 | p9
+fr-balloon | 5 6 7 | p9
+fr-carillon | 4 6 3 | p9
+fr-carnival | 2 7 5 | p9
+fr-crepe | 5 4 7 | p9
+fr-croissant | 3 5 4 | p9
+fr-eiffel | 6 4 8 3 | p9
+fr-horse | 3 4 6 1 | p9
+fr-hurdy | 1 4 | p9
+fr-ibex | 4 5 1 | p9
+fr-macaron | 4 8 | p9
+fr-michel | 2 1 3 | p9
+fr-montblanc | 1 4 7 | p9
+fr-snail | 5 4 2 | p9
+fr-tour | 3 7 6 2 | p9
+es-alhambra | 5 7 3 | p9
+es-canary | 3 1 2 | p9
+es-castanets | 2 1 | p9
+es-chameleon | 5 1 3 | p9
+es-churros | 5 3 4 | p9
+es-flamenco | 5 1 4 | p9
+es-gazpacho | 2 1 3 | p9
+es-guell | 2 4 6 | p9
+es-guitar | 6 2 7 | p9
+es-horse | 3 5 | p9
+es-kings | 4 2 3 1 | p9
+es-lynx | 3 | p9
+es-paella | 2 5 1 | p9
+es-sagrada | 5 8 7 | p9
+es-teide | 5 6 2 | p9
+es-tortilla | 3 5 4 | p9
+es-txalaparta | 4 1 3 | p9
+gr-alphabet | 8 7 2 | p9
+gr-baklava | 4 5 7 | p9
+gr-bouzouki | 1 3 | p9
+gr-dolphin | 7 3 4 | p9
+gr-evzones | 8 4 | p9
+gr-lyra | 3 4 | p9
+gr-meteora | 3 5 1 | p9
+gr-olives | 4 3 5 7 | p9
+gr-olympics | 3 2 | p9
+gr-olympus | 4 3 7 | p9
+gr-owl | 8 1 2 3 | p9
+gr-parthenon | 7 2 6 | p9
+gr-salad | 4 5 8 | p9
+gr-seal | 4 3 8 | p9
+gr-sirtaki | 7 1 3 | p9
+gr-tortoise | 1 6 3 | p9
+gr-tzatziki | 4 1 | p9
+no-aurora | 5 1 | p9
+no-bryggen | 5 2 1 | p9
+no-fjord | 3 5 1 | p9
+no-hardanger | 2 7 8 | p9
+no-lefse | 4 2 8 | p9
+no-lemming | 3 1 | p9
+no-lofoten | 5 6 1 | p9
+no-lur | 1 2 | p9
+no-may17 | 8 5 3 | p9
+no-orca | 3 2 1 | p9
+no-polarbear | 4 1 5 | p9
+no-reindeer | 7 8 6 | p9
+no-salmon | 7 2 3 | p9
+no-skijump | 3 2 6 | p9
+no-stave | 1 2 5 | p9
+# The United States, Peru and China (25 Dec 2026)
+us-alligator | 2 5 1 | p9
+us-banjo | 1 3 4 | p9
+us-baseball | 8 3 5 | p9
+us-burger | 6 8 | p9
+us-bus | 7 4 6 | p9
+us-canyon | 5 6 4 | p9
+us-eagle | 6 8 4 | p9
+us-geyser | 7 2 | p9
+us-goldengate | 8 5 7 | p9
+us-halloween | 5 | p9
+us-harmonica | 3 | p9
+us-jazz | 1 6 | p9
+us-liberty | 6 4 1 | p9
+us-pancakes | 3 | p9
+us-pie | 1 3 | p9
+us-popcorn | 3 6 7 4 | p9
+us-prairiedog | 5 7 8 1 | p9
+us-raccoon | 5 2 6 | p9
+us-rocket | 7 2 3 | p9
+pe-alpaca | 1 5 6 | p9
+pe-cajon | 2 4 | p9
+pe-ceviche | 3 4 | p9
+pe-charango | 2 4 1 | p9
+pe-chullo | 2 3 6 4 | p9
+pe-cockrock | 2 1 3 | p9
+pe-condor | 4 1 8 | p9
+pe-intiraymi | 2 3 1 | p9
+pe-llama | 5 1 7 | p9
+pe-machu | 7 6 1 | p9
+pe-marinera | 1 7 | p9
+pe-nazca | 7 8 1 | p9
+pe-panpipe | 3 5 2 | p9
+pe-picarones | 1 3 2 | p9
+pe-potato | 1 3 | p9
+pe-quinoa | 1 4 8 | p9
+pe-rainbow | 4 1 3 | p9
+pe-school | 2 | p9
+pe-uros | 1 6 4 | p9
+cn-baozi | 4 3 2 | p9
+cn-dragonboat | 4 8 7 | p9
+cn-erhu | 3 2 | p9
+cn-forbidden | 5 4 6 | p9
+cn-gong | 4 1 | p9
+cn-guzheng | 1 3 2 | p9
+cn-jiaozi | 3 2 1 | p9
+cn-kite | 3 8 2 | p9
+cn-liondance | 5 3 6 | p9
+cn-monkey | 4 8 2 | p9
+cn-noodles | 2 6 4 | p9
+cn-panda | 3 6 1 7 | p9
+cn-pheasant | 2 3 4 | p9
+cn-redpanda | 7 4 5 | p9
+cn-tanghulu | 5 7 3 | p9
+cn-terracotta | 7 4 8 | p9
+cn-wall | 4 8 1 3 | p9
+cn-writing | 5 3 2 | p9
+cn-zhangjiajie | 6 8 7 | p9
+# South Africa (25 Dec 2026)
+za-biltong | 1 3 | p9
+za-blyde | 4 8 3 | p9
+za-bokaap | 4 7 6 | p9
+za-bunny | 2 3 7 | p9
+za-kruger | 8 5 7 | p9
+za-meerkat | 8 6 7 | p9
+za-penguin | 6 7 1 | p9
+za-rhino | 4 7 6 3 | p9
+za-rooibos | 6 2 4 | p9
+za-table | 1 4 6 | p9
+za-vuvuzela | 1 4 | p9
+za-zebra | 3 7 4 | p9

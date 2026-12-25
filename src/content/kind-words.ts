@@ -1,0 +1,30 @@
+/* Kind hearts: twelve small stories about manners, respect and being good to each other, in English and Polish. Pure data.
+   ask: what is happening. say: the kind words or deed, as she would say it. why: what it is good for.
+   feel: how the friend feels when she picks the other picture (never a scolding). */
+type Pair = readonly [en: string, pl: string];
+export interface Deed { id: string; name: Pair; ask: Pair; say: Pair; why: Pair; feel: Pair }
+export const DEEDS: Deed[] = [
+  { id: 'hello', name: ['Good morning!', 'Dzień dobry!'], ask: ['Grandma Bear is at the door. What do we do?', 'W drzwiach stoi Babcia Niedźwiedzica. Co robimy?'], say: ['Good morning, Grandma Bear!', 'Dzień dobry, Babciu!'], why: ['When we say good morning, everyone feels welcome!', 'Kiedy mówimy dzień dobry, każdemu jest miło!'], feel: ['Grandma Bear is waiting for a hello. Try again!', 'Babcia czeka na powitanie. Spróbuj jeszcze raz!'] },
+  { id: 'please', name: ['Please!', 'Proszę!'], ask: ['You would like a biscuit. What do we do?', 'Masz ochotę na ciasteczko. Co robimy?'], say: ['May I have a biscuit, please?', 'Czy mogę prosić o ciasteczko?'], why: ['Please is a magic word!', 'Proszę to magiczne słowo!'], feel: ['Oh, that was a grab! Let’s ask nicely.', 'Ojej, bez pytania! Poprośmy ładnie.'] },
+  { id: 'thanks', name: ['Thank you!', 'Dziękuję!'], ask: ['Bunny gives you a present. What do we do?', 'Króliczek daje ci prezent. Co robimy?'], say: ['Thank you, Bunny!', 'Dziękuję, Króliczku!'], why: ['Thank you makes a friend happy!', 'Słowo dziękuję cieszy przyjaciela!'], feel: ['Bunny would love to hear a kind word. Try again!', 'Króliczek chciałby usłyszeć miłe słowo. Spróbuj jeszcze raz!'] },
+  { id: 'sorry', name: ['I am sorry!', 'Przepraszam!'], ask: ['Oh no, Bunny’s tower fell down! What do we do?', 'Ojej, przewróciła się wieża Króliczka! Co robimy?'], say: ['I am sorry! Let’s build it again together!', 'Przepraszam! Zbudujmy ją razem jeszcze raz!'], why: ['Everyone makes mistakes. We say sorry and we help!', 'Każdemu zdarza się pomyłka. Przepraszamy i pomagamy!'], feel: ['Bunny is sad about the tower. Try again!', 'Króliczkowi smutno z powodu wieży. Spróbuj jeszcze raz!'] },
+  { id: 'share', name: ['We share!', 'Dzielimy się!'], ask: ['Frog has nothing to eat. What do we do?', 'Żabka nie ma nic do jedzenia. Co robimy?'], say: ['Half for you and half for me!', 'Połowa dla ciebie, połowa dla mnie!'], why: ['Everything tastes better when we share!', 'Wszystko lepiej smakuje, kiedy się dzielimy!'], feel: ['Frog is hungry, too. Try again!', 'Żabka też jest głodna. Spróbuj jeszcze raz!'] },
+  { id: 'turn', name: ['We take turns!', 'Czekamy na swoją kolej!'], ask: ['Everyone wants to go down the slide. What do we do?', 'Wszyscy chcą zjechać ze zjeżdżalni. Co robimy?'], say: ['You go first, and then it is my turn!', 'Najpierw ty, a potem ja!'], why: ['When we take turns, everyone can play!', 'Kiedy czekamy na swoją kolej, każdy może się bawić!'], feel: ['Oh, no pushing! The others are waiting, too.', 'Ojej, nie pchamy się! Inni też czekają.'] },
+  { id: 'help', name: ['We help!', 'Pomagamy!'], ask: ['Grandma Bear dropped her apples. What do we do?', 'Babci rozsypały się jabłka. Co robimy?'], say: ['I will help you!', 'Pomogę ci!'], why: ['Together we can do it quickly!', 'Razem zrobimy to raz-dwa!'], feel: ['Grandma Bear needs a helper. Try again!', 'Babcia potrzebuje pomocy. Spróbuj jeszcze raz!'] },
+  { id: 'gentle', name: ['We are gentle!', 'Jesteśmy delikatni!'], ask: ['Here is a little kitten. What do we do?', 'Oto mały kotek. Co robimy?'], say: ['I stroke you gently, little kitten!', 'Głaszczę cię delikatnie, kotku!'], why: ['Animals feel, just like we do!', 'Zwierzęta czują tak samo jak my!'], feel: ['Ouch! The kitten does not like that. Try again!', 'Ała! Kotek tego nie lubi. Spróbuj jeszcze raz!'] },
+  { id: 'truth', name: ['We tell the truth!', 'Mówimy prawdę!'], ask: ['The flowerpot broke. What do we do?', 'Stłukła się doniczka. Co robimy?'], say: ['It was me. I am sorry!', 'To ja. Przepraszam!'], why: ['It is brave to tell the truth!', 'Mówić prawdę to odwaga!'], feel: ['Hiding will not mend it. Try again!', 'Chowanie się nie pomoże. Spróbuj jeszcze raz!'] },
+  { id: 'invite', name: ['Come and play!', 'Chodź się bawić!'], ask: ['Hedgehog is sitting all alone. What do we do?', 'Jeżyk siedzi całkiem sam. Co robimy?'], say: ['Hedgehog, come and play with us!', 'Jeżyku, chodź się z nami bawić!'], why: ['With friends, nobody is lonely!', 'Z przyjaciółmi nikt nie jest samotny!'], feel: ['Hedgehog is still alone. Try again!', 'Jeżyk nadal jest sam. Spróbuj jeszcze raz!'] },
+  { id: 'tidy', name: ['We tidy up!', 'Sprzątamy!'], ask: ['We have finished playing. What do we do?', 'Skończyliśmy zabawę. Co robimy?'], say: ['Toys, back to your places!', 'Zabawki, wracajcie na miejsce!'], why: ['We look after our things and our home!', 'Dbamy o swoje rzeczy i o swój dom!'], feel: ['Oh, someone could trip! Try again!', 'Ojej, ktoś może się potknąć! Spróbuj jeszcze raz!'] },
+  { id: 'different', name: ['Everyone is different!', 'Każdy jest inny!'], ask: ['Little Fox moves on wheels. What do we do?', 'Lisek porusza się na wózku. Co robimy?'], say: ['Let’s play ball together!', 'Pobawmy się razem piłką!'], why: ['Everyone is different, and everyone matters!', 'Każdy jest inny i każdy jest ważny!'], feel: ['Little Fox wants to play, too. Try again!', 'Lisek też chce się bawić. Spróbuj jeszcze raz!'] },
+];
+const PHRASES: Record<string, Pair> = {
+  kh_title: ['Kind hearts!', 'Dobre serduszka!'],
+  kh_garden: ['Choose a flower and hear a story!', 'Wybierz kwiatek i posłuchaj historii!'],
+  kh_grown: ['A kindness flower has grown!', 'Wyrósł kwiat dobroci!'],
+  kh_all: ['Your garden is full of kindness!', 'Twój ogród jest pełen dobroci!'],
+};
+export function kindClips(): Record<string, Pair> {
+  const c: Record<string, Pair> = { ...PHRASES };
+  for (const d of DEEDS) { c['kh_n_' + d.id] = d.name; c['kh_a_' + d.id] = d.ask; c['kh_s_' + d.id] = d.say; c['kh_y_' + d.id] = d.why; c['kh_f_' + d.id] = d.feel; }
+  return c;
+}
