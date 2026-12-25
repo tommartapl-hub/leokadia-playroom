@@ -4,7 +4,8 @@ import { $, el } from './dom';
 import { dropPics, holdPics, pic, picsIn } from './pictures';
 
 export const SCENES: Record<string, string> = {
-  start: 'screens/home-door', pause: 'screens/break-night', stickers: 'screens/stickers-desk',
+  start: 'screens/home-door', pause: 'screens/break-night', stickers: 'screens/stickers-desk', treasures: 'screens/stickers-desk',
+  dice: 'screens/memory-rug', more: 'screens/howmany-market', trail: 'screens/find-funfair', bonds: 'screens/count-farm', mix: 'screens/paint-table', hide: 'screens/words-meadow',
   count: 'screens/count-farm', find: 'screens/find-funfair', howmany: 'screens/howmany-market', train: 'screens/train-valley', bubbles: 'screens/bubbles-sea',
   animals: 'screens/words-meadow', vehicles: 'screens/words-road', body: 'screens/family-wall', food: 'screens/food-picnic', opposites: 'screens/size-hill',
   colours: 'screens/colours-town', shapes: 'screens/shapes-workshop', paint: 'screens/paint-table', memory: 'screens/memory-rug', family: 'screens/family-wall',
@@ -12,7 +13,7 @@ export const SCENES: Record<string, string> = {
 };
 /** Folders of small pictures each screen draws from. */
 const SETS: Record<string, string[]> = {
-  count: ['count'], howmany: ['count'], train: ['count', 'train'], animals: ['animals'], memory: ['animals'], vehicles: ['vehicles'], food: ['food'], opposites: ['size'], stickers: ['stickers'],
+  count: ['count'], howmany: ['count'], more: ['count'], bonds: ['count'], train: ['count', 'train'], animals: ['animals'], memory: ['animals'], vehicles: ['vehicles'], food: ['food'], opposites: ['size'], stickers: ['stickers'],
   findmap: ['poland', 'london', 'egypt', 'aztecs', 'moon', 'safari', 'japan', 'brazil', 'arctic', 'sea'].map(p => 'find-' + p),
 };
 

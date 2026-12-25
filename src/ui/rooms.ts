@@ -25,8 +25,8 @@ export const PLACES: Record<string, Place> = {
   },
   // The floor begins at 0.66.
   cosy: {
-    wide: { family: { x: 0.775, y: 0.44, h: 0.2, w: 0.2, hangs: true }, stories: { x: 0.13, y: 0.79, h: 0.32, w: 0.24 }, phrases: { x: 0.385, y: 0.79, h: 0.25, w: 0.24 }, calm: { x: 0.625, y: 0.79, h: 0.29, w: 0.23 }, music: { x: 0.87, y: 0.79, h: 0.3, w: 0.24 } },
-    tall: { family: { x: 0.5, y: 0.335, h: 0.16, w: 0.36, hangs: true }, stories: { x: 0.25, y: 0.63, h: 0.2, w: 0.44 }, music: { x: 0.75, y: 0.63, h: 0.2, w: 0.44 }, phrases: { x: 0.27, y: 0.835, h: 0.125, w: 0.44 }, calm: { x: 0.74, y: 0.835, h: 0.125, w: 0.4 } },
+    wide: { family: { x: 0.775, y: 0.44, h: 0.2, w: 0.2, hangs: true }, treasures: { x: 0.15, y: 0.4, h: 0.24, w: 0.17, hangs: true }, stories: { x: 0.13, y: 0.79, h: 0.32, w: 0.24 }, phrases: { x: 0.385, y: 0.79, h: 0.25, w: 0.24 }, calm: { x: 0.625, y: 0.79, h: 0.29, w: 0.23 }, music: { x: 0.87, y: 0.79, h: 0.3, w: 0.24 } },
+    tall: { family: { x: 0.72, y: 0.335, h: 0.16, w: 0.36, hangs: true }, treasures: { x: 0.24, y: 0.335, h: 0.16, w: 0.32, hangs: true }, stories: { x: 0.25, y: 0.63, h: 0.2, w: 0.44 }, music: { x: 0.75, y: 0.63, h: 0.2, w: 0.44 }, phrases: { x: 0.27, y: 0.835, h: 0.125, w: 0.44 }, calm: { x: 0.74, y: 0.835, h: 0.125, w: 0.4 } },
   },
   // The meadow begins at 0.66; behind it are the green hills.
   garden: {

@@ -18815,6 +18815,678 @@
    "seconds": 6.88,
    "take": 0,
    "checked": true
+  },
+  "c_white": {
+   "text": "Biały!",
+   "sig": "c81260d61c2418ec",
+   "engine": "chatterbox",
+   "seconds": 2.04,
+   "take": 0,
+   "checked": true
+  },
+  "dc_title": {
+   "text": "Kostki!",
+   "sig": "a03dd89cbbede6d6",
+   "engine": "chatterbox",
+   "seconds": 1.09,
+   "take": 0,
+   "checked": true
+  },
+  "nx_title": {
+   "text": "Szlak liczb!",
+   "sig": "dccbf06945147103",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true
+  },
+  "dc_ask": {
+   "text": "Ile jest kropek?",
+   "sig": "f595c53007424c0c",
+   "engine": "chatterbox",
+   "seconds": 1.99,
+   "take": 0,
+   "checked": true
+  },
+  "mr_title": {
+   "text": "Więcej czy mniej?",
+   "sig": "19fd179b56338118",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true
+  },
+  "mr_more": {
+   "text": "Gdzie jest więcej?",
+   "sig": "fafa3811d00ccddb",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true
+  },
+  "mr_yes_less": {
+   "text": "Tak, tu jest mniej!",
+   "sig": "6422539add693ca3",
+   "engine": "chatterbox",
+   "seconds": 2.61,
+   "take": 0,
+   "checked": true
+  },
+  "bd_5_2": {
+   "text": "Dwa i trzy to pięć!",
+   "sig": "7d09e0acf5fb5bb1",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_cat_in": {
+   "text": "Kot jest w koszyku!",
+   "sig": "dcc66ccf92b3b125",
+   "engine": "chatterbox",
+   "seconds": 2.08,
+   "take": 0,
+   "checked": true
+  },
+  "mr_yes_more": {
+   "text": "Tak, tu jest więcej!",
+   "sig": "0de2dd7c78e83c6f",
+   "engine": "chatterbox",
+   "seconds": 2.07,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_cat_on": {
+   "text": "Kot jest na skrzyni!",
+   "sig": "ee686c4329c00cac",
+   "engine": "chatterbox",
+   "seconds": 1.54,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bear_on": {
+   "text": "Miś jest na skrzyni!",
+   "sig": "157d91e17171957a",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_dog_in": {
+   "text": "Znajdź psa w koszyku!",
+   "sig": "03fb126b2de08eaa",
+   "engine": "chatterbox",
+   "seconds": 1.81,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bear_behind": {
+   "text": "Miś jest za skrzynią!",
+   "sig": "c4eacb14fa231d9e",
+   "engine": "chatterbox",
+   "seconds": 3.11,
+   "take": 0,
+   "checked": true
+  },
+  "bd_ask5": {
+   "text": "Ile brakuje do pięciu?",
+   "sig": "48191edf51c71d4e",
+   "engine": "chatterbox",
+   "seconds": 3.15,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_cat_next": {
+   "text": "Kot jest obok skrzyni!",
+   "sig": "38e2f0bd13ba9e65",
+   "engine": "chatterbox",
+   "seconds": 1.86,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_dog_behind": {
+   "text": "Pies jest za skrzynią!",
+   "sig": "30715df76991e6b5",
+   "engine": "chatterbox",
+   "seconds": 2.26,
+   "take": 0,
+   "checked": true
+  },
+  "bd_5_1": {
+   "text": "Jeden i cztery to pięć!",
+   "sig": "af2ca4ecc6b26b19",
+   "engine": "chatterbox",
+   "seconds": 2.37,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_cat_on": {
+   "text": "Znajdź kota na skrzyni!",
+   "sig": "a606a8cd505be83b",
+   "engine": "chatterbox",
+   "seconds": 3.11,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_dog_next": {
+   "text": "Pies jest obok skrzyni!",
+   "sig": "564503316556ede9",
+   "engine": "chatterbox",
+   "seconds": 2.08,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bear_in": {
+   "text": "Znajdź misia w koszyku!",
+   "sig": "79ce2290a654cf5a",
+   "engine": "chatterbox",
+   "seconds": 2.34,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_2": {
+   "text": "Dwa i osiem to dziesięć!",
+   "sig": "3c0572997d84bcde",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_8": {
+   "text": "Osiem i dwa to dziesięć!",
+   "sig": "ca28784ffce91618",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_dog_under": {
+   "text": "Pies jest pod parasolem!",
+   "sig": "d7edc9b0b860e871",
+   "engine": "chatterbox",
+   "seconds": 3.29,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bear_on": {
+   "text": "Znajdź misia na skrzyni!",
+   "sig": "d0acff1b2e377f2b",
+   "engine": "chatterbox",
+   "seconds": 2.51,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_dog_under": {
+   "text": "Znajdź psa pod parasolem!",
+   "sig": "2a5dff19c76dcbd5",
+   "engine": "chatterbox",
+   "seconds": 4.21,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bear_behind": {
+   "text": "Znajdź misia za skrzynią!",
+   "sig": "3c328f490ce08800",
+   "engine": "chatterbox",
+   "seconds": 3.23,
+   "take": 0,
+   "checked": true
+  },
+  "bd_ask10": {
+   "text": "Ile brakuje do dziesięciu?",
+   "sig": "610d8724a033907a",
+   "engine": "chatterbox",
+   "seconds": 2.95,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_7": {
+   "text": "Siedem i trzy to dziesięć!",
+   "sig": "018ad68a22f39dc8",
+   "engine": "chatterbox",
+   "seconds": 2.16,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_cat_under": {
+   "text": "Znajdź kota pod parasolem!",
+   "sig": "662f2d5c49a195d4",
+   "engine": "chatterbox",
+   "seconds": 3.33,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bear_next": {
+   "text": "Znajdź misia obok skrzyni!",
+   "sig": "c7ab83ed3e1936d5",
+   "engine": "chatterbox",
+   "seconds": 2.93,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_6": {
+   "text": "Sześć i cztery to dziesięć!",
+   "sig": "1b1e9f239a04d8b8",
+   "engine": "chatterbox",
+   "seconds": 2.48,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bunny_behind": {
+   "text": "Króliczek jest za skrzynią!",
+   "sig": "6a48256690d4d802",
+   "engine": "chatterbox",
+   "seconds": 3.4,
+   "take": 0,
+   "checked": true
+  },
+  "nx_next": {
+   "text": "Jaka liczba będzie następna?",
+   "sig": "6c672c5873949b10",
+   "engine": "chatterbox",
+   "seconds": 1.95,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bunny_next": {
+   "text": "Króliczek jest obok skrzyni!",
+   "sig": "a733165870cc84d1",
+   "engine": "chatterbox",
+   "seconds": 1.91,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_9": {
+   "text": "Dziewięć i jeden to dziesięć!",
+   "sig": "dd9d079e005dc351",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bunny_under": {
+   "text": "Króliczek jest pod parasolem!",
+   "sig": "042e35df145091e6",
+   "engine": "chatterbox",
+   "seconds": 3.76,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bunny_next": {
+   "text": "Znajdź króliczka obok skrzyni!",
+   "sig": "189a654864321417",
+   "engine": "chatterbox",
+   "seconds": 2.51,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bunny_under": {
+   "text": "Znajdź króliczka pod parasolem!",
+   "sig": "9aaf379bfde786f4",
+   "engine": "chatterbox",
+   "seconds": 3.51,
+   "take": 0,
+   "checked": true
+  },
+  "mx_is_orange": {
+   "text": "Czerwony i żółty dają pomarańczowy!",
+   "sig": "1d26d8c78504b527",
+   "engine": "chatterbox",
+   "seconds": 4.62,
+   "take": 0,
+   "checked": true
+  },
+  "mx_is_purple": {
+   "text": "Czerwony i niebieski dają fioletowy!",
+   "sig": "ae59ca6ebae9cb91",
+   "engine": "chatterbox",
+   "seconds": 4.4,
+   "take": 0,
+   "checked": true
+  },
+  "mx_ask_green": {
+   "text": "Co powstanie z niebieskiego i żółtego?",
+   "sig": "60c2f6cdb1590e29",
+   "engine": "chatterbox",
+   "seconds": 4.71,
+   "take": 0,
+   "checked": true
+  },
+  "c_grey": {
+   "text": "Szary!",
+   "sig": "c1edc6c0723ee082",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true
+  },
+  "c_black": {
+   "text": "Czarny!",
+   "sig": "07f77d1bb99c4404",
+   "engine": "chatterbox",
+   "seconds": 1.1,
+   "take": 0,
+   "checked": true
+  },
+  "tr_title": {
+   "text": "Moje skarby!",
+   "sig": "dd151fd5f69078c8",
+   "engine": "chatterbox",
+   "seconds": 1.72,
+   "take": 0,
+   "checked": true
+  },
+  "mx_title": {
+   "text": "Mieszamy kolory!",
+   "sig": "4468a22ce71c9d7f",
+   "engine": "chatterbox",
+   "seconds": 3.83,
+   "take": 0,
+   "checked": true
+  },
+  "mr_less": {
+   "text": "Gdzie jest mniej?",
+   "sig": "89bcf2a620a0bdf0",
+   "engine": "chatterbox",
+   "seconds": 1.08,
+   "take": 0,
+   "checked": true
+  },
+  "tr_all": {
+   "text": "Masz już wszystko!",
+   "sig": "352fd091609ef915",
+   "engine": "chatterbox",
+   "seconds": 3.32,
+   "take": 0,
+   "checked": true
+  },
+  "hd_title": {
+   "text": "Zabawa w chowanego!",
+   "sig": "a76058d6fe9d8087",
+   "engine": "chatterbox",
+   "seconds": 3.03,
+   "take": 0,
+   "checked": true
+  },
+  "bd_5_3": {
+   "text": "Trzy i dwa to pięć!",
+   "sig": "1d2a6fa5745ac2d6",
+   "engine": "chatterbox",
+   "seconds": 1.68,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bear_in": {
+   "text": "Miś jest w koszyku!",
+   "sig": "f045e98b26601770",
+   "engine": "chatterbox",
+   "seconds": 2.11,
+   "take": 0,
+   "checked": true
+  },
+  "mx_pour": {
+   "text": "Dotknij obu kolorów!",
+   "sig": "5c8c185fcbdda29e",
+   "engine": "chatterbox",
+   "seconds": 3.43,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_dog_in": {
+   "text": "Pies jest w koszyku!",
+   "sig": "56f04bf52cda47c1",
+   "engine": "chatterbox",
+   "seconds": 2.3,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_cat_behind": {
+   "text": "Kot jest za skrzynią!",
+   "sig": "7c0d6787435f96ab",
+   "engine": "chatterbox",
+   "seconds": 3.28,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_dog_on": {
+   "text": "Pies jest na skrzyni!",
+   "sig": "6b965f964556f4a4",
+   "engine": "chatterbox",
+   "seconds": 2.33,
+   "take": 0,
+   "checked": true
+  },
+  "nx_gap": {
+   "text": "Jakiej liczby brakuje?",
+   "sig": "28880a4ba3fb86be",
+   "engine": "chatterbox",
+   "seconds": 3.83,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_cat_in": {
+   "text": "Znajdź kota w koszyku!",
+   "sig": "3f06fe8c130943f2",
+   "engine": "chatterbox",
+   "seconds": 1.8,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_dog_on": {
+   "text": "Znajdź psa na skrzyni!",
+   "sig": "d4ab2fc74fe6a18c",
+   "engine": "chatterbox",
+   "seconds": 2.43,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bear_next": {
+   "text": "Miś jest obok skrzyni!",
+   "sig": "4d5a938a294c7578",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true
+  },
+  "bd_5_4": {
+   "text": "Cztery i jeden to pięć!",
+   "sig": "a7423f42cdfe08f3",
+   "engine": "chatterbox",
+   "seconds": 2.66,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_cat_under": {
+   "text": "Kot jest pod parasolem!",
+   "sig": "7602666ce8bb75f3",
+   "engine": "chatterbox",
+   "seconds": 1.84,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_dog_behind": {
+   "text": "Znajdź psa za skrzynią!",
+   "sig": "97ea798966b422b5",
+   "engine": "chatterbox",
+   "seconds": 2.61,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bear_under": {
+   "text": "Miś jest pod parasolem!",
+   "sig": "4761d62af22e81af",
+   "engine": "chatterbox",
+   "seconds": 2.61,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_5": {
+   "text": "Pięć i pięć to dziesięć!",
+   "sig": "903837c468ddfee2",
+   "engine": "chatterbox",
+   "seconds": 3.26,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_cat_behind": {
+   "text": "Znajdź kota za skrzynią!",
+   "sig": "87982db60de8a8c8",
+   "engine": "chatterbox",
+   "seconds": 3.17,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_dog_next": {
+   "text": "Znajdź psa obok skrzyni!",
+   "sig": "75c54e8de3c472cb",
+   "engine": "chatterbox",
+   "seconds": 2.46,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_cat_next": {
+   "text": "Znajdź kota obok skrzyni!",
+   "sig": "3d108758c324b008",
+   "engine": "chatterbox",
+   "seconds": 2.61,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bunny_in": {
+   "text": "Króliczek jest w koszyku!",
+   "sig": "9b85547fdc2565a0",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true
+  },
+  "bd_title": {
+   "text": "Do pięciu i do dziesięciu!",
+   "sig": "28e6a78bc1ff79e2",
+   "engine": "chatterbox",
+   "seconds": 3.25,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_3": {
+   "text": "Trzy i siedem to dziesięć!",
+   "sig": "d6aba5d0a43379d6",
+   "engine": "chatterbox",
+   "seconds": 2.76,
+   "take": 0,
+   "checked": true
+  },
+  "mx_is_grey": {
+   "text": "Czarny i biały dają szary!",
+   "sig": "1f0b0c40e5505a8e",
+   "engine": "chatterbox",
+   "seconds": 3.42,
+   "take": 0,
+   "checked": true
+  },
+  "hd_is_bunny_on": {
+   "text": "Króliczek jest na skrzyni!",
+   "sig": "0f54bf03779ca2ac",
+   "engine": "chatterbox",
+   "seconds": 2.16,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_4": {
+   "text": "Cztery i sześć to dziesięć!",
+   "sig": "359c311c15e3d693",
+   "engine": "chatterbox",
+   "seconds": 3.38,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bunny_in": {
+   "text": "Znajdź króliczka w koszyku!",
+   "sig": "a294230884a108ff",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bear_under": {
+   "text": "Znajdź misia pod parasolem!",
+   "sig": "4e45db83c616b8b8",
+   "engine": "chatterbox",
+   "seconds": 3.36,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bunny_on": {
+   "text": "Znajdź króliczka na skrzyni!",
+   "sig": "a7ae74fa6d6edda6",
+   "engine": "chatterbox",
+   "seconds": 2.08,
+   "take": 0,
+   "checked": true
+  },
+  "bd_10_1": {
+   "text": "Jeden i dziewięć to dziesięć!",
+   "sig": "4c0aa33cdc913b9d",
+   "engine": "chatterbox",
+   "seconds": 3.04,
+   "take": 0,
+   "checked": true
+  },
+  "mx_is_pink": {
+   "text": "Czerwony i biały dają różowy!",
+   "sig": "5e0041f7bcd91ef7",
+   "engine": "chatterbox",
+   "seconds": 3.98,
+   "take": 0,
+   "checked": true
+  },
+  "hd_find_bunny_behind": {
+   "text": "Znajdź króliczka za skrzynią!",
+   "sig": "7e681139675034b5",
+   "engine": "chatterbox",
+   "seconds": 3.41,
+   "take": 0,
+   "checked": true
+  },
+  "mx_is_green": {
+   "text": "Niebieski i żółty dają zielony!",
+   "sig": "6cb2552b76ab358a",
+   "engine": "chatterbox",
+   "seconds": 3.49,
+   "take": 0,
+   "checked": true
+  },
+  "mx_ask_grey": {
+   "text": "Co powstanie z czarnego i białego?",
+   "sig": "d8dc1c32a6a4001a",
+   "engine": "chatterbox",
+   "seconds": 2.91,
+   "take": 0,
+   "checked": true
+  },
+  "mx_ask_orange": {
+   "text": "Co powstanie z czerwonego i żółtego?",
+   "sig": "9191f1977ee0991d",
+   "engine": "chatterbox",
+   "seconds": 3.83,
+   "take": 0,
+   "checked": true
+  },
+  "mx_ask_pink": {
+   "text": "Co powstanie z czerwonego i białego?",
+   "sig": "5728dbc9e9939481",
+   "engine": "chatterbox",
+   "seconds": 3.07,
+   "take": 0,
+   "checked": true
+  },
+  "mx_ask_purple": {
+   "text": "Co powstanie z czerwonego i niebieskiego?",
+   "sig": "f6ca0bd8bf6d3e3d",
+   "engine": "chatterbox",
+   "seconds": 3.49,
+   "take": 0,
+   "checked": true
   }
  },
  "voice": "marta-pl",

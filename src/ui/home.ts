@@ -13,11 +13,12 @@ import { S, T, label, save } from '../core/settings';
 import { sfx } from '../core/sfx';
 import { say } from '../core/voice';
 import { eggsReady, nextFoil } from '../activities/eggs/basket';
+import { GUEST_PICS, dusk, visitors } from './visitors';
 
 export const TABS = [
-  { id: 'numbers', key: 'tab_numbers', games: ['count', 'find', 'howmany', 'train', 'bubbles'] },
-  { id: 'words', key: 'tab_words', games: ['animals', 'vehicles', 'body', 'food', 'opposites'] },
-  { id: 'art', key: 'tab_art', games: ['colours', 'shapes', 'paint', 'memory'] },
+  { id: 'numbers', key: 'tab_numbers', games: ['count', 'find', 'howmany', 'train', 'bubbles', 'dice', 'more', 'trail', 'bonds'] },
+  { id: 'words', key: 'tab_words', games: ['animals', 'vehicles', 'body', 'food', 'opposites', 'hide'] },
+  { id: 'art', key: 'tab_art', games: ['colours', 'mix', 'shapes', 'paint', 'memory'] },
 ];
 interface Thing { id: string; pic: string; key?: string; tab?: string; game?: string; says?: string; over?: string; then?: string; more?: string[] }
 /** Leokadia's four walking steps (tools/leo_moves.py): one canvas, a little taller than her other pictures. */
@@ -31,6 +32,7 @@ const THINGS: Record<string, Thing> = {
   letters: { id: 'letters', pic: 'home/letters', key: 'ab_title', game: 'abc' },
   puzzles: { id: 'puzzles', pic: 'home/puzzles', key: 'pz_title', game: 'puzzles' },
   encyk: { id: 'encyk', pic: 'encyk/book', key: 'ek_title', game: 'encyk' },
+  treasures: { id: 'treasures', pic: 'football/medal-gold', key: 'tr_title', game: 'treasures' },
   leo: { id: 'leo', pic: 'leokadia/front', says: 'hello', more: ['leokadia/blink', 'leokadia/jumping', ...STEPS] },
   cook: { id: 'cook', pic: 'cook/pot', key: 'ck_title', game: 'cook' },
   babcia: { id: 'babcia', pic: 'cook/babcia-wave', over: 'cook/babcia-arm', says: 'ck_title', then: 'cook' },
@@ -52,7 +54,7 @@ const THINGS: Record<string, Thing> = {
 };
 const ROOMS = [
   { id: 'playroom', scene: 'screens/home-room', things: ['encyk', 'leo', 'words', 'stickers', 'letters', 'numbers', 'art', 'puzzles'] },
-  { id: 'cosy', scene: 'home/cosy', things: ['stories', 'music', 'family', 'phrases', 'calm'] },
+  { id: 'cosy', scene: 'home/cosy', things: ['stories', 'music', 'family', 'treasures', 'phrases', 'calm'] },
   { id: 'kitchen', scene: 'cook/kitchen', things: ['cook', 'babcia', 'toys', 'guess'] },
   { id: 'garden', scene: 'screens/words-meadow', things: ['football', 'findmap', 'space', 'dino', 'kind'] },
   { id: 'beach', scene: 'pirate/beach', things: ['pirate', 'ocean', 'gems', 'swim'] },
@@ -82,7 +84,7 @@ export function initHome() {
   dragRooms($('rooms')); new ResizeObserver(settleRooms).observe($('rooms'));
   registerScreen('home', {
     keys: () => ['hello', 'home', ...Object.values(THINGS).filter(t => t.key).map(t => t.key!)],
-    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).flatMap(picsOf)]),
+    prepare: () => holdPics('home', [...ROOMS.map(r => r.scene), ...Object.values(THINGS).flatMap(picsOf), ...GUEST_PICS]),
     draw: drawHome,
   });
 }
@@ -112,7 +114,7 @@ function drawRooms() {
     const box = el('div', 'room r-' + r.id, `<img class="roombg" alt="" draggable="false" src="${pic(r.scene)}"><div class="roomplay"><div class="roomgrid"></div></div>`);
     const grid = box.querySelector<HTMLElement>('.roomgrid')!;
     r.things.map(t => THINGS[t]).filter(works).forEach((t, i) => grid.appendChild(drawThing(t, i)));
-    track.appendChild(box); box.classList.toggle('placed', !!PLACES[r.id]); box.dataset.id = r.id;
+    track.appendChild(box); box.classList.toggle('placed', !!PLACES[r.id]); box.dataset.id = r.id; dusk(box, r.id);
   });
   settleRooms();
   place(0, false); if (!S.tab) walkIn(-1);
@@ -172,7 +174,7 @@ function jump(b: HTMLElement) {
 /** She goes along to the next room, across the front of the screen. Only a picture: it never catches a tap. */
 function walkAlong(way: number) {
   $('rooms').querySelector('.along')?.remove(); if (reducedMotion() || !hasPics(STEPS)) return;
-  const w = el('div', 'along', steps()); strides(w); w.style.setProperty('--turn', String(way)); $('rooms').appendChild(w);
+  const w = el('div', 'along', steps()); strides(w); w.style.setProperty('--turn', String(way)); $('rooms').appendChild(w); if (!w.offsetWidth) { w.remove(); return; }      // Home is not on the screen
   const from = -w.offsetWidth, to = $('rooms').clientWidth, a = way > 0 ? [from, to] : [to, from];
   w.animate(a.map(x => ({ transform: `translateX(${x}px)` })), { duration: Math.max(1500, Math.min(2600, (to - from) / w.offsetWidth * 420)), easing: 'linear', fill: 'both' }).finished.catch(() => {}).then(() => w.remove());
 }
@@ -191,6 +193,7 @@ function place(dx: number, slide: boolean) {
   track.style.transform = `translate3d(${-room * 100}%,0,0) translate3d(${dx}px,0,0)`;
   const all = [...track.children];
   all.forEach((r, i) => r.classList.toggle('here', i === room));
+  if (dx === 0) visitors(() => track.children[room] as HTMLElement | undefined);
   clearTimeout(settle); track.classList.toggle('moving', slide || dx !== 0);
   if (slide) settle = window.setTimeout(() => track.classList.remove('moving'), 600);
   $('dots').innerHTML = all.map((_, i) => `<i class="${i === room ? 'on' : ''}"></i>`).join('');

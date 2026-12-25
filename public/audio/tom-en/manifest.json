@@ -21167,6 +21167,762 @@
    "take": 0,
    "checked": true,
    "tempo": 1.15
+  },
+  "c_grey": {
+   "text": "Grey!",
+   "sig": "255d6c8d414232fc",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "c_black": {
+   "text": "Black!",
+   "sig": "87655bbdb22deba7",
+   "engine": "chatterbox",
+   "seconds": 0.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "mr_title": {
+   "text": "More or less!",
+   "sig": "2009f3fa5bccb958",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "tr_title": {
+   "text": "My treasures!",
+   "sig": "de54a80b3c33c9bd",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "hd_title": {
+   "text": "Hide and seek!",
+   "sig": "123744e407776163",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "mx_pour": {
+   "text": "Tap both colours!",
+   "sig": "b286732a7a18be07",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "tr_all": {
+   "text": "You have them all!",
+   "sig": "8528f463a2e4003b",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mr_less": {
+   "text": "Where are there fewer?",
+   "sig": "fd530ae3084fce7b",
+   "engine": "chatterbox",
+   "seconds": 1.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "bd_10_4": {
+   "text": "Four and six make ten!",
+   "sig": "a224b185ad5240a1",
+   "engine": "chatterbox",
+   "seconds": 1.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "bd_10_9": {
+   "text": "Nine and one make ten!",
+   "sig": "50e5f4a2baaafdf2",
+   "engine": "chatterbox",
+   "seconds": 1.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_5_4": {
+   "text": "Four and one make five!",
+   "sig": "7a8f6ec85af693da",
+   "engine": "chatterbox",
+   "seconds": 1.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_10_5": {
+   "text": "Five and five make ten!",
+   "sig": "a451b9b0e11a3c45",
+   "engine": "chatterbox",
+   "seconds": 2.43,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "nx_next": {
+   "text": "Which number comes next?",
+   "sig": "03a3de01133d8144",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_5_2": {
+   "text": "Two and three make five!",
+   "sig": "43a4d70bcd8f3f7f",
+   "engine": "chatterbox",
+   "seconds": 2.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "mx_is_pink": {
+   "text": "Red and white make pink!",
+   "sig": "162cdfb1fd813d0a",
+   "engine": "chatterbox",
+   "seconds": 1.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "hd_is_dog_on": {
+   "text": "The dog is on the chest!",
+   "sig": "73d772a8b45a973b",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_10_3": {
+   "text": "Three and seven make ten!",
+   "sig": "22b4bb96f8f75310",
+   "engine": "chatterbox",
+   "seconds": 2.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mx_is_purple": {
+   "text": "Red and blue make purple!",
+   "sig": "cdd47dcc8f7b0549",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "hd_is_dog_in": {
+   "text": "The dog is in the basket!",
+   "sig": "a15c791e9c95e2ee",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "mr_yes_less": {
+   "text": "Yes, there are fewer here!",
+   "sig": "3f72d0b74072438f",
+   "engine": "chatterbox",
+   "seconds": 2.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "mx_ask_purple": {
+   "text": "What do red and blue make?",
+   "sig": "4b352716bba901b5",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_cat_on": {
+   "text": "Find the cat on the chest!",
+   "sig": "04694db89e16db56",
+   "engine": "chatterbox",
+   "seconds": 2.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "hd_is_bunny_on": {
+   "text": "The bunny is on the chest!",
+   "sig": "1ddfb04b42c192ba",
+   "engine": "chatterbox",
+   "seconds": 1.56,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_ask5": {
+   "text": "How many more to make five?",
+   "sig": "88c0d6cc94ca3cea",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mx_is_green": {
+   "text": "Blue and yellow make green!",
+   "sig": "275c9f22cc9582bd",
+   "engine": "chatterbox",
+   "seconds": 2.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "hd_find_cat_in": {
+   "text": "Find the cat in the basket!",
+   "sig": "4ba71a6ae7dfb5f5",
+   "engine": "chatterbox",
+   "seconds": 2.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "hd_is_bunny_in": {
+   "text": "The bunny is in the basket!",
+   "sig": "36d0af17f5185769",
+   "engine": "chatterbox",
+   "seconds": 1.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mx_ask_orange": {
+   "text": "What do red and yellow make?",
+   "sig": "33a62ed672830a6a",
+   "engine": "chatterbox",
+   "seconds": 1.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_is_dog_behind": {
+   "text": "The dog is behind the chest!",
+   "sig": "5881a097148deb89",
+   "engine": "chatterbox",
+   "seconds": 2.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_bear_in": {
+   "text": "Find the bear in the basket!",
+   "sig": "de0c415a975b8356",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "mx_ask_grey": {
+   "text": "What do black and white make?",
+   "sig": "42de6c90a23488ee",
+   "engine": "chatterbox",
+   "seconds": 1.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_is_dog_next": {
+   "text": "The dog is next to the chest!",
+   "sig": "26a1eb6e90db6f80",
+   "engine": "chatterbox",
+   "seconds": 1.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_is_bear_behind": {
+   "text": "The bear is behind the chest!",
+   "sig": "a0a5245951b0bb82",
+   "engine": "chatterbox",
+   "seconds": 2.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "hd_find_cat_behind": {
+   "text": "Find the cat behind the chest!",
+   "sig": "dadb1405edb94dc0",
+   "engine": "chatterbox",
+   "seconds": 2.5,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "hd_find_dog_behind": {
+   "text": "Find the dog behind the chest!",
+   "sig": "7af028e2ec0162b4",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "hd_is_bear_next": {
+   "text": "The bear is next to the chest!",
+   "sig": "53015903a550bfdf",
+   "engine": "chatterbox",
+   "seconds": 1.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_dog_next": {
+   "text": "Find the dog next to the chest!",
+   "sig": "1f3aa91fdc980b73",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "hd_is_bear_under": {
+   "text": "The bear is under the umbrella!",
+   "sig": "d5773ccd08f7124a",
+   "engine": "chatterbox",
+   "seconds": 2.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_cat_under": {
+   "text": "Find the cat under the umbrella!",
+   "sig": "854414aba34bde2f",
+   "engine": "chatterbox",
+   "seconds": 3.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "hd_is_bunny_under": {
+   "text": "The bunny is under the umbrella!",
+   "sig": "dae6a8461e718490",
+   "engine": "chatterbox",
+   "seconds": 2.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_bear_next": {
+   "text": "Find the bear next to the chest!",
+   "sig": "3e551ec47f979b5e",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "hd_find_bear_under": {
+   "text": "Find the bear under the umbrella!",
+   "sig": "43ee542a69e6820c",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "c_white": {
+   "text": "White!",
+   "sig": "b532a971f806c9e8",
+   "engine": "chatterbox",
+   "seconds": 0.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "dc_title": {
+   "text": "Dot dice!",
+   "sig": "edcb682f491a951f",
+   "engine": "chatterbox",
+   "seconds": 0.83,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "nx_title": {
+   "text": "Number trail!",
+   "sig": "6f3366e5f9468024",
+   "engine": "chatterbox",
+   "seconds": 1.14,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "dc_ask": {
+   "text": "How many dots?",
+   "sig": "a6b4916914e20065",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "mx_title": {
+   "text": "Mix the colours!",
+   "sig": "3bb0876b664bebf9",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "bd_title": {
+   "text": "Make five and ten!",
+   "sig": "98229c24b143c377",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mr_more": {
+   "text": "Where are there more?",
+   "sig": "091c16c88e2dab27",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_10_1": {
+   "text": "One and nine make ten!",
+   "sig": "1a396cd0198ace5e",
+   "engine": "chatterbox",
+   "seconds": 1.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "bd_10_6": {
+   "text": "Six and four make ten!",
+   "sig": "12d034c067d11ef9",
+   "engine": "chatterbox",
+   "seconds": 1.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "bd_5_1": {
+   "text": "One and four make five!",
+   "sig": "1d5f656d37b035f4",
+   "engine": "chatterbox",
+   "seconds": 1.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "bd_10_2": {
+   "text": "Two and eight make ten!",
+   "sig": "97146a215297da67",
+   "engine": "chatterbox",
+   "seconds": 1.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "bd_10_8": {
+   "text": "Eight and two make ten!",
+   "sig": "3b2f31115f5b4b0b",
+   "engine": "chatterbox",
+   "seconds": 1.56,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "nx_gap": {
+   "text": "Which number is missing?",
+   "sig": "466e4e464e3511a3",
+   "engine": "chatterbox",
+   "seconds": 2.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "bd_5_3": {
+   "text": "Three and two make five!",
+   "sig": "711737a72b428e04",
+   "engine": "chatterbox",
+   "seconds": 2.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "hd_is_cat_on": {
+   "text": "The cat is on the chest!",
+   "sig": "e18bca2000bfc53f",
+   "engine": "chatterbox",
+   "seconds": 1.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mr_yes_more": {
+   "text": "Yes, there are more here!",
+   "sig": "5757a643ec4d2831",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "bd_10_7": {
+   "text": "Seven and three make ten!",
+   "sig": "9543c148d58fc0d9",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "hd_is_cat_in": {
+   "text": "The cat is in the basket!",
+   "sig": "a084bbe933bdad2b",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "hd_is_bear_on": {
+   "text": "The bear is on the chest!",
+   "sig": "2cfe51ca26b53303",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "bd_ask10": {
+   "text": "How many more to make ten?",
+   "sig": "e675fd308ddf1ef6",
+   "engine": "chatterbox",
+   "seconds": 1.61,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mx_is_grey": {
+   "text": "Black and white make grey!",
+   "sig": "92bbd4013f7e3643",
+   "engine": "chatterbox",
+   "seconds": 2.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "hd_find_dog_on": {
+   "text": "Find the dog on the chest!",
+   "sig": "1fa5aa17414b9967",
+   "engine": "chatterbox",
+   "seconds": 2.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "hd_is_bear_in": {
+   "text": "The bear is in the basket!",
+   "sig": "edc341465e29e50d",
+   "engine": "chatterbox",
+   "seconds": 2.43,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "mx_is_orange": {
+   "text": "Red and yellow make orange!",
+   "sig": "73e66c7867c014c1",
+   "engine": "chatterbox",
+   "seconds": 2.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "mx_ask_pink": {
+   "text": "What do red and white make?",
+   "sig": "d796b62896204f81",
+   "engine": "chatterbox",
+   "seconds": 1.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_dog_in": {
+   "text": "Find the dog in the basket!",
+   "sig": "987c833fe6ee0644",
+   "engine": "chatterbox",
+   "seconds": 2.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "hd_find_bear_on": {
+   "text": "Find the bear on the chest!",
+   "sig": "96cffca51619708f",
+   "engine": "chatterbox",
+   "seconds": 2.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.55
+  },
+  "hd_is_cat_behind": {
+   "text": "The cat is behind the chest!",
+   "sig": "fef0e3e15ceb44ea",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_bunny_on": {
+   "text": "Find the bunny on the chest!",
+   "sig": "3394abb2abd408df",
+   "engine": "chatterbox",
+   "seconds": 1.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "mx_ask_green": {
+   "text": "What do blue and yellow make?",
+   "sig": "b9bb6b64bbe2d46f",
+   "engine": "chatterbox",
+   "seconds": 2.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_is_cat_next": {
+   "text": "The cat is next to the chest!",
+   "sig": "589de10133bf2d50",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_bunny_in": {
+   "text": "Find the bunny in the basket!",
+   "sig": "5d0681ff9b85b4c7",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "hd_is_cat_under": {
+   "text": "The cat is under the umbrella!",
+   "sig": "1176e9acd28112a3",
+   "engine": "chatterbox",
+   "seconds": 2.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_is_dog_under": {
+   "text": "The dog is under the umbrella!",
+   "sig": "c0e1161622f6c20b",
+   "engine": "chatterbox",
+   "seconds": 2.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_is_bunny_behind": {
+   "text": "The bunny is behind the chest!",
+   "sig": "f67eb77419db4764",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "hd_find_cat_next": {
+   "text": "Find the cat next to the chest!",
+   "sig": "425e938bb665f139",
+   "engine": "chatterbox",
+   "seconds": 2.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "hd_is_bunny_next": {
+   "text": "The bunny is next to the chest!",
+   "sig": "47cfb00e4d34c0b5",
+   "engine": "chatterbox",
+   "seconds": 2.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "hd_find_bear_behind": {
+   "text": "Find the bear behind the chest!",
+   "sig": "ffdfc5c8f9375ae0",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "hd_find_dog_under": {
+   "text": "Find the dog under the umbrella!",
+   "sig": "b4650c0aa37fc0d6",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "hd_find_bunny_behind": {
+   "text": "Find the bunny behind the chest!",
+   "sig": "414aa47dbddd0385",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "hd_find_bunny_next": {
+   "text": "Find the bunny next to the chest!",
+   "sig": "6678c38a302d1ace",
+   "engine": "chatterbox",
+   "seconds": 2.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "hd_find_bunny_under": {
+   "text": "Find the bunny under the umbrella!",
+   "sig": "f70729150c105451",
+   "engine": "chatterbox",
+   "seconds": 2.7,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
   }
  },
  "voice": "tom-en",

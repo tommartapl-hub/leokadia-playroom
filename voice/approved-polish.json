@@ -1,5 +1,5 @@
 {
- "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file. 33 more, the dinosaur lines, on 25 December 2026: checked by Claude, not by Marta, because Tom said 'you do all check and appovals based off of acceptance of previous aknolegemnt'. 624 more (pirates, ocean, gems, Kind hearts and eight more countries) on 25 December 2026: checked by Claude, not by Marta, by the same decision. 17 more (the Encykleokadia topic Gems and rocks) on 25 December 2026: checked by Claude, not by Marta, by the same decision.",
+ "note": "Polish lines approved on 22 December 2026 (Tom: 'checked and approved'), as they stood in commit 19485cf. A line that is changed later is not in here any more and goes back to Marta. Twelve more for the film approved on 23 December 2026. 1168 more, the list in docs/POLISH_FOR_MARTA.md, approved on 24 December 2026 (Tom: 'marta has checked and approved'), with no corrections in that file. 33 more, the dinosaur lines, on 25 December 2026: checked by Claude, not by Marta, because Tom said 'you do all check and appovals based off of acceptance of previous aknolegemnt'. 624 more (pirates, ocean, gems, Kind hearts and eight more countries) on 25 December 2026: checked by Claude, not by Marta, by the same decision. 17 more (the Encykleokadia topic Gems and rocks) on 25 December 2026: checked by Claude, not by Marta, by the same decision. 84 more (dot dice, more or less, number trail, make five and ten, mix the colours, hide and seek, My treasures) on 25 December 2026: checked by Claude, not by Marta, by the same decision.",
  "lines": [
   [
    "Explore!",
@@ -8224,6 +8224,342 @@
   [
    "Most diamonds are more than a billion years old.",
    "Większość diamentów ma ponad miliard lat."
+  ],
+  [
+   "Dot dice!",
+   "Kostki!"
+  ],
+  [
+   "How many dots?",
+   "Ile jest kropek?"
+  ],
+  [
+   "More or less!",
+   "Więcej czy mniej?"
+  ],
+  [
+   "Where are there more?",
+   "Gdzie jest więcej?"
+  ],
+  [
+   "Where are there fewer?",
+   "Gdzie jest mniej?"
+  ],
+  [
+   "Yes, there are more here!",
+   "Tak, tu jest więcej!"
+  ],
+  [
+   "Yes, there are fewer here!",
+   "Tak, tu jest mniej!"
+  ],
+  [
+   "Number trail!",
+   "Szlak liczb!"
+  ],
+  [
+   "Which number comes next?",
+   "Jaka liczba będzie następna?"
+  ],
+  [
+   "Which number is missing?",
+   "Jakiej liczby brakuje?"
+  ],
+  [
+   "Make five and ten!",
+   "Do pięciu i do dziesięciu!"
+  ],
+  [
+   "How many more to make five?",
+   "Ile brakuje do pięciu?"
+  ],
+  [
+   "How many more to make ten?",
+   "Ile brakuje do dziesięciu?"
+  ],
+  [
+   "Mix the colours!",
+   "Mieszamy kolory!"
+  ],
+  [
+   "Tap both colours!",
+   "Dotknij obu kolorów!"
+  ],
+  [
+   "White!",
+   "Biały!"
+  ],
+  [
+   "Black!",
+   "Czarny!"
+  ],
+  [
+   "Grey!",
+   "Szary!"
+  ],
+  [
+   "Hide and seek!",
+   "Zabawa w chowanego!"
+  ],
+  [
+   "My treasures!",
+   "Moje skarby!"
+  ],
+  [
+   "You have them all!",
+   "Masz już wszystko!"
+  ],
+  [
+   "One and four make five!",
+   "Jeden i cztery to pięć!"
+  ],
+  [
+   "Two and three make five!",
+   "Dwa i trzy to pięć!"
+  ],
+  [
+   "Three and two make five!",
+   "Trzy i dwa to pięć!"
+  ],
+  [
+   "Four and one make five!",
+   "Cztery i jeden to pięć!"
+  ],
+  [
+   "One and nine make ten!",
+   "Jeden i dziewięć to dziesięć!"
+  ],
+  [
+   "Two and eight make ten!",
+   "Dwa i osiem to dziesięć!"
+  ],
+  [
+   "Three and seven make ten!",
+   "Trzy i siedem to dziesięć!"
+  ],
+  [
+   "Four and six make ten!",
+   "Cztery i sześć to dziesięć!"
+  ],
+  [
+   "Five and five make ten!",
+   "Pięć i pięć to dziesięć!"
+  ],
+  [
+   "Six and four make ten!",
+   "Sześć i cztery to dziesięć!"
+  ],
+  [
+   "Seven and three make ten!",
+   "Siedem i trzy to dziesięć!"
+  ],
+  [
+   "Eight and two make ten!",
+   "Osiem i dwa to dziesięć!"
+  ],
+  [
+   "Nine and one make ten!",
+   "Dziewięć i jeden to dziesięć!"
+  ],
+  [
+   "What do red and yellow make?",
+   "Co powstanie z czerwonego i żółtego?"
+  ],
+  [
+   "Red and yellow make orange!",
+   "Czerwony i żółty dają pomarańczowy!"
+  ],
+  [
+   "What do blue and yellow make?",
+   "Co powstanie z niebieskiego i żółtego?"
+  ],
+  [
+   "Blue and yellow make green!",
+   "Niebieski i żółty dają zielony!"
+  ],
+  [
+   "What do red and blue make?",
+   "Co powstanie z czerwonego i niebieskiego?"
+  ],
+  [
+   "Red and blue make purple!",
+   "Czerwony i niebieski dają fioletowy!"
+  ],
+  [
+   "What do red and white make?",
+   "Co powstanie z czerwonego i białego?"
+  ],
+  [
+   "Red and white make pink!",
+   "Czerwony i biały dają różowy!"
+  ],
+  [
+   "What do black and white make?",
+   "Co powstanie z czarnego i białego?"
+  ],
+  [
+   "Black and white make grey!",
+   "Czarny i biały dają szary!"
+  ],
+  [
+   "Find the cat in the basket!",
+   "Znajdź kota w koszyku!"
+  ],
+  [
+   "The cat is in the basket!",
+   "Kot jest w koszyku!"
+  ],
+  [
+   "Find the cat on the chest!",
+   "Znajdź kota na skrzyni!"
+  ],
+  [
+   "The cat is on the chest!",
+   "Kot jest na skrzyni!"
+  ],
+  [
+   "Find the cat under the umbrella!",
+   "Znajdź kota pod parasolem!"
+  ],
+  [
+   "The cat is under the umbrella!",
+   "Kot jest pod parasolem!"
+  ],
+  [
+   "Find the cat next to the chest!",
+   "Znajdź kota obok skrzyni!"
+  ],
+  [
+   "The cat is next to the chest!",
+   "Kot jest obok skrzyni!"
+  ],
+  [
+   "Find the cat behind the chest!",
+   "Znajdź kota za skrzynią!"
+  ],
+  [
+   "The cat is behind the chest!",
+   "Kot jest za skrzynią!"
+  ],
+  [
+   "Find the dog in the basket!",
+   "Znajdź psa w koszyku!"
+  ],
+  [
+   "The dog is in the basket!",
+   "Pies jest w koszyku!"
+  ],
+  [
+   "Find the dog on the chest!",
+   "Znajdź psa na skrzyni!"
+  ],
+  [
+   "The dog is on the chest!",
+   "Pies jest na skrzyni!"
+  ],
+  [
+   "Find the dog under the umbrella!",
+   "Znajdź psa pod parasolem!"
+  ],
+  [
+   "The dog is under the umbrella!",
+   "Pies jest pod parasolem!"
+  ],
+  [
+   "Find the dog next to the chest!",
+   "Znajdź psa obok skrzyni!"
+  ],
+  [
+   "The dog is next to the chest!",
+   "Pies jest obok skrzyni!"
+  ],
+  [
+   "Find the dog behind the chest!",
+   "Znajdź psa za skrzynią!"
+  ],
+  [
+   "The dog is behind the chest!",
+   "Pies jest za skrzynią!"
+  ],
+  [
+   "Find the bunny in the basket!",
+   "Znajdź króliczka w koszyku!"
+  ],
+  [
+   "The bunny is in the basket!",
+   "Króliczek jest w koszyku!"
+  ],
+  [
+   "Find the bunny on the chest!",
+   "Znajdź króliczka na skrzyni!"
+  ],
+  [
+   "The bunny is on the chest!",
+   "Króliczek jest na skrzyni!"
+  ],
+  [
+   "Find the bunny under the umbrella!",
+   "Znajdź króliczka pod parasolem!"
+  ],
+  [
+   "The bunny is under the umbrella!",
+   "Króliczek jest pod parasolem!"
+  ],
+  [
+   "Find the bunny next to the chest!",
+   "Znajdź króliczka obok skrzyni!"
+  ],
+  [
+   "The bunny is next to the chest!",
+   "Króliczek jest obok skrzyni!"
+  ],
+  [
+   "Find the bunny behind the chest!",
+   "Znajdź króliczka za skrzynią!"
+  ],
+  [
+   "The bunny is behind the chest!",
+   "Króliczek jest za skrzynią!"
+  ],
+  [
+   "Find the bear in the basket!",
+   "Znajdź misia w koszyku!"
+  ],
+  [
+   "The bear is in the basket!",
+   "Miś jest w koszyku!"
+  ],
+  [
+   "Find the bear on the chest!",
+   "Znajdź misia na skrzyni!"
+  ],
+  [
+   "The bear is on the chest!",
+   "Miś jest na skrzyni!"
+  ],
+  [
+   "Find the bear under the umbrella!",
+   "Znajdź misia pod parasolem!"
+  ],
+  [
+   "The bear is under the umbrella!",
+   "Miś jest pod parasolem!"
+  ],
+  [
+   "Find the bear next to the chest!",
+   "Znajdź misia obok skrzyni!"
+  ],
+  [
+   "The bear is next to the chest!",
+   "Miś jest obok skrzyni!"
+  ],
+  [
+   "Find the bear behind the chest!",
+   "Znajdź misia za skrzynią!"
+  ],
+  [
+   "The bear is behind the chest!",
+   "Miś jest za skrzynią!"
   ]
  ]
 }

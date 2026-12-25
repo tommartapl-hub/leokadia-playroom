@@ -8,12 +8,13 @@ import { isSpeaking } from './core/voice';
 import { book, drawStickers } from './ui/stickers';
 import { openSheet } from './ui/grownups';
 import { walk } from './ui/home';
+import { times } from './ui/visitors';
 import { trainTest } from './activities/numbers/train';
 import { img } from './core/art';
 
 export function exposeForTests() {
   (window as unknown as { __app: object }).__app = {
-    S, save, ACTS, go, hooks, Photos, celebrate, wordsHTML, img, book, drawStickers, openSheet, walk, trainTest, stickerState, isSpeaking,
+    S, save, ACTS, go, hooks, Photos, celebrate, wordsHTML, img, book, drawStickers, openSheet, walk, trainTest, stickerState, isSpeaking, times,
     get current() { return screens.current; },
     get currentAct() { return screens.currentAct; },
   };

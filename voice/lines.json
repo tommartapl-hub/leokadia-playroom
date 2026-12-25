@@ -4007,6 +4007,342 @@
   "en": "The pig is on the tractor!",
   "pl": "Świnka jest na traktorze!"
  },
+ "dc_title": {
+  "en": "Dot dice!",
+  "pl": "Kostki!"
+ },
+ "dc_ask": {
+  "en": "How many dots?",
+  "pl": "Ile jest kropek?"
+ },
+ "mr_title": {
+  "en": "More or less!",
+  "pl": "Więcej czy mniej?"
+ },
+ "mr_more": {
+  "en": "Where are there more?",
+  "pl": "Gdzie jest więcej?"
+ },
+ "mr_less": {
+  "en": "Where are there fewer?",
+  "pl": "Gdzie jest mniej?"
+ },
+ "mr_yes_more": {
+  "en": "Yes, there are more here!",
+  "pl": "Tak, tu jest więcej!"
+ },
+ "mr_yes_less": {
+  "en": "Yes, there are fewer here!",
+  "pl": "Tak, tu jest mniej!"
+ },
+ "nx_title": {
+  "en": "Number trail!",
+  "pl": "Szlak liczb!"
+ },
+ "nx_next": {
+  "en": "Which number comes next?",
+  "pl": "Jaka liczba będzie następna?"
+ },
+ "nx_gap": {
+  "en": "Which number is missing?",
+  "pl": "Jakiej liczby brakuje?"
+ },
+ "bd_title": {
+  "en": "Make five and ten!",
+  "pl": "Do pięciu i do dziesięciu!"
+ },
+ "bd_ask5": {
+  "en": "How many more to make five?",
+  "pl": "Ile brakuje do pięciu?"
+ },
+ "bd_ask10": {
+  "en": "How many more to make ten?",
+  "pl": "Ile brakuje do dziesięciu?"
+ },
+ "mx_title": {
+  "en": "Mix the colours!",
+  "pl": "Mieszamy kolory!"
+ },
+ "mx_pour": {
+  "en": "Tap both colours!",
+  "pl": "Dotknij obu kolorów!"
+ },
+ "c_white": {
+  "en": "White!",
+  "pl": "Biały!"
+ },
+ "c_black": {
+  "en": "Black!",
+  "pl": "Czarny!"
+ },
+ "c_grey": {
+  "en": "Grey!",
+  "pl": "Szary!"
+ },
+ "hd_title": {
+  "en": "Hide and seek!",
+  "pl": "Zabawa w chowanego!"
+ },
+ "tr_title": {
+  "en": "My treasures!",
+  "pl": "Moje skarby!"
+ },
+ "tr_all": {
+  "en": "You have them all!",
+  "pl": "Masz już wszystko!"
+ },
+ "bd_5_1": {
+  "en": "One and four make five!",
+  "pl": "Jeden i cztery to pięć!"
+ },
+ "bd_5_2": {
+  "en": "Two and three make five!",
+  "pl": "Dwa i trzy to pięć!"
+ },
+ "bd_5_3": {
+  "en": "Three and two make five!",
+  "pl": "Trzy i dwa to pięć!"
+ },
+ "bd_5_4": {
+  "en": "Four and one make five!",
+  "pl": "Cztery i jeden to pięć!"
+ },
+ "bd_10_1": {
+  "en": "One and nine make ten!",
+  "pl": "Jeden i dziewięć to dziesięć!"
+ },
+ "bd_10_2": {
+  "en": "Two and eight make ten!",
+  "pl": "Dwa i osiem to dziesięć!"
+ },
+ "bd_10_3": {
+  "en": "Three and seven make ten!",
+  "pl": "Trzy i siedem to dziesięć!"
+ },
+ "bd_10_4": {
+  "en": "Four and six make ten!",
+  "pl": "Cztery i sześć to dziesięć!"
+ },
+ "bd_10_5": {
+  "en": "Five and five make ten!",
+  "pl": "Pięć i pięć to dziesięć!"
+ },
+ "bd_10_6": {
+  "en": "Six and four make ten!",
+  "pl": "Sześć i cztery to dziesięć!"
+ },
+ "bd_10_7": {
+  "en": "Seven and three make ten!",
+  "pl": "Siedem i trzy to dziesięć!"
+ },
+ "bd_10_8": {
+  "en": "Eight and two make ten!",
+  "pl": "Osiem i dwa to dziesięć!"
+ },
+ "bd_10_9": {
+  "en": "Nine and one make ten!",
+  "pl": "Dziewięć i jeden to dziesięć!"
+ },
+ "mx_ask_orange": {
+  "en": "What do red and yellow make?",
+  "pl": "Co powstanie z czerwonego i żółtego?"
+ },
+ "mx_is_orange": {
+  "en": "Red and yellow make orange!",
+  "pl": "Czerwony i żółty dają pomarańczowy!"
+ },
+ "mx_ask_green": {
+  "en": "What do blue and yellow make?",
+  "pl": "Co powstanie z niebieskiego i żółtego?"
+ },
+ "mx_is_green": {
+  "en": "Blue and yellow make green!",
+  "pl": "Niebieski i żółty dają zielony!"
+ },
+ "mx_ask_purple": {
+  "en": "What do red and blue make?",
+  "pl": "Co powstanie z czerwonego i niebieskiego?"
+ },
+ "mx_is_purple": {
+  "en": "Red and blue make purple!",
+  "pl": "Czerwony i niebieski dają fioletowy!"
+ },
+ "mx_ask_pink": {
+  "en": "What do red and white make?",
+  "pl": "Co powstanie z czerwonego i białego?"
+ },
+ "mx_is_pink": {
+  "en": "Red and white make pink!",
+  "pl": "Czerwony i biały dają różowy!"
+ },
+ "mx_ask_grey": {
+  "en": "What do black and white make?",
+  "pl": "Co powstanie z czarnego i białego?"
+ },
+ "mx_is_grey": {
+  "en": "Black and white make grey!",
+  "pl": "Czarny i biały dają szary!"
+ },
+ "hd_find_cat_in": {
+  "en": "Find the cat in the basket!",
+  "pl": "Znajdź kota w koszyku!"
+ },
+ "hd_is_cat_in": {
+  "en": "The cat is in the basket!",
+  "pl": "Kot jest w koszyku!"
+ },
+ "hd_find_cat_on": {
+  "en": "Find the cat on the chest!",
+  "pl": "Znajdź kota na skrzyni!"
+ },
+ "hd_is_cat_on": {
+  "en": "The cat is on the chest!",
+  "pl": "Kot jest na skrzyni!"
+ },
+ "hd_find_cat_under": {
+  "en": "Find the cat under the umbrella!",
+  "pl": "Znajdź kota pod parasolem!"
+ },
+ "hd_is_cat_under": {
+  "en": "The cat is under the umbrella!",
+  "pl": "Kot jest pod parasolem!"
+ },
+ "hd_find_cat_next": {
+  "en": "Find the cat next to the chest!",
+  "pl": "Znajdź kota obok skrzyni!"
+ },
+ "hd_is_cat_next": {
+  "en": "The cat is next to the chest!",
+  "pl": "Kot jest obok skrzyni!"
+ },
+ "hd_find_cat_behind": {
+  "en": "Find the cat behind the chest!",
+  "pl": "Znajdź kota za skrzynią!"
+ },
+ "hd_is_cat_behind": {
+  "en": "The cat is behind the chest!",
+  "pl": "Kot jest za skrzynią!"
+ },
+ "hd_find_dog_in": {
+  "en": "Find the dog in the basket!",
+  "pl": "Znajdź psa w koszyku!"
+ },
+ "hd_is_dog_in": {
+  "en": "The dog is in the basket!",
+  "pl": "Pies jest w koszyku!"
+ },
+ "hd_find_dog_on": {
+  "en": "Find the dog on the chest!",
+  "pl": "Znajdź psa na skrzyni!"
+ },
+ "hd_is_dog_on": {
+  "en": "The dog is on the chest!",
+  "pl": "Pies jest na skrzyni!"
+ },
+ "hd_find_dog_under": {
+  "en": "Find the dog under the umbrella!",
+  "pl": "Znajdź psa pod parasolem!"
+ },
+ "hd_is_dog_under": {
+  "en": "The dog is under the umbrella!",
+  "pl": "Pies jest pod parasolem!"
+ },
+ "hd_find_dog_next": {
+  "en": "Find the dog next to the chest!",
+  "pl": "Znajdź psa obok skrzyni!"
+ },
+ "hd_is_dog_next": {
+  "en": "The dog is next to the chest!",
+  "pl": "Pies jest obok skrzyni!"
+ },
+ "hd_find_dog_behind": {
+  "en": "Find the dog behind the chest!",
+  "pl": "Znajdź psa za skrzynią!"
+ },
+ "hd_is_dog_behind": {
+  "en": "The dog is behind the chest!",
+  "pl": "Pies jest za skrzynią!"
+ },
+ "hd_find_bunny_in": {
+  "en": "Find the bunny in the basket!",
+  "pl": "Znajdź króliczka w koszyku!"
+ },
+ "hd_is_bunny_in": {
+  "en": "The bunny is in the basket!",
+  "pl": "Króliczek jest w koszyku!"
+ },
+ "hd_find_bunny_on": {
+  "en": "Find the bunny on the chest!",
+  "pl": "Znajdź króliczka na skrzyni!"
+ },
+ "hd_is_bunny_on": {
+  "en": "The bunny is on the chest!",
+  "pl": "Króliczek jest na skrzyni!"
+ },
+ "hd_find_bunny_under": {
+  "en": "Find the bunny under the umbrella!",
+  "pl": "Znajdź króliczka pod parasolem!"
+ },
+ "hd_is_bunny_under": {
+  "en": "The bunny is under the umbrella!",
+  "pl": "Króliczek jest pod parasolem!"
+ },
+ "hd_find_bunny_next": {
+  "en": "Find the bunny next to the chest!",
+  "pl": "Znajdź króliczka obok skrzyni!"
+ },
+ "hd_is_bunny_next": {
+  "en": "The bunny is next to the chest!",
+  "pl": "Króliczek jest obok skrzyni!"
+ },
+ "hd_find_bunny_behind": {
+  "en": "Find the bunny behind the chest!",
+  "pl": "Znajdź króliczka za skrzynią!"
+ },
+ "hd_is_bunny_behind": {
+  "en": "The bunny is behind the chest!",
+  "pl": "Króliczek jest za skrzynią!"
+ },
+ "hd_find_bear_in": {
+  "en": "Find the bear in the basket!",
+  "pl": "Znajdź misia w koszyku!"
+ },
+ "hd_is_bear_in": {
+  "en": "The bear is in the basket!",
+  "pl": "Miś jest w koszyku!"
+ },
+ "hd_find_bear_on": {
+  "en": "Find the bear on the chest!",
+  "pl": "Znajdź misia na skrzyni!"
+ },
+ "hd_is_bear_on": {
+  "en": "The bear is on the chest!",
+  "pl": "Miś jest na skrzyni!"
+ },
+ "hd_find_bear_under": {
+  "en": "Find the bear under the umbrella!",
+  "pl": "Znajdź misia pod parasolem!"
+ },
+ "hd_is_bear_under": {
+  "en": "The bear is under the umbrella!",
+  "pl": "Miś jest pod parasolem!"
+ },
+ "hd_find_bear_next": {
+  "en": "Find the bear next to the chest!",
+  "pl": "Znajdź misia obok skrzyni!"
+ },
+ "hd_is_bear_next": {
+  "en": "The bear is next to the chest!",
+  "pl": "Miś jest obok skrzyni!"
+ },
+ "hd_find_bear_behind": {
+  "en": "Find the bear behind the chest!",
+  "pl": "Znajdź misia za skrzynią!"
+ },
+ "hd_is_bear_behind": {
+  "en": "The bear is behind the chest!",
+  "pl": "Miś jest za skrzynią!"
+ },
  "ek_title": {
   "en": "Encykleokadia!",
   "pl": "Encykleokadia!"

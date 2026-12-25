@@ -59,6 +59,8 @@ export const STATES: [string, string | null, number?, boolean?][] = [
   ['ocean', goto('ocean', `A.S.ocean.met=['clown','turtle','seahorse','sword']`), 1800], ['ocean-clean', `__tap('.dntool.clean')`, 1500, true], ['ocean-ask', `(async()=>{${A}A.S.ocean.level=3;await A.go('home');await A.go('ocean');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
   ['gems', goto('gems', `A.S.gems.found=['amber','amethyst','gold','emerald','ruby']`), 1800], ['gems-dig', `__tap('.dntool.dig')`, 1500, true], ['gems-ask', `(async()=>{${A}A.S.gems.level=4;await A.go('home');await A.go('gems');await new Promise(r=>setTimeout(r,700));__tap('.dntool.ask')})()`, 2200],
   ['kind', goto('kind', `A.S.kind=['hello','please','thanks','sorry','share','turn','different']`), 1800], ['kind-story', `__tap('.khplant.next')`, 1700, true], ['kind-deed', `__tap('[data-pick="kind"]')`, 1700, true],
+  ...[['dice', 4], ['more', 4], ['trail', 5], ['bonds', 4], ['mix', 3], ['hide', 4]].flatMap(([g, top]) => [1, top].map(l => [`${g}-${l}`, goto(String(g), `A.S.think.${g}={level:${l},run:0}`), 1700] as [string, string, number])),
+  ['treasures', goto('treasures', `A.S.gems.found=['amber'];A.S.dino.woken=['tricer','trex','stego','giraffa','ankylo','para','spino','raptor']`), 1700],
   ['cheer', `(async()=>{${A}await A.go('home');A.celebrate('count20')})()`, 1400],
   ['pause', goto('pause'), 900],
   ['settings', `(async()=>{${A}await A.go('home');A.openSheet()})()`, 900],
@@ -123,8 +125,9 @@ const CHECK = () => {
 const [part, parts] = (process.argv.find(a => a.startsWith('--part='))?.slice(7) || '1/1').split('/').map(Number);
 const groups: (typeof STATES)[] = [];
 for (const s of STATES) { const g = groups.at(-1), base = (x: string) => x.split('-')[0]; if (g && (s[3] || base(g[0][0]) === base(s[0]))) g.push(s); else groups.push([s]); }
+const only = process.argv.find(a => a.startsWith('--only='))?.slice(7);      // --only=dice|hide: just the screens whose name matches
 const mine: typeof STATES = []; let count = 0;
-for (const g of groups) { if (Math.min(parts, Math.floor(count / STATES.length * parts) + 1) === part) mine.push(...g); count += g.length; }
+for (const g of groups) { if (Math.min(parts, Math.floor(count / STATES.length * parts) + 1) === part) mine.push(...(only ? g.filter(s => new RegExp(only).test(s[0])) : g)); count += g.length; }
 const { url, server } = await serve();
 const b = await launch();
 const report: Record<string, string[]> = {};
