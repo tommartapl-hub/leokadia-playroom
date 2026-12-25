@@ -250,5 +250,101 @@
   "author": "Bidgee",
   "licence": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Thunder.ogg"
+ },
+ "fr-rooster": {
+  "title": "Rooster crowing",
+  "author": "Georgethewriter",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rooster_crowing.oga"
+ },
+ "fr-hurdy": {
+  "title": "HurdySample",
+  "author": "Fenevad",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:HurdySample.ogg"
+ },
+ "fr-biniou": {
+  "title": "La Gavotte de Gumen-sur-Scorff (1927)",
+  "author": "Le Guennec and Le Bouc",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Gavotte_de_Gumen-sur-Scorff_(1927).ogg"
+ },
+ "es-guitar": {
+  "title": "El Noi de la Mare (guitar)",
+  "author": "Jujutacular",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Noi_de_la_Mare_(guitar).ogg"
+ },
+ "no-lemming": {
+  "title": "Noorse lemming - SoundCloud - Beeld en Geluid",
+  "author": "Beeld en Geluid",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noorse_lemming_-_SoundCloud_-_Beeld_en_Geluid.ogg"
+ },
+ "no-orca": {
+  "title": "Killer whale",
+  "author": "U.S. National Park Service",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Killer_whale.ogg"
+ },
+ "us-alligator": {
+  "title": "Alligatorbellowedit",
+  "author": "Borisblue",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Alligatorbellowedit.ogg"
+ },
+ "us-prairiedog": {
+  "title": "Cynomys ludovicianus barking-audio",
+  "author": "W0lfie",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Cynomys_ludovicianus_barking-audio.ogg"
+ },
+ "us-banjo": {
+  "title": "Carnival of Venice, composed by Julius Benedict, arranged for banjo and played by Alfred A. Farland",
+  "author": "Alfred A. Farland, arranger for banjo, banjo solo Julius Benedict, composer",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Carnival_of_Venice,_composed_by_Julius_Benedict,_arranged_for_banjo_and_played_by_Alfred_A._Farland.flac"
+ },
+ "us-jazz": {
+  "title": "Jazz-Sax",
+  "author": "Serolillo",
+  "licence": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Jazz-Sax.ogg"
+ },
+ "us-rocket": {
+  "title": "Apollo 8 liftoff",
+  "author": "NASA",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Apollo_8_liftoff.ogg"
+ },
+ "pe-panpipe": {
+  "title": "Interpretación del tema \"Mula Lunthata\" ejecutada con sikus Malta - Sonido conjunto de Ira y Arka",
+  "author": "Abel Christian Apaza Amanqui",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Interpretaci%C3%B3n_del_tema_%22Mula_Lunthata%22_ejecutada_con_sikus_Malta_-_Sonido_conjunto_de_Ira_y_Arka.wav"
+ },
+ "pe-cajon": {
+  "title": "Cajon walter",
+  "author": "Video: anro , cajón player: Walter Termer and art director: paddy",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cajon_walter.ogv"
+ },
+ "cn-erhu": {
+  "title": "二泉映月",
+  "author": "Originally composed and performed by 阿炳 (Abing), record by: David290 , performed by :Zhang Peijian",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E6%B3%89%E6%98%A0%E6%9C%88.ogg"
+ },
+ "cn-gong": {
+  "title": "Gong55",
+  "author": "stephan",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gong55.ogg"
+ },
+ "za-vuvuzela": {
+  "title": "Vuvuzela single note",
+  "author": "DisillusionedBitterAndKnackered",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vuvuzela_single_note.ogg"
  }
 }

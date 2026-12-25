@@ -16,10 +16,15 @@ PICK = {'pl-stork': ('1roa2s9.ogg', 7, None), 'pl-wolf': ('9p3aso.ogg', 9, None)
         'eg-camel': ('1o97lj2.ogg', 6, None), 'eg-ibis': ('cqym1h.ogg', 7, None), 'eg-oud': ('1kk0qod.ogg', 7, None), 'eg-tabla': ('y3dokh.ogg', 9, None), 'ke-lion': ('ycoayu.wav', 9, None), 'ke-kalimba': ('1y706ma.ogg', 9, None),
         'in-peacock': ('1dt4sv4.ogg', 7, None), 'in-sitar': ('1xr3swi.ogg', 9, None), 'in-bansuri': ('z1xjgb.ogg', 10, None), 'jp-deer': ('1dx8udv.ogg', 7, None), 'jp-koto': ('1w8hsjy.ogg', 10, None), 'au-kookaburra': ('4k3b71.ogg', 9, None), 'au-didge': ('1cknbsu.ogg', 9, None),
         'br-toucan': ('1jczers.ogg', 7, None), 'br-samba': ('1orcguz.ogg', 9, None), 'br-berimbau': ('g7f13m.ogg', 9, None), 'mx-quetzal': ('8gdtdh.ogg', 8, None), 'mx-maracas': ('11e8h5h.ogg', 6, None), 'oc-whale': ('wwf4in.ogg', 10, None), 'bu-cricket': ('h7wri.ogg', 6, None),
-        'am-howler': ('1jg85rh.ogg', 9, None), 'we-lightning': ('115xeh3.ogg', 9, None)}
+        'am-howler': ('1jg85rh.ogg', 9, None), 'we-lightning': ('115xeh3.ogg', 9, None),
+        'fr-rooster': ('oppwug.oga', 9, None), 'fr-hurdy': ('9z0apz.ogg', 9, None), 'fr-biniou': ('qwjcho.ogg', 9, None), 'es-guitar': ('tr0jyq.ogg', 9, None), 'no-lemming': ('ym1pel.ogg', 9, None),
+        'no-orca': ('1c2rnzn.ogg', 9, None), 'us-alligator': ('1g8l9bh.ogg', 9, None), 'us-prairiedog': ('16unjh6.ogg', 9, None), 'us-banjo': ('12meo8z.flac', 9, None), 'us-jazz': ('uto6tv.ogg', 9, None),
+        'us-rocket': ('5eoxd6.ogg', 9, None), 'pe-panpipe': ('rkpqar.wav', 9, None), 'pe-cajon': ('f0foxu.ogv', 9, None), 'cn-erhu': ('csswx0.ogg', 9, None), 'cn-gong': ('1trhm8w.ogg', 9, None),
+        'za-vuvuzela': ('b5es6f.ogg', 9, None)}
 
+HIGH = {'us-rocket': 150}      # mostly a rumble too deep for a tablet's speaker: keep what can be heard
 # Makers that Commons names in the page's own words and not in its author field.
-MAKER = {'ie-puffin': 'Lawrence Shove, The British Library Board', 'jp-deer': 'Lawrence Shove, The British Library Board', 'pl-wolf': 'U.S. Fish and Wildlife Service', 'br-berimbau': 'Aarchiba', 'mx-maracas': 'wikipedia-ce', 'pl-accordion': 'Clngre'}
+MAKER = {'ie-puffin': 'Lawrence Shove, The British Library Board', 'jp-deer': 'Lawrence Shove, The British Library Board', 'pl-wolf': 'U.S. Fish and Wildlife Service', 'br-berimbau': 'Aarchiba', 'mx-maracas': 'wikipedia-ce', 'pl-accordion': 'Clngre', 'fr-hurdy': 'Fenevad', 'us-rocket': 'NASA', 'no-orca': 'U.S. National Park Service', 'fr-biniou': 'Le Guennec and Le Bouc'}
 
 
 def b36(h):
@@ -39,7 +44,7 @@ for i in media.values(): i.pop('s', None)
 for id_, (name, most, at) in PICK.items():
     rec = next((r for r in recs.get(id_, []) if file_of(r) == name), None); path = 'listen/audio/' + name
     if not rec or not os.path.exists(path) or not media.get(id_, {}).get('n'): print('LEFT OUT', id_, 'record' if not rec else 'file' if not os.path.exists(path) else 'no picture'); continue
-    raw = subprocess.run([ff, '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(R), '-af', 'highpass=f=45', '-f', 'f32le', '-'], capture_output=True).stdout; a = np.frombuffer(raw, 'f4').astype(float)
+    raw = subprocess.run([ff, '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(R), '-af', f'highpass=f={HIGH.get(id_, 45)}', '-f', 'f32le', '-'], capture_output=True).stdout; a = np.frombuffer(raw, 'f4').astype(float)
     w = R // 20; e = np.sqrt((a[:len(a) // w * w].reshape(-1, w) ** 2).mean(1)); loud = np.percentile(e, 95)
     n = int(most * 20)
     if at is None:      # the liveliest stretch of that length, begun just before a sound starts

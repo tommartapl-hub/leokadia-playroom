@@ -153,7 +153,7 @@ function walkIn(from: number, wait = 0) {
   const b = track.children[room]?.querySelector<HTMLElement>('.t-leo'); if (!b || reducedMotion() || !hasPics(STEPS)) return;
   const no = ++walkNo; b.classList.remove('walks', 'jumps');
   if (wait) { b.classList.add('away'); window.setTimeout(() => { if (no === walkNo && b.classList.contains('away')) walkIn(from); }, wait); return; }
-  b.classList.remove('away');
+  b.classList.remove('away'); if (!b.offsetParent) return;      // Home has been left meanwhile
   const me = b.getBoundingClientRect(), host = $('rooms').getBoundingClientRect(), x = b.offsetLeft + (b.offsetParent as HTMLElement).getBoundingClientRect().left - track.children[room].getBoundingClientRect().left;
   const far = from < 0 ? -(x + me.width * 1.3) : host.width - x + me.width * 0.3, ms = Math.max(900, Math.min(2100, Math.abs(far) / me.width * 420));
   strides(b); b.style.setProperty('--turn', String(-from)); b.classList.add('walks');
