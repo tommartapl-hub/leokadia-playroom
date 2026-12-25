@@ -15,3 +15,8 @@ au-kangaroo | 1 | 0 | 12
 mx-monarch | 2 | 121 | 14
 sp-station | 1 | 114 | 5
 oc-jelly | 2 | 186 | 11
+# Eight more countries, 25 Dec 2026
+es-flamenco | 8 | | | f9
+us-geyser | 1 | | | f9
+us-prairiedog | 2 | | | f9
+pe-llama | 2 | | | f9

@@ -15146,6 +15146,231 @@
    "take": 0,
    "checked": true,
    "tempo": 1.24
+  },
+  "en_ge_gold": {
+   "text": "Gold!",
+   "sig": "2e9f77b370d66013",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_ge_amber": {
+   "text": "Amber!",
+   "sig": "7c7e5aff2928c3e4",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "en_ge_pumice": {
+   "text": "Pumice!",
+   "sig": "0e7654e080311a2f",
+   "engine": "chatterbox",
+   "seconds": 0.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_ge_amethyst": {
+   "text": "Amethyst!",
+   "sig": "1d05611f1dc3afbb",
+   "engine": "chatterbox",
+   "seconds": 0.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ek_o_ge": {
+   "text": "Gems and rocks!",
+   "sig": "ff710c0f18cdeea5",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "es_ge_gold": {
+   "text": "Gold is a soft and shiny metal.",
+   "sig": "8b02a5118abd4362",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "es_ge_amethyst": {
+   "text": "Amethyst is a purple kind of quartz.",
+   "sig": "e13362870b19fcd4",
+   "engine": "chatterbox",
+   "seconds": 2.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "em_ge_gold": {
+   "text": "Little lumps of gold are called nuggets.",
+   "sig": "5f10d2774dd74317",
+   "engine": "chatterbox",
+   "seconds": 2.83,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_ge_diamond": {
+   "text": "The diamond is the hardest natural stone.",
+   "sig": "7a579b45ac2fa1fe",
+   "engine": "chatterbox",
+   "seconds": 2.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_ge_pyrite": {
+   "text": "Pyrite often grows in the shape of a cube.",
+   "sig": "f0228d30d99329c7",
+   "engine": "chatterbox",
+   "seconds": 3.16,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_ge_diamond": {
+   "text": "Most diamonds are more than a billion years old.",
+   "sig": "d754a9f706c78c86",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_ge_opal": {
+   "text": "An opal flashes with many colours when you turn it.",
+   "sig": "b1e5c3726acc88fc",
+   "engine": "chatterbox",
+   "seconds": 4.17,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_ge_amber": {
+   "text": "Amber is tree resin that turned hard millions of years ago.",
+   "sig": "cff8b5c2347f6737",
+   "engine": "chatterbox",
+   "seconds": 4.57,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_ge_opal": {
+   "text": "Opal!",
+   "sig": "b82440fdfbccd9e4",
+   "engine": "chatterbox",
+   "seconds": 0.75,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_ge_pyrite": {
+   "text": "Pyrite!",
+   "sig": "856673e01d7994cb",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "en_ge_diamond": {
+   "text": "Diamond!",
+   "sig": "11af6cf48b1ba540",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_ge_malachite": {
+   "text": "Malachite!",
+   "sig": "bba77dc1fde9e047",
+   "engine": "chatterbox",
+   "seconds": 1.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_ge_pyrite": {
+   "text": "People call it fool’s gold.",
+   "sig": "aa3ff10c729b35a6",
+   "engine": "chatterbox",
+   "seconds": 1.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_ge_opal": {
+   "text": "Many opals come from Australia.",
+   "sig": "233ee0d1df7141a1",
+   "engine": "chatterbox",
+   "seconds": 2.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "em_ge_pumice": {
+   "text": "It is so light that it floats on water.",
+   "sig": "90e8fedd9f88143a",
+   "engine": "chatterbox",
+   "seconds": 2.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "em_ge_malachite": {
+   "text": "When it is cut, you can see pretty bands.",
+   "sig": "f6610e24a2f54574",
+   "engine": "chatterbox",
+   "seconds": 2.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_ge_amber": {
+   "text": "Sometimes there is a little insect inside.",
+   "sig": "063b136f12fd2941",
+   "engine": "chatterbox",
+   "seconds": 3.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "em_ge_amethyst": {
+   "text": "Its crystals can grow inside a hollow rock.",
+   "sig": "ba61256e8a14de50",
+   "engine": "chatterbox",
+   "seconds": 3.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "es_ge_malachite": {
+   "text": "Malachite is green because there is copper in it.",
+   "sig": "a79c4fd388a2b9ba",
+   "engine": "chatterbox",
+   "seconds": 3.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "es_ge_pumice": {
+   "text": "Pumice is a rock from a volcano, full of little holes.",
+   "sig": "7dbb59683dcf89ac",
+   "engine": "chatterbox",
+   "seconds": 3.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
   }
  },
  "voice": "tom-en",

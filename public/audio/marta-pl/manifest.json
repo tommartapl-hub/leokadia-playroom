@@ -13463,6 +13463,206 @@
    "seconds": 4.09,
    "take": 0,
    "checked": true
+  },
+  "en_ge_gold": {
+   "text": "Złoto!",
+   "sig": "817115c6f69aad93",
+   "engine": "chatterbox",
+   "seconds": 0.95,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_pumice": {
+   "text": "Pumeks!",
+   "sig": "8bf9736fb1f2f2bd",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_diamond": {
+   "text": "Diament!",
+   "sig": "89b8715dad3d9dcb",
+   "engine": "chatterbox",
+   "seconds": 1.0,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_malachite": {
+   "text": "Malachit!",
+   "sig": "168c3b76c3317e86",
+   "engine": "chatterbox",
+   "seconds": 0.96,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_pyrite": {
+   "text": "Nazywa się go złotem głupców.",
+   "sig": "aa26c712ea5b09c8",
+   "engine": "chatterbox",
+   "seconds": 3.33,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_gold": {
+   "text": "Małe bryłki złota to samorodki.",
+   "sig": "ad94b977e1f2e194",
+   "engine": "chatterbox",
+   "seconds": 4.82,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_gold": {
+   "text": "Złoto to miękki i błyszczący metal.",
+   "sig": "6c13fef966300385",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_amethyst": {
+   "text": "Ametyst to fioletowa odmiana kwarcu.",
+   "sig": "c46edbfadfbc7a3b",
+   "engine": "chatterbox",
+   "seconds": 4.35,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_pyrite": {
+   "text": "Piryt często rośnie w kształcie kostki.",
+   "sig": "4a92a2b691573f38",
+   "engine": "chatterbox",
+   "seconds": 4.71,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_diamond": {
+   "text": "Większość diamentów ma ponad miliard lat.",
+   "sig": "6a58547890e0da25",
+   "engine": "chatterbox",
+   "seconds": 3.03,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_pumice": {
+   "text": "Pumeks to skała z wulkanu, pełna małych dziurek.",
+   "sig": "f0ce4685be50699d",
+   "engine": "chatterbox",
+   "seconds": 4.61,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_opal": {
+   "text": "Opal mieni się wieloma kolorami, gdy się go obraca.",
+   "sig": "93d2c0bb438fa6de",
+   "engine": "chatterbox",
+   "seconds": 3.72,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_opal": {
+   "text": "Opal!",
+   "sig": "681e9ca9912ee612",
+   "engine": "chatterbox",
+   "seconds": 0.81,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_pyrite": {
+   "text": "Piryt!",
+   "sig": "e9b463298d4d6224",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_amethyst": {
+   "text": "Ametyst!",
+   "sig": "5efbf55eff1813b6",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true
+  },
+  "en_ge_amber": {
+   "text": "Bursztyn!",
+   "sig": "58bbf4aa82101a07",
+   "engine": "chatterbox",
+   "seconds": 1.08,
+   "take": 0,
+   "checked": true
+  },
+  "ek_o_ge": {
+   "text": "Kamienie i skały!",
+   "sig": "54d64308bfdc070a",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_amber": {
+   "text": "Czasem w środku jest mały owad.",
+   "sig": "d5250f816fbdc08a",
+   "engine": "chatterbox",
+   "seconds": 2.86,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_opal": {
+   "text": "Wiele opali pochodzi z Australii.",
+   "sig": "de5495824d155490",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_pumice": {
+   "text": "Jest tak lekki, że pływa po wodzie.",
+   "sig": "61996ecae331dbe0",
+   "engine": "chatterbox",
+   "seconds": 2.72,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_malachite": {
+   "text": "Po przecięciu widać w nim ładne paski.",
+   "sig": "cd1d11b880c1393a",
+   "engine": "chatterbox",
+   "seconds": 3.45,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_diamond": {
+   "text": "Diament to najtwardszy naturalny kamień.",
+   "sig": "0954145b9d5d4f82",
+   "engine": "chatterbox",
+   "seconds": 2.58,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_malachite": {
+   "text": "Malachit jest zielony, bo jest w nim miedź.",
+   "sig": "d3b08cbb12c7fcd7",
+   "engine": "chatterbox",
+   "seconds": 5.98,
+   "take": 0,
+   "checked": true
+  },
+  "em_ge_amethyst": {
+   "text": "Jego kryształy mogą rosnąć w środku pustej skały.",
+   "sig": "3395be87fd981a87",
+   "engine": "chatterbox",
+   "seconds": 3.39,
+   "take": 0,
+   "checked": true
+  },
+  "es_ge_amber": {
+   "text": "Bursztyn to żywica drzew, która stwardniała miliony lat temu.",
+   "sig": "2a2489944365c832",
+   "engine": "chatterbox",
+   "seconds": 4.35,
+   "take": 0,
+   "checked": true
   }
  },
  "voice": "marta-pl",

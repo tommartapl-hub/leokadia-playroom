@@ -24,6 +24,15 @@ About 20 minutes, on the real iPad, before the new version is used every day. Ti
 - [ ] Encykleokadia: open the book, a country, a photograph, a film, and go back.
 - [ ] Turn the iPad both ways in five different games. Nothing is cut off.
 
+## New on 25 December
+- [ ] The opening is slow and calm enough, and a tap still skips on.
+- [ ] Home: the beach is the last room. Pirates, the sea, the gems and swimming all open.
+- [ ] Dinosaurs: is the roar right, or too frightening?
+- [ ] Pirates: sail, follow the footprints, dig, find the key. Gems: dig, tap with the hammer, rub until it shines.
+- [ ] Under the sea: steering the submarine with a finger feels easy.
+- [ ] Kind hearts: the Polish sounds natural to Marta.
+- [ ] Encykleokadia: open two of the new countries and "Gems and rocks".
+
 ## Without internet
 - [ ] Grown-ups' corner, **This app**: save the big sections and wait until each says "Saved on this device".
 - [ ] Switch on Aeroplane mode, close the app completely, open it again.

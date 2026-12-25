@@ -2,7 +2,22 @@
 
 Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next unfinished step.
 
-## Where we are (24 December 2026)
+## Tom's last additions, 25 December 2026 (branch `dinosaurs`, on this PC only, not published)
+
+| Asked for | What was built |
+|---|---|
+| Dinosaurs | `src/activities/dino`: eggs, digging, feeding, a day in the valley |
+| Blink and a second walking pose | Leokadia on Home (`tests/leo.ts`) |
+| Slower opening | About 11 seconds, with a tap to go on (`tests/intro.ts`) |
+| Pirates, oceans | `src/activities/pirate` and `ocean`; both on the new beach room of Home, with the gems and swimming |
+| Gem stones and rocks, with the digging | `src/activities/gems`: dig, crack, polish, collect 12; and a topic "Gems and rocks" in Encykleokadia |
+| Values, respect and manners, in Polish and English | "Kind hearts / Dobre serduszka", `src/activities/kind`: 12 short stories with a choice. A less kind choice is never told off, it only shows what happens |
+| More countries | France, Spain, Greece, Norway, the USA, Peru, China and South Africa |
+
+`npm run test:adventures` plays all four new games. Pictures are drawn and finished on Kaggle (`tools/build-notebook.ts`, `tools/build-finish.ts`, `tools/place_art.py`).
+The voices for these are made on Kaggle too (`voice/kaggle_pack.py`, private dataset, deleted when the recordings are finished; Tom and Marta agreed).
+The new Polish lines were checked by Claude and not by Marta; Tom decided this. It is written in `voice/approved-polish.json`.
+## Where we were (24 December 2026)
 
 The website has the version of 24 December, commit 0598ac6 (published with Tom's yes; before that it still had the build of 22 December). Tom's review of that version is on the local branch `tom-review-1` (restore point: tag `before-tom-review-1`). Tom said yes to publishing it on 24 December 2026.
 
