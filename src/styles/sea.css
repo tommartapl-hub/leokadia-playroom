@@ -29,7 +29,7 @@
 .prfoot.next{animation:dnglow 1.5s ease-in-out infinite}
 .prfoot.been{opacity:.45}
 .prfoot.no{animation:dnshake .5s}.prfoot.look{animation:dnglow .5s 3}
-.prleo{width:24vmin;height:27vmin;object-fit:contain;object-position:50% 100%;translate:-50% -86%!important;pointer-events:none;transition:left .6s ease-in-out,top .6s ease-in-out;z-index:2}
+.prleo{width:19vmin;height:27vmin;object-fit:contain;object-position:50% 100%;translate:-50% -86%!important;pointer-events:none;transition:left .6s ease-in-out,top .6s ease-in-out;z-index:2}
 
 /* A thing under the sand */
 .prburied{position:absolute;width:30vmin;height:26vmin;transform:translate(-50%,-50%);transition:transform .7s var(--ease-pop)}

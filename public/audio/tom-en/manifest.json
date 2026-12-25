@@ -7195,8 +7195,8 @@
    "text": "Food",
    "sig": "3b2f5c41f9b5ffb6",
    "engine": "chatterbox",
-   "seconds": 0.63,
-   "take": 0,
+   "seconds": 0.55,
+   "take": 1,
    "checked": true,
    "tempo": 1.15
   },
@@ -7204,19 +7204,19 @@
    "text": "Ney!",
    "sig": "1ac1d19868bd40b9",
    "engine": "chatterbox",
-   "seconds": 1.09,
-   "take": 0,
+   "seconds": 0.66,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.46
   },
   "en_bo_eye": {
    "text": "Eye!",
    "sig": "043009d925d5d399",
    "engine": "chatterbox",
-   "seconds": 0.76,
-   "take": 0,
+   "seconds": 0.65,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.17
   },
   "ek_t_music": {
    "text": "Music",
@@ -7240,10 +7240,10 @@
    "text": "Harp!",
    "sig": "844550f82ea2bc33",
    "engine": "chatterbox",
-   "seconds": 0.71,
-   "take": 0,
+   "seconds": 0.73,
+   "take": 1,
    "checked": true,
-   "tempo": 1.33
+   "tempo": 1.39
   },
   "en_in_dosa": {
    "text": "Dosa!",
@@ -7258,10 +7258,10 @@
    "text": "Koto!",
    "sig": "124b55df237f9b4d",
    "engine": "chatterbox",
-   "seconds": 0.68,
-   "take": 0,
+   "seconds": 0.75,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.33
   },
   "ek_l_it": {
    "text": "Italy!",
@@ -7285,8 +7285,8 @@
    "text": "Robin!",
    "sig": "73597245ad6ef034",
    "engine": "chatterbox",
-   "seconds": 0.9,
-   "take": 0,
+   "seconds": 0.97,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -7303,8 +7303,8 @@
    "text": "Ugali!",
    "sig": "c339c16e867b95e5",
    "engine": "chatterbox",
-   "seconds": 0.83,
-   "take": 0,
+   "seconds": 1.31,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -7429,10 +7429,10 @@
    "text": "Zither!",
    "sig": "5f70b8e3bf0deb15",
    "engine": "chatterbox",
-   "seconds": 1.28,
-   "take": 0,
+   "seconds": 0.82,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.15
   },
   "en_it_venice": {
    "text": "Venice!",
@@ -7456,10 +7456,10 @@
    "text": "Jalebi!",
    "sig": "a82de2fb343b3f41",
    "engine": "chatterbox",
-   "seconds": 1.01,
-   "take": 0,
+   "seconds": 0.89,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.51
   },
   "en_jp_tanuki": {
    "text": "Tanuki!",
@@ -7600,10 +7600,10 @@
    "text": "Giraffe!",
    "sig": "4e98836f60cac127",
    "engine": "chatterbox",
-   "seconds": 0.91,
-   "take": 0,
+   "seconds": 0.93,
+   "take": 1,
    "checked": true,
-   "tempo": 1.46
+   "tempo": 1.17
   },
   "en_ke_mandazi": {
    "text": "Mandazi!",
@@ -7672,8 +7672,8 @@
    "text": "Lotería!",
    "sig": "934897a7b26a4f12",
    "engine": "chatterbox",
-   "seconds": 1.52,
-   "take": 0,
+   "seconds": 1.77,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -7753,10 +7753,10 @@
    "text": "Shamisen!",
    "sig": "77fda693fbc66da3",
    "engine": "chatterbox",
-   "seconds": 1.47,
-   "take": 0,
+   "seconds": 1.0,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.55
   },
   "en_au_barbecue": {
    "text": "Barbecue!",
@@ -7852,8 +7852,8 @@
    "text": "Wild boar!",
    "sig": "aef17b76ee7e2a42",
    "engine": "chatterbox",
-   "seconds": 1.16,
-   "take": 0,
+   "seconds": 1.06,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -8122,10 +8122,10 @@
    "text": "Snow monkey!",
    "sig": "1a0beaf98d550d92",
    "engine": "chatterbox",
-   "seconds": 1.12,
-   "take": 0,
+   "seconds": 1.18,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.55
   },
   "en_oc_shark": {
    "text": "Whale shark!",
@@ -8302,10 +8302,10 @@
    "text": "Kraków costume!",
    "sig": "65265d4f1bbfff4c",
    "engine": "chatterbox",
-   "seconds": 1.39,
-   "take": 0,
+   "seconds": 1.16,
+   "take": 1,
    "checked": true,
-   "tempo": 1.16
+   "tempo": 1.15
   },
   "en_en_toast": {
    "text": "Beans on toast!",
@@ -8356,8 +8356,8 @@
    "text": "Leafcutter ant!",
    "sig": "9d03926d55726dd2",
    "engine": "chatterbox",
-   "seconds": 1.17,
-   "take": 0,
+   "seconds": 1.18,
+   "take": 1,
    "checked": true,
    "tempo": 1.15
   },
@@ -11182,19 +11182,19 @@
    "text": "Fog!",
    "sig": "fa97e51bb6a3bde0",
    "engine": "chatterbox",
-   "seconds": 0.66,
-   "take": 0,
+   "seconds": 0.69,
+   "take": 1,
    "checked": true,
-   "tempo": 1.17
+   "tempo": 1.35
   },
   "en_bo_ear": {
    "text": "Ear!",
    "sig": "f430d57f8b4ebe2d",
    "engine": "chatterbox",
-   "seconds": 0.6,
-   "take": 0,
+   "seconds": 0.85,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.6
   },
   "ek_t_watch": {
    "text": "Watch",
@@ -11273,9 +11273,9 @@
    "sig": "b3ca3d7fe02e1ab5",
    "engine": "chatterbox",
    "seconds": 0.79,
-   "take": 0,
+   "take": 1,
    "checked": true,
-   "tempo": 1.32
+   "tempo": 1.27
   },
   "en_ke_kanga": {
    "text": "Kanga!",
@@ -11326,10 +11326,10 @@
    "text": "Sloth!",
    "sig": "93490866531f2af4",
    "engine": "chatterbox",
-   "seconds": 0.57,
-   "take": 0,
+   "seconds": 0.81,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.23
   },
   "en_mx_tacos": {
    "text": "Tacos!",
@@ -11371,19 +11371,19 @@
    "text": "Pączki!",
    "sig": "398db21b8f382fe9",
    "engine": "chatterbox",
-   "seconds": 0.86,
-   "take": 0,
+   "seconds": 0.85,
+   "take": 1,
    "checked": true,
-   "tempo": 1.49
+   "tempo": 1.57
   },
   "en_en_badger": {
    "text": "Badger!",
    "sig": "38db71fac523e5d3",
    "engine": "chatterbox",
-   "seconds": 1.29,
-   "take": 0,
+   "seconds": 0.89,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.49
   },
   "en_ie_dublin": {
    "text": "Dublin!",
@@ -11407,10 +11407,10 @@
    "text": "Dirndl!",
    "sig": "89e466417d481a2e",
    "engine": "chatterbox",
-   "seconds": 0.9,
-   "take": 0,
+   "seconds": 0.87,
+   "take": 1,
    "checked": true,
-   "tempo": 1.6
+   "tempo": 1.21
   },
   "en_it_gelato": {
    "text": "Gelato!",
@@ -11434,8 +11434,8 @@
    "text": "Diwali!",
    "sig": "5fad2ab17d43bd3a",
    "engine": "chatterbox",
-   "seconds": 0.9,
-   "take": 0,
+   "seconds": 1.12,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -11452,10 +11452,10 @@
    "text": "Toucan!",
    "sig": "c18c8d2f4b279b28",
    "engine": "chatterbox",
-   "seconds": 0.82,
-   "take": 0,
+   "seconds": 0.85,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.21
   },
   "en_mx_cenote": {
    "text": "Cenote!",
@@ -11515,10 +11515,10 @@
    "text": "Pisanki!",
    "sig": "92fdc908f9cdd467",
    "engine": "chatterbox",
-   "seconds": 0.91,
-   "take": 0,
+   "seconds": 0.92,
+   "take": 1,
    "checked": true,
-   "tempo": 1.3
+   "tempo": 1.39
   },
   "en_en_fox": {
    "text": "Red fox!",
@@ -11542,8 +11542,8 @@
    "text": "Pretzel!",
    "sig": "f9d363c1cf128d88",
    "engine": "chatterbox",
-   "seconds": 0.85,
-   "take": 0,
+   "seconds": 0.77,
+   "take": 1,
    "checked": true,
    "tempo": 1.15
   },
@@ -11551,10 +11551,10 @@
    "text": "Dolphin!",
    "sig": "a92aa8e11d1d5ee8",
    "engine": "chatterbox",
-   "seconds": 0.93,
-   "take": 0,
+   "seconds": 1.13,
+   "take": 1,
    "checked": true,
-   "tempo": 1.36
+   "tempo": 1.6
   },
   "en_eg_koshari": {
    "text": "Koshary!",
@@ -11605,8 +11605,8 @@
    "text": "Kendama!",
    "sig": "63f975c0ab4b466e",
    "engine": "chatterbox",
-   "seconds": 1.31,
-   "take": 0,
+   "seconds": 1.11,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -11614,10 +11614,10 @@
    "text": "Pavlova!",
    "sig": "7bc602acdbd1071c",
    "engine": "chatterbox",
-   "seconds": 0.93,
-   "take": 0,
+   "seconds": 1.15,
+   "take": 1,
    "checked": true,
-   "tempo": 1.38
+   "tempo": 1.6
   },
   "en_mx_quetzal": {
    "text": "Quetzal!",
@@ -11632,10 +11632,10 @@
    "text": "Churros!",
    "sig": "569ff18be2d590d4",
    "engine": "chatterbox",
-   "seconds": 0.89,
-   "take": 0,
+   "seconds": 0.95,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.58
   },
   "en_mx_maracas": {
    "text": "Maracas!",
@@ -11749,19 +11749,19 @@
    "text": "Feijoada!",
    "sig": "3f06a4851bf97851",
    "engine": "chatterbox",
-   "seconds": 0.98,
-   "take": 0,
+   "seconds": 0.99,
+   "take": 1,
    "checked": true,
-   "tempo": 1.46
+   "tempo": 1.25
   },
   "en_br_pandeiro": {
    "text": "Pandeiro!",
    "sig": "5016210e6bdd1440",
    "engine": "chatterbox",
-   "seconds": 0.94,
-   "take": 0,
+   "seconds": 0.99,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.35
   },
   "en_mx_guitarron": {
    "text": "Mariachi!",
@@ -11830,10 +11830,10 @@
    "text": "Dachshund!",
    "sig": "bcf3faef85bce33c",
    "engine": "chatterbox",
-   "seconds": 1.05,
-   "take": 0,
+   "seconds": 1.06,
+   "take": 1,
    "checked": true,
-   "tempo": 1.17
+   "tempo": 1.18
   },
   "en_it_colosseum": {
    "text": "Colosseum!",
@@ -11866,10 +11866,10 @@
    "text": "Sika deer!",
    "sig": "86a0d9db97e1e0fe",
    "engine": "chatterbox",
-   "seconds": 1.06,
-   "take": 0,
+   "seconds": 1.05,
+   "take": 1,
    "checked": true,
-   "tempo": 1.17
+   "tempo": 1.45
   },
   "en_au_lamington": {
    "text": "Lamington!",
@@ -12100,8 +12100,8 @@
    "text": "Teotihuacan!",
    "sig": "3d373001a0eef82d",
    "engine": "chatterbox",
-   "seconds": 1.19,
-   "take": 0,
+   "seconds": 1.47,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -12163,10 +12163,10 @@
    "text": "Iguazu Falls!",
    "sig": "adfc6137fe538057",
    "engine": "chatterbox",
-   "seconds": 1.25,
-   "take": 0,
+   "seconds": 1.27,
+   "take": 1,
    "checked": true,
-   "tempo": 1.34
+   "tempo": 1.41
   },
   "en_br_carnival": {
    "text": "Rio Carnival!",
@@ -12190,8 +12190,8 @@
    "text": "Encykleokadia!",
    "sig": "b0596050c5771e4f",
    "engine": "chatterbox",
-   "seconds": 1.79,
-   "take": 0,
+   "seconds": 1.44,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -12325,8 +12325,8 @@
    "text": "Humpback whale!",
    "sig": "13b7cc1d8cb475aa",
    "engine": "chatterbox",
-   "seconds": 1.39,
-   "take": 0,
+   "seconds": 1.38,
+   "take": 1,
    "checked": true,
    "tempo": 1.18
   },
@@ -15371,6 +15371,5802 @@
    "take": 0,
    "checked": true,
    "tempo": 1.22
+  },
+  "ek_l_pe": {
+   "text": "Peru!",
+   "sig": "876b6cfafa52c0ce",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "en_us_jazz": {
+   "text": "Jazz!",
+   "sig": "41acdf9e3778e3e9",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "en_cn_gong": {
+   "text": "Gong!",
+   "sig": "a1b64f296ca0161c",
+   "engine": "chatterbox",
+   "seconds": 0.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "gm_n_agate": {
+   "text": "Agate!",
+   "sig": "fd2027c7d8028bc4",
+   "engine": "chatterbox",
+   "seconds": 0.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ek_l_cn": {
+   "text": "China!",
+   "sig": "aa6d82ced6934438",
+   "engine": "chatterbox",
+   "seconds": 0.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_us_banjo": {
+   "text": "Banjo!",
+   "sig": "c642e219672f827c",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "en_pe_cajon": {
+   "text": "Cajón!",
+   "sig": "4c57fd086d7687af",
+   "engine": "chatterbox",
+   "seconds": 0.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "en_za_zebra": {
+   "text": "Zebra!",
+   "sig": "9ccc7a37c6641433",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "gm_n_ruby": {
+   "text": "A ruby!",
+   "sig": "69a101d004a8a86a",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "kh_n_please": {
+   "text": "Please!",
+   "sig": "76d212a877a40476",
+   "engine": "chatterbox",
+   "seconds": 0.75,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ek_l_gr": {
+   "text": "Greece!",
+   "sig": "9b21e41ff5a731ef",
+   "engine": "chatterbox",
+   "seconds": 0.75,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_fr_biniou": {
+   "text": "Biniou!",
+   "sig": "760537c31eea2e36",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "en_es_paella": {
+   "text": "Paella!",
+   "sig": "2edbdf97ec8cd91c",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "en_no_salmon": {
+   "text": "Salmon!",
+   "sig": "9628019a5e855e20",
+   "engine": "chatterbox",
+   "seconds": 1.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_condor": {
+   "text": "Condor!",
+   "sig": "b7b112601d5df3eb",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "pr_title": {
+   "text": "Pirates!",
+   "sig": "1f275085d547af6a",
+   "engine": "chatterbox",
+   "seconds": 0.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_n_help": {
+   "text": "We help!",
+   "sig": "1a9c34b1a7beed47",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "en_es_churros": {
+   "text": "Churros!",
+   "sig": "569ff18be2d590d4",
+   "engine": "chatterbox",
+   "seconds": 0.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_dolphin": {
+   "text": "Dolphin!",
+   "sig": "a92aa8e11d1d5ee8",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "en_gr_evzones": {
+   "text": "Evzones!",
+   "sig": "1a344af12ef1931c",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "en_no_bryggen": {
+   "text": "Bryggen!",
+   "sig": "4e21b9fd4f79a279",
+   "engine": "chatterbox",
+   "seconds": 0.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "en_us_raccoon": {
+   "text": "Raccoon!",
+   "sig": "f3a6b0cef365e745",
+   "engine": "chatterbox",
+   "seconds": 0.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "en_pe_ceviche": {
+   "text": "Ceviche!",
+   "sig": "09e83ee31ce780a1",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_bokaap": {
+   "text": "Bo-Kaap!",
+   "sig": "7ac5031fedaa20c8",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "en_za_biltong": {
+   "text": "Biltong!",
+   "sig": "0a25af0d2b4d111e",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "gm_n_amethyst": {
+   "text": "Amethyst!",
+   "sig": "1d05611f1dc3afbb",
+   "engine": "chatterbox",
+   "seconds": 0.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_fr_macaron": {
+   "text": "Macarons!",
+   "sig": "ab3e04677a2750f1",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_es_gazpacho": {
+   "text": "Gazpacho!",
+   "sig": "10b6d1b5559a9789",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_tortoise": {
+   "text": "Tortoise!",
+   "sig": "c67dce5d9f791223",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_bouzouki": {
+   "text": "Bouzouki!",
+   "sig": "24fc113e35cb3732",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "en_no_reindeer": {
+   "text": "Reindeer!",
+   "sig": "4c3a0162c3673a9e",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "en_us_pancakes": {
+   "text": "Pancakes!",
+   "sig": "64ec00973b46e2ec",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "en_pe_potato": {
+   "text": "Potatoes!",
+   "sig": "c5f2a154e44fedc1",
+   "engine": "chatterbox",
+   "seconds": 1.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "en_pe_charango": {
+   "text": "Charango!",
+   "sig": "1ad9df9d3bf2a48c",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_tanghulu": {
+   "text": "Tanghulu!",
+   "sig": "b562f2344070d9a3",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "gm_n_malachite": {
+   "text": "Malachite!",
+   "sig": "bba77dc1fde9e047",
+   "engine": "chatterbox",
+   "seconds": 1.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_n_thanks": {
+   "text": "Thank you!",
+   "sig": "160898adc00d7036",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_fr_croissant": {
+   "text": "Croissant!",
+   "sig": "c54676154e30ae25",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_es_chameleon": {
+   "text": "Chameleon!",
+   "sig": "cbbfed8524286973",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_es_school": {
+   "text": "At school!",
+   "sig": "a36c41b3147d67a4",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_seal": {
+   "text": "Monk seal!",
+   "sig": "7ea321c1b93c1825",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "en_no_school": {
+   "text": "At school!",
+   "sig": "a36c41b3147d67a4",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_us_burger": {
+   "text": "Hamburger!",
+   "sig": "8c480b7534178476",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "en_us_halloween": {
+   "text": "Halloween!",
+   "sig": "67ae0b65a5b8bcd3",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_pe_school": {
+   "text": "At school!",
+   "sig": "a36c41b3147d67a4",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_jiaozi": {
+   "text": "Dumplings!",
+   "sig": "e5d99424b004e15d",
+   "engine": "chatterbox",
+   "seconds": 0.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_n_seahorse": {
+   "text": "A seahorse!",
+   "sig": "98a11dde63cbc8a8",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_n_sapphire": {
+   "text": "A sapphire!",
+   "sig": "ca3daef19099a588",
+   "engine": "chatterbox",
+   "seconds": 1.14,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "kh_n_tidy": {
+   "text": "We tidy up!",
+   "sig": "58b8f8a405943e0c",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "en_fr_montblanc": {
+   "text": "Mont Blanc!",
+   "sig": "7bd190292c66b17a",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "en_es_txalaparta": {
+   "text": "Txalaparta!",
+   "sig": "00a228700000df7c",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "en_no_polarbear": {
+   "text": "Polar bear!",
+   "sig": "32a622c950386d31",
+   "engine": "chatterbox",
+   "seconds": 1.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "en_us_bus": {
+   "text": "School bus!",
+   "sig": "db8fee586721b951",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_liondance": {
+   "text": "Lion dance!",
+   "sig": "eb95a7d0189a9abe",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "en_za_choir": {
+   "text": "Zulu choir!",
+   "sig": "b66d077796ab366f",
+   "engine": "chatterbox",
+   "seconds": 0.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_i_cave": {
+   "text": "Cave Island!",
+   "sig": "f77297dfa8cace3c",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "se_n_sword": {
+   "text": "A swordfish!",
+   "sig": "d7dcf83a46242b5b",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "kh_title": {
+   "text": "Kind hearts!",
+   "sig": "ecbdc13b61aaa0d1",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "en_fr_hurdy": {
+   "text": "Hurdy-gurdy!",
+   "sig": "91057df6765da011",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "en_gr_salad": {
+   "text": "Greek salad!",
+   "sig": "a5f68f0bce770f0d",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_us_prairiedog": {
+   "text": "Prairie dog!",
+   "sig": "aa5ab719469be46b",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_zhangjiajie": {
+   "text": "Zhangjiajie!",
+   "sig": "fcb239444db6ec5b",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "en_za_rhino": {
+   "text": "White rhino!",
+   "sig": "8bddea5cbb94dfbb",
+   "engine": "chatterbox",
+   "seconds": 1.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "se_n_turtle": {
+   "text": "A sea turtle!",
+   "sig": "e561ad308150c21f",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "ek_l_za": {
+   "text": "South Africa!",
+   "sig": "95b353801366f77b",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "en_es_alhambra": {
+   "text": "The Alhambra!",
+   "sig": "7e2c1958876ae8ff",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "en_es_castell": {
+   "text": "Human towers!",
+   "sig": "d2c4dfc158f0f48b",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_no_brunost": {
+   "text": "Brown cheese!",
+   "sig": "7e0eb9b034417fe9",
+   "engine": "chatterbox",
+   "seconds": 1.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "en_pe_machu": {
+   "text": "Machu Picchu!",
+   "sig": "75fb179772f3cec6",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "en_cn_dragonboat": {
+   "text": "Dragon boats!",
+   "sig": "46be47f045da9e1e",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "pr_i_flower": {
+   "text": "Flower Island!",
+   "sig": "29ff72b72694d2c0",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "se_n_whale": {
+   "text": "A sperm whale!",
+   "sig": "ac4ae7d4b611cb75",
+   "engine": "chatterbox",
+   "seconds": 1.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_n_squid": {
+   "text": "A giant squid!",
+   "sig": "9802a6f6ae5731ca",
+   "engine": "chatterbox",
+   "seconds": 1.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_n_gentle": {
+   "text": "We are gentle!",
+   "sig": "52a2e4b67164d8d3",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_olympus": {
+   "text": "Mount Olympus!",
+   "sig": "e4877d0b255256d4",
+   "engine": "chatterbox",
+   "seconds": 1.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "en_no_waffle": {
+   "text": "Heart waffles!",
+   "sig": "558a0fa70cdb5416",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_us_rocket": {
+   "text": "Space rockets!",
+   "sig": "cd104c12fe7afafb",
+   "engine": "chatterbox",
+   "seconds": 1.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_gumboot": {
+   "text": "Gumboot dance!",
+   "sig": "f9616a9dd26d18bc",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "pr_i_volcano": {
+   "text": "Volcano Island!",
+   "sig": "42a161f3520f658a",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "en_fr_snail": {
+   "text": "Burgundy snail!",
+   "sig": "93082308204d5659",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "en_es_guitar": {
+   "text": "Spanish guitar!",
+   "sig": "226057154f4bf9d6",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_wall": {
+   "text": "The Great Wall!",
+   "sig": "5fa1363f66dd9b0f",
+   "engine": "chatterbox",
+   "seconds": 1.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_table": {
+   "text": "Table Mountain!",
+   "sig": "b52572c4a338bb72",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "en_za_languages": {
+   "text": "Many languages!",
+   "sig": "a8a21ce7c3d5b39f",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_t_banana": {
+   "text": "A golden banana!",
+   "sig": "e56eb5f4c9e309cb",
+   "engine": "chatterbox",
+   "seconds": 1.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_s_help": {
+   "text": "I will help you!",
+   "sig": "31fd89b5ed0862b5",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "en_es_sagrada": {
+   "text": "Sagrada Família!",
+   "sig": "4163ed6ea9a6b5eb",
+   "engine": "chatterbox",
+   "seconds": 2.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_nazca": {
+   "text": "The Nazca Lines!",
+   "sig": "23a1b0ea0021d539",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_cn_writing": {
+   "text": "Chinese writing!",
+   "sig": "efc7e4d95ed8817e",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_s_thanks": {
+   "text": "Thank you, Bunny!",
+   "sig": "5ccf78294326659c",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_fr_carnival": {
+   "text": "Carnival in Nice!",
+   "sig": "8d29b6dd01d36623",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_es_tortilla": {
+   "text": "Spanish omelette!",
+   "sig": "7c079a6e56df8ea0",
+   "engine": "chatterbox",
+   "seconds": 1.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_us_canyon": {
+   "text": "The Grand Canyon!",
+   "sig": "fe00a7e2262ca8e2",
+   "engine": "chatterbox",
+   "seconds": 1.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "en_pe_rainbow": {
+   "text": "Rainbow Mountain!",
+   "sig": "badf83afdc0f9b06",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_gold": {
+   "text": "Where is the gold?",
+   "sig": "390c6bd2f5004cd5",
+   "engine": "chatterbox",
+   "seconds": 1.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_opal": {
+   "text": "Where is the opal?",
+   "sig": "52abee928e52b428",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "ek_l_us": {
+   "text": "The United States!",
+   "sig": "0f4720e544d80ab3",
+   "engine": "chatterbox",
+   "seconds": 1.36,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_t_pearl": {
+   "text": "A pearl in a shell!",
+   "sig": "8902bb998a76159f",
+   "engine": "chatterbox",
+   "seconds": 1.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_agate": {
+   "text": "Where is the agate?",
+   "sig": "99f7bf471cf2b31a",
+   "engine": "chatterbox",
+   "seconds": 1.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "em_pe_charango": {
+   "text": "It has ten strings.",
+   "sig": "fb4807bbf2f3c2d4",
+   "engine": "chatterbox",
+   "seconds": 1.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_forbidden": {
+   "text": "The Forbidden City!",
+   "sig": "dba229657581bffc",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_sail": {
+   "text": "Where shall we sail?",
+   "sig": "e11e0e25be740adb",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_pumice": {
+   "text": "Where is the pumice?",
+   "sig": "8846f3b00259df5b",
+   "engine": "chatterbox",
+   "seconds": 1.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "en_no_lofoten": {
+   "text": "The Lofoten Islands!",
+   "sig": "880a81bc4f45c6fc",
+   "engine": "chatterbox",
+   "seconds": 1.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "en_cn_terracotta": {
+   "text": "The Terracotta Army!",
+   "sig": "e6c42da69d2b1fc7",
+   "engine": "chatterbox",
+   "seconds": 1.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_emerald": {
+   "text": "Where is the emerald?",
+   "sig": "9cfd7df92822f925",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_gr_tortoise": {
+   "text": "It sleeps all winter.",
+   "sig": "11c19eb81140798d",
+   "engine": "chatterbox",
+   "seconds": 1.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_kruger": {
+   "text": "Kruger National Park!",
+   "sig": "df169a7237c6d6bd",
+   "engine": "chatterbox",
+   "seconds": 1.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "pr_steps": {
+   "text": "Follow the footprints!",
+   "sig": "10a1b8e3aa74cf44",
+   "engine": "chatterbox",
+   "seconds": 1.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_amethyst": {
+   "text": "Where is the amethyst?",
+   "sig": "01c0e4d4cc618256",
+   "engine": "chatterbox",
+   "seconds": 1.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_sapphire": {
+   "text": "Where is the sapphire?",
+   "sig": "9e710b8f8ab186d6",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_n_different": {
+   "text": "Everyone is different!",
+   "sig": "0314b002540ebec1",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_pe_alpaca": {
+   "text": "Its wool is very soft.",
+   "sig": "d546113bd28daa6c",
+   "engine": "chatterbox",
+   "seconds": 1.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "pr_found": {
+   "text": "You found the treasure!",
+   "sig": "303ecad709655fb3",
+   "engine": "chatterbox",
+   "seconds": 1.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_w_sword": {
+   "text": "Where is the swordfish?",
+   "sig": "e6f1568ca280724a",
+   "engine": "chatterbox",
+   "seconds": 1.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "gm_w_malachite": {
+   "text": "Where is the malachite?",
+   "sig": "254afb81a1aa50db",
+   "engine": "chatterbox",
+   "seconds": 1.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_baguette": {
+   "text": "Its name means a stick.",
+   "sig": "1fc839edcbbf211e",
+   "engine": "chatterbox",
+   "seconds": 1.95,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "en_no_may17": {
+   "text": "The seventeenth of May!",
+   "sig": "4be5e48e54e710c7",
+   "engine": "chatterbox",
+   "seconds": 1.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_pe_llama": {
+   "text": "A cross llama can spit!",
+   "sig": "240fbba1e5f7c749",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_w_angler": {
+   "text": "Where is the anglerfish?",
+   "sig": "00b30f9c7721dfbe",
+   "engine": "chatterbox",
+   "seconds": 1.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_zebra": {
+   "text": "Zebras live in families.",
+   "sig": "96838986bacf3e6d",
+   "engine": "chatterbox",
+   "seconds": 2.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "pr_k_star": {
+   "text": "Find the key with a star!",
+   "sig": "3fc21d2e6a4e08a4",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "se_w_whale": {
+   "text": "Where is the sperm whale?",
+   "sig": "a04fab3fb9b9b6c8",
+   "engine": "chatterbox",
+   "seconds": 1.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_s_different": {
+   "text": "Let’s play ball together!",
+   "sig": "9c42b6bb077d5e69",
+   "engine": "chatterbox",
+   "seconds": 2.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "em_cn_baozi": {
+   "text": "They are cooked in steam.",
+   "sig": "12508242cf0f5cb6",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_biltong": {
+   "text": "It keeps for a long time.",
+   "sig": "338d9d2bec264edd",
+   "engine": "chatterbox",
+   "seconds": 1.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_k_heart": {
+   "text": "Find the key with a heart!",
+   "sig": "b40f4c37923acc32",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_6": {
+   "text": "Give the monkey six coins!",
+   "sig": "11d6f5274b5a0f1b",
+   "engine": "chatterbox",
+   "seconds": 2.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "kh_s_tidy": {
+   "text": "Toys, back to your places!",
+   "sig": "ea4f477759af6030",
+   "engine": "chatterbox",
+   "seconds": 2.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "em_no_bryggen": {
+   "text": "Traders used to work here.",
+   "sig": "813a19f3ca24d71d",
+   "engine": "chatterbox",
+   "seconds": 1.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_bokaap": {
+   "text": "It is a part of Cape Town.",
+   "sig": "b54826a700a7d605",
+   "engine": "chatterbox",
+   "seconds": 2.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "pr_k_flower": {
+   "text": "Find the key with a flower!",
+   "sig": "c4d76501d6503e39",
+   "engine": "chatterbox",
+   "seconds": 2.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_5": {
+   "text": "Give the monkey five coins!",
+   "sig": "d61d85808b0978f2",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_clean": {
+   "text": "Put the rubbish in the net!",
+   "sig": "3709b309c56159b9",
+   "engine": "chatterbox",
+   "seconds": 1.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_s_hello": {
+   "text": "Good morning, Grandma Bear!",
+   "sig": "6809b7a8e45f6286",
+   "engine": "chatterbox",
+   "seconds": 2.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_es_castanets": {
+   "text": "You hold them in your hand.",
+   "sig": "0a6ee0fe92febfb4",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_t_compass": {
+   "text": "A compass! It shows the way!",
+   "sig": "a0a53b75adce958b",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "pr_c_7": {
+   "text": "Give the monkey seven coins!",
+   "sig": "1841ea055ad00676",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "kh_grown": {
+   "text": "A kindness flower has grown!",
+   "sig": "60eb08cac0cd928c",
+   "engine": "chatterbox",
+   "seconds": 2.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "es_es_guitar": {
+   "text": "This guitar has six strings.",
+   "sig": "bb00fc52aba571bb",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_writing": {
+   "text": "There are thousands of them.",
+   "sig": "1d4475fbc755f09b",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_count": {
+   "text": "You count like a real pirate!",
+   "sig": "5ce85fbde2c161e3",
+   "engine": "chatterbox",
+   "seconds": 1.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_s_please": {
+   "text": "May I have a biscuit, please?",
+   "sig": "de6dc79831b64d7c",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_gr_seal": {
+   "text": "It rests in caves by the sea.",
+   "sig": "4a7c116b02a7c81c",
+   "engine": "chatterbox",
+   "seconds": 2.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_gr_bouzouki": {
+   "text": "It has a bright, sharp sound.",
+   "sig": "fe57c26405a53f55",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "em_pe_chullo": {
+   "text": "It is knitted from soft wool.",
+   "sig": "2f1a0340f3a2a02b",
+   "engine": "chatterbox",
+   "seconds": 2.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_no": {
+   "text": "Not this key. Try another one!",
+   "sig": "fcce9b9cb451ca2f",
+   "engine": "chatterbox",
+   "seconds": 2.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "gm_polish": {
+   "text": "Rub the stone until it shines!",
+   "sig": "a6a430ac7e7b4ddf",
+   "engine": "chatterbox",
+   "seconds": 2.09,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_help": {
+   "text": "Together we can do it quickly!",
+   "sig": "268247dfab31fa90",
+   "engine": "chatterbox",
+   "seconds": 1.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_truth": {
+   "text": "It is brave to tell the truth!",
+   "sig": "ed35bd668e0f80ab",
+   "engine": "chatterbox",
+   "seconds": 2.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_ibex": {
+   "text": "Mums and dads both have horns.",
+   "sig": "93ea5576da365f5c",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "em_es_horse": {
+   "text": "Most of these horses are grey.",
+   "sig": "32c64e28cc64fc2e",
+   "engine": "chatterbox",
+   "seconds": 1.95,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_skijump": {
+   "text": "This huge ski jump is in Oslo.",
+   "sig": "4950b590105eef0e",
+   "engine": "chatterbox",
+   "seconds": 2.37,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "em_pe_intiraymi": {
+   "text": "The Incas began this festival.",
+   "sig": "0287692d6a5a3b73",
+   "engine": "chatterbox",
+   "seconds": 2.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_za_penguin": {
+   "text": "They sound just like a donkey!",
+   "sig": "f5a0d0767ad9467c",
+   "engine": "chatterbox",
+   "seconds": 1.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_found": {
+   "text": "A new stone in your collection!",
+   "sig": "86b5c7a9c9cba1b7",
+   "engine": "chatterbox",
+   "seconds": 2.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_f_share": {
+   "text": "Frog is hungry, too. Try again!",
+   "sig": "60a76f4f77801188",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "em_gr_olives": {
+   "text": "Olive oil is pressed from them.",
+   "sig": "7765f55f1424bd0f",
+   "engine": "chatterbox",
+   "seconds": 2.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "em_us_popcorn": {
+   "text": "When they get hot, they go pop!",
+   "sig": "f4288613f540ea14",
+   "engine": "chatterbox",
+   "seconds": 2.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "es_cn_kite": {
+   "text": "Kites were first made in China.",
+   "sig": "5f16f3773b08859e",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_blue": {
+   "text": "Down we go, into the blue water!",
+   "sig": "98b5c203d7386c31",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "kh_s_invite": {
+   "text": "Hedgehog, come and play with us!",
+   "sig": "03d3f9d0e0478404",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "em_gr_santouri": {
+   "text": "It has lots and lots of strings.",
+   "sig": "b9f84a93b1cb1a72",
+   "engine": "chatterbox",
+   "seconds": 3.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_us_geyser": {
+   "text": "It does it many times every day.",
+   "sig": "38ab985004c86739",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "em_pe_marinera": {
+   "text": "It comes from the coast of Peru.",
+   "sig": "bf887e9285e4913a",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "pr_dig": {
+   "text": "Dig here! What is under the sand?",
+   "sig": "7d3b5bd19bdfbbd9",
+   "engine": "chatterbox",
+   "seconds": 2.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_garden": {
+   "text": "Choose a flower and hear a story!",
+   "sig": "1eb1d03d72cea611",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "em_fr_macaron": {
+   "text": "Macarons come in lots of colours.",
+   "sig": "c660a03dc214d49a",
+   "engine": "chatterbox",
+   "seconds": 2.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "em_es_guitar": {
+   "text": "You pluck them with your fingers.",
+   "sig": "3e300bdaae741b5b",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_no_fjord": {
+   "text": "Ice carved it out long, long ago.",
+   "sig": "cb655923014fbdbe",
+   "engine": "chatterbox",
+   "seconds": 2.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_no_lefse": {
+   "text": "Lefse is a soft, thin flat bread.",
+   "sig": "32e60541d3020c43",
+   "engine": "chatterbox",
+   "seconds": 2.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_cn_panda": {
+   "text": "A newborn panda is tiny and pink.",
+   "sig": "cc42e714270a5ed0",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_liondance": {
+   "text": "Two dancers hide inside one lion.",
+   "sig": "d598fe01915ca51e",
+   "engine": "chatterbox",
+   "seconds": 3.1,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_za_biltong": {
+   "text": "Biltong is meat dried in the air.",
+   "sig": "3479d8559916ef36",
+   "engine": "chatterbox",
+   "seconds": 2.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_f_tidy": {
+   "text": "Oh, someone could trip! Try again!",
+   "sig": "66ee03c74f0b02e9",
+   "engine": "chatterbox",
+   "seconds": 2.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "em_es_chameleon": {
+   "text": "Each eye can look a different way.",
+   "sig": "4719ccb2e9ddb97f",
+   "engine": "chatterbox",
+   "seconds": 2.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_pancakes": {
+   "text": "You pour sweet maple syrup on top.",
+   "sig": "61c18722f4483477",
+   "engine": "chatterbox",
+   "seconds": 2.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_rocket": {
+   "text": "From here people flew to the Moon.",
+   "sig": "7f8c95ed5b18dbed",
+   "engine": "chatterbox",
+   "seconds": 2.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "em_za_kruger": {
+   "text": "People watch them from their cars.",
+   "sig": "324e42ec68115f9f",
+   "engine": "chatterbox",
+   "seconds": 1.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_zebra": {
+   "text": "Every zebra has different stripes.",
+   "sig": "a23920fa1ae8fe58",
+   "engine": "chatterbox",
+   "seconds": 2.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_s_gentle": {
+   "text": "I stroke you gently, little kitten!",
+   "sig": "4e56a2c5d3a078ee",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "kh_f_truth": {
+   "text": "Hiding will not mend it. Try again!",
+   "sig": "8cfdd33152fca461",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "em_fr_hurdy": {
+   "text": "It hums and sings at the same time.",
+   "sig": "8194202f7324cac9",
+   "engine": "chatterbox",
+   "seconds": 2.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "em_gr_dolphin": {
+   "text": "They talk with clicks and whistles.",
+   "sig": "8f0a21e9e70fcf2a",
+   "engine": "chatterbox",
+   "seconds": 2.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "em_gr_evzones": {
+   "text": "Their shoes have big black pompoms.",
+   "sig": "dc0bc371b3f06adb",
+   "engine": "chatterbox",
+   "seconds": 2.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_no_waffle": {
+   "text": "People eat them with jam and cream.",
+   "sig": "0eaa24aabaecc168",
+   "engine": "chatterbox",
+   "seconds": 2.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_burger": {
+   "text": "A hamburger is meat in a round bun.",
+   "sig": "d0cf1d9c225e2c38",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "em_cn_wall": {
+   "text": "It is thousands of kilometres long.",
+   "sig": "46c0ff7972803c36",
+   "engine": "chatterbox",
+   "seconds": 2.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_monkey": {
+   "text": "This golden monkey has a blue face.",
+   "sig": "6007dd96af13de05",
+   "engine": "chatterbox",
+   "seconds": 2.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_all": {
+   "text": "You found all the treasure, Captain!",
+   "sig": "84d09089dd639758",
+   "engine": "chatterbox",
+   "seconds": 2.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_found": {
+   "text": "You have a new friend under the sea!",
+   "sig": "27791fc22d6cf4cc",
+   "engine": "chatterbox",
+   "seconds": 2.82,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "gm_f_ruby": {
+   "text": "The ruby is red and very, very hard!",
+   "sig": "2d7226bb2cbe69d6",
+   "engine": "chatterbox",
+   "seconds": 2.63,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_crepe": {
+   "text": "They come from Brittany, by the sea.",
+   "sig": "06749a6d95fb5dfd",
+   "engine": "chatterbox",
+   "seconds": 4.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_es_teide": {
+   "text": "It stands on the island of Tenerife.",
+   "sig": "6350aec9568438f2",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "em_es_churros": {
+   "text": "You dip them in thick hot chocolate.",
+   "sig": "ed2651b6a02307d2",
+   "engine": "chatterbox",
+   "seconds": 2.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "em_gr_sirtaki": {
+   "text": "Dancers hold each other’s shoulders.",
+   "sig": "6815f67634177f41",
+   "engine": "chatterbox",
+   "seconds": 1.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_no_aurora": {
+   "text": "They are called the northern lights.",
+   "sig": "531fbd0a60970849",
+   "engine": "chatterbox",
+   "seconds": 2.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_popcorn": {
+   "text": "Popcorn is made from grains of corn.",
+   "sig": "68043f9c16fc2a47",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "em_pe_panpipe": {
+   "text": "The short tubes make the high notes.",
+   "sig": "bf0d77d7d97669fa",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "se_f_clown": {
+   "text": "The clownfish lives in a sea anemone!",
+   "sig": "43c8b135d20f0904",
+   "engine": "chatterbox",
+   "seconds": 2.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "kh_s_turn": {
+   "text": "You go first, and then it is my turn!",
+   "sig": "e969b3e931e63be1",
+   "engine": "chatterbox",
+   "seconds": 2.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "em_gr_santorini": {
+   "text": "It is what is left of a huge volcano.",
+   "sig": "b87c66066681c345",
+   "engine": "chatterbox",
+   "seconds": 2.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "es_us_goldengate": {
+   "text": "This long bridge is in San Francisco.",
+   "sig": "86033bd1d99ed0b0",
+   "engine": "chatterbox",
+   "seconds": 2.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "es_pe_alpaca": {
+   "text": "The alpaca is smaller than the llama.",
+   "sig": "e52c8036d5a3ef06",
+   "engine": "chatterbox",
+   "seconds": 2.82,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_gong": {
+   "text": "A gong is a big round plate of metal.",
+   "sig": "1ab1b4e4520fa389",
+   "engine": "chatterbox",
+   "seconds": 2.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "pr_t_telescope": {
+   "text": "A telescope! Now you can see far away!",
+   "sig": "6e61895c7eaf1fc9",
+   "engine": "chatterbox",
+   "seconds": 2.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_turn": {
+   "text": "When we take turns, everyone can play!",
+   "sig": "bf27e93bf52460c4",
+   "engine": "chatterbox",
+   "seconds": 2.96,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "em_fr_louvre": {
+   "text": "You go in through a big glass pyramid.",
+   "sig": "b25ee6ff8eea302f",
+   "engine": "chatterbox",
+   "seconds": 3.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_es_chameleon": {
+   "text": "Chameleons live in the south of Spain.",
+   "sig": "8c48358ae89a210c",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_pe_picarones": {
+   "text": "They are fried and covered with syrup.",
+   "sig": "0f137ab0cb2c3c7e",
+   "engine": "chatterbox",
+   "seconds": 2.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_erhu": {
+   "text": "You play it with a bow, like a violin.",
+   "sig": "8ef62ea28a7db6fd",
+   "engine": "chatterbox",
+   "seconds": 2.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "se_f_turtle": {
+   "text": "The sea turtle swims up to breathe air!",
+   "sig": "9a779c87bbdf38d5",
+   "engine": "chatterbox",
+   "seconds": 2.57,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_a_share": {
+   "text": "Frog has nothing to eat. What do we do?",
+   "sig": "b37adb71b8f8f200",
+   "engine": "chatterbox",
+   "seconds": 2.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "kh_f_help": {
+   "text": "Grandma Bear needs a helper. Try again!",
+   "sig": "4dac8d9ea49d1716",
+   "engine": "chatterbox",
+   "seconds": 2.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "em_fr_croissant": {
+   "text": "Its name means crescent, like the moon.",
+   "sig": "3b7b05a6da39d1c0",
+   "engine": "chatterbox",
+   "seconds": 2.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "em_gr_meteora": {
+   "text": "Long ago people were pulled up in nets.",
+   "sig": "218c59a0b358434d",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_orca": {
+   "text": "The orca is the biggest dolphin of all.",
+   "sig": "da28abe896f704ee",
+   "engine": "chatterbox",
+   "seconds": 2.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_liberty": {
+   "text": "The Statue of Liberty holds up a torch.",
+   "sig": "fd87b5f835d4eeee",
+   "engine": "chatterbox",
+   "seconds": 2.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "es_us_pancakes": {
+   "text": "American pancakes are thick and fluffy.",
+   "sig": "3522d4fb4027bd2d",
+   "engine": "chatterbox",
+   "seconds": 2.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_f_sapphire": {
+   "text": "The blue sapphire is the ruby’s brother!",
+   "sig": "1e622b0d3f007ea8",
+   "engine": "chatterbox",
+   "seconds": 3.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "kh_a_please": {
+   "text": "You would like a biscuit. What do we do?",
+   "sig": "b6eb528385e13195",
+   "engine": "chatterbox",
+   "seconds": 2.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_a_tidy": {
+   "text": "We have finished playing. What do we do?",
+   "sig": "2dc40f9afa16e8c2",
+   "engine": "chatterbox",
+   "seconds": 2.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_lyra": {
+   "text": "You hold this lyra upright on your knee.",
+   "sig": "cc32a0ad70591f7b",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.41
+  },
+  "em_no_lofoten": {
+   "text": "In summer the sun shines here all night.",
+   "sig": "a18720d816bec745",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "em_us_alligator": {
+   "text": "The mum carries her babies in her mouth.",
+   "sig": "d5ec38bcf33a2d1f",
+   "engine": "chatterbox",
+   "seconds": 2.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_baseball": {
+   "text": "Players catch the ball with a big glove.",
+   "sig": "5c1d4ff945c67cc4",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_pe_quinoa": {
+   "text": "The plants can be red, yellow or purple.",
+   "sig": "4c5dbc90ea094a38",
+   "engine": "chatterbox",
+   "seconds": 3.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "em_cn_monkey": {
+   "text": "Its thick fur keeps it warm in the snow.",
+   "sig": "06e75e8466b35a7d",
+   "engine": "chatterbox",
+   "seconds": 3.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_thanks": {
+   "text": "The sea is clean! The fish say thank you!",
+   "sig": "3ac0856d1c156e09",
+   "engine": "chatterbox",
+   "seconds": 3.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "kh_f_different": {
+   "text": "Little Fox wants to play, too. Try again!",
+   "sig": "a675fed0bcaa6817",
+   "engine": "chatterbox",
+   "seconds": 2.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_canary": {
+   "text": "Wild canaries live on the Canary Islands.",
+   "sig": "44ff608356ae01db",
+   "engine": "chatterbox",
+   "seconds": 3.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "em_no_lefse": {
+   "text": "You can roll it up with butter and sugar.",
+   "sig": "b53f20067655620f",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "es_us_alligator": {
+   "text": "Alligators live in the swamps of Florida.",
+   "sig": "6f42890f6a32278a",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "em_pe_machu": {
+   "text": "The stones fit together without any glue.",
+   "sig": "2932f54abd58a4a2",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "em_cn_jiaozi": {
+   "text": "Families make them together for New Year.",
+   "sig": "6b1d1b38a00c4fe9",
+   "engine": "chatterbox",
+   "seconds": 2.5,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_dragonboat": {
+   "text": "A drummer helps everyone to row together.",
+   "sig": "58ea40543fa3a84f",
+   "engine": "chatterbox",
+   "seconds": 2.88,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_s_sorry": {
+   "text": "I am sorry! Let’s build it again together!",
+   "sig": "fc679c7c8d7f6bb9",
+   "engine": "chatterbox",
+   "seconds": 3.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "em_fr_tour": {
+   "text": "The one in the lead wears a yellow jersey.",
+   "sig": "6d3b5a2288983db1",
+   "engine": "chatterbox",
+   "seconds": 3.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "em_gr_olympus": {
+   "text": "In old stories the Greek gods lived there.",
+   "sig": "0334f822804fcd6b",
+   "engine": "chatterbox",
+   "seconds": 3.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "em_no_may17": {
+   "text": "Many people wear a costume called a bunad.",
+   "sig": "cc3ca54ae6c25fca",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_panpipe": {
+   "text": "Panpipes are made of long and short tubes.",
+   "sig": "71c85db915ae019c",
+   "engine": "chatterbox",
+   "seconds": 2.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_choir": {
+   "text": "These choirs sing without any instruments.",
+   "sig": "88c343cf160e1239",
+   "engine": "chatterbox",
+   "seconds": 3.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "gm_f_malachite": {
+   "text": "Malachite has light and dark green stripes!",
+   "sig": "9b22bde4f3ecd141",
+   "engine": "chatterbox",
+   "seconds": 3.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_a_hello": {
+   "text": "Grandma Bear is at the door. What do we do?",
+   "sig": "66c2f82ba48ab918",
+   "engine": "chatterbox",
+   "seconds": 2.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_flamenco": {
+   "text": "Flamenco dancers stamp their feet and clap.",
+   "sig": "e0e0199887d741bb",
+   "engine": "chatterbox",
+   "seconds": 3.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "em_gr_salad": {
+   "text": "On top there is a white cheese called feta.",
+   "sig": "48112728263cbd39",
+   "engine": "chatterbox",
+   "seconds": 4.09,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_cn_forbidden": {
+   "text": "Chinese emperors lived in this huge palace.",
+   "sig": "46c3cfdb4aa6f595",
+   "engine": "chatterbox",
+   "seconds": 3.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_bunny": {
+   "text": "Bunny chow is curry inside a loaf of bread.",
+   "sig": "fa909d1aa921187e",
+   "engine": "chatterbox",
+   "seconds": 3.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_za_ndebele": {
+   "text": "Mothers teach their daughters how to do it.",
+   "sig": "ba141acd799b3215",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_different": {
+   "text": "Everyone is different, and everyone matters!",
+   "sig": "2e5dfa4cd7088a85",
+   "engine": "chatterbox",
+   "seconds": 2.56,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_biniou": {
+   "text": "The biniou is a small bagpipe from Brittany.",
+   "sig": "3bf295950d9a933b",
+   "engine": "chatterbox",
+   "seconds": 2.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_horse": {
+   "text": "The Andalusian horse has a long, thick mane.",
+   "sig": "89e45978d4d1671b",
+   "engine": "chatterbox",
+   "seconds": 3.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "es_gr_olympics": {
+   "text": "The first Olympic Games were held in Greece.",
+   "sig": "174e25fc45e087dd",
+   "engine": "chatterbox",
+   "seconds": 3.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "em_no_reindeer": {
+   "text": "Their wide hooves help them to walk on snow.",
+   "sig": "ac571aa986b0e057",
+   "engine": "chatterbox",
+   "seconds": 2.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_lemming": {
+   "text": "The lemming is a small, round, furry animal.",
+   "sig": "691ae76a54032d17",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "es_pe_charango": {
+   "text": "The charango looks like a very small guitar.",
+   "sig": "255254151d2d5a3e",
+   "engine": "chatterbox",
+   "seconds": 3.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "es_cn_writing": {
+   "text": "Children in China learn to write characters.",
+   "sig": "1e1fed39f7321079",
+   "engine": "chatterbox",
+   "seconds": 3.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "es_za_languages": {
+   "text": "People in South Africa speak many languages.",
+   "sig": "56219af0d81b8419",
+   "engine": "chatterbox",
+   "seconds": 3.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_fr_croissant": {
+   "text": "A croissant has lots of thin, buttery layers.",
+   "sig": "2e4451e485942842",
+   "engine": "chatterbox",
+   "seconds": 3.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "es_gr_seal": {
+   "text": "This is one of the rarest seals in the world.",
+   "sig": "f98d802a887f5610",
+   "engine": "chatterbox",
+   "seconds": 3.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "em_no_lemming": {
+   "text": "In winter it lives in tunnels under the snow.",
+   "sig": "726066d1b11c4f8e",
+   "engine": "chatterbox",
+   "seconds": 2.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_burger": {
+   "text": "It is named after Hamburg, a city in Germany.",
+   "sig": "ccbc78e3f67b9501",
+   "engine": "chatterbox",
+   "seconds": 3.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_intiraymi": {
+   "text": "Every June people in Cusco celebrate the sun.",
+   "sig": "91ee0db8b02e9d81",
+   "engine": "chatterbox",
+   "seconds": 3.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "es_za_bokaap": {
+   "text": "In Bo-Kaap every house is a different colour.",
+   "sig": "54c33a7c401070ef",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_louvre": {
+   "text": "The Louvre is a huge museum full of paintings.",
+   "sig": "8d1b824eaa476c3a",
+   "engine": "chatterbox",
+   "seconds": 3.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "es_es_school": {
+   "text": "Children in Spain start primary school at six.",
+   "sig": "6e5f908e9c5bb569",
+   "engine": "chatterbox",
+   "seconds": 3.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_gr_bouzouki": {
+   "text": "The bouzouki has a round back and a long neck.",
+   "sig": "d0ef62bff5f00de0",
+   "engine": "chatterbox",
+   "seconds": 3.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "es_cn_terracotta": {
+   "text": "Thousands of clay soldiers stand here in rows.",
+   "sig": "695ee030856cfac7",
+   "engine": "chatterbox",
+   "seconds": 3.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "es_cn_tanghulu": {
+   "text": "Tanghulu is fruit on a stick in crunchy sugar.",
+   "sig": "008dbec4b7254ac6",
+   "engine": "chatterbox",
+   "seconds": 3.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "es_za_vuvuzela": {
+   "text": "The vuvuzela is a long horn for football fans.",
+   "sig": "076123b371eef945",
+   "engine": "chatterbox",
+   "seconds": 3.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "se_f_dumbo": {
+   "text": "The dumbo octopus flaps its fins like big ears!",
+   "sig": "47bee6d2174353c4",
+   "engine": "chatterbox",
+   "seconds": 3.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "kh_a_help": {
+   "text": "Grandma Bear dropped her apples. What do we do?",
+   "sig": "0bb7d79577ef9260",
+   "engine": "chatterbox",
+   "seconds": 2.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_montblanc": {
+   "text": "Mont Blanc is the highest mountain in the Alps.",
+   "sig": "d73a2ee5d9ea9f7a",
+   "engine": "chatterbox",
+   "seconds": 3.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "es_no_aurora": {
+   "text": "On winter nights green lights dance in the sky.",
+   "sig": "fb1691910e6ed482",
+   "engine": "chatterbox",
+   "seconds": 3.54,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "es_us_harmonica": {
+   "text": "You play the harmonica by breathing out and in.",
+   "sig": "b59a4aa5aa70ec0c",
+   "engine": "chatterbox",
+   "seconds": 3.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_marinera": {
+   "text": "In this dance both dancers wave a handkerchief.",
+   "sig": "2c5b4545218f506e",
+   "engine": "chatterbox",
+   "seconds": 3.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "gm_f_amethyst": {
+   "text": "The amethyst is purple and has pointed crystals!",
+   "sig": "a827e6c24656447e",
+   "engine": "chatterbox",
+   "seconds": 3.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_michel": {
+   "text": "This little island has an abbey on the very top.",
+   "sig": "47cfa8166aba31f6",
+   "engine": "chatterbox",
+   "seconds": 3.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "es_es_churros": {
+   "text": "Churros are long, crunchy fried sticks of dough.",
+   "sig": "333f3489e49c85bb",
+   "engine": "chatterbox",
+   "seconds": 3.3,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_baseball": {
+   "text": "In baseball you hit the ball with a bat and run.",
+   "sig": "e658baa00ce439ec",
+   "engine": "chatterbox",
+   "seconds": 2.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_forbidden": {
+   "text": "Long ago you could not go in without permission.",
+   "sig": "89e95bbe29fa5d22",
+   "engine": "chatterbox",
+   "seconds": 3.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_flowers": {
+   "text": "In spring this dry land is covered with flowers.",
+   "sig": "f98faf3ca0e9fb0c",
+   "engine": "chatterbox",
+   "seconds": 3.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_hello": {
+   "text": "When we say good morning, everyone feels welcome!",
+   "sig": "ad78681249fbc474",
+   "engine": "chatterbox",
+   "seconds": 3.14,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_canary": {
+   "text": "They are yellow and green, and they love to sing.",
+   "sig": "4675374e76e24a9f",
+   "engine": "chatterbox",
+   "seconds": 3.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_evzones": {
+   "text": "These guards in Athens wear white pleated skirts.",
+   "sig": "4f00da579825d93b",
+   "engine": "chatterbox",
+   "seconds": 3.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "em_us_banjo": {
+   "text": "The first banjos were made by people from Africa.",
+   "sig": "c759bf6a9df4b3a7",
+   "engine": "chatterbox",
+   "seconds": 3.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "kh_y_sorry": {
+   "text": "Everyone makes mistakes. We say sorry and we help!",
+   "sig": "d22a7004ef4a88b8",
+   "engine": "chatterbox",
+   "seconds": 3.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_kings": {
+   "text": "In January the Three Kings ride through the towns.",
+   "sig": "aadf912e3e094ad2",
+   "engine": "chatterbox",
+   "seconds": 3.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_meteora": {
+   "text": "These monasteries stand on top of very tall rocks.",
+   "sig": "b045b2232b9c0a0b",
+   "engine": "chatterbox",
+   "seconds": 3.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_school": {
+   "text": "Children in Norway start school when they are six.",
+   "sig": "8f2f2724836e4195",
+   "engine": "chatterbox",
+   "seconds": 3.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_halloween": {
+   "text": "At Halloween children dress up and ask for sweets.",
+   "sig": "a1a661410ecc935a",
+   "engine": "chatterbox",
+   "seconds": 3.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_nazca": {
+   "text": "Long ago people made giant drawings in the desert.",
+   "sig": "7188f12223aae827",
+   "engine": "chatterbox",
+   "seconds": 3.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_table": {
+   "text": "The cloud that covers it is called the tablecloth.",
+   "sig": "109cb3562ae7277e",
+   "engine": "chatterbox",
+   "seconds": 3.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "kh_a_turn": {
+   "text": "Everyone wants to go down the slide. What do we do?",
+   "sig": "aa0e5d8a7da7d388",
+   "engine": "chatterbox",
+   "seconds": 3.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_fjord": {
+   "text": "A fjord is a long arm of the sea between mountains.",
+   "sig": "12669dfd11e49721",
+   "engine": "chatterbox",
+   "seconds": 3.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "em_us_bus": {
+   "text": "When the bus lets children off, the cars must stop.",
+   "sig": "0b3ff9c92f1b80d4",
+   "engine": "chatterbox",
+   "seconds": 4.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_cn_dragonboat": {
+   "text": "These long boats have a dragon’s head at the front.",
+   "sig": "42683603d9c8ff8b",
+   "engine": "chatterbox",
+   "seconds": 3.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "es_za_gumboot": {
+   "text": "Dancers in rubber boots stamp and slap their boots.",
+   "sig": "c8bc75ffb8d6f296",
+   "engine": "chatterbox",
+   "seconds": 3.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "gm_f_opal": {
+   "text": "The opal shines with all the colours of the rainbow!",
+   "sig": "8816a0488c12ba78",
+   "engine": "chatterbox",
+   "seconds": 3.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_carillon": {
+   "text": "A carillon is a tower full of bells that play tunes.",
+   "sig": "c881b6f80bee6f86",
+   "engine": "chatterbox",
+   "seconds": 3.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "es_fr_balloon": {
+   "text": "The first people to fly in a balloon flew in France.",
+   "sig": "c07e7f55067c0f48",
+   "engine": "chatterbox",
+   "seconds": 3.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_school": {
+   "text": "Some of them also learn Catalan, Basque or Galician.",
+   "sig": "417a6e7e4f84ede3",
+   "engine": "chatterbox",
+   "seconds": 5.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_no_may17": {
+   "text": "On this day children walk in big parades with flags.",
+   "sig": "a6e183a85f4f608c",
+   "engine": "chatterbox",
+   "seconds": 3.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_condor": {
+   "text": "The condor is one of the biggest birds that can fly.",
+   "sig": "cc23550da83be311",
+   "engine": "chatterbox",
+   "seconds": 3.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "es_fr_baguette": {
+   "text": "A baguette is a long, thin loaf with a crunchy crust.",
+   "sig": "adf9e131c1c63056",
+   "engine": "chatterbox",
+   "seconds": 3.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_waffle": {
+   "text": "Norwegian waffles are soft and made of little hearts.",
+   "sig": "7737558c36ce0c7c",
+   "engine": "chatterbox",
+   "seconds": 3.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_cockrock": {
+   "text": "This bright orange bird is the national bird of Peru.",
+   "sig": "31a4e7a7242ff8c9",
+   "engine": "chatterbox",
+   "seconds": 3.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_shelf": {
+   "text": "Your collection! Take the hammer and find a new stone!",
+   "sig": "00e2c95e1f9ca02f",
+   "engine": "chatterbox",
+   "seconds": 3.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_tzatziki": {
+   "text": "Tzatziki is a cold dip made from yoghurt and cucumber.",
+   "sig": "c02fb2ad0bf086d9",
+   "engine": "chatterbox",
+   "seconds": 3.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_ndebele": {
+   "text": "Ndebele women paint their houses with bright patterns.",
+   "sig": "8c0dc59fb8681588",
+   "engine": "chatterbox",
+   "seconds": 3.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_carnival": {
+   "text": "At the flower parade people throw flowers to the crowd.",
+   "sig": "a09d41bb3ef5edff",
+   "engine": "chatterbox",
+   "seconds": 4.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_pheasant": {
+   "text": "The golden pheasant has a red tummy and a golden crest.",
+   "sig": "c684d9009d9c4fc9",
+   "engine": "chatterbox",
+   "seconds": 4.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "em_fr_michel": {
+   "text": "When the tide is very high, there is water all around it.",
+   "sig": "13c1d184cea7117b",
+   "engine": "chatterbox",
+   "seconds": 3.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_olives": {
+   "text": "Olives grow on trees that can live for hundreds of years.",
+   "sig": "d2273c11578cb45f",
+   "engine": "chatterbox",
+   "seconds": 4.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_us_eagle": {
+   "text": "The bald eagle is the national bird of the United States.",
+   "sig": "11439e3d04d7132c",
+   "engine": "chatterbox",
+   "seconds": 4.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "es_fr_school": {
+   "text": "In France all children go to school from the age of three.",
+   "sig": "84df19a6cd318833",
+   "engine": "chatterbox",
+   "seconds": 3.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_prairiedog": {
+   "text": "A prairie dog is not a dog: it is a cousin of the squirrel.",
+   "sig": "90071dfc1f270cb7",
+   "engine": "chatterbox",
+   "seconds": 3.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_meerkat": {
+   "text": "One meerkat stands on guard while the others look for food.",
+   "sig": "5ca95eca43c8b7c4",
+   "engine": "chatterbox",
+   "seconds": 3.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_guell": {
+   "text": "The long bench in this park is covered with colourful mosaic.",
+   "sig": "4fa3babf9828d99c",
+   "engine": "chatterbox",
+   "seconds": 4.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "es_fr_macaron": {
+   "text": "A macaron is two little almond biscuits with cream in the middle.",
+   "sig": "3b290def380fec02",
+   "engine": "chatterbox",
+   "seconds": 4.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "gm_f_amber": {
+   "text": "Amber comes from very old trees. You can find it on beaches in Poland!",
+   "sig": "c9958680c11d1616",
+   "engine": "chatterbox",
+   "seconds": 5.08,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "gm_n_gold": {
+   "text": "Gold!",
+   "sig": "2e9f77b370d66013",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_no_orca": {
+   "text": "Orca!",
+   "sig": "db17c24100b7e744",
+   "engine": "chatterbox",
+   "seconds": 0.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "en_cn_erhu": {
+   "text": "Erhu!",
+   "sig": "b75c439089a30deb",
+   "engine": "chatterbox",
+   "seconds": 0.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "gm_n_amber": {
+   "text": "Amber!",
+   "sig": "7c7e5aff2928c3e4",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "ek_l_es": {
+   "text": "Spain!",
+   "sig": "6332836292d4a529",
+   "engine": "chatterbox",
+   "seconds": 0.82,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "en_no_lefse": {
+   "text": "Lefse!",
+   "sig": "06a2be2c0bbd4286",
+   "engine": "chatterbox",
+   "seconds": 0.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_pe_llama": {
+   "text": "Llama!",
+   "sig": "9fe5f8778a9ad1d8",
+   "engine": "chatterbox",
+   "seconds": 0.83,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_cn_kite": {
+   "text": "Kites!",
+   "sig": "5410c94694bf1af1",
+   "engine": "chatterbox",
+   "seconds": 0.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_n_pumice": {
+   "text": "Pumice!",
+   "sig": "0e7654e080311a2f",
+   "engine": "chatterbox",
+   "seconds": 0.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_n_pyrite": {
+   "text": "Pyrite!",
+   "sig": "856673e01d7994cb",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "ek_l_fr": {
+   "text": "France!",
+   "sig": "aec1c9e0aed17481",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "ek_l_no": {
+   "text": "Norway!",
+   "sig": "493c291e9dc0fc45",
+   "engine": "chatterbox",
+   "seconds": 0.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_fr_crepe": {
+   "text": "Crêpes!",
+   "sig": "9c4c0bc9fdaee6ca",
+   "engine": "chatterbox",
+   "seconds": 0.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "en_es_canary": {
+   "text": "Canary!",
+   "sig": "59e0e50f8008c34d",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_gr_olives": {
+   "text": "Olives!",
+   "sig": "ddefb63f21a9e7c9",
+   "engine": "chatterbox",
+   "seconds": 0.9,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_alpaca": {
+   "text": "Alpaca!",
+   "sig": "d00401b8624f23a5",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_quinoa": {
+   "text": "Quinoa!",
+   "sig": "a6a6c40a0f30a0c8",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "gm_n_opal": {
+   "text": "An opal!",
+   "sig": "12f78be6ba1c9f55",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "en_fr_rooster": {
+   "text": "Rooster!",
+   "sig": "9c6c760a4293aff3",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "en_gr_meteora": {
+   "text": "Meteora!",
+   "sig": "45d211079a3271a8",
+   "engine": "chatterbox",
+   "seconds": 1.17,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_gr_baklava": {
+   "text": "Baklava!",
+   "sig": "247735609f28963a",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_gr_sirtaki": {
+   "text": "Sirtaki!",
+   "sig": "fc5c90b57c678471",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "en_no_lemming": {
+   "text": "Lemming!",
+   "sig": "7bc7b4145910e1f4",
+   "engine": "chatterbox",
+   "seconds": 0.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "en_us_popcorn": {
+   "text": "Popcorn!",
+   "sig": "452cb54d6b5322d3",
+   "engine": "chatterbox",
+   "seconds": 0.95,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "en_cn_guzheng": {
+   "text": "Guzheng!",
+   "sig": "8d7a7ca262a0c1f1",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "en_za_meerkat": {
+   "text": "Meerkat!",
+   "sig": "d2ea32b2c74293ba",
+   "engine": "chatterbox",
+   "seconds": 0.87,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_marimba": {
+   "text": "Marimba!",
+   "sig": "2d9970516f722715",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "kh_n_share": {
+   "text": "We share!",
+   "sig": "a54776e9134ed5e5",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "en_fr_baguette": {
+   "text": "Baguette!",
+   "sig": "6a02b9e9839ef545",
+   "engine": "chatterbox",
+   "seconds": 0.83,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_fr_carillon": {
+   "text": "Carillon!",
+   "sig": "9be045152f9042e5",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "en_es_flamenco": {
+   "text": "Flamenco!",
+   "sig": "eee71ee0392772d7",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_gr_tzatziki": {
+   "text": "Tzatziki!",
+   "sig": "af8d032df73fd651",
+   "engine": "chatterbox",
+   "seconds": 0.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_santouri": {
+   "text": "Santouri!",
+   "sig": "36fbe0b2d52cb3ce",
+   "engine": "chatterbox",
+   "seconds": 1.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_no_skijump": {
+   "text": "Ski jump!",
+   "sig": "a35025da07f8e1af",
+   "engine": "chatterbox",
+   "seconds": 0.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "en_us_baseball": {
+   "text": "Baseball!",
+   "sig": "8ce9024f93513c8c",
+   "engine": "chatterbox",
+   "seconds": 1.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_panpipe": {
+   "text": "Panpipes!",
+   "sig": "26a87bb168cf7a87",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "en_pe_marinera": {
+   "text": "Marinera!",
+   "sig": "a061c70bdc132369",
+   "engine": "chatterbox",
+   "seconds": 1.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "en_za_vuvuzela": {
+   "text": "Vuvuzela!",
+   "sig": "375fb9037ee5efa6",
+   "engine": "chatterbox",
+   "seconds": 0.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_n_diamond": {
+   "text": "A diamond!",
+   "sig": "511ca1922d02d2b5",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "en_fr_school": {
+   "text": "At school!",
+   "sig": "a36c41b3147d67a4",
+   "engine": "chatterbox",
+   "seconds": 1.01,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_es_castanets": {
+   "text": "Castanets!",
+   "sig": "5c34e2e6cde99e98",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_santorini": {
+   "text": "Santorini!",
+   "sig": "f9e25b65cb88f20b",
+   "engine": "chatterbox",
+   "seconds": 1.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "en_no_langeleik": {
+   "text": "Langeleik!",
+   "sig": "041d3a8278a162a9",
+   "engine": "chatterbox",
+   "seconds": 1.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "en_us_alligator": {
+   "text": "Alligator!",
+   "sig": "cdbf46b400194f04",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_us_harmonica": {
+   "text": "Harmonica!",
+   "sig": "41f93a86296a52bf",
+   "engine": "chatterbox",
+   "seconds": 1.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_picarones": {
+   "text": "Picarones!",
+   "sig": "6e12ec7e749e8a10",
+   "engine": "chatterbox",
+   "seconds": 1.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_cn_redpanda": {
+   "text": "Red panda!",
+   "sig": "af1076e2b6fddc9f",
+   "engine": "chatterbox",
+   "seconds": 1.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "en_za_melktert": {
+   "text": "Milk tart!",
+   "sig": "c93dae032bed664c",
+   "engine": "chatterbox",
+   "seconds": 0.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_n_emerald": {
+   "text": "An emerald!",
+   "sig": "62817c81c5b1d0f0",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "kh_n_sorry": {
+   "text": "I am sorry!",
+   "sig": "90f40a77356693dd",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "en_fr_louvre": {
+   "text": "The Louvre!",
+   "sig": "ebd2e89aa1fb8c10",
+   "engine": "chatterbox",
+   "seconds": 0.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_es_guell": {
+   "text": "Park Güell!",
+   "sig": "6c43232b62b1ac8d",
+   "engine": "chatterbox",
+   "seconds": 1.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "en_gr_owl": {
+   "text": "Little owl!",
+   "sig": "fd8cc4a5b321284b",
+   "engine": "chatterbox",
+   "seconds": 1.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_us_eagle": {
+   "text": "Bald eagle!",
+   "sig": "b7c3d9e66acc099e",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "en_pe_chullo": {
+   "text": "Chullo hat!",
+   "sig": "9c0264ad411275ce",
+   "engine": "chatterbox",
+   "seconds": 1.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "en_za_bunny": {
+   "text": "Bunny chow!",
+   "sig": "a8b163f0775ed2cf",
+   "engine": "chatterbox",
+   "seconds": 1.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_i_palm": {
+   "text": "Palm Island!",
+   "sig": "d4c7f7da674789d2",
+   "engine": "chatterbox",
+   "seconds": 1.21,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "se_n_clown": {
+   "text": "A clownfish!",
+   "sig": "b9b7b72a44b9f8e5",
+   "engine": "chatterbox",
+   "seconds": 1.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.38
+  },
+  "se_n_jelly": {
+   "text": "A jellyfish!",
+   "sig": "ac4b711e50948aed",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_fr_ibex": {
+   "text": "Alpine ibex!",
+   "sig": "fb1bc7f31e1fd9dd",
+   "engine": "chatterbox",
+   "seconds": 2.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_es_teide": {
+   "text": "Mount Teide!",
+   "sig": "9a29ed3fe94ed9ce",
+   "engine": "chatterbox",
+   "seconds": 1.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_lyra": {
+   "text": "Cretan lyra!",
+   "sig": "0878b21eac1dd482",
+   "engine": "chatterbox",
+   "seconds": 1.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_us_pie": {
+   "text": "Pumpkin pie!",
+   "sig": "d7d2ba86649911a6",
+   "engine": "chatterbox",
+   "seconds": 1.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_cn_panda": {
+   "text": "Giant panda!",
+   "sig": "2a494bceb80712cd",
+   "engine": "chatterbox",
+   "seconds": 1.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.56
+  },
+  "en_za_rooibos": {
+   "text": "Rooibos tea!",
+   "sig": "f03e8140733abf13",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "kh_n_hello": {
+   "text": "Good morning!",
+   "sig": "09d7d5ed5818bf36",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "en_es_lynx": {
+   "text": "Iberian lynx!",
+   "sig": "f29d103e06647bac",
+   "engine": "chatterbox",
+   "seconds": 1.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "en_no_stave": {
+   "text": "Stave church!",
+   "sig": "437779634cad656f",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "en_us_geyser": {
+   "text": "Old Faithful!",
+   "sig": "16f0fb23575cc992",
+   "engine": "chatterbox",
+   "seconds": 1.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "en_cn_baozi": {
+   "text": "Steamed buns!",
+   "sig": "f94e99379764a02a",
+   "engine": "chatterbox",
+   "seconds": 1.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_open": {
+   "text": "Tap the chest!",
+   "sig": "65ef67414d65e77d",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_title": {
+   "text": "Under the sea!",
+   "sig": "866a9da856c80dc9",
+   "engine": "chatterbox",
+   "seconds": 1.27,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_n_angler": {
+   "text": "An anglerfish!",
+   "sig": "5d772e0d1a5b1190",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "kh_n_turn": {
+   "text": "We take turns!",
+   "sig": "59b63f428033e136",
+   "engine": "chatterbox",
+   "seconds": 1.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_n_invite": {
+   "text": "Come and play!",
+   "sig": "e696b9fc433accf3",
+   "engine": "chatterbox",
+   "seconds": 1.5,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_gr_parthenon": {
+   "text": "The Parthenon!",
+   "sig": "636b35bf617df4f4",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "en_gr_alphabet": {
+   "text": "Greek letters!",
+   "sig": "4e5a9d36b82a60bf",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "en_no_lur": {
+   "text": "Birch trumpet!",
+   "sig": "d5c6dee2217fb9dc",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "en_cn_monkey": {
+   "text": "Golden monkey!",
+   "sig": "29ddda18f79fafbb",
+   "engine": "chatterbox",
+   "seconds": 1.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "pr_t_crown": {
+   "text": "A golden crown!",
+   "sig": "9fbaa22b02d6869d",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "gm_title": {
+   "text": "Gems and rocks!",
+   "sig": "ff710c0f18cdeea5",
+   "engine": "chatterbox",
+   "seconds": 1.4,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.53
+  },
+  "en_fr_horse": {
+   "text": "Camargue horse!",
+   "sig": "0c82029a6c16dc7c",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "en_fr_tour": {
+   "text": "Tour de France!",
+   "sig": "89e3e6145491d060",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_no_fjord": {
+   "text": "Geirangerfjord!",
+   "sig": "fc0f78049da9b930",
+   "engine": "chatterbox",
+   "seconds": 1.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_cn_noodles": {
+   "text": "Pulled noodles!",
+   "sig": "a8a0ff4618297f77",
+   "engine": "chatterbox",
+   "seconds": 1.43,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_za_ndebele": {
+   "text": "Painted houses!",
+   "sig": "d2394a17cda44a61",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "pr_i_rock": {
+   "text": "Elephant Island!",
+   "sig": "c4c8cd64f322c58c",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_n_dumbo": {
+   "text": "A dumbo octopus!",
+   "sig": "d820f379edfeebc6",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.55
+  },
+  "en_fr_balloon": {
+   "text": "Hot-air balloon!",
+   "sig": "9bfb44f2cafaea26",
+   "engine": "chatterbox",
+   "seconds": 1.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_no_aurora": {
+   "text": "Northern lights!",
+   "sig": "9ee1f273947022a2",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "en_cn_pheasant": {
+   "text": "Golden pheasant!",
+   "sig": "074b6974affea09f",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_penguin": {
+   "text": "African penguin!",
+   "sig": "1c3ed3fc81bf14a7",
+   "engine": "chatterbox",
+   "seconds": 1.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "en_fr_eiffel": {
+   "text": "The Eiffel Tower!",
+   "sig": "3404c1319c583203",
+   "engine": "chatterbox",
+   "seconds": 1.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "en_es_horse": {
+   "text": "Andalusian horse!",
+   "sig": "95ee0edfdf9f8e67",
+   "engine": "chatterbox",
+   "seconds": 1.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_no_hardanger": {
+   "text": "Hardanger fiddle!",
+   "sig": "ab62734fde085895",
+   "engine": "chatterbox",
+   "seconds": 1.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_uros": {
+   "text": "Floating islands!",
+   "sig": "ee6985f2fc4436ac",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_pe_cockrock": {
+   "text": "Cock-of-the-rock!",
+   "sig": "3e6796863993d9b6",
+   "engine": "chatterbox",
+   "seconds": 1.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "gm_w_ruby": {
+   "text": "Where is the ruby?",
+   "sig": "02ba541be7495745",
+   "engine": "chatterbox",
+   "seconds": 1.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "kh_n_truth": {
+   "text": "We tell the truth!",
+   "sig": "a3d3770122867d8e",
+   "engine": "chatterbox",
+   "seconds": 1.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "en_fr_michel": {
+   "text": "Mont Saint-Michel!",
+   "sig": "837511889edf66be",
+   "engine": "chatterbox",
+   "seconds": 1.41,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_amber": {
+   "text": "Where is the amber?",
+   "sig": "e63c5cfec407240c",
+   "engine": "chatterbox",
+   "seconds": 1.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_us_goldengate": {
+   "text": "Golden Gate Bridge!",
+   "sig": "12040ea99d271619",
+   "engine": "chatterbox",
+   "seconds": 1.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "em_pe_cajon": {
+   "text": "It comes from Peru.",
+   "sig": "902b44e5ef8efd12",
+   "engine": "chatterbox",
+   "seconds": 1.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_za_blyde": {
+   "text": "Blyde River Canyon!",
+   "sig": "4b9c77921b711bb6",
+   "engine": "chatterbox",
+   "seconds": 1.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.51
+  },
+  "pr_i_hut": {
+   "text": "Little House Island!",
+   "sig": "ce373d301c723e82",
+   "engine": "chatterbox",
+   "seconds": 1.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "gm_w_pyrite": {
+   "text": "Where is the pyrite?",
+   "sig": "3784f9314a0a933d",
+   "engine": "chatterbox",
+   "seconds": 1.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_pe_intiraymi": {
+   "text": "Festival of the Sun!",
+   "sig": "ab9e27c8ed972fb7",
+   "engine": "chatterbox",
+   "seconds": 1.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "gm_know": {
+   "text": "You know your stones!",
+   "sig": "c0571f42dd159a7a",
+   "engine": "chatterbox",
+   "seconds": 1.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_w_diamond": {
+   "text": "Where is the diamond?",
+   "sig": "3008fa254d8f235b",
+   "engine": "chatterbox",
+   "seconds": 1.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_cn_tanghulu": {
+   "text": "It shines like glass.",
+   "sig": "0bc904dd8cdcc403",
+   "engine": "chatterbox",
+   "seconds": 1.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "es_za_rooibos": {
+   "text": "Rooibos is a red tea.",
+   "sig": "f25d88ed08a93209",
+   "engine": "chatterbox",
+   "seconds": 2.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_w_seahorse": {
+   "text": "Where is the seahorse?",
+   "sig": "bb043d68269eda7b",
+   "engine": "chatterbox",
+   "seconds": 1.56,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_f_gold": {
+   "text": "Gold never goes rusty!",
+   "sig": "cf11bad2b7e20f90",
+   "engine": "chatterbox",
+   "seconds": 1.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "kh_s_truth": {
+   "text": "It was me. I am sorry!",
+   "sig": "0ad17a33485ab258",
+   "engine": "chatterbox",
+   "seconds": 2.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "en_us_liberty": {
+   "text": "The Statue of Liberty!",
+   "sig": "c26b7c917dc2a5a2",
+   "engine": "chatterbox",
+   "seconds": 1.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "en_za_flowers": {
+   "text": "Flowers in the desert!",
+   "sig": "a1db367af2ed2249",
+   "engine": "chatterbox",
+   "seconds": 1.95,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "se_w_clown": {
+   "text": "Where is the clownfish?",
+   "sig": "c989dfe7a904a811",
+   "engine": "chatterbox",
+   "seconds": 1.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_w_jelly": {
+   "text": "Where is the jellyfish?",
+   "sig": "58d84b6e8c9760ed",
+   "engine": "chatterbox",
+   "seconds": 1.8,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_please": {
+   "text": "Please is a magic word!",
+   "sig": "8cc3798c06ddb695",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "em_es_lynx": {
+   "text": "It eats mostly rabbits.",
+   "sig": "eb96bf6a571c5281",
+   "engine": "chatterbox",
+   "seconds": 1.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "em_us_harmonica": {
+   "text": "It fits in your pocket.",
+   "sig": "6d606b0c359df1f2",
+   "engine": "chatterbox",
+   "seconds": 1.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_w_turtle": {
+   "text": "Where is the sea turtle?",
+   "sig": "20a287bc485e96b3",
+   "engine": "chatterbox",
+   "seconds": 2.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "en_gr_olympics": {
+   "text": "The first Olympic Games!",
+   "sig": "349f2abeeace90a0",
+   "engine": "chatterbox",
+   "seconds": 1.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_t_ring": {
+   "text": "A ring with a blue stone!",
+   "sig": "359957814be2342f",
+   "engine": "chatterbox",
+   "seconds": 1.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_k_moon": {
+   "text": "Find the key with a moon!",
+   "sig": "181bb27434ffdbd0",
+   "engine": "chatterbox",
+   "seconds": 2.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "se_w_squid": {
+   "text": "Where is the giant squid?",
+   "sig": "7d279892cc1a1c29",
+   "engine": "chatterbox",
+   "seconds": 2.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.24
+  },
+  "em_fr_biniou": {
+   "text": "It has a very high voice.",
+   "sig": "5c52d87146d44886",
+   "engine": "chatterbox",
+   "seconds": 2.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_za_melktert": {
+   "text": "There is cinnamon on top.",
+   "sig": "208d622a72cee508",
+   "engine": "chatterbox",
+   "seconds": 1.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_thanks": {
+   "text": "The monkey says thank you!",
+   "sig": "c3ba717ecce83ed2",
+   "engine": "chatterbox",
+   "seconds": 1.63,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_2": {
+   "text": "Give the monkey two coins!",
+   "sig": "da956c9412568201",
+   "engine": "chatterbox",
+   "seconds": 1.93,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_10": {
+   "text": "Give the monkey ten coins!",
+   "sig": "9dbfb65577eb0f6e",
+   "engine": "chatterbox",
+   "seconds": 2.11,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.52
+  },
+  "en_es_kings": {
+   "text": "Parade of the Three Kings!",
+   "sig": "adb70108fa9fb8ec",
+   "engine": "chatterbox",
+   "seconds": 2.17,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_us_canyon": {
+   "text": "It took millions of years.",
+   "sig": "df706378c7623b2b",
+   "engine": "chatterbox",
+   "seconds": 1.57,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_bunny": {
+   "text": "You can eat the bowl, too!",
+   "sig": "8b9a363ccd1be9eb",
+   "engine": "chatterbox",
+   "seconds": 1.83,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_4": {
+   "text": "Give the monkey four coins!",
+   "sig": "4848dab4268c20aa",
+   "engine": "chatterbox",
+   "seconds": 1.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_9": {
+   "text": "Give the monkey nine coins!",
+   "sig": "5778cc60b90e1e56",
+   "engine": "chatterbox",
+   "seconds": 2.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "se_w_dumbo": {
+   "text": "Where is the dumbo octopus?",
+   "sig": "7200fa6f2bcfbcaf",
+   "engine": "chatterbox",
+   "seconds": 2.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_alhambra": {
+   "text": "Its name means the red one.",
+   "sig": "9fc2da9117ba8505",
+   "engine": "chatterbox",
+   "seconds": 2.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "em_gr_alphabet": {
+   "text": "It has twenty-four letters.",
+   "sig": "46be7df106e6980b",
+   "engine": "chatterbox",
+   "seconds": 1.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_3": {
+   "text": "Give the monkey three coins!",
+   "sig": "69d5f164ac283d81",
+   "engine": "chatterbox",
+   "seconds": 2.07,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "pr_c_8": {
+   "text": "Give the monkey eight coins!",
+   "sig": "481a27c3637a58ad",
+   "engine": "chatterbox",
+   "seconds": 1.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_tortilla": {
+   "text": "You can eat it warm or cold.",
+   "sig": "c6a7bbc8e8b82bbf",
+   "engine": "chatterbox",
+   "seconds": 2.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_gr_baklava": {
+   "text": "It is very sweet and sticky.",
+   "sig": "1d0355ea96a5545c",
+   "engine": "chatterbox",
+   "seconds": 2.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.3
+  },
+  "em_za_vuvuzela": {
+   "text": "It plays one very loud note.",
+   "sig": "b1e36c586c023f75",
+   "engine": "chatterbox",
+   "seconds": 1.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_all": {
+   "text": "You know all the sea animals!",
+   "sig": "62038d32c25ebeb0",
+   "engine": "chatterbox",
+   "seconds": 2.32,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "kh_s_share": {
+   "text": "Half for you and half for me!",
+   "sig": "cff36c50034d8b51",
+   "engine": "chatterbox",
+   "seconds": 2.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_gr_tzatziki": {
+   "text": "It has a little garlic in it.",
+   "sig": "17a12164209a4e8b",
+   "engine": "chatterbox",
+   "seconds": 1.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_liberty": {
+   "text": "It was a present from France.",
+   "sig": "1923ef4c2fd291f8",
+   "engine": "chatterbox",
+   "seconds": 1.54,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_noodles": {
+   "text": "You eat them with chopsticks.",
+   "sig": "d9154c29b2b3cb0d",
+   "engine": "chatterbox",
+   "seconds": 1.88,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_crack": {
+   "text": "Tap the stone with the hammer!",
+   "sig": "e8f8ad0382c17774",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "gm_all": {
+   "text": "You have the whole collection!",
+   "sig": "0b0e264df001cac1",
+   "engine": "chatterbox",
+   "seconds": 2.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_gentle": {
+   "text": "Animals feel, just like we do!",
+   "sig": "3c206e4fe3b2f623",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "em_fr_montblanc": {
+   "text": "Its name means white mountain.",
+   "sig": "466b84c686cbdbcc",
+   "engine": "chatterbox",
+   "seconds": 2.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "es_fr_crepe": {
+   "text": "Crêpes are very thin pancakes.",
+   "sig": "16198ee9bd404f42",
+   "engine": "chatterbox",
+   "seconds": 2.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_no_salmon": {
+   "text": "Salmon can jump up waterfalls.",
+   "sig": "4634a91e01e5a7a6",
+   "engine": "chatterbox",
+   "seconds": 2.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_pe_ceviche": {
+   "text": "Ceviche is fish in lime juice.",
+   "sig": "1b5edf3deb2ce4c5",
+   "engine": "chatterbox",
+   "seconds": 2.14,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_erhu": {
+   "text": "The erhu has only two strings.",
+   "sig": "6d6f79110a237f4e",
+   "engine": "chatterbox",
+   "seconds": 2.42,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "se_know": {
+   "text": "You know so much about the sea!",
+   "sig": "f2341dae9ca531d7",
+   "engine": "chatterbox",
+   "seconds": 2.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "kh_y_thanks": {
+   "text": "Thank you makes a friend happy!",
+   "sig": "1a2ea9a9590a1cc4",
+   "engine": "chatterbox",
+   "seconds": 2.63,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_y_invite": {
+   "text": "With friends, nobody is lonely!",
+   "sig": "7551f430ed4de529",
+   "engine": "chatterbox",
+   "seconds": 2.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_brunost": {
+   "text": "This Norwegian cheese is brown.",
+   "sig": "ecf90889ec7a5289",
+   "engine": "chatterbox",
+   "seconds": 2.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "em_us_halloween": {
+   "text": "People carve faces in pumpkins.",
+   "sig": "02524260bbd4d312",
+   "engine": "chatterbox",
+   "seconds": 2.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_rhino": {
+   "text": "The white rhino is really grey.",
+   "sig": "2750a48b7fccc478",
+   "engine": "chatterbox",
+   "seconds": 1.94,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_all": {
+   "text": "Your garden is full of kindness!",
+   "sig": "4b55e20e2d235919",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "em_es_castell": {
+   "text": "A child climbs right to the top.",
+   "sig": "cb1395ac147644ba",
+   "engine": "chatterbox",
+   "seconds": 2.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_reindeer": {
+   "text": "Reindeer mums have antlers, too.",
+   "sig": "36f9c9b801c238da",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "em_pe_ceviche": {
+   "text": "It is the national dish of Peru.",
+   "sig": "7504846778adacbb",
+   "engine": "chatterbox",
+   "seconds": 2.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "em_cn_guzheng": {
+   "text": "It can sound like flowing water.",
+   "sig": "93bf6ef7c2f61f6d",
+   "engine": "chatterbox",
+   "seconds": 2.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "gm_f_emerald": {
+   "text": "The emerald is as green as grass!",
+   "sig": "db7de378330ce6d2",
+   "engine": "chatterbox",
+   "seconds": 2.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.26
+  },
+  "es_fr_eiffel": {
+   "text": "The Eiffel Tower is made of iron.",
+   "sig": "d7178e3a0c8f9da0",
+   "engine": "chatterbox",
+   "seconds": 2.38,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_paella": {
+   "text": "It is cooked in a wide, flat pan.",
+   "sig": "a7bd084a17c47825",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "em_es_txalaparta": {
+   "text": "It comes from the Basque Country.",
+   "sig": "7deed6befa00643e",
+   "engine": "chatterbox",
+   "seconds": 2.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "es_no_salmon": {
+   "text": "Lots of salmon comes from Norway.",
+   "sig": "0e69435744e72074",
+   "engine": "chatterbox",
+   "seconds": 1.97,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_no_school": {
+   "text": "Primary school lasts seven years.",
+   "sig": "e98b37f0e66768f9",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "es_cn_redpanda": {
+   "text": "The red panda lives in the trees.",
+   "sig": "b87c33b32654bb61",
+   "engine": "chatterbox",
+   "seconds": 2.22,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_meerkat": {
+   "text": "If there is danger, it calls out.",
+   "sig": "f6e34eaab8ef9d74",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_deep": {
+   "text": "It is dark here. Turn on the lamp!",
+   "sig": "6d7acbbfefdf399b",
+   "engine": "chatterbox",
+   "seconds": 2.47,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_rooster": {
+   "text": "The rooster is a symbol of France.",
+   "sig": "37ac53c3beb3520b",
+   "engine": "chatterbox",
+   "seconds": 2.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.19
+  },
+  "em_es_kings": {
+   "text": "They throw sweets to the children.",
+   "sig": "c64b9740d22133d9",
+   "engine": "chatterbox",
+   "seconds": 2.67,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.49
+  },
+  "em_us_pie": {
+   "text": "People eat it on Thanksgiving Day.",
+   "sig": "430f3866fb2694e2",
+   "engine": "chatterbox",
+   "seconds": 2.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_school": {
+   "text": "Children in Peru learn in Spanish.",
+   "sig": "784a4bcefb54dc00",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_za_rhino": {
+   "text": "It eats grass with its wide mouth.",
+   "sig": "7487e88a207b4cb9",
+   "engine": "chatterbox",
+   "seconds": 2.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "em_za_gumboot": {
+   "text": "Miners were the first to dance it.",
+   "sig": "cb4ebc68c556a764",
+   "engine": "chatterbox",
+   "seconds": 2.64,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "kh_a_truth": {
+   "text": "The flowerpot broke. What do we do?",
+   "sig": "eaf1938fe70be618",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "kh_f_invite": {
+   "text": "Hedgehog is still alone. Try again!",
+   "sig": "21d3e54d1f6ddd14",
+   "engine": "chatterbox",
+   "seconds": 2.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "em_fr_carillon": {
+   "text": "It has at least twenty-three bells.",
+   "sig": "8565f8adc914aa17",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_gr_owl": {
+   "text": "You can see it in the daytime, too.",
+   "sig": "1ae354922ee474b9",
+   "engine": "chatterbox",
+   "seconds": 2.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_no_stave": {
+   "text": "There are dragon heads on its roof.",
+   "sig": "ca353037350c0c32",
+   "engine": "chatterbox",
+   "seconds": 2.57,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_no_brunost": {
+   "text": "It is sweet, a little like caramel.",
+   "sig": "96111a4b4c8c8730",
+   "engine": "chatterbox",
+   "seconds": 2.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_llama": {
+   "text": "Llamas carry bags in the mountains.",
+   "sig": "62c02c90a043fcf5",
+   "engine": "chatterbox",
+   "seconds": 2.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.59
+  },
+  "em_cn_zhangjiajie": {
+   "text": "Trees grow on the very top of them.",
+   "sig": "61ccae63d5c2ee15",
+   "engine": "chatterbox",
+   "seconds": 2.49,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_choir": {
+   "text": "They dance very quietly, on tiptoe.",
+   "sig": "0d3d98c9e9d066bb",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "se_dive": {
+   "text": "Steer the submarine! Who lives here?",
+   "sig": "114393246f1ac6a3",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.34
+  },
+  "gm_dig": {
+   "text": "Dig in the sand! Where is the stone?",
+   "sig": "47bf0fc7380e4e07",
+   "engine": "chatterbox",
+   "seconds": 2.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_rooster": {
+   "text": "In French the rooster says cocorico!",
+   "sig": "245b1feb35581df2",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.48
+  },
+  "em_es_sagrada": {
+   "text": "Inside, the columns look like trees.",
+   "sig": "36796715067c37cf",
+   "engine": "chatterbox",
+   "seconds": 2.89,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_es_paella": {
+   "text": "Paella is a rice dish from Valencia.",
+   "sig": "ee50b758cc5bc938",
+   "engine": "chatterbox",
+   "seconds": 3.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_gr_parthenon": {
+   "text": "It was built for the goddess Athena.",
+   "sig": "256d1c8faefa10ef",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_no_hardanger": {
+   "text": "It is covered in beautiful patterns.",
+   "sig": "abf728f15d8afa12",
+   "engine": "chatterbox",
+   "seconds": 2.46,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_canyon": {
+   "text": "A river carved this enormous canyon.",
+   "sig": "5d7876fa135e0d68",
+   "engine": "chatterbox",
+   "seconds": 2.79,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "es_us_rocket": {
+   "text": "Space rockets take off from Florida.",
+   "sig": "cfbd319dff946095",
+   "engine": "chatterbox",
+   "seconds": 2.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_penguin": {
+   "text": "These penguins live on warm beaches.",
+   "sig": "56515d5bd4ef1457",
+   "engine": "chatterbox",
+   "seconds": 2.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_f_agate": {
+   "text": "The agate has colourful rings inside!",
+   "sig": "dc05f41811d25381",
+   "engine": "chatterbox",
+   "seconds": 2.86,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.16
+  },
+  "es_es_gazpacho": {
+   "text": "Gazpacho is a soup that you eat cold.",
+   "sig": "7d2580ed1905d98f",
+   "engine": "chatterbox",
+   "seconds": 2.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "em_no_skijump": {
+   "text": "Ski jumpers fly through the air here.",
+   "sig": "4f0e71a10b1f6c2e",
+   "engine": "chatterbox",
+   "seconds": 2.24,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_us_bus": {
+   "text": "Yellow buses take children to school.",
+   "sig": "28dd89eba3f7b77a",
+   "engine": "chatterbox",
+   "seconds": 2.28,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_pheasant": {
+   "text": "The female is brown, so she can hide.",
+   "sig": "756929fdb3b42c56",
+   "engine": "chatterbox",
+   "seconds": 2.73,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_blyde": {
+   "text": "This big canyon is green with plants.",
+   "sig": "674c0716a5288f6f",
+   "engine": "chatterbox",
+   "seconds": 2.29,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_f_please": {
+   "text": "Oh, that was a grab! Let’s ask nicely.",
+   "sig": "7bddfa1ca40a01a8",
+   "engine": "chatterbox",
+   "seconds": 2.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_tidy": {
+   "text": "We look after our things and our home!",
+   "sig": "ed357f95e70d47eb",
+   "engine": "chatterbox",
+   "seconds": 2.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "es_es_lynx": {
+   "text": "This lynx has black tufts on its ears.",
+   "sig": "01215eea3dede968",
+   "engine": "chatterbox",
+   "seconds": 2.91,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "em_es_gazpacho": {
+   "text": "It is just right for a hot summer day.",
+   "sig": "2f1f827f2641a855",
+   "engine": "chatterbox",
+   "seconds": 2.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "es_pe_chullo": {
+   "text": "A chullo is a warm hat with ear flaps.",
+   "sig": "e1283628a9019b58",
+   "engine": "chatterbox",
+   "seconds": 2.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_flowers": {
+   "text": "People come from far away to see them.",
+   "sig": "862e6eadff4c7ec6",
+   "engine": "chatterbox",
+   "seconds": 2.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_f_angler": {
+   "text": "The anglerfish has her own little lamp!",
+   "sig": "fc520567cba6ef78",
+   "engine": "chatterbox",
+   "seconds": 2.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_y_share": {
+   "text": "Everything tastes better when we share!",
+   "sig": "386f90e8f2250e13",
+   "engine": "chatterbox",
+   "seconds": 2.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_a_gentle": {
+   "text": "Here is a little kitten. What do we do?",
+   "sig": "5defdebd28b7dbcc",
+   "engine": "chatterbox",
+   "seconds": 2.81,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_guell": {
+   "text": "A mosaic salamander sits on the stairs.",
+   "sig": "77616f3145d13ddf",
+   "engine": "chatterbox",
+   "seconds": 3.0,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "es_gr_dolphin": {
+   "text": "Dolphins swim in the sea around Greece.",
+   "sig": "5b4adc93c5d756e4",
+   "engine": "chatterbox",
+   "seconds": 2.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.17
+  },
+  "em_no_lur": {
+   "text": "Shepherds called to each other with it.",
+   "sig": "b20c3f410f23c596",
+   "engine": "chatterbox",
+   "seconds": 2.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_raccoon": {
+   "text": "It feels for food with its clever paws.",
+   "sig": "04d02aafdfd732e6",
+   "engine": "chatterbox",
+   "seconds": 2.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "se_f_jelly": {
+   "text": "The jellyfish has no bones and no brain!",
+   "sig": "a0b2f380c7c8d799",
+   "engine": "chatterbox",
+   "seconds": 2.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_f_diamond": {
+   "text": "The diamond is the hardest stone of all!",
+   "sig": "19cd3eade837b8d5",
+   "engine": "chatterbox",
+   "seconds": 2.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_f_sorry": {
+   "text": "Bunny is sad about the tower. Try again!",
+   "sig": "cefd7431961a32e0",
+   "engine": "chatterbox",
+   "seconds": 2.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_ibex": {
+   "text": "The ibex climbs steep rocks in the Alps.",
+   "sig": "b9abdb09e3b9447a",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "em_gr_olympics": {
+   "text": "The winners got a crown of olive leaves.",
+   "sig": "37918a3ca1423995",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "em_no_polarbear": {
+   "text": "Under the white fur their skin is black.",
+   "sig": "d64b83d983d13791",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.2
+  },
+  "es_us_banjo": {
+   "text": "The banjo has a round body, like a drum.",
+   "sig": "967fb0e5ee724938",
+   "engine": "chatterbox",
+   "seconds": 3.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.21
+  },
+  "em_pe_cockrock": {
+   "text": "The males meet to dance for the females.",
+   "sig": "96a6addb7460d8ad",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "es_cn_zhangjiajie": {
+   "text": "Tall stone pillars stand in this forest.",
+   "sig": "afb9e2871af8b610",
+   "engine": "chatterbox",
+   "seconds": 3.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_za_blyde": {
+   "text": "Three of its rocks look like round huts.",
+   "sig": "140d43aaa973ea37",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "kh_a_thanks": {
+   "text": "Bunny gives you a present. What do we do?",
+   "sig": "0c26ed4ce42b7b84",
+   "engine": "chatterbox",
+   "seconds": 2.68,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_tour": {
+   "text": "Every summer cyclists race around France.",
+   "sig": "feb2be77e079336c",
+   "engine": "chatterbox",
+   "seconds": 3.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.55
+  },
+  "em_no_orca": {
+   "text": "Orcas live and hunt together in families.",
+   "sig": "d5808be0b0339784",
+   "engine": "chatterbox",
+   "seconds": 3.15,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.32
+  },
+  "es_no_langeleik": {
+   "text": "The langeleik is a long box with strings.",
+   "sig": "e63c8de070f8848b",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "es_us_jazz": {
+   "text": "Jazz was born in the city of New Orleans.",
+   "sig": "09d58a0de5f1531e",
+   "engine": "chatterbox",
+   "seconds": 3.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.31
+  },
+  "em_pe_rainbow": {
+   "text": "The colours come from different minerals.",
+   "sig": "3798a3a35fccf16d",
+   "engine": "chatterbox",
+   "seconds": 3.13,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "es_cn_baozi": {
+   "text": "Baozi are soft white buns with a filling.",
+   "sig": "173f7af4f3b6fd59",
+   "engine": "chatterbox",
+   "seconds": 3.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.5
+  },
+  "se_f_squid": {
+   "text": "The giant squid has eyes as big as a ball!",
+   "sig": "7fb69ab016d50fd1",
+   "engine": "chatterbox",
+   "seconds": 3.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.33
+  },
+  "kh_a_different": {
+   "text": "Little Fox moves on wheels. What do we do?",
+   "sig": "b4e7b5d327e25247",
+   "engine": "chatterbox",
+   "seconds": 3.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "es_gr_olympus": {
+   "text": "Olympus is the highest mountain in Greece.",
+   "sig": "6d46c91f80873a60",
+   "engine": "chatterbox",
+   "seconds": 2.63,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_baklava": {
+   "text": "Baklava has lots of thin layers with nuts.",
+   "sig": "ee3d73c440b4f752",
+   "engine": "chatterbox",
+   "seconds": 3.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "es_pe_rainbow": {
+   "text": "This mountain has stripes, like a rainbow.",
+   "sig": "900626ba6bea285c",
+   "engine": "chatterbox",
+   "seconds": 3.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_cn_kite": {
+   "text": "They can look like birds, fish or dragons.",
+   "sig": "21841704fd454ed6",
+   "engine": "chatterbox",
+   "seconds": 3.19,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "se_f_sword": {
+   "text": "The swordfish has a nose like a long sword!",
+   "sig": "b97c1fae6ea34bcc",
+   "engine": "chatterbox",
+   "seconds": 3.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.45
+  },
+  "gm_f_pyrite": {
+   "text": "Pyrite looks like gold, but it is not gold!",
+   "sig": "958dd85b1e6e3f4d",
+   "engine": "chatterbox",
+   "seconds": 3.26,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "es_es_teide": {
+   "text": "The highest mountain in Spain is a volcano.",
+   "sig": "29597816139d176e",
+   "engine": "chatterbox",
+   "seconds": 3.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_tortoise": {
+   "text": "This tortoise walks slowly and eats plants.",
+   "sig": "2a7b9e07ee9db5d8",
+   "engine": "chatterbox",
+   "seconds": 2.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_goldengate": {
+   "text": "It is called Golden Gate, but it is orange!",
+   "sig": "43172f3643f8ea3f",
+   "engine": "chatterbox",
+   "seconds": 3.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_liondance": {
+   "text": "The lion brings good luck for the New Year.",
+   "sig": "9551441162614632",
+   "engine": "chatterbox",
+   "seconds": 2.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_marimba": {
+   "text": "The tubes underneath make the sound louder.",
+   "sig": "e87a211010765f1a",
+   "engine": "chatterbox",
+   "seconds": 3.04,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_f_turn": {
+   "text": "Oh, no pushing! The others are waiting, too.",
+   "sig": "e89ed58f0fa6735a",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_eiffel": {
+   "text": "It is painted again about every seven years.",
+   "sig": "e7291cdff4629f1a",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "em_fr_school": {
+   "text": "The first school is called école maternelle.",
+   "sig": "8c18b9bf2fff12b4",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "es_gr_santouri": {
+   "text": "You tap the strings with two little hammers.",
+   "sig": "2f008fea21eee063",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.37
+  },
+  "es_gr_alphabet": {
+   "text": "Children in Greece learn the Greek alphabet.",
+   "sig": "f3542c94017b2e0d",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_polarbear": {
+   "text": "Polar bears live on the islands of Svalbard.",
+   "sig": "1ab714474c7f1a3a",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.35
+  },
+  "es_us_pie": {
+   "text": "Pumpkin pie is sweet and smells of cinnamon.",
+   "sig": "7767f171f1cba75b",
+   "engine": "chatterbox",
+   "seconds": 3.33,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_pe_cajon": {
+   "text": "The cajón is a box that you sit on and drum.",
+   "sig": "76b84b7a2126feec",
+   "engine": "chatterbox",
+   "seconds": 3.55,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_za_table": {
+   "text": "Table Mountain has a flat top, like a table.",
+   "sig": "d588471fdfc25481",
+   "engine": "chatterbox",
+   "seconds": 3.31,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "kh_a_invite": {
+   "text": "Hedgehog is sitting all alone. What do we do?",
+   "sig": "b39edd9b8f84a1ab",
+   "engine": "chatterbox",
+   "seconds": 3.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_txalaparta": {
+   "text": "Two people play these wooden boards together.",
+   "sig": "465b10948f14bdfc",
+   "engine": "chatterbox",
+   "seconds": 2.54,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_lofoten": {
+   "text": "These islands lie in the far north of Norway.",
+   "sig": "f57c37a6394615dc",
+   "engine": "chatterbox",
+   "seconds": 3.39,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "es_us_raccoon": {
+   "text": "The raccoon looks as if it is wearing a mask.",
+   "sig": "72d6198f33df4e32",
+   "engine": "chatterbox",
+   "seconds": 3.18,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_quinoa": {
+   "text": "Quinoa is tiny seeds that you cook like rice.",
+   "sig": "640900ec94a6b354",
+   "engine": "chatterbox",
+   "seconds": 3.43,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_cn_jiaozi": {
+   "text": "Chinese dumplings look a little like pierogi.",
+   "sig": "29f0b4cc47affae2",
+   "engine": "chatterbox",
+   "seconds": 3.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_a_sorry": {
+   "text": "Oh no, Bunny’s tower fell down! What do we do?",
+   "sig": "7314981ffa9c2f6b",
+   "engine": "chatterbox",
+   "seconds": 2.95,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_snail": {
+   "text": "In winter it hides inside and closes the door.",
+   "sig": "ace960b8efa72ded",
+   "engine": "chatterbox",
+   "seconds": 3.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_salad": {
+   "text": "Greek salad has tomatoes, cucumber and olives.",
+   "sig": "c0c3d036c05cf4b0",
+   "engine": "chatterbox",
+   "seconds": 4.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_no_langeleik": {
+   "text": "One string plays the tune, and the others hum.",
+   "sig": "b7e16be6cae959e2",
+   "engine": "chatterbox",
+   "seconds": 3.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_terracotta": {
+   "text": "They were made for the first emperor of China.",
+   "sig": "34fb3d48b19d94b2",
+   "engine": "chatterbox",
+   "seconds": 3.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "es_za_melktert": {
+   "text": "Milk tart has a creamy filling made from milk.",
+   "sig": "342a4259d9327fa8",
+   "engine": "chatterbox",
+   "seconds": 3.45,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.43
+  },
+  "se_f_whale": {
+   "text": "The sperm whale dives very deep to catch squid!",
+   "sig": "7b4e84dfb85cc745",
+   "engine": "chatterbox",
+   "seconds": 3.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.54
+  },
+  "kh_f_hello": {
+   "text": "Grandma Bear is waiting for a hello. Try again!",
+   "sig": "fd6eb8c11613cc1f",
+   "engine": "chatterbox",
+   "seconds": 2.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_f_gentle": {
+   "text": "Ouch! The kitten does not like that. Try again!",
+   "sig": "7219e5908de99780",
+   "engine": "chatterbox",
+   "seconds": 4.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "es_no_lur": {
+   "text": "This long wooden horn is wrapped in birch bark.",
+   "sig": "33c550134f3be0b0",
+   "engine": "chatterbox",
+   "seconds": 3.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "es_us_geyser": {
+   "text": "This geyser shoots hot water high into the air.",
+   "sig": "9e8803fecf192e95",
+   "engine": "chatterbox",
+   "seconds": 3.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "em_pe_potato": {
+   "text": "There are thousands of kinds, even purple ones.",
+   "sig": "2fb9130dc21cdf1f",
+   "engine": "chatterbox",
+   "seconds": 3.34,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "gm_full": {
+   "text": "Your collection! Which stone do you want to see?",
+   "sig": "4874482188f195bc",
+   "engine": "chatterbox",
+   "seconds": 3.42,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "kh_f_thanks": {
+   "text": "Bunny would love to hear a kind word. Try again!",
+   "sig": "32c4fd856a72a5cb",
+   "engine": "chatterbox",
+   "seconds": 3.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.29
+  },
+  "es_fr_hurdy": {
+   "text": "You turn a handle, and a wheel rubs the strings.",
+   "sig": "80f24e1025e35aa5",
+   "engine": "chatterbox",
+   "seconds": 3.62,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.6
+  },
+  "em_us_prairiedog": {
+   "text": "Prairie dogs live in big towns under the ground.",
+   "sig": "5a3b4a58a9bfb92b",
+   "engine": "chatterbox",
+   "seconds": 2.88,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_machu": {
+   "text": "The Incas built this town high in the mountains.",
+   "sig": "8f03e6caf6731258",
+   "engine": "chatterbox",
+   "seconds": 3.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.25
+  },
+  "es_cn_panda": {
+   "text": "The giant panda eats bamboo nearly all day long.",
+   "sig": "8c8e5e63e30fae50",
+   "engine": "chatterbox",
+   "seconds": 3.59,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.36
+  },
+  "se_f_seahorse": {
+   "text": "The seahorse dad carries the babies in his pouch!",
+   "sig": "1c72d0c2f38eb135",
+   "engine": "chatterbox",
+   "seconds": 3.6,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_snail": {
+   "text": "The Burgundy snail carries its house on its back.",
+   "sig": "058f74b4a1c57a1b",
+   "engine": "chatterbox",
+   "seconds": 2.99,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_gr_lyra": {
+   "text": "It has three strings, and you play it with a bow.",
+   "sig": "3bd2fd52bcefdcce",
+   "engine": "chatterbox",
+   "seconds": 3.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_sirtaki": {
+   "text": "Sirtaki starts slowly and gets faster and faster.",
+   "sig": "2fd81d829d03ecd0",
+   "engine": "chatterbox",
+   "seconds": 3.65,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.55
+  },
+  "es_pe_uros": {
+   "text": "These islands on Lake Titicaca are made of reeds.",
+   "sig": "d38760f76b114340",
+   "engine": "chatterbox",
+   "seconds": 3.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.46
+  },
+  "es_es_tortilla": {
+   "text": "A Spanish omelette is made from eggs and potatoes.",
+   "sig": "8728db4defb3e1a2",
+   "engine": "chatterbox",
+   "seconds": 3.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.44
+  },
+  "es_gr_parthenon": {
+   "text": "The Parthenon is more than two thousand years old.",
+   "sig": "1f96990bf2b77337",
+   "engine": "chatterbox",
+   "seconds": 3.02,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_owl": {
+   "text": "The little owl was the bird of the goddess Athena.",
+   "sig": "cc001fba3419b00a",
+   "engine": "chatterbox",
+   "seconds": 3.71,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.18
+  },
+  "em_us_eagle": {
+   "text": "It is not bald: it has white feathers on its head.",
+   "sig": "f08060162b486ab1",
+   "engine": "chatterbox",
+   "seconds": 3.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "em_pe_uros": {
+   "text": "People live on them, and make boats of reeds, too.",
+   "sig": "17f7e792411456b5",
+   "engine": "chatterbox",
+   "seconds": 3.06,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_guzheng": {
+   "text": "The guzheng has many strings on a long wooden box.",
+   "sig": "36b4f9b494081bf8",
+   "engine": "chatterbox",
+   "seconds": 3.53,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_rooibos": {
+   "text": "It is made from a bush that grows in South Africa.",
+   "sig": "d68f280f1dcfaea4",
+   "engine": "chatterbox",
+   "seconds": 3.51,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_fr_balloon": {
+   "text": "Before them a sheep, a duck and a rooster had a go!",
+   "sig": "c7fb8fc52860b50b",
+   "engine": "chatterbox",
+   "seconds": 3.69,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_us_jazz": {
+   "text": "Jazz musicians often make up the tune as they play.",
+   "sig": "dc13b179b873f7c4",
+   "engine": "chatterbox",
+   "seconds": 3.74,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_cn_wall": {
+   "text": "The Great Wall goes up and down over the mountains.",
+   "sig": "7fd15053cc1d3552",
+   "engine": "chatterbox",
+   "seconds": 2.76,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_kruger": {
+   "text": "In this huge park live lions, elephants and rhinos.",
+   "sig": "3d561e382bcb46a4",
+   "engine": "chatterbox",
+   "seconds": 3.77,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.23
+  },
+  "gm_f_pumice": {
+   "text": "Pumice comes from a volcano, and it floats on water!",
+   "sig": "cddbdbf01fe921e9",
+   "engine": "chatterbox",
+   "seconds": 3.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "es_fr_horse": {
+   "text": "These horses live by the sea in the south of France.",
+   "sig": "457dba3341f1e96a",
+   "engine": "chatterbox",
+   "seconds": 3.72,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_fr_carnival": {
+   "text": "Huge funny figures ride through the streets of Nice.",
+   "sig": "db868efe737c1785",
+   "engine": "chatterbox",
+   "seconds": 3.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.4
+  },
+  "es_es_castanets": {
+   "text": "Castanets are two little shells that click together.",
+   "sig": "c6b9e6753f454aa4",
+   "engine": "chatterbox",
+   "seconds": 3.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.28
+  },
+  "es_no_stave": {
+   "text": "This wooden church is about eight hundred years old.",
+   "sig": "5d475e9c1b70d864",
+   "engine": "chatterbox",
+   "seconds": 3.85,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.22
+  },
+  "em_pe_nazca": {
+   "text": "You can see a monkey and a hummingbird from the sky.",
+   "sig": "ef82edcf5702b033",
+   "engine": "chatterbox",
+   "seconds": 3.35,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_redpanda": {
+   "text": "It wraps its fluffy tail around itself to keep warm.",
+   "sig": "1cba7f1250b0b18a",
+   "engine": "chatterbox",
+   "seconds": 3.84,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_es_flamenco": {
+   "text": "Flamenco comes from Andalusia, in the south of Spain.",
+   "sig": "83305fc676f05194",
+   "engine": "chatterbox",
+   "seconds": 3.92,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.58
+  },
+  "em_pe_condor": {
+   "text": "It glides for a long time without flapping its wings.",
+   "sig": "ecb4cb6746810e26",
+   "engine": "chatterbox",
+   "seconds": 2.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_potato": {
+   "text": "The very first potatoes grew near here, in the Andes.",
+   "sig": "b677b65d87828be9",
+   "engine": "chatterbox",
+   "seconds": 3.44,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_gr_santorini": {
+   "text": "This island is famous for white houses and blue domes.",
+   "sig": "15949eca533a5734",
+   "engine": "chatterbox",
+   "seconds": 3.88,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_pe_picarones": {
+   "text": "Picarones are rings made from squash and sweet potato.",
+   "sig": "51542f834aafe22d",
+   "engine": "chatterbox",
+   "seconds": 3.98,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.39
+  },
+  "em_fr_horse": {
+   "text": "The foals are born dark and turn white as they grow up.",
+   "sig": "49d330c0be376221",
+   "engine": "chatterbox",
+   "seconds": 3.78,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_bryggen": {
+   "text": "These old wooden houses stand by the harbour in Bergen.",
+   "sig": "3a31fed328fac0e4",
+   "engine": "chatterbox",
+   "seconds": 3.58,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_za_marimba": {
+   "text": "You tap the wooden bars of the marimba with soft sticks.",
+   "sig": "0111a8a66413b5fc",
+   "engine": "chatterbox",
+   "seconds": 4.12,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.42
+  },
+  "es_es_castell": {
+   "text": "People stand on each other’s shoulders and build a tower.",
+   "sig": "5e229776408ca472",
+   "engine": "chatterbox",
+   "seconds": 3.52,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_no_hardanger": {
+   "text": "This fiddle has extra strings underneath that ring along.",
+   "sig": "38d4761537835b37",
+   "engine": "chatterbox",
+   "seconds": 4.03,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_za_languages": {
+   "text": "There are twelve official ones, and one is sign language.",
+   "sig": "8191cb367860f681",
+   "engine": "chatterbox",
+   "seconds": 4.2,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.47
+  },
+  "es_cn_noodles": {
+   "text": "The cook pulls the dough until it turns into long noodles.",
+   "sig": "675b17db388802f5",
+   "engine": "chatterbox",
+   "seconds": 4.25,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.27
+  },
+  "em_pe_school": {
+   "text": "Some of them also speak Quechua, the language of the Incas.",
+   "sig": "02f16af47e38ce3b",
+   "engine": "chatterbox",
+   "seconds": 3.66,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "em_cn_gong": {
+   "text": "You hit it with a soft beater, and it rings for a long time.",
+   "sig": "82a58a74f009ea38",
+   "engine": "chatterbox",
+   "seconds": 3.48,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_alhambra": {
+   "text": "The Alhambra is a palace with beautiful patterns on its walls.",
+   "sig": "c12914dab9b486f5",
+   "engine": "chatterbox",
+   "seconds": 4.23,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
+  },
+  "es_es_sagrada": {
+   "text": "People have been building this church for more than a hundred years.",
+   "sig": "8872b86adb5a6e86",
+   "engine": "chatterbox",
+   "seconds": 4.05,
+   "take": 0,
+   "checked": true,
+   "tempo": 1.15
   }
  },
  "voice": "tom-en",
