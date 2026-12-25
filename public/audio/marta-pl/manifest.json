@@ -3636,8 +3636,8 @@
    "text": "Jeż!",
    "sig": "7df8471f9b319a87",
    "engine": "chatterbox",
-   "seconds": 1.36,
-   "take": 1,
+   "seconds": 0.87,
+   "take": 2,
    "checked": true
   },
   "en_eg_oud": {
@@ -3684,8 +3684,8 @@
    "text": "Żółw!",
    "sig": "16ba08ab84c9409f",
    "engine": "chatterbox",
-   "seconds": 0.93,
-   "take": 1,
+   "seconds": 0.91,
+   "take": 2,
    "checked": true
   },
   "sp_n_uranus": {
@@ -3724,8 +3724,8 @@
    "text": "Wilk!",
    "sig": "66e339f65db338a9",
    "engine": "chatterbox",
-   "seconds": 1.05,
-   "take": 1,
+   "seconds": 1.04,
+   "take": 2,
    "checked": true
   },
   "en_de_school": {
@@ -3772,8 +3772,8 @@
    "text": "Łódka!",
    "sig": "7a55a7202ebae7c6",
    "engine": "chatterbox",
-   "seconds": 1.29,
-   "take": 1,
+   "seconds": 1.16,
+   "take": 2,
    "checked": true
   },
   "fl_egypt_harp": {
@@ -8660,8 +8660,8 @@
    "text": "Wenus!",
    "sig": "c5edc37840c8bb89",
    "engine": "chatterbox",
-   "seconds": 0.73,
-   "take": 1,
+   "seconds": 0.75,
+   "take": 2,
    "checked": true
   },
   "al_en_b": {
@@ -14580,8 +14580,8 @@
    "text": "Dziękuję, Króliczku!",
    "sig": "0b5c74ba5950b19f",
    "engine": "chatterbox",
-   "seconds": 2.92,
-   "take": 0,
+   "seconds": 1.78,
+   "take": 1,
    "checked": true
   },
   "en_fr_ibex": {
@@ -16308,8 +16308,8 @@
    "text": "Rubin!",
    "sig": "ba93b7fc7375823b",
    "engine": "chatterbox",
-   "seconds": 0.88,
-   "take": 0,
+   "seconds": 0.9,
+   "take": 1,
    "checked": true
   },
   "en_fr_rooster": {
@@ -16356,8 +16356,8 @@
    "text": "Meduza!",
    "sig": "6ddd55db48d3b72b",
    "engine": "chatterbox",
-   "seconds": 2.42,
-   "take": 0,
+   "seconds": 2.57,
+   "take": 1,
    "checked": true
   },
   "gm_n_sapphire": {
@@ -16492,8 +16492,8 @@
    "text": "Biltong!",
    "sig": "864881e3fb7de741",
    "engine": "chatterbox",
-   "seconds": 0.95,
-   "take": 0,
+   "seconds": 0.92,
+   "take": 1,
    "checked": true
   },
   "se_n_clown": {
@@ -16900,8 +16900,8 @@
    "text": "Dobre serduszka!",
    "sig": "8dc537ec04768bd9",
    "engine": "chatterbox",
-   "seconds": 3.84,
-   "take": 0,
+   "seconds": 3.3,
+   "take": 1,
    "checked": true
   },
   "kh_n_different": {
@@ -17084,8 +17084,8 @@
    "text": "Gdzie jest diament?",
    "sig": "52553f1b16868075",
    "engine": "chatterbox",
-   "seconds": 1.37,
-   "take": 0,
+   "seconds": 1.54,
+   "take": 1,
    "checked": true
   },
   "kh_s_truth": {

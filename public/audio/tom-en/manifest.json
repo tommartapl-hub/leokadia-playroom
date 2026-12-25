@@ -7285,8 +7285,8 @@
    "text": "Robin!",
    "sig": "73597245ad6ef034",
    "engine": "chatterbox",
-   "seconds": 0.97,
-   "take": 1,
+   "seconds": 0.83,
+   "take": 2,
    "checked": true,
    "tempo": 1.6
   },
@@ -7303,8 +7303,8 @@
    "text": "Ugali!",
    "sig": "c339c16e867b95e5",
    "engine": "chatterbox",
-   "seconds": 1.31,
-   "take": 1,
+   "seconds": 0.98,
+   "take": 2,
    "checked": true,
    "tempo": 1.6
   },
@@ -11182,10 +11182,10 @@
    "text": "Fog!",
    "sig": "fa97e51bb6a3bde0",
    "engine": "chatterbox",
-   "seconds": 0.69,
-   "take": 1,
+   "seconds": 0.66,
+   "take": 2,
    "checked": true,
-   "tempo": 1.35
+   "tempo": 1.18
   },
   "en_bo_ear": {
    "text": "Ear!",
@@ -11452,10 +11452,10 @@
    "text": "Toucan!",
    "sig": "c18c8d2f4b279b28",
    "engine": "chatterbox",
-   "seconds": 0.85,
-   "take": 1,
+   "seconds": 0.75,
+   "take": 3,
    "checked": true,
-   "tempo": 1.21
+   "tempo": 1.15
   },
   "en_mx_cenote": {
    "text": "Cenote!",
@@ -15529,19 +15529,19 @@
    "text": "Churros!",
    "sig": "569ff18be2d590d4",
    "engine": "chatterbox",
-   "seconds": 0.9,
-   "take": 0,
+   "seconds": 0.94,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.58
   },
   "en_gr_dolphin": {
    "text": "Dolphin!",
    "sig": "a92aa8e11d1d5ee8",
    "engine": "chatterbox",
-   "seconds": 0.93,
-   "take": 0,
+   "seconds": 1.13,
+   "take": 1,
    "checked": true,
-   "tempo": 1.36
+   "tempo": 1.6
   },
   "en_gr_evzones": {
    "text": "Evzones!",
@@ -15574,10 +15574,10 @@
    "text": "Ceviche!",
    "sig": "09e83ee31ce780a1",
    "engine": "chatterbox",
-   "seconds": 0.85,
-   "take": 0,
+   "seconds": 0.95,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.44
   },
   "en_za_bokaap": {
    "text": "Bo-Kaap!",
@@ -15682,8 +15682,8 @@
    "text": "Tanghulu!",
    "sig": "b562f2344070d9a3",
    "engine": "chatterbox",
-   "seconds": 0.99,
-   "take": 0,
+   "seconds": 1.01,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },
@@ -15862,8 +15862,8 @@
    "text": "Zulu choir!",
    "sig": "b66d077796ab366f",
    "engine": "chatterbox",
-   "seconds": 0.94,
-   "take": 0,
+   "seconds": 0.99,
+   "take": 1,
    "checked": true,
    "tempo": 1.15
   },
@@ -16402,10 +16402,10 @@
    "text": "Where is the swordfish?",
    "sig": "e6f1568ca280724a",
    "engine": "chatterbox",
-   "seconds": 1.92,
-   "take": 0,
+   "seconds": 1.93,
+   "take": 1,
    "checked": true,
-   "tempo": 1.54
+   "tempo": 1.56
   },
   "gm_w_malachite": {
    "text": "Where is the malachite?",
@@ -18274,10 +18274,10 @@
    "text": "Orca!",
    "sig": "db17c24100b7e744",
    "engine": "chatterbox",
-   "seconds": 0.71,
-   "take": 0,
+   "seconds": 0.68,
+   "take": 1,
    "checked": true,
-   "tempo": 1.46
+   "tempo": 1.15
   },
   "en_cn_erhu": {
    "text": "Erhu!",
@@ -18517,8 +18517,8 @@
    "text": "Baguette!",
    "sig": "6a02b9e9839ef545",
    "engine": "chatterbox",
-   "seconds": 0.83,
-   "take": 0,
+   "seconds": 0.87,
+   "take": 1,
    "checked": true,
    "tempo": 1.15
   },
@@ -18589,10 +18589,10 @@
    "text": "Marinera!",
    "sig": "a061c70bdc132369",
    "engine": "chatterbox",
-   "seconds": 1.0,
-   "take": 0,
+   "seconds": 0.99,
+   "take": 1,
    "checked": true,
-   "tempo": 1.38
+   "tempo": 1.29
   },
   "en_za_vuvuzela": {
    "text": "Vuvuzela!",
@@ -18886,10 +18886,10 @@
    "text": "Steamed buns!",
    "sig": "f94e99379764a02a",
    "engine": "chatterbox",
-   "seconds": 1.19,
-   "take": 0,
+   "seconds": 1.27,
+   "take": 1,
    "checked": true,
-   "tempo": 1.15
+   "tempo": 1.54
   },
   "pr_open": {
    "text": "Tap the chest!",
@@ -19237,8 +19237,8 @@
    "text": "Where is the diamond?",
    "sig": "3008fa254d8f235b",
    "engine": "chatterbox",
-   "seconds": 1.91,
-   "take": 0,
+   "seconds": 2.02,
+   "take": 1,
    "checked": true,
    "tempo": 1.6
   },

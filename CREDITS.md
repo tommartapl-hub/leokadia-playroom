@@ -19,7 +19,7 @@ Everything in Leokadia's Playroom that somebody else made, with its licence. Mad
 
 Changes made to all of them: cut to fit the screen, made smaller and saved again as WebP (photographs) or MP4 (films). Films were also shortened and their sound was taken off. Pictures under a ShareAlike licence stay under that licence in the changed form used here.
 
-How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public domain: 86; CC BY-SA 2.0: 82; CC0: 68; CC BY 4.0: 40; CC BY 3.0: 37; CC BY-SA 2.5: 15; CC BY 2.5: 14; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 de: 2; CC-BY-3.0: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC-BY-SA-3.0: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-SA-2.5: 1; CC BY-SA 3.0 nl: 1.
+How many of each: CC BY-SA 4.0: 366; CC BY-SA 3.0: 241; CC BY 2.0: 130; Public domain: 87; CC BY-SA 2.0: 84; CC0: 69; CC BY 4.0: 42; CC BY 3.0: 38; CC BY-SA 2.5: 15; CC BY 2.5: 14; CC BY-SA 2.0 de: 2; CC BY-SA 3.0 de: 2; CC-BY-3.0: 2; CC BY-SA 3.0 pl: 2; CC BY 3.0 br: 1; CC-BY-SA-3.0: 1; CC BY 2.1 jp: 1; CC BY-SA 2.1 jp: 1; CC-BY-SA-2.5: 1; CC BY-SA 3.0 nl: 1.
 
 | Where | Title and source | Maker | Licence |
 |---|---|---|---|
@@ -197,12 +197,14 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | cn-panda | [Panda Cub from Wolong, Sichuan, China](https://commons.wikimedia.org/wiki/File:Panda_Cub_from_Wolong,_Sichuan,_China.JPG) | Sheilalau at English Wikipedia | Public domain |
 | cn-panda | [Giant Pandas having a snack](https://commons.wikimedia.org/wiki/File:Giant_Pandas_having_a_snack.jpg) | Chi King | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | cn-panda | [Grosser Panda](https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG) | J. Patrick Fischer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| cn-panda (film) | [Giant panda (Ailuropoda melanoleuca) in a zoo](https://commons.wikimedia.org/wiki/File:Giant_panda_(Ailuropoda_melanoleuca)_in_a_zoo.webm) | Brian Gratwicke | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | cn-pheasant | [Golden pheasant in Abbey Wood - geograph.org.uk - 6156283](https://commons.wikimedia.org/wiki/File:Golden_pheasant_in_Abbey_Wood_-_geograph.org.uk_-_6156283.jpg) | Stephen McKay | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | cn-pheasant | [Golden Pheasant, Tangjiahe Nature Reserve, Sichuan](https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_Tangjiahe_Nature_Reserve,_Sichuan.jpg) | Jmhullot | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | cn-pheasant | [Chrysolophus pictus and Chrysolophus amherstiae pheasant hybrid](https://commons.wikimedia.org/wiki/File:Chrysolophus_pictus_and_Chrysolophus_amherstiae_pheasant_hybrid.jpg) | Krigore | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | cn-redpanda | [Red Panda (24986761703)](https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg) | Mathias Appel | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | cn-redpanda | [MC Kleiner Panda](https://commons.wikimedia.org/wiki/File:MC_Kleiner_Panda.jpg) | Christian Mehlführer, User:Chmehl . Edit by Böhringer | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
 | cn-redpanda | [Endangered Red Panda](https://commons.wikimedia.org/wiki/File:Endangered_Red_Panda.jpg) | 27707 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| cn-redpanda (film) | [Red panda eating bamboo at Symbio Wildlife Park](https://commons.wikimedia.org/wiki/File:Red_panda_eating_bamboo_at_Symbio_Wildlife_Park.webm) | Grendelkhan | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | cn-tanghulu | [Tanghulu sold in Shilin Night Market](https://commons.wikimedia.org/wiki/File:Tanghulu_sold_in_Shilin_Night_Market.jpg) | Aristorkle | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | cn-tanghulu | [TangHuLu](https://commons.wikimedia.org/wiki/File:TangHuLu.JPG) | Popo le Chien | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | cn-tanghulu | [HawthornFruit](https://commons.wikimedia.org/wiki/File:HawthornFruit.JPG) | Yongxinge | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
@@ -373,6 +375,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | es-flamenco | [Tablao Cordobés 06](https://commons.wikimedia.org/wiki/File:Tablao_Cordob%C3%A9s_06.jpg) | Ruggero Poggianella | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | es-flamenco | [Flamenco en el Palacio Andaluz, Sevilla, España, 2015-12-06, DD 23](https://commons.wikimedia.org/wiki/File:Flamenco_en_el_Palacio_Andaluz,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_23.JPG) | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | es-flamenco | [Flamenco en el Palacio Andaluz, Sevilla, España, 2015-12-06, DD 07](https://commons.wikimedia.org/wiki/File:Flamenco_en_el_Palacio_Andaluz,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_07.JPG) | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| es-flamenco (film) | [Flamenco in Granada - New generations](https://commons.wikimedia.org/wiki/File:Flamenco_in_Granada_-_New_generations.webm) | Montserrat Boix | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | es-gazpacho | [Gazpacho Malagueño con su “picaíto” - Moreno, Playa Burriana (cropped)](https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno,_Playa_Burriana_(cropped).jpg) | Haydn Blackey | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | es-gazpacho | [Gazpacho extremeño](https://commons.wikimedia.org/wiki/File:Gazpacho_extreme%C3%B1o.jpg) | paulo_i_sverige | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | es-gazpacho | [Gazpacho, chicken breast, and asparagus, all cold - Massachusetts](https://commons.wikimedia.org/wiki/File:Gazpacho,_chicken_breast,_and_asparagus,_all_cold_-_Massachusetts.jpg) | Daderot | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -432,6 +435,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | fr-eiffel | [1000 Eiffel tower night illumination by Pierre Bideau in Paris Photo by Giles Laurent](https://commons.wikimedia.org/wiki/File:1000_Eiffel_tower_night_illumination_by_Pierre_Bideau_in_Paris_Photo_by_Giles_Laurent.jpg) | Photo: © Giles Laurent / Illumination: © Pierre Bideau, concepteur Lumière, pour l’éclairage de la tour Eiffel ( Upload | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | fr-eiffel | [Paris Eiffel 092](https://commons.wikimedia.org/wiki/File:Paris_Eiffel_092.JPG) | Demeester | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | fr-eiffel | [2013 Fireworks on Eiffel Tower 11](https://commons.wikimedia.org/wiki/File:2013_Fireworks_on_Eiffel_Tower_11.jpg) | Yann Caradec from Paris, France | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| fr-eiffel (film) | [Timelapse Tour Eiffel à Paris](https://commons.wikimedia.org/wiki/File:Timelapse_Tour_Eiffel_%C3%A0_Paris.webm) | Yann Caradec | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | fr-horse | [Camargue Horse (26645657776, cropped)](https://commons.wikimedia.org/wiki/File:Camargue_Horse_(26645657776,_cropped).jpg) | Bernard DUPONT from FRANCE | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | fr-horse | [La Camargue](https://commons.wikimedia.org/wiki/File:La_Camargue.jpg) | XtianDuGard | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | fr-horse | [BH5U0977 chevaux de Camargue dans les flots près des Saintes Maries de la Mer](https://commons.wikimedia.org/wiki/File:BH5U0977_chevaux_de_Camargue_dans_les_flots_pr%C3%A8s_des_Saintes_Maries_de_la_Mer.jpg) | Rambouil jean | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -496,6 +500,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | gr-dolphin | [Tursiops truncatus 01-cropped](https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg) | NASA | Public domain |
 | gr-dolphin | [Bottlenose Dolphins (1499008891)](https://commons.wikimedia.org/wiki/File:Bottlenose_Dolphins_(1499008891).jpg) | Vince Smith from London, United Kingdom | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | gr-dolphin | [010 Atlantic bottlenose dolphin jumping at Pelican point Photo by Giles Laurent](https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg) | Giles Laurent | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| gr-dolphin (film) | [Planete Sauvage 20180608 01](https://commons.wikimedia.org/wiki/File:Planete_Sauvage_20180608_01.webm) | Georges Seguin ( Okki ) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | gr-evzones | [Changing of the Guard, Athens, Greece](https://commons.wikimedia.org/wiki/File:Changing_of_the_Guard,_Athens,_Greece.jpg) | Julian Lupyan | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | gr-evzones | [Rumeliote light infantry at Argos](https://commons.wikimedia.org/wiki/File:Rumeliote_light_infantry_at_Argos.jpg) | Ludwig Köllnberger | Public domain |
 | gr-lyra | [Stag diki](https://commons.wikimedia.org/wiki/File:Stag_diki.jpg) | Objective r | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -536,6 +541,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | gr-tortoise | [Tortue d'Hermann 2026](https://commons.wikimedia.org/wiki/File:Tortue_d%27Hermann_2026.jpg) | Delta3051 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | gr-tortoise | [Testudo hermanni BW 2](https://commons.wikimedia.org/wiki/File:Testudo_hermanni_BW_2.JPG) | Berthold Werner | Public domain |
 | gr-tortoise | [Testudo hermanni BW 5](https://commons.wikimedia.org/wiki/File:Testudo_hermanni_BW_5.JPG) | Berthold Werner | Public domain |
+| gr-tortoise (film) | [Hermann's Tortoise. Testudo hermanni video](https://commons.wikimedia.org/wiki/File:Hermann%27s_Tortoise._Testudo_hermanni_video.webm) | https://www.flickr.com/photos/gails_pictures/ | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | gr-tzatziki | [Cacik-1](https://commons.wikimedia.org/wiki/File:Cacik-1.jpg) | Rainer Zenz | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | gr-tzatziki | [Tzatziki meze or appetizer, also used as a sauce](https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg) | Nikodem Nijaki | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | ie-aran | [Aran cardigan](https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg) | Lisa Dusseault from USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
@@ -824,6 +830,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | mx-teoti | [Teotihuacan-Temple of the Feathered Serpent-3035](https://commons.wikimedia.org/wiki/File:Teotihuacan-Temple_of_the_Feathered_Serpent-3035.jpg) | jschmeling | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | no-aurora | [Aurora borealis over Eielson Air Force Base, Alaska](https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg) | United States Air Force photo by Senior Airman Joshua Strang | Public domain |
 | no-aurora | [Moon and Aurora](https://commons.wikimedia.org/wiki/File:Moon_and_Aurora.jpg) | Wa17gs | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| no-aurora (film) | [Time-lapse of Aurora Borealis in Norway](https://commons.wikimedia.org/wiki/File:Time-lapse_of_Aurora_Borealis_in_Norway.webm) | Christer Olsen | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | no-brunost | [Brunost](https://commons.wikimedia.org/wiki/File:Brunost.jpg) | Unknown | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | no-brunost | [Slab of geitost](https://commons.wikimedia.org/wiki/File:Slab_of_geitost.jpg) | zabdiel | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | no-brunost | [Geitost](https://commons.wikimedia.org/wiki/File:Geitost.JPG) | Svickova | Public domain |
@@ -919,6 +926,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | pe-llama | [Domestic llama (2009-05-19)](https://commons.wikimedia.org/wiki/File:Domestic_llama_(2009-05-19).jpg) | Kim Foster | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | pe-llama | [Llamas, Vernagt-Stausee, Italy](https://commons.wikimedia.org/wiki/File:Llamas,_Vernagt-Stausee,_Italy.jpg) | Andrija12345678 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pe-llama | [Black Llama](https://commons.wikimedia.org/wiki/File:Black_Llama.jpg) | Sanjay Acharya | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| pe-llama (film) | [Llama in ueno zoo - 2009 Aug](https://commons.wikimedia.org/wiki/File:Llama_in_ueno_zoo_-_2009_Aug.webm) | Nesnad | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | pe-machu | [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg) | Draceane | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pe-machu | [Machu Picchu, Perú, 2015-07-30, DD 47](https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG) | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | pe-machu | [Room of the Three Windows - Machu Picchu](https://commons.wikimedia.org/wiki/File:Room_of_the_Three_Windows_-_Machu_Picchu.jpg) | WMrapids | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
@@ -1023,6 +1031,7 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | us-eagle | [Dan Pancamo Baytown Bald Eagles Fall 2010-1](https://commons.wikimedia.org/wiki/File:Dan_Pancamo_Baytown_Bald_Eagles_Fall_2010-1.jpg) | Dan Pancamo | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | us-geyser | [Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2599](https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Old_Faithful_Geyser_--_2022_--_2599.jpg) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | us-geyser | [Old Faithfull-pdPhoto](https://commons.wikimedia.org/wiki/File:Old_Faithfull-pdPhoto.jpg) | Jon Sullivan | Public domain |
+| us-geyser (film) | [Old Faithful Geyser Eruption selection 2019](https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_Eruption_selection_2019.webm) | UrsRuebli | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | us-goldengate | [Golden Gate Bridge at sunset 1](https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_at_sunset_1.jpg) | Brocken Inaglory | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | us-goldengate | [Golden Gate bridge pillar](https://commons.wikimedia.org/wiki/File:Golden_Gate_bridge_pillar.jpg) | Calibas | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | us-goldengate | [Golden Gate Bridge tower views 01](https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_tower_views_01.jpg) | Ɱ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -1044,12 +1053,14 @@ How many of each: CC BY-SA 4.0: 364; CC BY-SA 3.0: 241; CC BY 2.0: 128; Public d
 | us-prairiedog | [Kissing Prairie dog edit 3](https://commons.wikimedia.org/wiki/File:Kissing_Prairie_dog_edit_3.jpg) | Brocken Inaglory (Photograph edited by Vassil) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | us-prairiedog | [Black-Tailed Prairie Dog](https://commons.wikimedia.org/wiki/File:Black-Tailed_Prairie_Dog.jpg) | Joe Ravi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | us-prairiedog | [White-Tailed Prairie Dog on Seedskadee NWR (24943085663)](https://commons.wikimedia.org/wiki/File:White-Tailed_Prairie_Dog_on_Seedskadee_NWR_(24943085663).jpg) | USFWS Mountain-Prairie | Public domain |
+| us-prairiedog (film) | [Black-tailed prairie dog (Cynomys ludovicianus) burrowing](https://commons.wikimedia.org/wiki/File:Black-tailed_prairie_dog_(Cynomys_ludovicianus)_burrowing.webm) | Eric Kilby | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | us-raccoon | [Raccoon in Central Park (35264)](https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg) | Rhododendrites | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | us-raccoon | [Three raccoons in a tree](https://commons.wikimedia.org/wiki/File:Three_raccoons_in_a_tree.jpg) | photo taken by flickr user garyjwood | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | us-raccoon | [Raccoon climbing in tree - Cropped and color corrected](https://commons.wikimedia.org/wiki/File:Raccoon_climbing_in_tree_-_Cropped_and_color_corrected.jpg) | David Menke | Public domain |
 | us-rocket | [NASA's SpaceX Europa Clipper Liftoff (KSC-20241014-PH-KLS01 0060)](https://commons.wikimedia.org/wiki/File:NASA%27s_SpaceX_Europa_Clipper_Liftoff_(KSC-20241014-PH-KLS01_0060).jpg) | NASA Kennedy Space Center / NASA/Kim Shiflett | Public domain |
 | us-rocket | [Kennedy Space Center Visitor Complex, Merritt Island](https://commons.wikimedia.org/wiki/File:Kennedy_Space_Center_Visitor_Complex,_Merritt_Island.jpg) | Olga Ernst | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | us-rocket | [Kennedy Space Center VAB](https://commons.wikimedia.org/wiki/File:Kennedy_Space_Center_VAB.jpg) | Nixinova | Public domain |
+| us-rocket (film) | [Roman Launches and a New Era Begins (Official NASA Recap) (SVS15089 - WIDE 4K)](https://commons.wikimedia.org/wiki/File:Roman_Launches_and_a_New_Era_Begins_(Official_NASA_Recap)_(SVS15089_-_WIDE_4K).webm) | NASA's Scientific Visualization Studio - | Public domain |
 | we-clouds | [GoldenMedows](https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg) | PiccoloNamek | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | we-clouds | [Cumulusmediocrissweden](https://commons.wikimedia.org/wiki/File:Cumulusmediocrissweden.jpg) | Kr-val | Public domain |
 | we-fog | [Helmstetter's Curve, across from cemetery, MP 171, 9-22 a.m](https://commons.wikimedia.org/wiki/File:Helmstetter%27s_Curve,_across_from_cemetery,_MP_171,_9-22_a.m.jpg) | Rich Roberts | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |

@@ -88,7 +88,7 @@ assert cards, 'no graphics card: choose GPU T4 x2'
 env = dict(os.environ, VOICE_DEVICE='cuda', PYTHONUNBUFFERED='1', HF_HUB_DISABLE_TELEMETRY='1', TQDM_DISABLE='1', VOICE_STOP_AT=str(time.time() + 9 * 3600))
 subprocess.run([py, '-c', "from huggingface_hub import snapshot_download as s; s('ResembleAI/chatterbox', allow_patterns=['ve.pt','t3_mtl23ls_v2.safetensors','s3gen.pt','grapheme_mtl_merged_expanded_v1.json','conds.pt','Cangjie5_TC.json'])"], check=True, env=env)
 os.makedirs(out, exist_ok=True)
-running = [subprocess.Popen([py, '-W', 'ignore', '/tmp/work/kaggle_run.py', source, out, str(i), str(cards)], env=dict(env, CUDA_VISIBLE_DEVICES=str(i))) for i in range(cards)]
+running = [(time.sleep(60 * i), subprocess.Popen([py, '-W', 'ignore', '/tmp/work/kaggle_run.py', source, out, str(i), str(cards)], env=dict(env, CUDA_VISIBLE_DEVICES=str(i))))[1] for i in range(cards)]      # not at the same moment: both would make the same folder
 codes = [p.wait() for p in running]
 listening = [subprocess.Popen([py, '-W', 'ignore', '/tmp/work/kaggle_listen.py', out, str(i), str(cards)], env=dict(env, CUDA_VISIBLE_DEVICES=str(i))) for i in range(cards)]
 print('listening', [p.wait() for p in listening])      # only a report: the clips are kept even if this fails

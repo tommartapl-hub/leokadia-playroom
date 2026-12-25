@@ -63,7 +63,7 @@ export function initGrownups() {
   pwa.listeners.push(paintApp);
   $('checkUpdate').addEventListener('click', async () => {
     const n = $('checkNote'); n.textContent = 'Looking for a new version…';
-    n.textContent = { none: 'You have the newest version.', ready: 'A new version is ready. Tap Update now, at the top.', offline: 'No answer from the internet just now. Try again later.' }[await pwa.check()];
+    n.textContent = { none: 'You have the newest version.', ready: 'A new version is ready. Tap Update now, at the top.', offline: 'No answer from the internet just now. Try again later.', busy: 'Still saving the app on this device. Keep it open, and look again in a few minutes.' }[await pwa.check()];
     if (pwa.needRefresh) document.querySelector('.panel')!.scrollTop = 0;
   });
 }

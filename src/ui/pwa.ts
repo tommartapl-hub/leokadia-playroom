@@ -8,7 +8,7 @@ export const pwa = {
   needRefresh: false,
   apply: (() => {}) as () => void,
   /** Ask the website now, and wait until a new version (if there is one) has arrived. */
-  check: (async () => 'offline') as () => Promise<'none' | 'ready' | 'offline'>,
+  check: (async () => 'offline') as () => Promise<'none' | 'ready' | 'offline' | 'busy'>,
   listeners: [] as (() => void)[],
 };
 const changed = () => pwa.listeners.forEach(f => f());
@@ -26,7 +26,7 @@ export function initPWA() {
         // A browser can leave this question unanswered on a poor connection: stop waiting after a while and say so.
         try { await Promise.race([reg.update(), new Promise((_, no) => setTimeout(no, 20000))]); } catch { if (!reg.installing && !reg.waiting) return 'offline'; }
         const w = reg.installing; if (w) await new Promise<void>(r => { const f = () => { if (w.state !== 'installing') r(); }; w.addEventListener('statechange', f); f(); setTimeout(r, 180000); });
-        if (reg.waiting) { pwa.needRefresh = true; changed(); return 'ready'; } return 'none';
+        if (reg.waiting) { pwa.needRefresh = true; changed(); return 'ready'; } return reg.installing ? 'busy' : 'none';      // still arriving is not the same as nothing new
       };
       // Tablets keep an app asleep for days, so look again whenever it comes back to the front.
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && navigator.onLine) reg.update().catch(() => {}); });
