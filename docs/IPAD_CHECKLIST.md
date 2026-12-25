@@ -33,6 +33,11 @@ About 20 minutes, on the real iPad, before the new version is used every day. Ti
 - [ ] Kind hearts: the Polish sounds natural to Marta.
 - [ ] Encykleokadia: open two of the new countries and "Gems and rocks".
 
+- [ ] Cosy room: the gold medal opens **My treasures**; the stars fit what has been collected.
+- [ ] New games answer well: dot dice, more or less, number trail, make five and ten, mix the colours, hide and seek.
+- [ ] Home: a butterfly or a bee visits after a little while; after half past six the garden and the beach are dark with a moon.
+- [ ] Listen to the new recordings: do they sound like you and Marta?
+
 ## Without internet
 - [ ] Grown-ups' corner, **This app**: save the big sections and wait until each says "Saved on this device".
 - [ ] Switch on Aeroplane mode, close the app completely, open it again.

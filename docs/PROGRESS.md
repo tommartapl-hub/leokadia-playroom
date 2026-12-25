@@ -13,6 +13,7 @@ Read `docs/MASTER_PROMPT.md` first, then this file, then continue from the next 
 | Gem stones and rocks, with the digging | `src/activities/gems`: dig, crack, polish, collect 12; and a topic "Gems and rocks" in Encykleokadia |
 | Values, respect and manners, in Polish and English | "Kind hearts / Dobre serduszka", `src/activities/kind`: 12 short stories with a choice. A less kind choice is never told off, it only shows what happens |
 | More countries | France, Spain, Greece, Norway, the USA, Peru, China and South Africa |
+| Check everything, add what is missing, bells and whistles | Six games from the library plan that were never built: dot dice, more or less, number trail, make five and ten (src/activities/numbers), mix the colours (art/mix.ts), hide and seek with in, on, under, behind, next to (words/hide.ts). They get harder or easier by themselves (src/core/mind.ts). My treasures (src/ui/treasures.ts): everything collected, on one page. Visitors and evenings on Home (src/ui/visitors.ts). 168 recordings. `npm run test:think` |
 
 `npm run test:adventures` plays all four new games. Pictures are drawn and finished on Kaggle (`tools/build-notebook.ts`, `tools/build-finish.ts`, `tools/place_art.py`).
 The voices for these are made on Kaggle too (`voice/kaggle_pack.py`, private dataset, deleted when the recordings are finished; Tom and Marta agreed).
