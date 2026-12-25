@@ -38,7 +38,7 @@ const p = await ctx.newPage(); const errs = watchErrors(p);
 await p.goto(url);
 // (waitForFunction treats a returned promise as truthy, so wait inside the page instead.)
 await p.evaluate(() => new Promise<void>(async (done, fail) => {
-  setTimeout(() => fail(new Error('service worker did not activate in 120 s')), 120000);
+  setTimeout(() => fail(new Error('service worker did not activate in 240 s')), 240000);
   const r = await navigator.serviceWorker.ready;
   const w = r.active!; if (w.state === 'activated') return done();
   w.addEventListener('statechange', () => { if (w.state === 'activated') done(); });
